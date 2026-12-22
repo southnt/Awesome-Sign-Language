@@ -21,7 +21,7 @@ Thank you for helping. Papers, datasets, events, tools and corrections are all w
 2. Copy an example from [`examples/`](examples) and fill it in. The `id` is the file name without `.yaml`.
 3. Open the pull request. A check runs in about a minute and says exactly what to fix.
 
-Do not edit `README.md` or anything in `lists/`. They are rebuilt from the data after the merge.
+Do not edit anything in `lists/`. Those files are rebuilt from the data after the merge. `README.md` only introduces the project, so a new entry never needs a change there.
 
 ## Category and tags
 

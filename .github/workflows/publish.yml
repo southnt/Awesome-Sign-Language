@@ -1,4 +1,4 @@
-name: Publish README and website
+name: Publish lists and website
 on:
   push:
     branches: [main]
@@ -12,7 +12,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
-      contents: write   # commits README.md and lists/
+      contents: write   # commits lists/
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
@@ -22,9 +22,9 @@ jobs:
       - run: python scripts/build.py
       - name: Save the generated lists
         run: |
-          git add README.md lists
+          git add lists
           if ! git diff --cached --quiet; then
-            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Rebuild README and lists"
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Rebuild lists"
             git pull --rebase
             git push
           fi

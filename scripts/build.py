@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Turn data/ into README.md, lists/*.md and the website in _site/.
+"""Turn data/ into lists/*.md and the website in _site/. README.md is written by hand.
 
     python scripts/build.py              # everything
-    python scripts/build.py --docs-only  # README.md and lists/ only
+    python scripts/build.py --docs-only  # lists/ only
 """
 from __future__ import annotations
 
@@ -200,7 +200,6 @@ def main() -> None:
         return e
 
     docs = env("templates", False)
-    (ROOT / "README.md").write_text(docs.get_template("README.md.j2").render(ctx).strip() + "\n", encoding="utf-8")
     lists = ROOT / "lists"
     lists.mkdir(exist_ok=True)
     for c in tax["categories"]["papers"]:
@@ -208,7 +207,7 @@ def main() -> None:
         (lists / f"papers-{c['id']}.md").write_text(text.strip() + "\n", encoding="utf-8")
     for n in ("datasets", "events", "tools"):
         (lists / f"{n}.md").write_text(docs.get_template(f"{n}.md.j2").render(ctx).strip() + "\n", encoding="utf-8")
-    print("wrote README.md and", len(list(lists.iterdir())), "files in lists/")
+    print("wrote", len(list(lists.iterdir())), "files in lists/")
     if args.docs_only:
         return
 

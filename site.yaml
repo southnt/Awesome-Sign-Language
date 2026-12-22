@@ -1,7 +1,7 @@
-# Settings for the README and the website.
+# Settings for the lists and the website.
 title: Awesome Sign Language
 tagline: "Papers, datasets, tools and events for sign language research, kept as checked, reusable data."
 repo: southnt/Awesome-Sign-Language
 branch: main
 home: explore       # first page: explore (three columns) or timeline (chart of the coming year)
-latest_papers: 20   # how many papers the README and home page show
+latest_papers: 20   # how many papers the timeline page and the feed show

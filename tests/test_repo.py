@@ -1,5 +1,6 @@
 """Run with: python -m unittest discover tests"""
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -106,6 +107,23 @@ class Forms(unittest.TestCase):
         env = {**os.environ, "ISSUE_BODY": "hello"}
         r = subprocess.run([sys.executable, str(ROOT / "scripts/issue_to_entry.py"), "paper"], env=env, capture_output=True, text=True)
         self.assertNotEqual(r.returncode, 0)
+
+
+class Readme(unittest.TestCase):
+    """README.md is written by hand. These catch what could go stale in it."""
+
+    def test_links_point_to_files_and_every_list_is_linked(self):
+        links = re.findall(r"\]\(([^)#]+)", (ROOT / "README.md").read_text(encoding="utf-8"))
+        for link in links:
+            if not link.startswith("https://"):
+                self.assertTrue((ROOT / link).exists(), link)
+        for path in (ROOT / "lists").iterdir():
+            self.assertIn(f"lists/{path.name}", links)
+
+    def test_every_source_is_credited(self):
+        text = (ROOT / "README.md").read_text(encoding="utf-8")
+        for s in load()["sources"]:
+            self.assertIn(s["url"], text)
 
 
 class Output(unittest.TestCase):
