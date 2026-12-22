@@ -1,0 +1,11 @@
+id: bobsl-dataset-visual-geometry-group-oxford
+name: BOBSL dataset, Visual Geometry Group, Oxford
+category: lab
+about: About 1,400 hours of BBC programmes interpreted into British Sign Language with subtitles and annotations.
+links:
+  project: https://www.robots.ox.ac.uk/~vgg/data/bobsl/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported

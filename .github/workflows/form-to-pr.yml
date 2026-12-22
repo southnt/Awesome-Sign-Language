@@ -1,0 +1,42 @@
+name: Accepted form to pull request
+# Runs only when someone with triage rights adds the label "accepted" to an issue.
+on:
+  issues:
+    types: [labeled]
+permissions:
+  contents: read
+jobs:
+  convert:
+    if: github.event.label.name == 'accepted' && contains(github.event.issue.labels.*.name, 'suggestion')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE_BODY: ${{ github.event.issue.body }}
+      NUMBER: ${{ github.event.issue.number }}
+      KIND: ${{ contains(github.event.issue.labels.*.name, 'paper') && 'paper' || contains(github.event.issue.labels.*.name, 'dataset') && 'dataset' || 'event' }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13", cache: pip}
+      - run: python -m pip install -r requirements.txt
+      - name: Write the entry and check it
+        run: |
+          set -o pipefail
+          { python scripts/issue_to_entry.py "$KIND" && python scripts/validate.py; } 2>&1 | tee result.txt
+      - name: Open the pull request
+        run: |
+          branch="form/issue-$NUMBER"
+          git switch -c "$branch"
+          git add data
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Add entry from issue #$NUMBER"
+          git push --force origin "$branch"
+          gh pr create --head "$branch" --title "Add entry from issue #$NUMBER" --body "Closes #$NUMBER. The entry passed the checks. Please compare it with its official page before merging."
+      - name: Say what to fix
+        if: failure()
+        run: |
+          { echo "This form could not be turned into an entry yet:"; echo '```'; tail -n 20 result.txt | tr -d '`' | sed 's/@/@ /g'; echo '```'; echo "Edit the issue, then remove and add the label \`accepted\` again."; } > comment.md
+          gh issue comment "$NUMBER" --body-file comment.md

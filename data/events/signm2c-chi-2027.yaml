@@ -1,0 +1,28 @@
+id: signm2c-chi-2027
+name: SignM2C @ CHI 2027
+full_name: 'From Models to Conversations: Situating Sign Language AI Technologies in Deaf People''s Communicative Practices'
+category: workshop
+scope: sign-language
+parent: chi-2027
+year: 2027
+location: Pittsburgh, USA
+dates_text: During CHI 2027, May 10–14, 2027 (exact day to be announced)
+website: https://signm2c.github.io/
+deadlines:
+- label: Paper submission
+  date: '2027-02-11'
+  time: '23:59'
+  timezone: AoE
+- label: Notification
+  date: '2027-02-22'
+  time: '23:59'
+  timezone: AoE
+tags:
+- accessibility
+- evaluation
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-21'
+  url: https://signm2c.github.io/
+  note: Deadlines confirmed; exact workshop day not announced. In person. The page gives no acronym; "SignM2C" is taken from its web address.

@@ -1,0 +1,18 @@
+id: 2026-ssl-ssaw-self-supervised-learning-with-sigmoid-self
+title: 'SSL-SSAW: Self-supervised Learning with Sigmoid Self-attention Weighting for question-based Sign Language Translation'
+authors:
+- Liu
+- et al.
+year: 2026
+venue: PR
+category: translation
+tags:
+- self-supervised
+links:
+  doi: 10.1016/j.patcog.2026.114189
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

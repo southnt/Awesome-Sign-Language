@@ -1,0 +1,37 @@
+id: 2023-gloss-free-sign-language-translation-improving-from-visual
+title: 'Gloss-free Sign Language Translation: Improving from Visual-Language Pretraining'
+authors:
+- Zhou
+- Benjia
+- Chen
+- Zhigang
+- Clapés
+- Albert
+- Wan
+- Jun
+- Liang
+- Yanyan
+- Escalera
+- Sergio
+- Lei
+- Zhen
+- Zhang
+- Du
+year: 2023
+venue: ICCV
+category: translation
+tags:
+- gloss-free
+links:
+  paper: https://openaccess.thecvf.com/content/ICCV2023/html/Zhou_Gloss-Free_Sign_Language_Translation_Improving_from_Visual-Language_Pretraining_ICCV_2023_paper.html
+  arxiv: '2307.14768'
+  code: https://github.com/zhoubenjia/GFSLT-VLP
+added: '2026-12-22'
+sources:
+- hsing
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

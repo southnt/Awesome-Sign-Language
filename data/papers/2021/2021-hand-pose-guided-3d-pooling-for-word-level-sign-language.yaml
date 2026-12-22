@@ -1,0 +1,24 @@
+id: 2021-hand-pose-guided-3d-pooling-for-word-level-sign-language
+title: Hand Pose Guided 3D Pooling for Word-level Sign Language Recognition
+authors:
+- Al Amin Hosain
+- Panneer Selvam Santhalingam
+- Parth Pathak
+- Huzefa Rangwala
+- Jana Kosecka
+year: 2021
+venue: WACV
+category: isolated-recognition
+tags:
+- handshape
+- avatar-3d
+- pose
+links:
+  paper: https://openaccess.thecvf.com/content/WACV2021/papers/Hosain_Hand_Pose_Guided_3D_Pooling_for_Word-Level_Sign_Language_Recognition_WACV_2021_paper.pdf
+added: '2026-12-22'
+sources:
+- vipl
+- zecheng
+verification:
+  status: imported
+  tags: auto

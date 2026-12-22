@@ -1,0 +1,17 @@
+id: 2023-is-context-all-you-need-scaling-neural-sign-language
+title: Is context all you need? Scaling Neural Sign Language Translation to Large Domains of Discourse
+authors:
+- Ozge Mercanoglu Sincan
+- Necati Cihan Camgoz
+- Richard Bowden
+year: 2023
+venue: ICCVW
+category: translation
+links:
+  arxiv: '2308.09622'
+added: '2026-12-22'
+sources:
+- hsing
+verification:
+  status: imported
+  tags: auto

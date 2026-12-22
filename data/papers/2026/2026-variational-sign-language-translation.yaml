@@ -1,0 +1,16 @@
+id: 2026-variational-sign-language-translation
+title: Variational Sign Language Translation
+authors:
+- Zhao
+- et al.
+year: 2026
+venue: IJCV
+category: translation
+links:
+  doi: 10.1007/s11263-026-02978-x
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

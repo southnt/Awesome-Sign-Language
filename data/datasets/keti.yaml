@@ -1,0 +1,22 @@
+id: keti
+name: KETI
+category: continuous
+tags:
+- rgb-video
+- multi-view
+sign_languages:
+- korean
+year: 2019
+size: 14,672 videos, 28 h
+vocabulary: 524 signs
+signers: '14'
+links:
+  doi: 10.3390/app9132683
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-21'
+  url: https://www.mdpi.com/2076-3417/9/13/2683
+  tags: auto

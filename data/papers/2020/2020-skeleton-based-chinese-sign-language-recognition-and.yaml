@@ -1,0 +1,21 @@
+id: 2020-skeleton-based-chinese-sign-language-recognition-and
+title: Skeleton-based Chinese Sign Language Recognition and Generation for Bidirectional Communication between Deaf and Hearing People
+authors:
+- Xiao
+- Qin
+- Yin
+year: 2020
+venue: Neural Networks
+category: recognition-other
+tags:
+- pose
+sign_languages:
+- chinese
+links:
+  paper: https://www.sciencedirect.com/science/article/abs/pii/S089360802030040X
+added: '2026-12-22'
+sources:
+- saunders
+verification:
+  status: imported
+  tags: auto

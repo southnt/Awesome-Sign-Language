@@ -1,0 +1,20 @@
+id: isl-fs-indian-sl-fingerspelling
+name: ISL-FS (Indian SL fingerspelling)
+category: fingerspelling
+tags:
+- fingerspelling
+sign_languages:
+- indian
+year: 2025
+size: 1,308 segments from 499 videos; 14,814 characters, 70.85 minutes
+links:
+  paper: https://aclanthology.org/2025.wslp-main.6/
+  project: https://kirandevraj.github.io/ISL-Fingerspelling/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-18'
+  url: https://aclanthology.org/2025.wslp-main.6/
+  tags: auto

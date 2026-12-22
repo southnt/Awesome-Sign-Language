@@ -1,0 +1,19 @@
+id: 2026-signllama-enhancing-gloss-free-sign-language-translation-by
+title: 'SignLlama: Enhancing Gloss-free Sign Language Translation by Prioritizing Visual Features for LLMs'
+authors:
+- Gan
+- et al.
+year: 2026
+venue: ACM MM
+category: translation
+tags:
+- gloss-free
+- llm
+links:
+  doi: 10.1145/3767308.3835002
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

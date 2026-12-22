@@ -1,0 +1,24 @@
+id: 2024-pose-guided-fine-grained-sign-language-video-generation
+title: Pose Guided Fine-Grained Sign Language Video Generation
+authors:
+- Tongkai Shi
+- Lianyu Hu
+- Fanhua Shang
+- Jichao Feng
+- liu peidong
+- Wei Feng
+year: 2024
+venue: ECCV
+category: production
+tags:
+- photorealistic-video
+- pose
+links:
+  paper: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/09947.pdf
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: imported
+  tags: auto

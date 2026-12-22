@@ -1,0 +1,16 @@
+id: 2024-a-data-driven-representation-for-sign-language-production
+title: A Data-Driven Representation for Sign Language Production
+authors:
+- Harry Walsh
+- et al.
+year: 2024
+venue: FG
+category: production
+links:
+  arxiv: '2404.11499'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

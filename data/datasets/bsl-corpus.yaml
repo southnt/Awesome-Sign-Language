@@ -1,0 +1,18 @@
+id: bsl-corpus
+name: BSL Corpus
+category: lexicon-corpus
+tags:
+- rgb-video
+sign_languages:
+- british
+year: 2013
+size: 249 signers, 8 cities
+signers: '249'
+links:
+  project: http://hdl.handle.net/10125/4592
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,28 @@
+id: 2025-saudi-sign-language-translation-using-t5
+title: Saudi Sign Language Translation Using T5
+authors:
+- Ali Alhejab
+- Tomas Zelezny
+- Lamya Alkanhal
+- Ivan Gruber
+- Yazeed Alharbi
+- Jakub Straka
+- Vaclav Javorek
+- Marek Hruz
+- Badriah Alkalifah
+- Ahmed Ali
+year: 2025
+venue: SPECOM
+category: translation
+sign_languages:
+- saudi
+links:
+  arxiv: '2510.11183'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2510.11183
+  tags: auto

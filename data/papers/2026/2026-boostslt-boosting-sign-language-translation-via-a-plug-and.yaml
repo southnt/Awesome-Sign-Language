@@ -1,0 +1,24 @@
+id: 2026-boostslt-boosting-sign-language-translation-via-a-plug-and
+title: 'BoostSLT: Boosting Sign Language Translation via a Plug-and-Play Diffusion-Based Semantic Enhancer'
+authors:
+- Changzhou Han
+- Wanlun Ma
+- XI TANG
+- Kun Hu
+- Sheng Wen
+- Yang Xiang
+year: 2026
+venue: CVPR
+category: translation
+tags:
+- diffusion
+links:
+  paper: https://cvpr.thecvf.com/virtual/2026/oral/40375
+  code: https://github.com/K1sna/BoostSLT
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: imported
+  tags: auto

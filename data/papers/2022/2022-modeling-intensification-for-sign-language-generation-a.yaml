@@ -1,0 +1,19 @@
+id: 2022-modeling-intensification-for-sign-language-generation-a
+title: 'Modeling Intensification for Sign Language Generation: A Computational Approach'
+authors:
+- Inan
+- Zhong
+- Hassan
+- Quandt
+- Alikhani
+year: 2022
+venue: arXiv
+category: production
+links:
+  arxiv: '2203.09679'
+added: '2026-12-22'
+sources:
+- saunders
+verification:
+  status: imported
+  tags: auto

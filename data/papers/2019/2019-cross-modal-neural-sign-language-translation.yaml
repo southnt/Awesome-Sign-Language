@@ -1,0 +1,15 @@
+id: 2019-cross-modal-neural-sign-language-translation
+title: Cross-modal Neural Sign Language Translation
+authors:
+- Duarte
+year: 2019
+venue: ACM MM
+category: production
+links:
+  paper: https://imatge.upc.edu/web/sites/default/files/pub/cDuarteb.pdf
+added: '2026-12-22'
+sources:
+- saunders
+verification:
+  status: imported
+  tags: auto

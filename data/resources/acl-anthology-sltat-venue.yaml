@@ -1,0 +1,11 @@
+id: acl-anthology-sltat-venue
+name: ACL Anthology SLTAT venue
+category: reference
+about: Proceedings hosted for SLTAT workshops.
+links:
+  project: https://aclanthology.org/venues/sltat
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported

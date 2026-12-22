@@ -1,0 +1,17 @@
+id: 2021-pose-based-sign-language-recognition-using-gcn-and-bert
+title: Pose-based Sign Language Recognition using GCN and BERT
+authors: []
+year: 2021
+venue: WACVW
+category: isolated-recognition
+tags:
+- graph-network
+- pose
+links:
+  paper: https://openaccess.thecvf.com/content/WACV2021W/HBU/html/Tunga_Pose-Based_Sign_Language_Recognition_Using_GCN_and_BERT_WACVW_2021_paper.html
+added: '2026-12-22'
+sources:
+- zecheng
+verification:
+  status: imported
+  tags: auto

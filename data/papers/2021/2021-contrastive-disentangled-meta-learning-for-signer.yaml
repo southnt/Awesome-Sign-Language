@@ -1,0 +1,22 @@
+id: 2021-contrastive-disentangled-meta-learning-for-signer
+title: Contrastive Disentangled Meta-Learning for Signer-Independent Sign Language Translation
+authors:
+- Tao Jin
+- Zhou Zhao
+year: 2021
+venue: ACM MM
+category: translation
+tags:
+- contrastive
+- signer-independence
+links:
+  doi: 10.1145/3474085.3475456
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- hsing
+- vipl
+- yclinhh
+verification:
+  status: imported
+  tags: auto

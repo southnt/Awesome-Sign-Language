@@ -1,0 +1,26 @@
+id: 2020-tspnet-hierarchical-feature-learning-via-temporal-semantic
+title: 'TSPNet: Hierarchical Feature Learning via Temporal Semantic Pyramid for Sign Language Translation'
+authors:
+- Li
+- Dongxu
+- Chenchen Xu
+- Xin Yu
+- Kaihao Zhang
+- Benjamin Swift
+- Hanna Suominen
+- Hongdong Li
+year: 2020
+venue: NeurIPS
+category: translation
+links:
+  paper: https://proceedings.neurips.cc/paper/2020/file/8c00dee24c9878fea090ed070b44f1ab-Paper.pdf
+  code: https://github.com/verashira/TSPNet
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- hsing
+- vipl
+- zecheng
+verification:
+  status: imported
+  tags: auto

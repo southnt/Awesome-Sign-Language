@@ -1,0 +1,25 @@
+id: 2026-hybrid-autoregressive-diffusion-model-for-real-time-sign
+title: Hybrid Autoregressive-Diffusion Model for Real-Time Sign Language Production
+authors:
+- Maoxiao Ye
+- Xinfeng Ye
+- Sathiamoorthy Manoharan
+year: 2026
+venue: ACL
+category: production
+tags:
+- diffusion
+- real-time
+links:
+  paper: https://aclanthology.org/2026.acl-long.31/
+  arxiv: '2507.09105'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-12-18'
+  url: https://aclanthology.org/2026.acl-long.31/
+  tags: auto

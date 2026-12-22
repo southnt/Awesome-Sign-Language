@@ -1,0 +1,14 @@
+id: prompt2sign-signllm
+name: Prompt2Sign / SignLLM
+category: modelling
+about: Multilingual SLP data and code
+links:
+  code: https://github.com/SignLLM/Prompt2Sign
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/SignLLM/Prompt2Sign
+  note: Repository found through the GitHub API, not archived.

@@ -1,0 +1,19 @@
+id: 2020-signsynth-data-driven-sign-language-video-generation
+title: 'SignSynth : Data-Driven Sign Language Video Generation'
+authors:
+- Stoll
+- Hadfield
+- Bowden
+year: 2020
+venue: ACV Workshop
+category: production
+tags:
+- photorealistic-video
+links:
+  paper: https://epubs.surrey.ac.uk/858501/
+added: '2026-12-22'
+sources:
+- saunders
+verification:
+  status: imported
+  tags: auto

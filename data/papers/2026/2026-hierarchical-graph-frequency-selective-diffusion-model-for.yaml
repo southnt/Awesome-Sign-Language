@@ -1,0 +1,19 @@
+id: 2026-hierarchical-graph-frequency-selective-diffusion-model-for
+title: Hierarchical Graph Frequency-Selective Diffusion Model for Personalized Sign Language Production
+authors:
+- Rastgoo
+- et al.
+year: 2026
+venue: TMM
+category: production
+tags:
+- graph-network
+- diffusion
+links:
+  doi: 10.1109/tmm.2026.3724351
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

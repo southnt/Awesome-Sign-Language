@@ -1,0 +1,20 @@
+id: 2020-transferring-cross-domain-knowledge-for-video-sign-language
+title: Transferring Cross-Domain Knowledge for Video Sign Language Recognition
+authors:
+- Dongxu Li
+- Xin Yu
+- Chenchen Xu
+- Lars Petersson
+- Hongdong Li
+year: 2020
+venue: CVPR
+category: isolated-recognition
+links:
+  paper: https://openaccess.thecvf.com/content_CVPR_2020/html/Li_Transferring_Cross-Domain_Knowledge_for_Video_Sign_Language_Recognition_CVPR_2020_paper.html
+added: '2026-12-22'
+sources:
+- vipl
+- zecheng
+verification:
+  status: imported
+  tags: auto

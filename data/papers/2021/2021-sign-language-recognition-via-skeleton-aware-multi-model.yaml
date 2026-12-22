@@ -1,0 +1,25 @@
+id: 2021-sign-language-recognition-via-skeleton-aware-multi-model
+title: Sign Language Recognition via Skeleton-Aware Multi-Model Ensemble
+authors:
+- Songyao Jiang
+- Bin Sun
+- Lichen Wang
+- Yue Bai
+- Kunpeng Li
+- Yun Fu
+year: 2021
+venue: arXiv
+category: isolated-recognition
+tags:
+- pose
+links:
+  arxiv: '2110.06161'
+  code: https://github.com/jackyjsy/SAM-SLR-v2
+added: '2026-12-22'
+sources:
+- zecheng
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2110.06161
+  tags: auto

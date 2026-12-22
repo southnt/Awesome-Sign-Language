@@ -1,0 +1,18 @@
+id: 2023-tap-to-sign-towards-using-american-sign-language-for-text
+title: 'Tap to Sign: Towards using American Sign Language for Text Entry on Smartphones'
+authors:
+- Hassan
+- et al.
+year: 2023
+venue: MobileHCI
+category: community-ethics
+sign_languages:
+- american
+links:
+  doi: 10.1145/3604274
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

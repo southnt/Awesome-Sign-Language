@@ -1,0 +1,15 @@
+id: pose-anonymization
+name: pose-anonymization
+category: pose
+about: Removes identifying information from poses
+license: MIT
+links:
+  code: https://github.com/sign-language-processing/pose-anonymization
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/sign-language-processing/pose-anonymization
+  note: Repository found through the GitHub API, not archived.

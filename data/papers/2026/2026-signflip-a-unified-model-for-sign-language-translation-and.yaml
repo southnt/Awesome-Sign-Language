@@ -1,0 +1,21 @@
+id: 2026-signflip-a-unified-model-for-sign-language-translation-and
+title: 'SignFLIP: A Unified Model for Sign Language Translation and Generation via Stage-wise Alignment at Scale'
+authors:
+- Zhaoyi An
+- Sihan Tan
+- Youngbae Hwang
+- Kazuhiro Nakadai
+- Rei Kawakami
+year: 2026
+venue: EMNLP Findings
+category: production
+links:
+  paper: https://aclanthology.org/2026.findings-emnlp.828/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-17'
+  url: https://aclanthology.org/2026.findings-emnlp.828/
+  tags: auto

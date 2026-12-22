@@ -1,0 +1,17 @@
+id: 2025-sage-segment-aware-gloss-free-encoding-for-token-efficient
+title: 'SAGE: Segment-Aware Gloss-Free Encoding for Token-Efficient Sign Language Translation'
+authors: []
+year: 2025
+venue: ICCVW
+category: translation
+tags:
+- gloss-free
+- discrete-tokens
+links:
+  arxiv: '2507.09266'
+added: '2026-12-22'
+sources:
+- zecheng
+verification:
+  status: imported
+  tags: auto

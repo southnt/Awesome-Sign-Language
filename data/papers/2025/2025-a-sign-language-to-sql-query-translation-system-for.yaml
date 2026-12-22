@@ -1,0 +1,18 @@
+id: 2025-a-sign-language-to-sql-query-translation-system-for
+title: A sign language to SQL query translation system for enhancing database accessibility
+authors:
+- Yang
+- et al.
+year: 2025
+venue: ASE
+category: translation
+tags:
+- accessibility
+links:
+  doi: 10.1007/s10515-025-00558-w
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

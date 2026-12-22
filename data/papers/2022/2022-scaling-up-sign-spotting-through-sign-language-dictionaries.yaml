@@ -1,0 +1,16 @@
+id: 2022-scaling-up-sign-spotting-through-sign-language-dictionaries
+title: Scaling Up Sign Spotting Through Sign Language Dictionaries
+authors:
+- Varol
+- et al.
+year: 2022
+venue: IJCV
+category: retrieval-segmentation
+links:
+  doi: 10.1007/s11263-022-01589-6
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

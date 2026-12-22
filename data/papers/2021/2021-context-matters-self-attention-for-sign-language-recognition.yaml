@@ -1,0 +1,18 @@
+id: 2021-context-matters-self-attention-for-sign-language-recognition
+title: 'Context Matters: Self-Attention for Sign Language Recognition'
+authors:
+- Fares Ben Slimane
+- Mohamed Bouguessa
+year: 2021
+venue: arXiv
+category: continuous-recognition
+links:
+  arxiv: '2101.04632'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2101.04632
+  tags: auto

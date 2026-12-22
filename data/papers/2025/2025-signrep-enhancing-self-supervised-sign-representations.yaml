@@ -1,0 +1,18 @@
+id: 2025-signrep-enhancing-self-supervised-sign-representations
+title: 'SignRep: Enhancing Self-Supervised Sign Representations'
+authors:
+- Wong
+- et al.
+year: 2025
+venue: ICCV
+category: representation-learning
+tags:
+- self-supervised
+links:
+  paper: https://openaccess.thecvf.com/content/ICCV2025/html/Wong_SignRep_Enhancing_Self-Supervised_Sign_Representations_ICCV2025_paper.html
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

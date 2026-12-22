@@ -1,0 +1,24 @@
+id: 2026-j-shuwa-a-large-scale-web-collected-japanese-sign-language
+title: 'J-Shuwa: A Large-Scale Web-Collected Japanese Sign Language-Japanese Parallel Corpus'
+authors:
+- Junwen Mo
+- MinhDuc Vo
+- Noriki Nishida
+- Shin’ichi Satoh
+- Hideki Nakayama
+year: 2026
+venue: ACL Findings
+category: dataset-benchmark
+sign_languages:
+- japanese
+links:
+  paper: https://aclanthology.org/2026.findings-acl.1821/
+  code: https://github.com/SpaJune/J-Shuwa
+added: '2026-12-22'
+sources:
+- vipl
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.findings-acl.1821/
+  tags: auto

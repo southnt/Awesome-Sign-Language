@@ -1,0 +1,16 @@
+id: mslr-2025
+name: MSLR 2025
+full_name: 1st Workshop on Multimodal Sign Language Recognition
+category: workshop
+scope: sign-language
+parent: ICCV 2025
+year: 2025
+location: Honolulu, USA
+website: https://multimodal-sign-language-recognition.github.io/ICCV-2025/
+deadlines: []
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-22'
+  url: https://multimodal-sign-language-recognition.github.io/ICCV-2025/
+  note: Past. The site and the ICCV listing show no readable date.

@@ -1,0 +1,16 @@
+id: 2026-hierarchically-guided-adaptive-spatio-temporal-receptive
+title: Hierarchically guided adaptive spatio-temporal receptive-field coordination for continuous sign language recognition
+authors:
+- Zhang
+- et al.
+year: 2026
+venue: Information Sciences
+category: continuous-recognition
+links:
+  doi: 10.1016/j.ins.2026.123983
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,24 @@
+id: 2026-selective-contrastive-learning-for-gloss-free-sign-language
+title: Selective Contrastive Learning For Gloss Free Sign Language Translation
+authors:
+- Chang Hao Lai
+- Rui Zhao
+- Xuewen Zhong
+- Jinsong Su
+- Yidong Chen
+year: 2026
+venue: ACL
+category: translation
+tags:
+- contrastive
+links:
+  paper: https://aclanthology.org/2026.acl-long.2116/
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-10-23'
+  url: https://aclanthology.org/2026.acl-long.2116/
+  tags: auto

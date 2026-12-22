@@ -1,0 +1,20 @@
+id: 2026-signmatch-aligning-pose-latent-diffusion-via-multi
+title: 'SignMatch: Aligning Pose Latent Diffusion via Multi-dimensional Rewards for Sign Language Video Generation'
+authors:
+- Huang
+- et al.
+year: 2026
+venue: Interspeech
+category: retrieval-segmentation
+tags:
+- diffusion
+- photorealistic-video
+- pose
+links:
+  paper: https://www.isca-archive.org/interspeech_2026/huang26j_interspeech.html
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

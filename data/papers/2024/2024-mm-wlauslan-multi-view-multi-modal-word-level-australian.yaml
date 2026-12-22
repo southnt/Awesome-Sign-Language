@@ -1,0 +1,32 @@
+id: 2024-mm-wlauslan-multi-view-multi-modal-word-level-australian
+title: 'MM-WLAuslan: Multi-View Multi-Modal Word-Level Australian Sign Language Recognition Dataset'
+authors:
+- Xin Shen
+- Heming Du
+- Hongwei Sheng
+- Shuyun Wang
+- Hui Chen
+- Huiqiang Chen
+- Zhuojie Wu
+- Xiaobiao Du
+- Jiaying Ying
+- Ruihan Lu
+- Qingzheng Xu
+- Xin Yu
+year: 2024
+venue: NeurIPS
+category: dataset-benchmark
+tags:
+- multi-view
+sign_languages:
+- australian
+links:
+  paper: https://openreview.net/forum?id=tPsw4NeLZx
+  arxiv: '2410.19488'
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: imported
+  tags: auto

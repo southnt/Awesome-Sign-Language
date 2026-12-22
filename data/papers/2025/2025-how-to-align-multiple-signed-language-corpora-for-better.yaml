@@ -1,0 +1,20 @@
+id: 2025-how-to-align-multiple-signed-language-corpora-for-better
+title: How to Align Multiple Signed Language Corpora for Better Sign-to-Sign Translations?
+authors:
+- Mert Inan
+- Yang Zhong
+- Vidya Ganesh
+- Malihe Alikhani
+year: 2025
+venue: NAACL
+category: dataset-benchmark
+links:
+  paper: https://aclanthology.org/2025.naacl-long.202/
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-11-15'
+  url: https://aclanthology.org/2025.naacl-long.202/
+  tags: auto

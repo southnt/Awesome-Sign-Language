@@ -1,0 +1,17 @@
+id: tislr-2028
+name: TISLR 16 (2028)
+full_name: Theoretical Issues in Sign Language Research 16
+category: conference
+scope: sign-language
+year: 2028
+location: Stockholm, Sweden
+start: '2028-06-13'
+end: '2028-06-16'
+website: https://www.tislr2028.com/
+deadlines: []
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-22'
+  url: https://www.tislr2028.com/
+  note: Page body says 13-16 June, page title says 13-15 June. Abstract deadlines listed as TBA.

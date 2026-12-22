@@ -1,0 +1,19 @@
+id: 2026-sf-llm-a-skeleton-fused-multimodal-large-language-model-for
+title: 'SF-LLM: A Skeleton-Fused Multimodal Large Language Model for Sign Language Translation'
+authors:
+- Yuan
+- et al.
+year: 2026
+venue: TMM
+category: translation
+tags:
+- llm
+- pose
+links:
+  doi: 10.1109/tmm.2026.3739476
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

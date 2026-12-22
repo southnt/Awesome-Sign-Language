@@ -1,0 +1,19 @@
+# data/events/my-workshop-2027.yaml
+id: my-workshop-2027
+name: My Workshop 2027
+full_name: 1st Workshop on an Example Topic
+category: workshop            # conference | workshop | shared-task
+scope: sign-language          # sign-language | general
+parent: acl-2027              # optional: the event it belongs to
+year: 2027
+location: Kyoto, Japan
+start: "2027-08-18"
+end: "2027-08-18"
+website: https://example.org/workshop
+deadlines:
+  - {label: Paper submission, date: "2027-05-01", time: "23:59", timezone: AoE}
+added: "2026-12-22"
+verification:
+  status: verified
+  checked: "2026-12-22"
+  url: https://example.org/workshop/call

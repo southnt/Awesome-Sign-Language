@@ -1,0 +1,27 @@
+id: 2025-discrete-to-continuous-generating-smooth-transition-poses
+title: 'Discrete to Continuous: Generating Smooth Transition Poses from Sign Language Observation'
+authors:
+- Shengeng Tang
+- Jiayi He
+- Lechao Cheng
+- Jingjing Wu
+- Dan Guo
+- Richang Hong
+year: 2025
+venue: CVPR
+category: production
+tags:
+- pose
+links:
+  paper: https://openaccess.thecvf.com/content/CVPR2025/html/Tang_Discrete_to_Continuous_Generating_Smooth_Transition_Poses_from_Sign_Language_CVPR_2025_paper.html
+  arxiv: '2411.16810'
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2411.16810
+  tags: auto

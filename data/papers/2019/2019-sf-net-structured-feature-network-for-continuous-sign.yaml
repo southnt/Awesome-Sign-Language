@@ -1,0 +1,14 @@
+id: 2019-sf-net-structured-feature-network-for-continuous-sign
+title: 'SF-Net: Structured Feature Network for Continuous Sign Language Recognition'
+authors: []
+year: 2019
+venue: arXiv
+category: continuous-recognition
+links:
+  arxiv: '1908.01341'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: imported
+  tags: auto

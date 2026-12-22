@@ -1,0 +1,25 @@
+id: 2025-an-efficient-gloss-free-sign-language-translation-using
+title: An Efficient Gloss-Free Sign Language Translation Using Spatial Configurations and Motion Dynamics with LLMs
+authors:
+- Eui Jun Hwang
+- Sukmin Cho
+- Junmyeong Lee
+- Jong C. Park
+year: 2025
+venue: NAACL
+category: translation
+tags:
+- gloss-free
+- llm
+links:
+  paper: https://aclanthology.org/2025.naacl-long.197/
+  code: https://github.com/eddie-euijun-hwang/SpaMo
+added: '2026-12-22'
+sources:
+- yclinhh
+- zecheng
+verification:
+  status: verified
+  checked: '2026-12-18'
+  url: https://aclanthology.org/2025.naacl-long.197/
+  tags: auto

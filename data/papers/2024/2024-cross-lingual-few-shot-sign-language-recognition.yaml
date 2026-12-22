@@ -1,0 +1,19 @@
+id: 2024-cross-lingual-few-shot-sign-language-recognition
+title: Cross-lingual few-shot sign language recognition
+authors:
+- Bilge
+- et al.
+year: 2024
+venue: PR
+category: isolated-recognition
+tags:
+- multilingual
+- low-resource
+links:
+  doi: 10.1016/j.patcog.2024.110374
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,26 @@
+id: 2025-uni-sign-toward-unified-sign-language-understanding-at-scale
+title: 'Uni-Sign: Toward Unified Sign Language Understanding at Scale'
+authors:
+- Zecheng Li
+- Wengang Zhou
+- Weichao Zhao
+- Kepeng Wu
+- Hezhen Hu
+- Houqiang Li
+year: 2025
+venue: ICLR
+category: representation-learning
+links:
+  paper: https://openreview.net/forum?id=0Xt7uT04cQ
+  arxiv: '2501.15187'
+  code: https://github.com/ZechengLi19/Uni-Sign
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2501.15187
+  tags: auto

@@ -1,0 +1,24 @@
+id: iccv-2027
+name: ICCV 2027
+full_name: IEEE/CVF International Conference on Computer Vision 2027
+category: conference
+scope: general
+year: 2027
+location: Hong Kong
+start: '2027-10-03'
+end: '2027-10-07'
+website: https://iccv.thecvf.com/
+deadlines:
+- label: Workshop proposals
+  date: '2027-02-17'
+  timezone: AoE
+- label: Workshop proposal notification
+  date: '2027-03-24'
+- label: Demo submission
+  date: '2027-07-15'
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-21'
+  url: https://iccv.thecvf.com/Conferences/2027/Dates
+  note: Paper submission deadline not announced. The home page venue section says 2-8 October; the Dates page says 3-7.

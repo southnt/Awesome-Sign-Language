@@ -1,0 +1,11 @@
+id: ucl-deafness-cognition-and-language-research-centre-dcal
+name: UCL Deafness, Cognition and Language Research Centre (DCAL)
+category: lab
+about: Multidisciplinary centre studying deafness, language and cognition.
+links:
+  project: https://www.ucl.ac.uk/dcal/team
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported

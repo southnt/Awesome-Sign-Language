@@ -1,0 +1,24 @@
+id: 2022-addressing-resource-scarcity-across-sign-languages-with
+title: Addressing Resource Scarcity across Sign Languages with Multilingual Pretraining and Unified-Vocabulary Datasets
+authors:
+- Gokul NC
+- Manideep Ladi
+- Sumit Negi
+- Prem Selvaraj
+- Pratyush Kumar
+- Mitesh Khapra
+year: 2022
+venue: NeurIPS
+category: representation-learning
+tags:
+- multilingual
+links:
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/eb011fd258c763c44d8c6a0e9ce04f17-Abstract-Datasets_and_Benchmarks.html
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- vipl
+- yclinhh
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,30 @@
+id: 2024-evsign-sign-language-recognition-and-translation-with
+title: 'EvSign: Sign Language Recognition and Translation with Streaming Events'
+authors:
+- Pengyu Zhang
+- Hao Yin
+- Zeren Wang
+- Wenyue Chen
+- Sheng Ming Li
+- Dong Wang
+- Huchuan Lu
+- Xu Jia
+year: 2024
+venue: ECCV
+category: translation
+tags:
+- real-time
+- event-camera
+links:
+  paper: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/00799.pdf
+  project: https://zhang-pengyu.github.io/EVSign/
+  arxiv: '2407.12593'
+added: '2026-12-22'
+sources:
+- guozihang
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

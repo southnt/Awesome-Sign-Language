@@ -1,0 +1,19 @@
+id: 2026-a-reverse-sign-language-dictionary-open-vocabulary-sign
+title: 'A Reverse Sign Language Dictionary: Open-Vocabulary Sign Recognition from Continuous Signing via Video Captioning and Description Retrieval'
+authors:
+- Santiago Poveda-Gutiérrez
+- Hideki Nakayama
+- Mayumi Bono
+year: 2026
+venue: arXiv
+category: retrieval-segmentation
+links:
+  arxiv: '2609.03788'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2609.03788
+  tags: auto

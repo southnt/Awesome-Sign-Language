@@ -1,0 +1,41 @@
+id: 2025-slrtp2025-sign-language-production-challenge-methodology
+title: 'SLRTP2025 Sign Language Production Challenge: Methodology, Results, and Future Work'
+authors:
+- Harry Walsh
+- Ed Fish
+- Ozge Mercanoglu Sincan
+- Mohamed Ilyes Lakhal
+- Richard Bowden
+- Neil Fox
+- Bencie Woll
+- Kepeng Wu
+- Zecheng Li
+- Weichao Zhao
+- Haodong Wang
+- Wengang Zhou
+- Houqiang Li
+- Shengeng Tang
+- Jiayi He
+- Xu Wang
+- Ruobei Zhang
+- Yaxiong Wang
+- Lechao Cheng
+- Meryem Tasyurek
+- Tugce Kiziltepe
+- Hacer Yalim Keles
+year: 2025
+venue: CVPRW
+category: production
+tags:
+- shared-task
+links:
+  arxiv: '2508.06951'
+added: '2026-12-22'
+sources:
+- seshadri
+- zecheng
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2508.06951
+  tags: auto

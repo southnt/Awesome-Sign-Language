@@ -1,0 +1,18 @@
+id: 2024-content-based-objective-evaluation-of-artificially
+title: Content-Based Objective Evaluation of Artificially Generated Sign Language Videos
+authors:
+- Tarigopula
+- et al.
+year: 2024
+venue: ICASSP
+category: dataset-benchmark
+tags:
+- evaluation
+links:
+  doi: 10.1109/icassp48485.2024.10448192
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

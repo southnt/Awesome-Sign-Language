@@ -1,0 +1,19 @@
+id: efsli-2027
+name: efsli 2027
+full_name: '#Berlin2027 – efsli Conference'
+category: conference
+scope: sign-language
+year: 2027
+location: Berlin, Germany
+start: '2027-04-16'
+end: '2027-04-18'
+website: https://conference.efsli.org/
+deadlines: []
+tags:
+- accessibility
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-22'
+  url: https://conference.efsli.org/
+  note: Interpreting profession conference (includes AGM). No call-for-papers deadline found on the page.

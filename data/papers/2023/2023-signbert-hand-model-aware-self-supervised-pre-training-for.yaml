@@ -1,0 +1,23 @@
+id: 2023-signbert-hand-model-aware-self-supervised-pre-training-for
+title: 'SignBERT+: Hand-model-aware Self-supervised Pre-training for Sign Language Understanding'
+authors:
+- Hu
+- et al.
+year: 2023
+venue: TPAMI
+category: representation-learning
+tags:
+- self-supervised
+- handshape
+links:
+  arxiv: '2305.04868'
+  paper: https://ieeexplore.ieee.org/document/10109128
+  project: https://signbert-zoo.github.io/
+added: '2026-12-22'
+sources:
+- guozihang
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

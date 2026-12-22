@@ -1,0 +1,16 @@
+id: 2024-stepnet-spatial-temporal-part-aware-network-for-isolated
+title: 'StepNet: Spatial-temporal Part-aware Network for Isolated Sign Language Recognition'
+authors:
+- Shen
+- et al.
+year: 2024
+venue: TOMM
+category: isolated-recognition
+links:
+  doi: 10.1145/3656046
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

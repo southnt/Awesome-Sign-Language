@@ -1,0 +1,24 @@
+id: 2021-signbert-pre-training-of-hand-model-aware-representation
+title: 'SignBERT: Pre-Training of Hand-Model-Aware Representation for Sign Language Recognition'
+authors:
+- Hezhen Hu
+- Weichao Zhao
+- Wengang Zhou
+- Yuechen Wang
+- Houqiang Li
+year: 2021
+venue: ICCV
+category: representation-learning
+tags:
+- handshape
+links:
+  paper: https://openaccess.thecvf.com/content/ICCV2021/html/Hu_SignBERT_Pre-Training_of_Hand-Model-Aware_Representation_for_Sign_Language_Recognition_ICCV_2021_paper.html
+  arxiv: '2109.05304'
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,33 @@
+id: eacl-2027
+name: EACL 2027
+full_name: 20th Conference of the European Chapter of the Association for Computational Linguistics
+category: conference
+scope: general
+year: 2027
+location: Athens, Greece
+start: '2027-03-09'
+end: '2027-03-14'
+website: https://2027.eacl.org/
+deadlines:
+- label: ARR submission
+  date: '2026-08-03'
+  time: '23:59'
+  timezone: AoE
+- label: Commitment
+  date: '2026-10-11'
+  time: '23:59'
+  timezone: AoE
+- label: Notification
+  date: '2026-11-12'
+  time: '23:59'
+  timezone: AoE
+- label: Camera-ready
+  date: '2026-11-26'
+  time: '23:59'
+  timezone: AoE
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-21'
+  url: https://2027.eacl.org/calls/papers/
+  note: Main-track submission closed.

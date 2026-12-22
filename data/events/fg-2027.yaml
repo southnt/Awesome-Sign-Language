@@ -1,0 +1,25 @@
+id: fg-2027
+name: IEEE FG 2027
+full_name: IEEE International Conference on Automatic Face and Gesture Recognition 2027
+category: conference
+scope: general
+year: 2027
+location: Marrakech, Morocco
+start: '2027-04-26'
+end: '2027-04-30'
+website: https://fg2027.ieee-biometrics.org/
+deadlines:
+- label: Abstract submission
+  date: '2026-10-02'
+- label: Paper submission
+  date: '2026-10-09'
+- label: Notification
+  date: '2026-12-20'
+- label: Camera-ready
+  date: '2027-01-26'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-21'
+  url: https://ieee-biometrics.org/fg-2027-call-for-papers/
+  note: Submission closed. The conference site did not load; dates are from the IEEE Biometrics Council's own call for papers. No timezone stated.

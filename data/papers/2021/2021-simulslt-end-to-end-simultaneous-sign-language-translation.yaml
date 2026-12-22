@@ -1,0 +1,29 @@
+id: 2021-simulslt-end-to-end-simultaneous-sign-language-translation
+title: 'SimulSLT: End-to-End Simultaneous Sign Language Translation'
+authors:
+- Aoxiong Yin
+- Zhou Zhao
+- Jinglin Liu
+- Weike Jin
+- Meng Zhang
+- Xingshan Zeng
+- Xiaofei He
+year: 2021
+venue: ACM MM
+category: translation
+tags:
+- real-time
+links:
+  arxiv: '2112.04228'
+  doi: 10.1145/3474085.3475544
+  code: https://github.com/Robert0125/SimulSLT
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- hsing
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

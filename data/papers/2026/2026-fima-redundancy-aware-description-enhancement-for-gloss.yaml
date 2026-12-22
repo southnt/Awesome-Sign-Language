@@ -1,0 +1,21 @@
+id: 2026-fima-redundancy-aware-description-enhancement-for-gloss
+title: 'FiMA: Redundancy-Aware Description Enhancement for Gloss-Free Sign Language Translation'
+authors:
+- Peidong Liu
+- Lianyu Hu
+- Wei Feng
+year: 2026
+venue: EMNLP
+category: translation
+tags:
+- gloss-free
+links:
+  paper: https://aclanthology.org/2026.emnlp-main.2253/
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-12-12'
+  url: https://aclanthology.org/2026.emnlp-main.2253/
+  tags: auto

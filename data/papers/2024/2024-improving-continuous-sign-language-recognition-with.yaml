@@ -1,0 +1,20 @@
+id: 2024-improving-continuous-sign-language-recognition-with
+title: Improving Continuous Sign Language Recognition with Consistency Constraints and Signer Removal
+authors:
+- Zuo
+- Mak
+year: 2024
+venue: TOMM
+category: continuous-recognition
+tags:
+- signer-independence
+links:
+  doi: 10.1145/3640815
+  arxiv: '2212.13023'
+added: '2026-12-22'
+sources:
+- guozihang
+- yclinhh
+verification:
+  status: imported
+  tags: auto

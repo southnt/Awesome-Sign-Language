@@ -1,0 +1,20 @@
+id: asllvd
+name: ASLLVD
+category: isolated
+tags:
+- rgb-video
+- multi-view
+sign_languages:
+- american
+year: 2008
+size: ~9,800 tokens
+vocabulary: over 3,300 signs
+signers: '6'
+links:
+  doi: 10.1109/CVPRW.2008.4563181
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

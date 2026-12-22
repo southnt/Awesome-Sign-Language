@@ -1,0 +1,18 @@
+id: 2024-structure-aware-sign-language-recognition-with
+title: Structure-aware sign language recognition with spatial–temporal scene graph
+authors:
+- Lin
+- et al.
+year: 2024
+venue: IPM
+category: isolated-recognition
+tags:
+- graph-network
+links:
+  doi: 10.1016/j.ipm.2024.103850
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

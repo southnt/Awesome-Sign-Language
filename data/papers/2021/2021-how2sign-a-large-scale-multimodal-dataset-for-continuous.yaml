@@ -1,0 +1,30 @@
+id: 2021-how2sign-a-large-scale-multimodal-dataset-for-continuous
+title: 'How2Sign: A Large-Scale Multimodal Dataset for Continuous American Sign Language'
+authors:
+- Amanda Duarte
+- Shruti Palaskar
+- Lucas Ventura
+- Deepti Ghadiyaram
+- Kenneth DeHaan
+- Florian Metze
+- Jordi Torres
+- Xavier Giro-i-Nieto
+year: 2021
+venue: CVPR
+category: dataset-benchmark
+sign_languages:
+- american
+links:
+  arxiv: '2008.08143'
+  paper: https://openaccess.thecvf.com/content/CVPR2021/html/Duarte_How2Sign_A_Large-Scale_Multimodal_Dataset_for_Continuous_American_Sign_Language_CVPR_2021_paper.html
+  project: https://how2sign.github.io/
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- seshadri
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,18 @@
+id: 2022-towards-automated-sign-language-production-a-pipeline-for
+title: 'Towards Automated Sign Language Production: A Pipeline for Creating Inclusive Virtual Humans'
+authors:
+- Bernhard
+- Nunnari
+- Unger
+- et al.
+year: 2022
+venue: PETRA
+category: production
+links:
+  doi: 10.1145/3529190.3529202
+added: '2026-12-22'
+sources:
+- saunders
+verification:
+  status: imported
+  tags: auto

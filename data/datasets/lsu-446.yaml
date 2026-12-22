@@ -1,0 +1,18 @@
+id: lsu-446
+name: LSU-446
+category: continuous
+sign_languages:
+- uruguayan
+year: 2026
+size: 17,793 sign instances
+vocabulary: 446 glosses
+links:
+  paper: https://aclanthology.org/2026.wslp-1.11/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-11-01'
+  url: https://aclanthology.org/2026.wslp-1.11/
+  tags: auto

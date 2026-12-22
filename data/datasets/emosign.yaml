@@ -1,0 +1,18 @@
+id: emosign
+name: EmoSign
+category: continuous
+sign_languages:
+- american
+year: 2025
+size: 200 ASL videos
+links:
+  arxiv: '2505.17090'
+  project: https://huggingface.co/datasets/catfang/emosign
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2505.17090
+  tags: auto

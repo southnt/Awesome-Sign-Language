@@ -1,0 +1,19 @@
+id: 2026-toward-real-time-sentence-level-sign-language-translation
+title: Toward Real-Time Sentence-Level Sign Language Translation
+authors:
+- Thanh-Hoang Nguyen Doan
+year: 2026
+venue: arXiv
+category: translation
+tags:
+- real-time
+links:
+  arxiv: '2607.09611'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2607.09611
+  tags: auto

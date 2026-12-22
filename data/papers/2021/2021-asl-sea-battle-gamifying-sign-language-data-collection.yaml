@@ -1,0 +1,18 @@
+id: 2021-asl-sea-battle-gamifying-sign-language-data-collection
+title: 'ASL Sea Battle: Gamifying Sign Language Data Collection'
+authors:
+- Bragg
+- et al.
+year: 2021
+venue: CHI
+category: dataset-benchmark
+sign_languages:
+- american
+links:
+  doi: 10.1145/3411764.3445416
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

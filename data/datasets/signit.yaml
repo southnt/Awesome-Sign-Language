@@ -1,0 +1,19 @@
+id: signit
+name: SignIT
+category: isolated
+sign_languages:
+- italian
+year: 2025
+size: 644 videos, 3.33 hours
+vocabulary: 94 sign classes
+links:
+  arxiv: '2512.14489'
+  project: https://fpv-iplab.github.io/SignIT/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2512.14489
+  tags: auto

@@ -1,0 +1,20 @@
+id: multi-vsl
+name: Multi-VSL
+category: isolated
+tags:
+- rgb-video
+- multi-view
+sign_languages:
+- vietnamese
+year: 2025
+size: 84,764 videos
+vocabulary: 1,000 glosses
+signers: '30'
+links:
+  doi: 10.1109/WACV61041.2025.00766
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

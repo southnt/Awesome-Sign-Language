@@ -1,0 +1,19 @@
+id: 2018-sign-language-production-using-neural-machine-translation
+title: Sign Language Production using Neural Machine Translation and Generative Adversarial Networks
+authors:
+- Stephanie M Stoll
+- Necati Cihan Camgoz
+- Simon Hadfield
+- Richard Bowden
+year: 2018
+venue: BMVC
+category: production
+links:
+  paper: http://bmvc2018.org/contents/papers/0906.pdf
+added: '2026-12-22'
+sources:
+- saunders
+- vipl
+verification:
+  status: imported
+  tags: auto

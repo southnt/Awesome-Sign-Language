@@ -1,0 +1,24 @@
+id: 2026-bootstrapping-sign-language-annotations-with-sign-language
+title: Bootstrapping Sign Language Annotations with Sign Language Models
+authors:
+- Colin Lea
+- Vasileios Baltatzis
+- Connor Gillis
+- Raja Kushalnagar
+- Lorna Quandt
+- Leah Findlater
+year: 2026
+venue: CVPR Findings
+category: retrieval-segmentation
+tags:
+- notation
+links:
+  arxiv: '2604.07606'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2604.07606
+  tags: auto

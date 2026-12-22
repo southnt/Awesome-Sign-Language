@@ -1,0 +1,24 @@
+id: 2025-motion-is-the-choreographer-learning-latent-pose-dynamics
+title: 'Motion is the Choreographer: Learning Latent Pose Dynamics for Seamless Sign Language Generation'
+authors:
+- Jiayi He
+- Xu Wang
+- Shengeng Tang
+- Yaxiong Wang
+- Lechao Cheng
+- Dan Guo
+year: 2025
+venue: arXiv
+category: production
+tags:
+- pose
+links:
+  arxiv: '2508.04049'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2508.04049
+  tags: auto

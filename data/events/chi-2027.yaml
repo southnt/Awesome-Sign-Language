@@ -1,0 +1,35 @@
+id: chi-2027
+name: CHI 2027
+full_name: ACM CHI Conference on Human Factors in Computing Systems 2027
+category: conference
+scope: general
+year: 2027
+location: Pittsburgh, USA
+start: '2027-05-10'
+end: '2027-05-14'
+website: https://chi2027.acm.org/
+deadlines:
+- label: Paper submission
+  date: '2026-09-10'
+  timezone: AoE
+- label: Paper notification
+  date: '2026-12-17'
+  timezone: AoE
+- label: Posters submission
+  date: '2027-01-21'
+  timezone: AoE
+- label: Interactive demos submission
+  date: '2027-01-21'
+  timezone: AoE
+- label: Student research competition
+  date: '2027-01-21'
+  timezone: AoE
+- label: Posters and demos notification
+  date: '2027-02-18'
+  timezone: AoE
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-21'
+  url: https://chi2027.acm.org/
+  note: Full paper submission closed; posters and demos open. Workshop participant deadlines are set per workshop.

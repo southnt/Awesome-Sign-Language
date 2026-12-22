@@ -1,0 +1,26 @@
+id: 2022-two-stream-network-for-sign-language-recognition-and
+title: Two-Stream Network for Sign Language Recognition and Translation
+authors:
+- Yutong Chen
+- Ronglai Zuo
+- Fangyun Wei
+- Yu Wu
+- Shujie Liu
+- Brian Mak
+year: 2022
+venue: NeurIPS
+category: translation
+links:
+  paper: https://openreview.net/forum?id=hSxK-4KGLbI
+  code: https://github.com/FangyunWei/SLRT/tree/main/TwoStreamNetwork
+  arxiv: '2211.01367'
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- hsing
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

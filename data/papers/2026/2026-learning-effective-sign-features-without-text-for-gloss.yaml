@@ -1,0 +1,27 @@
+id: 2026-learning-effective-sign-features-without-text-for-gloss
+title: Learning Effective Sign Features without Text for Gloss-free Sign Language Translation
+authors:
+- Shiwei Gan
+- Xiao Liu
+- Yafeng Yin
+- Nan Liu
+- Kuizhuang Liu
+- Desibieer Tuerdaken
+- Zhiwei Jiang
+- Lei Xie
+- Sanglu Lu
+- Hongkai Wen
+year: 2026
+venue: CVPR
+category: translation
+tags:
+- gloss-free
+links:
+  paper: https://cvpr.thecvf.com/virtual/2026/poster/39809
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,22 @@
+id: smile
+name: SMILE
+category: isolated
+tags:
+- rgb-video
+- depth
+- multi-view
+sign_languages:
+- swiss-german
+year: 2018
+vocabulary: 100 signs
+signers: '30'
+links:
+  doi: 10.63317/3ygyk796mmfb
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://lrec.elra.info/lrec2018-main-666
+  tags: auto

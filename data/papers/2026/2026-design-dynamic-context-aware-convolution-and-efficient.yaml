@@ -1,0 +1,26 @@
+id: 2026-design-dynamic-context-aware-convolution-and-efficient
+title: 'DESign: Dynamic Context-Aware Convolution and Efficient Subnet Regularization for Continuous Sign Language Recognition'
+authors:
+- Sheng Liu
+- Yiheng Yu
+- Yuan Feng
+- Min Xu
+- Zhelun Jin
+- Yining Jiang
+- Tiantian Yuan
+year: 2026
+venue: TCSVT
+category: continuous-recognition
+links:
+  doi: 10.1109/tcsvt.2026.3738721
+  arxiv: '2507.03339'
+added: '2026-12-22'
+sources:
+- guozihang
+- seshadri
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2507.03339
+  tags: auto

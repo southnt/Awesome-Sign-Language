@@ -1,0 +1,20 @@
+id: 2024-ww-csl-a-new-dataset-for-word-based-wearable-chinese-sign
+title: 'WW-CSL: A New Dataset for Word-Based Wearable Chinese Sign Language Detection'
+authors:
+- Xu
+- et al.
+year: 2024
+venue: LREC-COLING
+category: dataset-benchmark
+tags:
+- wearable-sensor
+sign_languages:
+- chinese
+links:
+  paper: https://aclanthology.org/2024.lrec-main.1541/
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

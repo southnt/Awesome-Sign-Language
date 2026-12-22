@@ -1,0 +1,19 @@
+id: 2026-signmask-structure-aware-masked-modeling-for-holistic-3d
+title: 'SignMask: Structure-aware Masked Modeling for Holistic 3D Sign Language Production'
+authors:
+- Xia
+- et al.
+year: 2026
+venue: TOMM
+category: production
+tags:
+- self-supervised
+- avatar-3d
+links:
+  doi: 10.1145/3776750
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

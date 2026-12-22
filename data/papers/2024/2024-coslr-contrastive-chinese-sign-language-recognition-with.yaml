@@ -1,0 +1,20 @@
+id: 2024-coslr-contrastive-chinese-sign-language-recognition-with
+title: 'CoSLR: Contrastive Chinese Sign Language Recognition with prior knowledge And Multi-Tasks Joint Learning'
+authors:
+- Yang
+- et al.
+year: 2024
+venue: ICASSP
+category: isolated-recognition
+tags:
+- contrastive
+sign_languages:
+- chinese
+links:
+  doi: 10.1109/icassp48485.2024.10445862
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

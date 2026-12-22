@@ -1,0 +1,18 @@
+id: 2024-sign-language-recognition-a-comprehensive-review-of
+title: 'Sign language recognition: A comprehensive review of traditional and deep learning approaches, datasets, and challenges'
+authors:
+- Tangfei Tao
+- Yizhe Zhao
+- Tianyu Liu
+- Jieli Zhu
+year: 2024
+venue: Access
+category: survey
+links:
+  paper: https://ieeexplore.ieee.org/document/10526274
+added: '2026-12-22'
+sources:
+- yxyxyyx
+verification:
+  status: imported
+  tags: auto

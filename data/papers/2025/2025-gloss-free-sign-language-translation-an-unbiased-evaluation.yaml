@@ -1,0 +1,25 @@
+id: 2025-gloss-free-sign-language-translation-an-unbiased-evaluation
+title: 'Gloss-Free Sign Language Translation: An Unbiased Evaluation of Progress in the Field'
+authors:
+- Ozge Mercanoglu Sincan
+- Jian He Low
+- Sobhan Asasi
+- Richard Bowden
+year: 2025
+venue: CVIU
+category: dataset-benchmark
+tags:
+- gloss-free
+- evaluation
+links:
+  doi: 10.1016/j.cviu.2025.104498
+  arxiv: '2603.13240'
+added: '2026-12-22'
+sources:
+- seshadri
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2603.13240
+  tags: auto

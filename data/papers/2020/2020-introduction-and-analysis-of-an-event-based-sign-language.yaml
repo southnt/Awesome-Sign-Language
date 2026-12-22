@@ -1,0 +1,20 @@
+id: 2020-introduction-and-analysis-of-an-event-based-sign-language
+title: Introduction and Analysis of an Event-Based Sign Language Dataset
+authors:
+- Ajay Vasudevan
+- Pablo Negri
+- Bernabe Linares-Barranco
+- Teresa Serrano-Gotarredona
+year: 2020
+venue: FG
+category: dataset-benchmark
+tags:
+- event-camera
+links:
+  paper: https://www.computer.org/csdl/proceedings-article/fg/2020/307900a441/1kecIyj5b0c
+added: '2026-12-22'
+sources:
+- vipl
+verification:
+  status: imported
+  tags: auto

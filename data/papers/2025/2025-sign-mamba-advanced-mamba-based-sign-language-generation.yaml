@@ -1,0 +1,16 @@
+id: 2025-sign-mamba-advanced-mamba-based-sign-language-generation
+title: 'Sign-Mamba: Advanced Mamba-Based Sign Language Generation'
+authors:
+- Feng
+- et al.
+year: 2025
+venue: ICASSP
+category: production
+links:
+  doi: 10.1109/icassp49660.2025.10890373
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

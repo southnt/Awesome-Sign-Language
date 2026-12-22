@@ -1,0 +1,19 @@
+id: 2026-signaligner-dual-granularity-span-generation-for-sign
+title: 'SignAligner: Dual-Granularity Span Generation for Sign Language Alignment'
+authors:
+- Jongbhin Woo
+- Youngjoon Jang
+- Joon Son Chung
+year: 2026
+venue: arXiv
+category: retrieval-segmentation
+links:
+  arxiv: '2611.22409'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-01'
+  url: https://arxiv.org/abs/2611.22409
+  tags: auto

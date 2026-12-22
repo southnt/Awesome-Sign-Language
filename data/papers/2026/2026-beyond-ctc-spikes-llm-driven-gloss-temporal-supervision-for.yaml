@@ -1,0 +1,21 @@
+id: 2026-beyond-ctc-spikes-llm-driven-gloss-temporal-supervision-for
+title: 'Beyond CTC Spikes: LLM-Driven Gloss-Temporal Supervision for Continuous Sign Language Recognition'
+authors:
+- Junfeng Zhu
+- Cheng Jin
+- Yuchun Fang
+year: 2026
+venue: EMNLP
+category: continuous-recognition
+tags:
+- llm
+links:
+  paper: https://aclanthology.org/2026.emnlp-main.578/
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-12-06'
+  url: https://aclanthology.org/2026.emnlp-main.578/
+  tags: auto

@@ -1,0 +1,20 @@
+id: 2022-multi-view-spatial-temporal-network-for-continuous-sign
+title: Multi-View Spatial-Temporal Network for Continuous Sign Language Recognition
+authors:
+- Ronghui Li
+- Lu Meng
+year: 2022
+venue: arXiv
+category: continuous-recognition
+tags:
+- multi-view
+links:
+  arxiv: '2204.08747'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2204.08747
+  tags: auto

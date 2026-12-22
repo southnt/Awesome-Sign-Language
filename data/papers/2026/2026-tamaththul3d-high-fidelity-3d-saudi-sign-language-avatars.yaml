@@ -1,0 +1,25 @@
+id: 2026-tamaththul3d-high-fidelity-3d-saudi-sign-language-avatars
+title: 'Tamaththul3D: High-Fidelity 3D Saudi Sign Language Avatars from Monocular Video'
+authors:
+- Eyad Alghamdi
+- Sattam Altuuaim
+- Obay Ghulam
+- Abdulrahman Qutah
+- Yousef Basoodan
+year: 2026
+venue: arXiv
+category: production
+tags:
+- avatar-3d
+sign_languages:
+- saudi
+links:
+  arxiv: '2605.05367'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2605.05367
+  tags: auto

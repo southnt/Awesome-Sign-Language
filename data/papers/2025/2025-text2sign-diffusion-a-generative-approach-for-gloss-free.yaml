@@ -1,0 +1,24 @@
+id: 2025-text2sign-diffusion-a-generative-approach-for-gloss-free
+title: 'Text2Sign Diffusion: A Generative Approach for Gloss-Free Sign Language Production'
+authors:
+- Liqian Feng
+- Lintao Wang
+- Kun Hu
+- Dehui Kong
+- Zhiyong Wang
+year: 2025
+venue: arXiv
+category: production
+tags:
+- gloss-free
+- diffusion
+links:
+  arxiv: '2509.10845'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2509.10845
+  tags: auto

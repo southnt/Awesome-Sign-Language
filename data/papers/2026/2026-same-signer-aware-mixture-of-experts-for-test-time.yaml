@@ -1,0 +1,25 @@
+id: 2026-same-signer-aware-mixture-of-experts-for-test-time
+title: 'SAME: Signer-Aware Mixture-of-Experts for Test-Time Adaptation in Sign Language Translation'
+authors:
+- Lujia Yang
+- Weicai Yan
+- Yongbo He
+- Qifei Zhang
+- Tao Jin
+- Jinshan Zhang
+- Meng Xi
+- Jianwei Yin
+year: 2026
+venue: ACL
+category: translation
+links:
+  paper: https://aclanthology.org/2026.acl-long.973/
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-12-06'
+  url: https://aclanthology.org/2026.acl-long.973/
+  tags: auto

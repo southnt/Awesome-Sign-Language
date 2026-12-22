@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>Contribute</h1>
+<p class="lede">Papers, datasets, events and tools are all welcome, and so are corrections. Pick whichever way suits you.</p>
+<div class="ways">
+  <section><h2>Fill in a form</h2><p>No Git needed. Paste a link and choose a category. A maintainer reviews it, and a bot turns it into a pull request.</p><p><a class="button" href="{{ repo_url }}/issues/new/choose">Open a form on GitHub</a></p></section>
+  <section><h2>Open a pull request</h2><p>Add one small file. Checks run by themselves and tell you what to fix.</p><p><a class="button" href="{{ repo_url }}/blob/{{ cfg.branch }}/CONTRIBUTING.md">Read the guide</a></p></section>
+</div>
+<h2>What an entry looks like</h2>
+<pre><code>{{ example }}</code></pre>
+<h2>Paper categories</h2>
+<p>Choose the one that fits the main contribution.</p>
+<dl class="defs">{% for c in tax.categories.papers %}<div><dt>{{ c.name }}<br><code>{{ c.id }}</code></dt><dd>{{ c.about }}</dd></div>{% endfor %}</dl>
+<h2>Tags</h2>
+<p>Add as many as apply. A new tag goes in <code>data/taxonomy.yaml</code> in the same pull request.</p>
+<dl class="defs">{% for f in tax.tags %}<div><dt>{{ f.name }}</dt><dd>{{ f.about }} {% for v in f['values'] %}<code>{{ v.id }}</code> {% endfor %}</dd></div>{% endfor %}</dl>
+{% endblock %}

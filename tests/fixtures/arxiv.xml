@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<entry><id>http://arxiv.org/abs/3001.00001v1</id><published>2030-01-05T00:00:00Z</published><title>Known sign language paper</title><summary>x</summary><author><name>A B</name></author></entry>
+<entry><id>http://arxiv.org/abs/3001.00002v1</id><published>2030-01-06T00:00:00Z</published><title>Sign Language
+ Translation [with] @someone</title><summary>x</summary><author><name>A B</name></author><author><name>C D</name></author></entry>
+<entry><id>http://arxiv.org/abs/3001.00003v1</id><published>2030-01-07T00:00:00Z</published><title>Road works</title><summary>Traffic signs.</summary><author><name>A B</name></author></entry>
+</feed>

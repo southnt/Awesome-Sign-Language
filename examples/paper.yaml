@@ -1,0 +1,15 @@
+# data/papers/2025/2025-uni-sign.yaml
+id: 2025-uni-sign              # same as the file name: year, then a few title words
+title: "Uni-Sign: Toward Unified Sign Language Understanding at Scale"
+authors: [Zecheng Li, Wengang Zhou, Weichao Zhao, Kepeng Wu, Hezhen Hu, Houqiang Li]
+year: 2025
+venue: ICLR
+category: representation-learning   # exactly one
+tags: [pose, rgb-video]             # any number
+sign_languages: [chinese]
+links:
+  arxiv: "2501.15187"
+  code: https://github.com/ZechengLi19/Uni-Sign
+added: "2026-12-22"
+verification:
+  status: submitted

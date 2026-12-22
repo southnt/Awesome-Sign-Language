@@ -1,0 +1,19 @@
+id: 2026-can-small-visionlanguage-models-perform-sign-language
+title: Can Small Vision–Language Models Perform Sign Language Translation?
+authors:
+- Anal Roy Chowdhury
+- Debarshi Kumar Sanyal
+year: 2026
+venue: ACL Findings
+category: translation
+links:
+  paper: https://aclanthology.org/2026.findings-acl.1609/
+  code: https://github.com/Analroy/vlm4slt
+added: '2026-12-22'
+sources:
+- vipl
+verification:
+  status: verified
+  checked: '2026-12-15'
+  url: https://aclanthology.org/2026.findings-acl.1609/
+  tags: auto

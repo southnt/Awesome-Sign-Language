@@ -1,0 +1,21 @@
+id: 2024-ms2sl-multimodal-spoken-data-driven-continuous-sign
+title: 'MS2SL: Multimodal Spoken Data-Driven Continuous Sign Language Production'
+authors:
+- Jian Ma
+- Wenguan Wang
+- Yi Yang
+- Feng Zheng
+year: 2024
+venue: ACL Findings
+category: production
+links:
+  paper: https://aclanthology.org/2024.findings-acl.432/
+  arxiv: '2407.12842'
+  project: https://hechang25.github.io/MS2SL
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,19 @@
+id: isharah-selfie
+name: Isharah-Selfie
+category: continuous
+sign_languages:
+- saudi
+year: 2026
+size: 8,997 video clips; 1,493 unique sentences
+signers: 16 signers
+links:
+  arxiv: '2610.33200'
+  project: https://isharah-selfie.github.io/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-11-21'
+  url: https://arxiv.org/abs/2610.33200
+  tags: auto

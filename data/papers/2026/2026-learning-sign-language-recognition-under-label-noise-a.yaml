@@ -1,0 +1,18 @@
+id: 2026-learning-sign-language-recognition-under-label-noise-a
+title: 'Learning Sign Language Recognition under Label Noise: A Study of Noise-Robust Losses for Isolated and Continuous Settings'
+authors:
+- Akihisa Shitara
+- Yoichi Ochiai
+year: 2026
+venue: arXiv
+category: continuous-recognition
+links:
+  arxiv: '2609.12885'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2609.12885
+  tags: auto

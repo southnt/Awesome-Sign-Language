@@ -1,0 +1,19 @@
+id: 2020-spatial-temporal-multi-cue-network-for-continuous-sign
+title: Spatial-Temporal Multi-Cue Network for Continuous Sign Language Recognition
+authors:
+- Hao Zhou
+- Wengang Zhou
+- Yun Zhou
+- Houqiang Li
+year: 2020
+venue: AAAI
+category: continuous-recognition
+links:
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/7001
+added: '2026-12-22'
+sources:
+- vipl
+- zecheng
+verification:
+  status: imported
+  tags: auto

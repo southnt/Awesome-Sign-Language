@@ -1,0 +1,22 @@
+id: 2026-signfml-gloss-free-sign-language-production-via-multi-scale
+title: 'SignFML: Gloss-Free Sign Language Production via Multi-Scale Latent Flow Matching'
+authors:
+- Kieu T. T. Vo
+- Tho T. Quan
+year: 2026
+venue: BMVC
+category: production
+tags:
+- gloss-free
+- diffusion
+links:
+  arxiv: '2612.11238'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+verification:
+  status: verified
+  checked: '2026-12-15'
+  url: https://arxiv.org/abs/2612.11238
+  tags: auto

@@ -1,0 +1,26 @@
+id: 2022-weakly-supervised-fingerspelling-recognition-in-british
+title: Weakly-supervised Fingerspelling Recognition in British Sign Language Videos
+authors:
+- K R Prajwal
+- Hannah Bull
+- Liliane Momeni
+- Samuel Albanie
+- Gül Varol
+- Andrew Zisserman
+year: 2022
+venue: BMVC
+category: recognition-other
+tags:
+- fingerspelling
+sign_languages:
+- british
+links:
+  paper: https://bmvc2022.mpi-inf.mpg.de/0609.pdf
+  arxiv: '2211.08954'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+verification:
+  status: imported
+  tags: auto

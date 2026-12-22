@@ -1,0 +1,20 @@
+id: 2026-birelgraph-a-relational-graph-network-incorporating
+title: 'BiRelGraph: A relational graph network incorporating bipartite cross-hand coupling, hard-pair contrastive learning, and an interpretable expert gate for two-handed khasi sign language recognition'
+authors:
+- Ranee
+- et al.
+year: 2026
+venue: Information Sciences
+category: recognition-other
+tags:
+- contrastive
+- graph-network
+- handshape
+links:
+  doi: 10.1016/j.ins.2026.124211
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

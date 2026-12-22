@@ -1,0 +1,16 @@
+id: 2024-an-explicit-multi-modal-fusion-method-for-sign-language
+title: An Explicit Multi-Modal Fusion Method for Sign Language Translation
+authors:
+- Hu
+- et al.
+year: 2024
+venue: ICASSP
+category: translation
+links:
+  doi: 10.1109/icassp48485.2024.10446966
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

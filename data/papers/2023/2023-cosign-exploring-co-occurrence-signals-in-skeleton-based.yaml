@@ -1,0 +1,24 @@
+id: 2023-cosign-exploring-co-occurrence-signals-in-skeleton-based
+title: 'CoSign: Exploring Co-occurrence Signals in Skeleton-based Continuous Sign Language Recognition'
+authors:
+- Peiqi Jiao
+- Yuecong Min
+- Yanan Li
+- Xiaotao Wang
+- Lei Lei
+- Xilin Chen
+year: 2023
+venue: ICCV
+category: continuous-recognition
+tags:
+- pose
+links:
+  paper: https://openaccess.thecvf.com/content/ICCV2023/html/Jiao_CoSign_Exploring_Co-occurrence_Signals_in_Skeleton-based_Continuous_Sign_Language_Recognition_ICCV_2023_paper.html
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

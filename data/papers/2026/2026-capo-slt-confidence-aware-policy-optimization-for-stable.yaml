@@ -1,0 +1,24 @@
+id: 2026-capo-slt-confidence-aware-policy-optimization-for-stable
+title: 'CAPO-SLT: Confidence-Aware Policy Optimization for Stable Sign Language Translation Generation'
+authors:
+- Ling Zhou
+- Yuhao Chen
+- Lin Cheng
+- Chengwen Yao
+- Donghui Sun
+- Xiaoxin Chen
+year: 2026
+venue: EMNLP Findings
+category: translation
+tags:
+- reinforcement-learning
+links:
+  paper: https://aclanthology.org/2026.findings-emnlp.850/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-24'
+  url: https://aclanthology.org/2026.findings-emnlp.850/
+  tags: auto

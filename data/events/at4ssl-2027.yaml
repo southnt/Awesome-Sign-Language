@@ -1,0 +1,27 @@
+id: at4ssl-2027
+name: AT4SSL 2027
+full_name: 4th International Workshop on Automatic Translation for Signed and Spoken Languages
+category: workshop
+scope: sign-language
+parent: eamt-2027
+year: 2027
+start: '2027-05-06'
+end: '2027-05-06'
+website: https://sites.google.com/tilburguniversity.edu/at4ssl2027
+deadlines:
+- label: Paper submission
+  date: '2027-02-28'
+- label: Notification
+  date: '2027-03-31'
+- label: Camera-ready
+  date: '2027-04-07'
+- label: Material for interpreters
+  date: '2027-04-28'
+tags:
+- evaluation
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://sites.google.com/tilburguniversity.edu/at4ssl2027
+  note: No timezone or location stated on the page. It says registration is handled by the EAMT conference (EAMT 2027 is in Barcelona, 3-6 May).

@@ -1,0 +1,22 @@
+id: bsldict
+name: BSLDict
+category: lexicon-corpus
+tags:
+- rgb-video
+sign_languages:
+- british
+year: 2020
+size: 14,210 clips
+vocabulary: 9,283 signs
+signers: '148'
+links:
+  arxiv: '2010.04002'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: partial
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2010.04002
+  tags: auto
+  note: The linked page was read, but it does not state all the figures given here, which come from another list.

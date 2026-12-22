@@ -1,0 +1,18 @@
+id: 2025-vision-based-sign-language-translation-via-a-skeleton-aware
+title: Vision-Based Sign Language Translation via a Skeleton-Aware Neural Network
+authors:
+- Gan
+- et al.
+year: 2025
+venue: JCST
+category: translation
+tags:
+- pose
+links:
+  doi: 10.1007/s11390-024-2978-y
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

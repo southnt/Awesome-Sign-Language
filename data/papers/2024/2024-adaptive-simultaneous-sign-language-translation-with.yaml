@@ -1,0 +1,18 @@
+id: 2024-adaptive-simultaneous-sign-language-translation-with
+title: Adaptive Simultaneous Sign Language Translation with Confident Translation Length Estimation
+authors:
+- Sun
+- et al.
+year: 2024
+venue: LREC-COLING
+category: translation
+tags:
+- real-time
+links:
+  paper: https://aclanthology.org/2024.lrec-main.34/
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

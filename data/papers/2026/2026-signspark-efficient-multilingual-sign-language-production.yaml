@@ -1,0 +1,27 @@
+id: 2026-signspark-efficient-multilingual-sign-language-production
+title: 'SignSparK: Efficient Multilingual Sign Language Production via Sparse Keyframe Learning'
+authors:
+- Jianhe Low
+- Alexandre Symeonidis-Herzig
+- Maksym Ivashechkin
+- Ozge Mercanoglu Sincan
+- Richard Bowden
+year: 2026
+venue: ECCV
+category: production
+tags:
+- multilingual
+links:
+  arxiv: '2603.10446'
+  code: https://github.com/JianHe0628/SignSparK
+  paper: https://eccv.ecva.net/virtual/2026/poster/4491
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2603.10446
+  tags: auto

@@ -1,0 +1,22 @@
+id: 2024-corrnet-sign-language-recognition-and-translation-via
+title: 'CorrNet+: Sign Language Recognition and Translation via Spatial-Temporal Correlation'
+authors:
+- Lianyu Hu
+- Wei Feng
+- Liqing Gao
+- Zekang Liu
+- Liang Wan
+year: 2024
+venue: arXiv
+category: continuous-recognition
+links:
+  arxiv: '2404.11111'
+  code: https://github.com/hulianyuyy/CorrNet_Plus
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2404.11111
+  tags: auto

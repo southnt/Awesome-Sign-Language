@@ -1,0 +1,24 @@
+id: 2026-focalgeneral-diffusion-model-with-semantic-consistent
+title: Focal–General Diffusion Model with Semantic Consistent Guidance for Sign Language Production
+authors:
+- Yiheng Yu
+- Sheng Liu
+- Yuan Feng
+- Zhelun Jin
+- Yining Jiang
+- Min Xu
+year: 2026
+venue: CVPR
+category: production
+tags:
+- diffusion
+links:
+  paper: https://cvpr.thecvf.com/virtual/2026/poster/39783
+  code: https://github.com/yuyiheng-eu/FGDM-main
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: imported
+  tags: auto

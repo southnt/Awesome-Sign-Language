@@ -1,0 +1,22 @@
+id: 2023-continuous-sign-language-recognition-based-on-cross
+title: Continuous sign language recognition based on cross-resolution knowledge distillation
+authors:
+- Qidan Zhu
+- Jing Li
+- Fei Yuan
+- Quan Gan
+year: 2023
+venue: arXiv
+category: continuous-recognition
+tags:
+- knowledge-distillation
+links:
+  arxiv: '2303.06820'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2303.06820
+  tags: auto

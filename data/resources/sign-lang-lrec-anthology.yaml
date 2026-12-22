@@ -1,0 +1,11 @@
+id: sign-lang-lrec-anthology
+name: sign-lang@LREC Anthology
+category: reference
+about: Proceedings of the LREC workshop series on the representation and processing of sign languages, 2004 to 2026.
+links:
+  project: https://www.sign-lang.uni-hamburg.de/lrec/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported

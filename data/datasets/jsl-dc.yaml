@@ -1,0 +1,20 @@
+id: jsl-dc
+name: JSL-DC
+category: isolated
+sign_languages:
+- japanese
+year: 2026
+size: 36.7K videos
+vocabulary: 270 JSL words
+signers: 19 signers
+license: '"will be released under a CC-BY 4.0 license"'
+links:
+  arxiv: '2608.18412'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2608.18412
+  tags: auto

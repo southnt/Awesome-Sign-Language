@@ -1,0 +1,22 @@
+id: 2023-scaling-back-translation-with-domain-text-generation-for
+title: Scaling Back-Translation with Domain Text Generation for Sign Language Gloss Translation
+authors:
+- Jinhui Ye
+- Wenxiang Jiao
+- Xing Wang
+- Zhaopeng Tu
+year: 2023
+venue: EACL
+category: translation
+tags:
+- gloss-based
+- data-augmentation
+links:
+  code: https://github.com/Atrewin/PGen
+  paper: https://aclanthology.org/2023.eacl-main.34/
+added: '2026-12-22'
+sources:
+- hsing
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,19 @@
+id: 2026-signmod-sign-language-video-generation-via-mixture-of
+title: 'SignMoD: Sign Language Video Generation via Mixture of Diffusion'
+authors:
+- Qi
+- et al.
+year: 2026
+venue: TPAMI
+category: production
+tags:
+- diffusion
+- photorealistic-video
+links:
+  doi: 10.1109/tpami.2026.3698334
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,17 @@
+id: 2014-image-based-and-sensor-based-approaches-to-arabic-sign
+title: Image-based and sensor-based approaches to Arabic sign language recognition
+authors:
+- Mohamed Mohandes
+- Mohamed Deriche
+- Junzhao Liu
+year: 2014
+venue: THMS
+category: survey
+links:
+  paper: https://ieeexplore.ieee.org/abstract/document/6814287
+added: '2026-12-22'
+sources:
+- yxyxyyx
+verification:
+  status: imported
+  tags: auto

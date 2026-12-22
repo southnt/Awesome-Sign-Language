@@ -1,0 +1,18 @@
+id: 2024-signbleu-automatic-evaluation-of-multi-channel-sign
+title: 'SignBLEU: Automatic Evaluation of Multi-channel Sign Language Translation'
+authors:
+- Kim
+- et al.
+year: 2024
+venue: LREC-COLING
+category: dataset-benchmark
+tags:
+- evaluation
+links:
+  paper: https://aclanthology.org/2024.lrec-main.1289/
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

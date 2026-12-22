@@ -1,0 +1,19 @@
+id: 2021-approaching-sign-language-gloss-translation-as-a-low
+title: Approaching Sign Language Gloss Translation as a Low-Resource Machine Translation Task
+authors:
+- Xuan Zhang
+- Kevin Duh
+year: 2021
+venue: AT4SSL
+category: translation
+tags:
+- gloss-based
+- low-resource
+links:
+  paper: https://aclanthology.org/2021.mtsummit-at4ssl.7.pdf
+added: '2026-12-22'
+sources:
+- hsing
+verification:
+  status: imported
+  tags: auto

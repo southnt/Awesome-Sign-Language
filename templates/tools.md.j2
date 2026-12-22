@@ -1,0 +1,16 @@
+<!-- Generated from data/ by scripts/build.py. Do not edit by hand. -->
+
+# Tools and community
+
+[Back to the README](../README.md)
+
+{% for col in ('tools', 'resources') %}
+{% for c in tax.categories[col] %}
+## {{ c.name }}
+
+{% for t in db[col] if t.category == c.id %}
+- [{{ t.name|md }}]({{ main_url(t)|md_url }}): {{ t.about|md }}{{ ' (' ~ t.license ~ ')' if t.license is defined }}
+{% endfor %}
+
+{% endfor %}
+{% endfor %}

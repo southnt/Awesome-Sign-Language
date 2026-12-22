@@ -1,0 +1,18 @@
+id: 2025-hands-on-segmenting-individual-signs-from-continuous
+title: 'Hands-On: Segmenting Individual Signs from Continuous Sequences'
+authors:
+- JianHe Low
+- et al.
+year: 2025
+venue: FG
+category: retrieval-segmentation
+tags:
+- handshape
+links:
+  arxiv: '2504.08593'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,20 @@
+id: 2026-a-video-based-reverse-dictionary-for-sign-language-using
+title: A Video-Based Reverse Dictionary for Sign Language Using Gesture Similarity
+authors:
+- Batyrbek Orazumbekov
+- Daniyal Bayanov
+- Aruzhan Kaltay
+- Anara Sandygulova
+year: 2026
+venue: LREC
+category: retrieval-segmentation
+links:
+  paper: https://aclanthology.org/2026.signlang-1.41/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.41/
+  tags: auto

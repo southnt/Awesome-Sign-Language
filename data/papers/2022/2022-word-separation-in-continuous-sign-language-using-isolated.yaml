@@ -1,0 +1,19 @@
+id: 2022-word-separation-in-continuous-sign-language-using-isolated
+title: Word separation in continuous sign language using isolated signs and post-processing
+authors:
+- Razieh Rastgoo
+- Kourosh Kiani
+- Sergio Escalera
+year: 2022
+venue: arXiv
+category: continuous-recognition
+links:
+  arxiv: '2204.00923'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2204.00923
+  tags: auto

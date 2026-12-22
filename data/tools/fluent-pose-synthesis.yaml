@@ -1,0 +1,15 @@
+id: fluent-pose-synthesis
+name: fluent-pose-synthesis
+category: modelling
+about: Fluent pose sequences from individual signs
+license: MIT
+links:
+  code: https://github.com/sign-language-processing/fluent-pose-synthesis
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/sign-language-processing/fluent-pose-synthesis
+  note: Repository found through the GitHub API, not archived.

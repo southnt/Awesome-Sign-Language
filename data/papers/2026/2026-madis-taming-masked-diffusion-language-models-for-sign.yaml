@@ -1,0 +1,24 @@
+id: 2026-madis-taming-masked-diffusion-language-models-for-sign
+title: 'MaDiS: Taming Masked Diffusion Language Models for Sign Language Generation'
+authors:
+- Ronglai Zuo
+- Rolandos Alexandros Potamias
+- Qi Sun
+- Evangelos Ververas
+- Jiankang Deng
+- Stefanos Zafeiriou
+year: 2026
+venue: arXiv
+category: production
+tags:
+- diffusion
+links:
+  arxiv: '2601.19577'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2601.19577
+  tags: auto

@@ -1,0 +1,16 @@
+id: 2025-a-large-scale-combinatorial-benchmark-for-sign-language
+title: A large-scale combinatorial benchmark for sign language recognition
+authors:
+- Gao
+- et al.
+year: 2025
+venue: PR
+category: dataset-benchmark
+links:
+  doi: 10.1016/j.patcog.2024.111246
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

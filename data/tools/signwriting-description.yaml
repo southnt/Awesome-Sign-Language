@@ -1,0 +1,17 @@
+id: signwriting-description
+name: signwriting-description
+category: notation
+about: Describe how to perform a sign from SignWriting
+tags:
+- notation
+license: MIT
+links:
+  code: https://github.com/sign-language-processing/signwriting-description
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/sign-language-processing/signwriting-description
+  note: Repository found through the GitHub API, not archived.

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block main %}
+<h1>Papers</h1>
+<p class="lede">Each paper has one category, plus tags for input, method and topic. {{ verified.papers }} of {{ db.papers|length }} were compared with their official page; the rest came from other lists and wait for a check.</p>
+{{ m.filters('papers', 'papers', db.papers|length, tax, count, tag_count, lang_count, db.papers|map(attribute='year')|unique|list, 'Title, author or venue') }}
+<ol class="papers">
+{% for p in db.papers %}
+<li id="{{ p.id }}" {{ m.data(p, p.title ~ ' ' ~ p.authors|join(' ') ~ ' ' ~ p.venue ~ ' ' ~ p.year) }}>
+  <h2><a href="{{ main_url(p) }}">{{ p.title }}</a></h2>
+  <p class="by">{{ p|authors(6) }}{{ ' / ' if p.authors }}{{ p.venue }} {{ p.year }}</p>
+  {{ m.chips(p, cat.papers, tag, lang) }}
+  <p class="links">{{ m.links(p, label) }}{{ m.status(p) }}</p>
+</li>
+{% endfor %}
+</ol>
+{% endblock %}

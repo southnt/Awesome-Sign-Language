@@ -1,0 +1,23 @@
+id: phoenix-2014
+name: PHOENIX-2014
+category: continuous
+tags:
+- rgb-video
+sign_languages:
+- german
+year: 2014
+size: 6,841 sentences
+vocabulary: 1,081 glosses
+signers: '9'
+links:
+  doi: 10.63317/27pdd6xpkah6
+  project: https://www-i6.informatik.rwth-aachen.de/~koller/RWTH-PHOENIX/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: partial
+  checked: '2026-12-22'
+  url: https://lrec.elra.info/lrec2014-main-472
+  tags: auto
+  note: The linked page was read, but it does not state all the figures given here, which come from another list.

@@ -1,0 +1,21 @@
+id: 2021-pisltrc-position-informed-sign-language-transformer-with
+title: 'PiSLTRc: Position-Informed Sign Language Transformer With Content-Aware Convolution'
+authors:
+- Xie
+- et al.
+year: 2021
+venue: TMM
+category: translation
+tags:
+- transformer
+links:
+  doi: 10.1109/tmm.2021.3109665
+  arxiv: '2107.12600'
+  code: https://github.com/PanXiebit/PiSLRTc
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- yclinhh
+verification:
+  status: imported
+  tags: auto

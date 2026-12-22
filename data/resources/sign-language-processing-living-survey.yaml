@@ -1,0 +1,11 @@
+id: sign-language-processing-living-survey
+name: Sign Language Processing (living survey)
+category: reference
+about: Moryossef and Goldberg's web survey covering linguistics, representations, tasks, annotation tools and a dataset list.
+links:
+  project: https://sign-language-processing.github.io/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported

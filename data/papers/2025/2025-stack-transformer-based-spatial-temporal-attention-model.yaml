@@ -1,0 +1,24 @@
+id: 2025-stack-transformer-based-spatial-temporal-attention-model
+title: Stack Transformer Based Spatial-Temporal Attention Model for Dynamic Sign Language and Fingerspelling Recognition
+authors:
+- Koki Hirooka
+- Abu Saleh Musa Miah
+- Tatsuya Murakami
+- Md. Al Mehedi Hasan
+- Yong Seok Hwang
+- Jungpil Shin
+year: 2025
+venue: arXiv
+category: continuous-recognition
+tags:
+- transformer
+links:
+  arxiv: '2503.16855'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2503.16855
+  tags: auto

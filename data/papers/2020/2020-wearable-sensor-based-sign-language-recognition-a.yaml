@@ -1,0 +1,20 @@
+id: 2020-wearable-sensor-based-sign-language-recognition-a
+title: 'Wearable sensor-based sign language recognition: A comprehensive review'
+authors:
+- Karly Kudrinko
+- Emile Flavin
+- Xiaodan Zhu
+- Qingguo Li
+year: 2020
+venue: RBME
+category: survey
+tags:
+- wearable-sensor
+links:
+  paper: https://ieeexplore.ieee.org/abstract/document/9178440
+added: '2026-12-22'
+sources:
+- yxyxyyx
+verification:
+  status: imported
+  tags: auto

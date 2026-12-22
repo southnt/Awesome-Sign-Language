@@ -1,0 +1,26 @@
+id: 2021-improving-sign-language-translation-with-monolingual-data
+title: Improving Sign Language Translation With Monolingual Data by Sign Back-Translation
+authors:
+- Hao Zhou
+- Wengang Zhou
+- Weizhen Qi
+- Junfu Pu
+- Houqiang Li
+year: 2021
+venue: CVPR
+category: translation
+tags:
+- data-augmentation
+links:
+  arxiv: '2105.12397'
+  paper: https://openaccess.thecvf.com/content/CVPR2021/papers/Zhou_Improving_Sign_Language_Translation_With_Monolingual_Data_by_Sign_Back-Translation_CVPR_2021_paper.pdf
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- hsing
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

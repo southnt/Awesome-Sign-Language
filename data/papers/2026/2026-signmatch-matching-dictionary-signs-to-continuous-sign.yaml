@@ -1,0 +1,20 @@
+id: 2026-signmatch-matching-dictionary-signs-to-continuous-sign
+title: 'SignMatch: Matching Dictionary Signs to Continuous Sign Language Video'
+authors:
+- Ryan Wong
+- Youngjoon Jang
+- Liliane Momeni
+- Gül Varol
+- Andrew Zisserman
+year: 2026
+venue: BMVC
+category: retrieval-segmentation
+links:
+  arxiv: '2609.01886'
+added: '2026-12-22'
+sources:
+- guozihang
+- vipl
+verification:
+  status: imported
+  tags: auto

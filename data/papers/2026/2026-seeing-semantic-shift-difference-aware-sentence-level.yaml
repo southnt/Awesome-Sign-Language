@@ -1,0 +1,25 @@
+id: 2026-seeing-semantic-shift-difference-aware-sentence-level
+title: 'Seeing Semantic Shift: Difference-Aware Sentence-Level Temporal Segmentation of Sign Language Videos'
+authors:
+- Bowen Guo
+- Shiwei Gan
+- Yafeng Yin
+- Xiao Liu
+- Kuizhuang Liu
+- Zhiwei Jiang
+- Lei Xie
+year: 2026
+venue: ACM MM
+category: retrieval-segmentation
+links:
+  doi: 10.1145/3767308.3834983
+  arxiv: '2609.31148'
+added: '2026-12-22'
+sources:
+- guozihang
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2609.31148
+  tags: auto

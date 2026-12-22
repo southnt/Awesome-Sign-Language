@@ -1,0 +1,22 @@
+id: multimodal-isl-alphabet-and-digits
+name: Multimodal ISL alphabet and digits
+category: fingerspelling
+tags:
+- fingerspelling
+sign_languages:
+- indian
+year: 2026
+size: 4,740 images (1,580 per modality)
+vocabulary: 79 sign classes (26 English letters, 43 Marathi characters, 10 digits)
+signers: 4 participants
+license: CC BY 4.0
+links:
+  project: https://data.mendeley.com/datasets/2tj6c7pzfk/2
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-01'
+  url: https://data.mendeley.com/datasets/2tj6c7pzfk/2
+  tags: auto

@@ -1,0 +1,14 @@
+id: slrt-fangyunwei
+name: SLRT (FangyunWei)
+category: modelling
+about: Code collection for the group's SLR/SLT papers
+links:
+  code: https://github.com/FangyunWei/SLRT
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/FangyunWei/SLRT
+  note: Repository found through the GitHub API, not archived.

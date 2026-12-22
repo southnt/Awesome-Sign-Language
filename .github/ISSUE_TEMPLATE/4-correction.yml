@@ -1,0 +1,22 @@
+name: Report a mistake
+description: Wrong link, date, name, category or tag.
+title: '[correction] '
+labels:
+- correction
+body:
+- type: input
+  attributes:
+    label: Which entry?
+    description: Its title, or a link to it.
+  validations:
+    required: true
+- type: textarea
+  attributes:
+    label: What is wrong, and what is right?
+  validations:
+    required: true
+- type: input
+  attributes:
+    label: Official page that shows it
+  validations:
+    required: false

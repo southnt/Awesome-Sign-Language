@@ -1,0 +1,16 @@
+id: signwriting-illustration
+name: signwriting-illustration
+category: notation
+about: Automatic illustration of SignWriting
+tags:
+- notation
+links:
+  code: https://github.com/sign-language-processing/signwriting-illustration
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/sign-language-processing/signwriting-illustration
+  note: Repository found through the GitHub API, not archived.

@@ -1,0 +1,19 @@
+id: 2018-connectionist-temporal-fusion-for-sign-language-translation
+title: Connectionist Temporal Fusion for Sign Language Translation
+authors:
+- Shuo Wang
+- Dan Guo
+- Wen-Gang Zhou
+- Zheng-Jun Zha
+- Meng Wang. (
+year: 2018
+venue: ACM MM
+category: translation
+links:
+  doi: 10.1145/3240508.3240671
+added: '2026-12-22'
+sources:
+- hsing
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,18 @@
+id: 2021-desire-deep-signer-invariant-representations-for-sign
+title: 'DeSIRe: Deep Signer-Invariant Representations for Sign Language Recognition'
+authors:
+- Ferreira
+- et al.
+year: 2021
+venue: TSMC
+category: isolated-recognition
+tags:
+- signer-independence
+links:
+  doi: 10.1109/tsmc.2019.2957347
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

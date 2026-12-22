@@ -1,0 +1,30 @@
+id: 2025-signs-as-tokens-a-retrieval-enhanced-multilingual-sign
+title: 'Signs as Tokens: A Retrieval-Enhanced Multilingual Sign Language Generator'
+authors:
+- Ronglai Zuo
+- Rolandos Alexandros Potamias
+- Evangelos Ververas
+- Jiankang Deng
+- Stefanos Zafeiriou
+year: 2025
+venue: ICCV
+category: production
+tags:
+- discrete-tokens
+- retrieval-augmented
+- multilingual
+links:
+  paper: https://openaccess.thecvf.com/content/ICCV2025/html/Zuo_Signs_as_Tokens_A_Retrieval-Enhanced_Multilingual_Sign_Language_Generator_ICCV_2025_paper.html
+  code: https://github.com/2000ZRL/SOKE
+  arxiv: '2411.17799'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2411.17799
+  tags: auto

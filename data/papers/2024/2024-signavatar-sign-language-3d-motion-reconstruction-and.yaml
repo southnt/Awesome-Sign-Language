@@ -1,0 +1,25 @@
+id: 2024-signavatar-sign-language-3d-motion-reconstruction-and
+title: 'SignAvatar: Sign Language 3D Motion Reconstruction and Generation'
+authors:
+- Lu Dong
+- Lipisha Chaudhary
+- Fei Xu
+- Xiao Wang
+- Mason Lary
+- Ifeoma Nwogu
+year: 2024
+venue: FG
+category: production
+tags:
+- avatar-3d
+links:
+  arxiv: '2405.07974'
+  project: https://dongludeeplearning.github.io/SignAvatar.html
+added: '2026-12-22'
+sources:
+- zecheng
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2405.07974
+  tags: auto

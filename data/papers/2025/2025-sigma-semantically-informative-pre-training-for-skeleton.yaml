@@ -1,0 +1,22 @@
+id: 2025-sigma-semantically-informative-pre-training-for-skeleton
+title: 'Sigma: Semantically Informative Pre-training for Skeleton-based Sign Language Understanding'
+authors:
+- Muxin Pu
+- Mei Kuan Lim
+- Chun Yong Chong
+- Chen Change Loy
+year: 2025
+venue: arXiv
+category: representation-learning
+tags:
+- pose
+links:
+  arxiv: '2509.21223'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2509.21223
+  tags: auto

@@ -1,0 +1,20 @@
+id: 2024-a-review-of-deep-learning-based-approaches-to-sign-language
+title: A review of deep learning-based approaches to sign language processing
+authors:
+- Sihan Tan
+- Nabeela Khan
+- Zhaoyi An
+- Yoshitaka Ando
+- Rei Kawakami
+- Kazuhiro Nakadai
+year: 2024
+venue: AR
+category: survey
+links:
+  paper: https://www.tandfonline.com/doi/full/10.1080/01691864.2024.2442721
+added: '2026-12-22'
+sources:
+- yxyxyyx
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Paper",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "category",
+    "verification",
+    "added",
+    "title",
+    "authors",
+    "year",
+    "venue",
+    "links"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 90
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+        "maxLength": 90
+      },
+      "uniqueItems": true
+    },
+    "sign_languages": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+        "maxLength": 90
+      },
+      "uniqueItems": true
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+        "maxLength": 90
+      },
+      "uniqueItems": true,
+      "description": "Ids from data/sources.yaml: lists this entry was found in."
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "verified",
+            "partial",
+            "imported",
+            "submitted"
+          ],
+          "description": "verified: a person or tool compared the entry with its official page. partial: some fields could not be confirmed. imported: copied from another list, not checked. submitted: added by a contributor, awaiting a check."
+        },
+        "checked": {
+          "type": "string",
+          "pattern": "^20\\d\\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https?://[^\\s<>\\\"'`\\\\]+$",
+          "maxLength": 400
+        },
+        "tags": {
+          "enum": [
+            "auto",
+            "reviewed"
+          ]
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400,
+          "pattern": "^[^<>\\n]+$"
+        }
+      }
+    },
+    "added": {
+      "type": "string",
+      "pattern": "^20\\d\\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+    },
+    "category": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 90
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300,
+      "pattern": "^[^<>\\n]+$"
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80,
+        "pattern": "^[^<>\\n]+$"
+      },
+      "description": "Full names in order. End with \"et al.\" when the list is not complete."
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1960,
+      "maximum": 2100
+    },
+    "venue": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "^[^<>\\n]+$"
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "arxiv": {
+          "type": "string",
+          "pattern": "^\\d{4}\\.\\d{4,5}$"
+        },
+        "doi": {
+          "type": "string",
+          "pattern": "^10\\.\\d{4,9}/[^\\s<>\\\"'`\\\\]+$"
+        },
+        "paper": {
+          "type": "string",
+          "pattern": "^https?://[^\\s<>\\\"'`\\\\]+$",
+          "maxLength": 400
+        },
+        "code": {
+          "type": "string",
+          "pattern": "^https?://[^\\s<>\\\"'`\\\\]+$",
+          "maxLength": 400
+        },
+        "project": {
+          "type": "string",
+          "pattern": "^https?://[^\\s<>\\\"'`\\\\]+$",
+          "maxLength": 400
+        }
+      }
+    }
+  }
+}

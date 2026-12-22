@@ -1,0 +1,21 @@
+id: 2026-scalable-video-based-search-in-the-vgt-dictionary
+title: Scalable Video-Based Search in the VGT Dictionary
+authors:
+- Toon Vandendriessche
+- Caro Brosens
+- Hannes De Durpel
+- Mathieu De Coster
+- Joni Dambre
+year: 2026
+venue: EAMT
+category: retrieval-segmentation
+links:
+  paper: https://aclanthology.org/2026.eamt-2.15/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.eamt-2.15/
+  tags: auto

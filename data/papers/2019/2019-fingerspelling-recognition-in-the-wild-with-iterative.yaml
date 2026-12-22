@@ -1,0 +1,18 @@
+id: 2019-fingerspelling-recognition-in-the-wild-with-iterative
+title: Fingerspelling recognition in the wild with iterative visual attention
+authors:
+- Bowen Shi
+- et al.
+year: 2019
+venue: ICCV
+category: recognition-other
+tags:
+- fingerspelling
+links:
+  arxiv: '1908.10546'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

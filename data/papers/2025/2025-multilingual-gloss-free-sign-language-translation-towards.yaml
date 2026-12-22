@@ -1,0 +1,27 @@
+id: 2025-multilingual-gloss-free-sign-language-translation-towards
+title: 'Multilingual Gloss-free Sign Language Translation: Towards Building a Sign Language Foundation Model'
+authors:
+- Sihan Tan
+- Taro Miyazaki
+- Kazuhiro Nakadai
+year: 2025
+venue: ACL
+category: representation-learning
+tags:
+- gloss-free
+- multilingual
+links:
+  paper: https://aclanthology.org/2025.acl-short.43/
+  code: https://github.com/Claire874/Gloss-free-MLSLT
+  arxiv: '2505.24355'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2025.acl-short.43/
+  tags: auto

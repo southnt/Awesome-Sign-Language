@@ -1,0 +1,17 @@
+id: 2020-machine-translation-from-spoken-language-to-sign-language
+title: Machine Translation from Spoken Language to Sign Language using Pre-trained Language Model as Encoder
+authors:
+- Miyazaki
+- Morita
+- Sano
+year: 2020
+venue: LREC
+category: production
+links:
+  paper: https://www.aclweb.org/anthology/2020.signlang-1.23.pdf
+added: '2026-12-22'
+sources:
+- saunders
+verification:
+  status: imported
+  tags: auto

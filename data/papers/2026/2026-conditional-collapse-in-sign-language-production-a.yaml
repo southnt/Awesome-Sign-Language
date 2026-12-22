@@ -1,0 +1,18 @@
+id: 2026-conditional-collapse-in-sign-language-production-a
+title: 'Conditional Collapse in Sign Language Production: A Diagnostic and a Coverage Argument'
+authors:
+- Rui Hong
+- Jana Košecká
+year: 2026
+venue: arXiv
+category: production
+links:
+  arxiv: '2606.01643'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-11-21'
+  url: https://arxiv.org/abs/2606.01643
+  tags: auto

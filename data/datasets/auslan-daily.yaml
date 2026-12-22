@@ -1,0 +1,20 @@
+id: auslan-daily
+name: Auslan-Daily
+category: continuous
+tags:
+- rgb-video
+- pose
+sign_languages:
+- australian
+year: 2023
+size: 25,106 clips, 45 h
+vocabulary: 13,945 English words
+signers: '67'
+links:
+  project: https://uq-cvlab.github.io/Auslan-Daily-Dataset/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

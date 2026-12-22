@@ -1,0 +1,18 @@
+id: 2023-popsign-asl-v1-0-an-isolated-american-sign-language-dataset
+title: 'PopSign ASL v1.0: An Isolated American Sign Language Dataset Collected via Smartphones'
+authors:
+- Starner
+- et al.
+year: 2023
+venue: NeurIPS
+category: dataset-benchmark
+sign_languages:
+- american
+links:
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/00dada608b8db212ea7d9d92b24c68de-Abstract-Datasets_and_Benchmarks.html
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

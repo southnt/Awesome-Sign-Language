@@ -1,0 +1,21 @@
+id: 2025-a-spatio-temporal-representation-learning-as-an-alternative
+title: A Spatio-Temporal Representation Learning as an Alternative to Traditional Glosses in Sign Language Translation and Production
+authors:
+- Eui Jun Hwang
+- Sukmin Cho
+- Huije Lee
+- Youngwoo Yoon
+- Jong C. Park
+year: 2025
+venue: WACV
+category: production
+links:
+  arxiv: '2407.02854'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2407.02854
+  tags: auto

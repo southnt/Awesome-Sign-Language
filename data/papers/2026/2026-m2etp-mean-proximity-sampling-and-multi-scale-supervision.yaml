@@ -1,0 +1,16 @@
+id: 2026-m2etp-mean-proximity-sampling-and-multi-scale-supervision
+title: 'M2ETP: Mean proximity sampling and multi-scale supervision interaction for continuous sign language recognition'
+authors:
+- Hu
+- et al.
+year: 2026
+venue: CVIU
+category: continuous-recognition
+links:
+  doi: 10.1016/j.cviu.2026.104945
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

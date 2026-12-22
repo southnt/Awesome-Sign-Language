@@ -1,0 +1,18 @@
+id: 2022-wlasl-lex-a-dataset-for-recognising-phonological-properties
+title: 'WLASL-LEX: a Dataset for Recognising Phonological Properties in American Sign Language'
+authors:
+- Tavella
+- et al.
+year: 2022
+venue: ACL
+category: dataset-benchmark
+sign_languages:
+- american
+links:
+  paper: https://aclanthology.org/2022.acl-short.49/
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

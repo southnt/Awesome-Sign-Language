@@ -1,0 +1,71 @@
+name: Suggest an event
+description: Add a conference, workshop or shared task.
+title: '[event] '
+labels:
+- suggestion
+- event
+body:
+- type: input
+  attributes:
+    label: Name
+    description: Short name with the year.
+    placeholder: SLTAT 2027
+  validations:
+    required: true
+- type: input
+  attributes:
+    label: Full name
+  validations:
+    required: true
+- type: input
+  attributes:
+    label: Year
+  validations:
+    required: true
+- type: dropdown
+  attributes:
+    label: Category
+    options:
+    - conference (Conferences)
+    - workshop (Workshops)
+    - shared-task (Shared tasks and challenges)
+  validations:
+    required: true
+- type: dropdown
+  attributes:
+    label: Scope
+    options:
+    - sign-language (the event is about sign language)
+    - general (a wider conference where such work appears)
+  validations:
+    required: true
+- type: input
+  attributes:
+    label: Official website
+  validations:
+    required: true
+- type: input
+  attributes:
+    label: Place
+    placeholder: City, Country
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: First day
+    placeholder: '2027-10-13'
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Last day
+    placeholder: '2027-10-14'
+  validations:
+    required: false
+- type: textarea
+  attributes:
+    label: Deadlines
+    description: 'One per line, copied from the official site: date, time and zone if stated, a colon, then the label.'
+    placeholder: '2027-05-28 23:59 AoE: Paper submission'
+  validations:
+    required: false

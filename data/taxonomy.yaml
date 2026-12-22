@@ -1,0 +1,190 @@
+# The one place where categories and tags are defined.
+# Each entry has exactly ONE category and any number of tags.
+# Need a tag that is missing? Add it here in the same pull request.
+
+categories:
+  papers:
+    - {id: isolated-recognition, name: Isolated sign recognition, short: ISLR, about: "One sign per clip: word-level or gloss-level classification."}
+    - {id: continuous-recognition, name: Continuous sign recognition, short: CSLR, about: "Sentence-level video to gloss sequence."}
+    - {id: recognition-other, name: Recognition (general and fingerspelling), short: SLR, about: "Fingerspelling, handshape, and recognition work that is not clearly isolated or continuous."}
+    - {id: translation, name: Sign language translation, short: SLT, about: "Signing to spoken-language text, with or without glosses."}
+    - {id: production, name: Sign language production, short: SLP, about: "Text, speech or gloss to pose, avatar or video."}
+    - {id: retrieval-segmentation, name: "Retrieval, spotting and segmentation", short: Retrieval, about: "Finding, aligning or segmenting signs in longer video."}
+    - {id: representation-learning, name: Pre-training and unified models, short: Pre-training, about: "Representations or single models meant for several sign language tasks."}
+    - {id: dataset-benchmark, name: Dataset and benchmark papers, short: Data, about: "Papers whose main contribution is data, a benchmark or an evaluation method."}
+    - {id: linguistics, name: "Linguistics, notation and cognition", short: Linguistics, about: "Phonology, grammar, notation systems, acquisition, processing."}
+    - {id: community-ethics, name: "Deaf community, ethics and accessibility", short: Community, about: "User studies, position papers, interaction design, education, privacy."}
+    - {id: survey, name: Surveys and overviews, short: Survey, about: "Reviews, position overviews and shared-task reports."}
+  datasets:
+    - {id: isolated, name: Isolated signs, short: Isolated, about: "One sign per clip."}
+    - {id: continuous, name: Continuous signing and translation, short: Continuous, about: "Sentences or longer, with gloss and/or text."}
+    - {id: fingerspelling, name: Fingerspelling and alphabet, short: Fingerspelling, about: "Letters, digits, spelled words."}
+    - {id: lexicon-corpus, name: Lexicons and linguistic corpora, short: Corpus, about: "Dictionaries, lexical databases, documented corpora."}
+    - {id: motion-production, name: 3D motion and production, short: 3D / motion, about: "Motion capture, 3D body annotation, production data."}
+  events:
+    - {id: conference, name: Conferences, short: Conference, about: "Conferences where sign language work is presented."}
+    - {id: workshop, name: Workshops, short: Workshop, about: "Workshops on sign language."}
+    - {id: shared-task, name: Shared tasks and challenges, short: Shared task, about: "Competitions with data and a leaderboard."}
+  tools:
+    - {id: pose, name: Pose extraction and formats, short: Pose, about: "Keypoints, whole-body pose, 3D body models."}
+    - {id: modelling, name: Recognition, translation and production code, short: Modelling, about: "Frameworks and reference implementations."}
+    - {id: evaluation, name: Evaluation, short: Evaluation, about: "Metrics and evaluation scaffolding."}
+    - {id: notation, name: Notation and SignWriting, short: Notation, about: "SignWriting, HamNoSys and related tooling."}
+    - {id: annotation, name: Annotation and lexicon databases, short: Annotation, about: "Software for annotating video and running sign dictionaries."}
+  resources:
+    - {id: community, name: Deaf community and policy, short: Community, about: "Statements and guidance from Deaf organisations and Deaf-led groups."}
+    - {id: reference, name: Reference sites, short: Reference, about: "Living surveys, catalogues, proceedings archives."}
+    - {id: lab, name: Research groups, short: Lab, about: "Groups working on sign language."}
+    - {id: list, name: Other lists, short: List, about: "Curated lists this project learned from."}
+
+tags:
+  - facet: input
+    name: Input
+    about: What the model or dataset sees.
+    values:
+      - {id: rgb-video, name: RGB video}
+      - {id: pose, name: Pose / skeleton}
+      - {id: depth, name: Depth}
+      - {id: event-camera, name: Event camera}
+      - {id: multi-view, name: Multi-view}
+      - {id: wearable-sensor, name: Wearable sensor}
+      - {id: radar, name: Radar / wireless}
+  - facet: method
+    name: Method
+    about: How it works.
+    values:
+      - {id: gloss-free, name: Gloss-free}
+      - {id: gloss-based, name: Gloss-based}
+      - {id: llm, name: LLM / MLLM}
+      - {id: self-supervised, name: Self-supervised}
+      - {id: contrastive, name: Contrastive}
+      - {id: graph-network, name: Graph network}
+      - {id: transformer, name: Transformer}
+      - {id: diffusion, name: Diffusion / flow matching}
+      - {id: discrete-tokens, name: Discrete tokens / VQ}
+      - {id: retrieval-augmented, name: Retrieval-augmented}
+      - {id: knowledge-distillation, name: Distillation}
+      - {id: data-augmentation, name: Data augmentation}
+      - {id: reinforcement-learning, name: Reinforcement learning}
+  - facet: topic
+    name: Topic
+    about: What question it is about.
+    values:
+      - {id: fingerspelling, name: Fingerspelling}
+      - {id: non-manuals, name: Face and non-manuals}
+      - {id: handshape, name: Hands and handshape}
+      - {id: signer-independence, name: Signer independence}
+      - {id: multilingual, name: Multilingual / cross-lingual}
+      - {id: low-resource, name: Low-resource / few-shot}
+      - {id: real-time, name: Online / real-time}
+      - {id: avatar-3d, name: 3D and avatars}
+      - {id: photorealistic-video, name: Photorealistic video}
+      - {id: evaluation, name: Evaluation and metrics}
+      - {id: privacy, name: Privacy / anonymisation}
+      - {id: education, name: Education and learning}
+      - {id: notation, name: Notation systems}
+      - {id: shared-task, name: Shared task}
+      - {id: accessibility, name: Accessibility}
+
+# Full names as ids, because abbreviations collide (ISL is Indian, Irish, Israeli or Icelandic).
+# iso: ISO 639-3 code, left out where we are not sure of one.
+sign_languages:
+  - {id: american, name: American Sign Language, abbr: ASL, iso: ase}
+  - {id: argentine, name: Argentine Sign Language, abbr: LSA, iso: aed}
+  - {id: australian, name: Australian Sign Language, abbr: Auslan, iso: asf}
+  - {id: bangla, name: Bangla Sign Language, abbr: BdSL}
+  - {id: brazilian, name: Brazilian Sign Language, abbr: Libras, iso: bzs}
+  - {id: british, name: British Sign Language, abbr: BSL, iso: bfi}
+  - {id: catalan, name: Catalan Sign Language, abbr: LSC, iso: csc}
+  - {id: central-african, name: Central African Sign Language, abbr: CASL}
+  - {id: chinese, name: Chinese Sign Language, abbr: CSL, iso: csl}
+  - {id: dutch, name: Sign Language of the Netherlands, abbr: NGT, iso: dse}
+  - {id: finnish, name: Finnish Sign Language, abbr: FinSL, iso: fse}
+  - {id: flemish, name: Flemish Sign Language, abbr: VGT, iso: vgt}
+  - {id: french, name: French Sign Language, abbr: LSF, iso: fsl}
+  - {id: french-belgian, name: French Belgian Sign Language, abbr: LSFB, iso: sfb}
+  - {id: german, name: German Sign Language, abbr: DGS, iso: gsg}
+  - {id: ghanaian, name: Ghanaian Sign Language, abbr: GhSL, iso: gse}
+  - {id: greek, name: Greek Sign Language, abbr: GSL, iso: gss}
+  - {id: hong-kong, name: Hong Kong Sign Language, abbr: HKSL, iso: hks}
+  - {id: indian, name: Indian Sign Language, abbr: ISL (India), iso: ins}
+  - {id: international, name: International Sign, abbr: IS, iso: ils}
+  - {id: irish, name: Irish Sign Language, abbr: ISL (Ireland), iso: isg}
+  - {id: israeli, name: Israeli Sign Language, abbr: ISL (Israel), iso: isr}
+  - {id: italian, name: Italian Sign Language, abbr: LIS, iso: ise}
+  - {id: japanese, name: Japanese Sign Language, abbr: JSL, iso: jsl}
+  - {id: korean, name: Korean Sign Language, abbr: KSL, iso: kvk}
+  - {id: malaysian, name: Malaysian Sign Language, abbr: BIM, iso: xml}
+  - {id: mexican, name: Mexican Sign Language, abbr: LSM, iso: mfs}
+  - {id: new-zealand, name: New Zealand Sign Language, abbr: NZSL, iso: nzs}
+  - {id: persian, name: Persian Sign Language, abbr: PSL (Iran), iso: psc}
+  - {id: polish, name: Polish Sign Language, abbr: PJM, iso: pso}
+  - {id: romanian, name: Romanian Sign Language, abbr: LSR, iso: rms}
+  - {id: russian, name: Russian Sign Language, abbr: RSL, iso: rsl}
+  - {id: saudi, name: Saudi Sign Language, abbr: SSL (Saudi), iso: sdl}
+  - {id: spanish, name: Spanish Sign Language, abbr: LSE, iso: ssp}
+  - {id: swedish, name: Swedish Sign Language, abbr: STS, iso: swl}
+  - {id: swiss-german, name: Swiss German Sign Language, abbr: DSGS, iso: sgg}
+  - {id: thai, name: Thai Sign Language, abbr: ThSL, iso: tsq}
+  - {id: turkish, name: Turkish Sign Language, abbr: TİD, iso: tsm}
+  - {id: uruguayan, name: Uruguayan Sign Language, abbr: LSU, iso: ugy}
+  - {id: vietnamese, name: Vietnamese sign languages, abbr: VSL}
+
+# Where work is published. A paper keeps the venue name as written; `match` lists the spellings that
+# belong to one venue, so that filters work. A name that is not listed counts as "Other venues".
+# major: true is this project's own short list of well-known venues, not an official ranking and no
+# judgement of a single paper. To change it, edit the line in a pull request.
+venues:
+  - {id: cvpr, name: CVPR, field: vision, major: true, match: [CVPR]}
+  - {id: iccv, name: ICCV, field: vision, major: true, match: [ICCV]}
+  - {id: eccv, name: ECCV, field: vision, major: true, match: [ECCV]}
+  - {id: tpami, name: TPAMI, field: vision, major: true, match: [TPAMI]}
+  - {id: ijcv, name: IJCV, field: vision, major: true, match: [IJCV]}
+  - {id: tip, name: TIP, field: vision, major: true, match: [TIP]}
+  - {id: wacv, name: WACV, field: vision, match: [WACV]}
+  - {id: bmvc, name: BMVC, field: vision, match: [BMVC]}
+  - {id: fg, name: IEEE FG, field: vision, match: [FG, IEEE FG]}
+  - {id: icip, name: ICIP, field: vision, match: [ICIP]}
+  - {id: pr, name: Pattern Recognition, field: vision, match: [PR, Pattern Recognition]}
+  - {id: cviu, name: CVIU, field: vision, match: [CVIU]}
+  - {id: tcsvt, name: TCSVT, field: vision, match: [TCSVT]}
+  - {id: acl, name: ACL, field: language, major: true, match: [ACL]}
+  - {id: emnlp, name: EMNLP, field: language, major: true, match: [EMNLP]}
+  - {id: naacl, name: NAACL, field: language, major: true, match: [NAACL]}
+  - {id: eacl, name: EACL, field: language, major: true, match: [EACL]}
+  - {id: coling, name: COLING, field: language, major: true, match: [COLING, LREC-COLING]}
+  - {id: findings, name: "Findings (ACL, EMNLP, NAACL)", field: language, match: [ACL Findings, EMNLP Findings, NAACL Findings]}
+  - {id: lrec, name: LREC, field: language, match: [LREC]}
+  - {id: icassp, name: ICASSP, field: language, major: true, match: [ICASSP]}
+  - {id: interspeech, name: Interspeech, field: language, major: true, match: [Interspeech]}
+  - {id: neurips, name: NeurIPS, field: ai, major: true, match: [NeurIPS, NeurIPS (D&B)]}
+  - {id: iclr, name: ICLR, field: ai, major: true, match: [ICLR]}
+  - {id: icml, name: ICML, field: ai, major: true, match: [ICML]}
+  - {id: aaai, name: AAAI, field: ai, major: true, match: [AAAI]}
+  - {id: ijcai, name: IJCAI, field: ai, major: true, match: [IJCAI, IJCAI (AI for Good), IJCAI (AI and Social Good)]}
+  - {id: acm-mm, name: ACM MM, field: media, major: true, match: [ACM MM]}
+  - {id: tmm, name: TMM, field: media, major: true, match: [TMM]}
+  - {id: chi, name: CHI, field: media, major: true, match: [CHI]}
+  - {id: assets, name: ASSETS, field: media, major: true, match: [ASSETS]}
+  - {id: tomm, name: TOMM, field: media, match: [TOMM]}
+  - {id: icme, name: ICME, field: media, match: [ICME]}
+  - {id: icmi, name: ICMI, field: media, match: [ICMI]}
+  - {id: cognition, name: Cognition, field: linguistics, major: true, match: [Cognition]}
+  - {id: jslhr, name: JSLHR, field: linguistics, major: true, match: [JSLHR]}
+  - {id: cogsci, name: CogSci, field: linguistics, match: [CogSci]}
+  - {id: tislr, name: TISLR, field: sign, match: [TISLR]}
+  - {id: sltat, name: SLTAT, field: sign, match: [SLTAT]}
+  - {id: sign-lang-lrec, name: sign-lang@LREC, field: sign, match: ["sign-lang@LREC"]}
+  - {id: wslp, name: WSLP, field: sign, match: [WSLP]}
+  - {id: at4ssl, name: AT4SSL, field: sign, match: [AT4SSL]}
+  - {id: cv-workshops, name: "CVPR, ICCV and WACV workshops", field: sign, match: [CVPRW, ICCVW, WACVW, GenSign @ CVPR]}
+  - {id: arxiv, name: arXiv preprint, field: preprint, match: [arXiv]}
+
+venue_fields:
+  - {id: vision, name: Computer vision}
+  - {id: language, name: Language and speech}
+  - {id: ai, name: Machine learning and AI}
+  - {id: media, name: Multimedia and interaction}
+  - {id: linguistics, name: Linguistics and cognition}
+  - {id: sign, name: Sign language venues and workshops}
+  - {id: preprint, name: Not peer reviewed}

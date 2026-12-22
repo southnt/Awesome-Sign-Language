@@ -1,0 +1,16 @@
+id: 2024-spatialtemporal-enhanced-network-for-continuous-sign
+title: Spatial–Temporal Enhanced Network for Continuous Sign Language Recognition
+authors:
+- Yin
+- et al.
+year: 2024
+venue: TCSVT
+category: continuous-recognition
+links:
+  doi: 10.1109/tcsvt.2023.3296668
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

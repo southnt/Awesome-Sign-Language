@@ -1,0 +1,17 @@
+id: 2021-global-local-enhancement-network-for-nmf-aware-sign
+title: Global-Local Enhancement Network for NMF-Aware Sign Language Recognition
+authors:
+- Hu
+- et al.
+year: 2021
+venue: TOMM
+category: isolated-recognition
+links:
+  doi: 10.1145/3436754
+added: '2026-12-22'
+sources:
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,23 @@
+id: 2022-prior-knowledge-and-memory-enriched-transformer-for-sign
+title: Prior Knowledge and Memory Enriched Transformer for Sign Language Translation
+authors:
+- Tao Jin
+- Zhou Zhao
+- Meng Zhang
+- Xingshan Zeng
+year: 2022
+venue: ACL
+category: translation
+tags:
+- transformer
+links:
+  paper: https://aclanthology.org/2022.findings-acl.297/
+  code: https://github.com/hugddygff/PET
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- hsing
+- zecheng
+verification:
+  status: imported
+  tags: auto

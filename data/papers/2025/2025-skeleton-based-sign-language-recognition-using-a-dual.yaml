@@ -1,0 +1,23 @@
+id: 2025-skeleton-based-sign-language-recognition-using-a-dual
+title: Skeleton-based sign language recognition using a dual-stream spatio-temporal dynamic graph convolutional network
+authors:
+- Liangjin Liu
+- Haoyang Zheng
+- Zhengzhong Zhu
+- Pei Zhou
+year: 2025
+venue: arXiv
+category: recognition-other
+tags:
+- graph-network
+- pose
+links:
+  arxiv: '2509.08661'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2509.08661
+  tags: auto

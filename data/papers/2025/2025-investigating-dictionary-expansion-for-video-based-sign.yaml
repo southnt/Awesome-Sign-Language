@@ -1,0 +1,22 @@
+id: 2025-investigating-dictionary-expansion-for-video-based-sign
+title: Investigating Dictionary Expansion for Video-based Sign Language Dictionaries
+authors:
+- Aashaka Desai
+- Daniela Massiceti
+- Richard Ladner
+- Hal Daumé III
+- Danielle Bragg
+- Alex Xijie Lu
+year: 2025
+venue: EMNLP Findings
+category: community-ethics
+links:
+  paper: https://aclanthology.org/2025.findings-emnlp.1243/
+added: '2026-12-22'
+sources:
+- vipl
+verification:
+  status: verified
+  checked: '2026-12-20'
+  url: https://aclanthology.org/2025.findings-emnlp.1243/
+  tags: auto

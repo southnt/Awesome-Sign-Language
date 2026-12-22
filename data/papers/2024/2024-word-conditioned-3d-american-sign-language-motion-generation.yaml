@@ -1,0 +1,22 @@
+id: 2024-word-conditioned-3d-american-sign-language-motion-generation
+title: Word-Conditioned 3D American Sign Language Motion Generation
+authors:
+- Lu Dong
+- Xiao Wang
+- Ifeoma Nwogu
+year: 2024
+venue: EMNLP Findings
+category: production
+tags:
+- avatar-3d
+sign_languages:
+- american
+links:
+  paper: https://aclanthology.org/2024.findings-emnlp.584/
+  code: https://github.com/dongludeeplearning/wsigngen
+added: '2026-12-22'
+sources:
+- vipl
+verification:
+  status: imported
+  tags: auto

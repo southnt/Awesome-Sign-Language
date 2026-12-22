@@ -1,0 +1,23 @@
+id: 2025-autosign-direct-pose-to-text-translation-for-continuous
+title: 'AutoSign: Direct Pose-to-Text Translation for Continuous Sign Language Recognition'
+authors:
+- Samuel Ebimobowei Johnny
+- Blessed Guda
+- Andrew Blayama Stephen
+- Assane Gueye
+year: 2025
+venue: ICCVW
+category: continuous-recognition
+tags:
+- pose
+links:
+  arxiv: '2507.19840'
+added: '2026-12-22'
+sources:
+- guozihang
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2507.19840
+  tags: auto

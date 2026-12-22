@@ -1,0 +1,23 @@
+id: 2026-signbind-llm-multi-stage-modality-fusion-for-sign-language
+title: 'SignBind-LLM: Multi-Stage Modality Fusion for Sign Language Translation'
+authors:
+- Marshall Thomas
+- Edward Fish
+- Richard Bowden
+year: 2026
+venue: ECCV
+category: translation
+tags:
+- llm
+links:
+  arxiv: '2509.00030'
+  paper: https://eccv.ecva.net/virtual/2026/poster/5003
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2509.00030
+  tags: auto

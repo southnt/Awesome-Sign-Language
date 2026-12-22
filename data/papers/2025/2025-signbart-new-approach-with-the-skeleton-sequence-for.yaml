@@ -1,0 +1,20 @@
+id: 2025-signbart-new-approach-with-the-skeleton-sequence-for
+title: SignBart -- New approach with the skeleton sequence for Isolated Sign language Recognition
+authors:
+- Tinh Nguyen
+- Minh Khue Phan Tran
+year: 2025
+venue: arXiv
+category: isolated-recognition
+tags:
+- pose
+links:
+  arxiv: '2506.21592'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2506.21592
+  tags: auto

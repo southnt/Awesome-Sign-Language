@@ -1,0 +1,26 @@
+id: 2023-gloss-free-end-to-end-sign-language-translation
+title: Gloss-Free End-to-End Sign Language Translation
+authors:
+- Kezhou Lin
+- Xiaohan Wang
+- Linchao Zhu
+- Ke Sun
+- Bang Zhang
+- Yi Yang
+year: 2023
+venue: ACL
+category: translation
+tags:
+- gloss-free
+links:
+  paper: https://aclanthology.org/2023.acl-long.722/
+  arxiv: '2305.12876'
+  code: https://github.com/HenryLittle/GloFE
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

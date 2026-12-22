@@ -1,0 +1,20 @@
+id: bsl-1k
+name: BSL-1K
+category: isolated
+tags:
+- rgb-video
+sign_languages:
+- british
+year: 2020
+size: ~273K spotted instances (not released), 1060 h
+vocabulary: 1,064 signs
+signers: '40'
+links:
+  doi: 10.1007/978-3-030-58621-8_3
+  project: https://www.robots.ox.ac.uk/~vgg/research/bsl1k/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

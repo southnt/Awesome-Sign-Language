@@ -1,0 +1,16 @@
+id: 2021-effects-of-feature-scaling-and-fusion-on-sign-language
+title: Effects of Feature Scaling and Fusion on Sign Language Translation
+authors:
+- Ananthanarayana
+- et al.
+year: 2021
+venue: Interspeech
+category: translation
+links:
+  paper: https://www.isca-archive.org/interspeech_2021/ananthanarayana21_interspeech.html
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

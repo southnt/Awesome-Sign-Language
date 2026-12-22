@@ -1,0 +1,12 @@
+id: elan
+name: ELAN
+category: annotation
+about: Multi-tier time-aligned annotation of audio/video
+license: GPL-3.0
+links:
+  project: https://archive.mpi.nl/tla/elan
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported

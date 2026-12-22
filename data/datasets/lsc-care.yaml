@@ -1,0 +1,18 @@
+id: lsc-care
+name: LSC-CARE
+category: continuous
+sign_languages:
+- catalan
+year: 2026
+size: 2,784 signed segments, about 4.5 hours
+signers: 11 deaf native signers
+links:
+  paper: https://aclanthology.org/2026.wslp-1.6/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-15'
+  url: https://aclanthology.org/2026.wslp-1.6/
+  tags: auto

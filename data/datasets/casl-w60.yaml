@@ -1,0 +1,20 @@
+id: casl-w60
+name: CASL-W60
+category: isolated
+sign_languages:
+- central-african
+year: 2025
+size: 5,889 video samples; 5.0 GB
+vocabulary: 60 commonly used words and signs
+signers: 19 volunteers
+license: Computational Use of Data Agreement (C-UDA)
+links:
+  project: https://zenodo.org/record/14734421
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-15'
+  url: https://zenodo.org/record/14734421
+  tags: auto

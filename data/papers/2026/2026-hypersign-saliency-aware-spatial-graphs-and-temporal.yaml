@@ -1,0 +1,17 @@
+id: 2026-hypersign-saliency-aware-spatial-graphs-and-temporal
+title: 'HyperSign: Saliency-Aware Spatial Graphs and Temporal Hypergraphs for Continuous Sign Language Recognition'
+authors:
+- Ye
+- et al.
+year: 2026
+venue: AAAI
+category: continuous-recognition
+links:
+  doi: 10.1609/aaai.v40i14.38185
+added: '2026-12-22'
+sources:
+- guozihang
+- yclinhh
+verification:
+  status: imported
+  tags: auto

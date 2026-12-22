@@ -1,0 +1,16 @@
+id: 2023-intermediate-block-generation-for-multi-track-sign-language
+title: Intermediate Block Generation for Multi-Track Sign Language Synthesis
+authors:
+- Sharma
+- Filhol
+year: 2023
+venue: SCA
+category: production
+links:
+  doi: 10.1145/3606037.3606837
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

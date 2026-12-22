@@ -1,0 +1,24 @@
+id: 2026-think-in-latent-thoughts-a-new-paradigm-for-gloss-free-sign
+title: 'Think in Latent Thoughts: A New Paradigm for Gloss-Free Sign Language Translation'
+authors:
+- Yiyang Jiang
+- Li Zhang
+- Xiao-Yong Wei
+- Li Qing
+year: 2026
+venue: ACL
+category: translation
+tags:
+- gloss-free
+links:
+  paper: https://aclanthology.org/2026.acl-long.454/
+  code: https://github.com/fletcherjiang/SignThought
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-11-14'
+  url: https://aclanthology.org/2026.acl-long.454/
+  tags: auto

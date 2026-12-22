@@ -1,0 +1,22 @@
+id: sltat-2027
+name: SLTAT 2027
+full_name: 10th conference on Sign Language Translation and Avatar Technologies
+category: conference
+scope: sign-language
+year: 2027
+location: Gif-sur-Yvette, France
+start: '2027-10-13'
+end: '2027-10-14'
+website: https://sltat.github.io/SLTAT2027/
+deadlines:
+- label: Paper submission
+  date: '2027-05-28'
+  timezone: AoE
+tags:
+- avatar-3d
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://sltat.github.io/SLTAT2027/
+  note: 'Notification and camera-ready dates: "to be announced". Venue: LISN, Université Paris-Saclay.'

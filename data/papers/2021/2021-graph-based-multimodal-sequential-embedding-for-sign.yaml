@@ -1,0 +1,22 @@
+id: 2021-graph-based-multimodal-sequential-embedding-for-sign
+title: Graph-Based Multimodal Sequential Embedding for Sign Language Translation
+authors:
+- Shengeng Tang
+- Dan Guo
+- Richang Hong
+- Meng Wang
+year: 2021
+venue: TMM
+category: translation
+tags:
+- graph-network
+links:
+  doi: 10.1109/tmm.2021.3117124
+  paper: https://ieeexplore.ieee.org/abstract/document/9556136
+added: '2026-12-22'
+sources:
+- hsing
+- yclinhh
+verification:
+  status: imported
+  tags: auto

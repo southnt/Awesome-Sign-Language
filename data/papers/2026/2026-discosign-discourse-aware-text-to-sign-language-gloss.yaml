@@ -1,0 +1,25 @@
+id: 2026-discosign-discourse-aware-text-to-sign-language-gloss
+title: 'DiscoSign: Discourse-Aware Text to Sign Language Gloss Translation'
+authors:
+- Vasileios Baltatzis
+- Mert Inan
+- Connor Gillis
+- Raja Kushalnagar
+- Lorna Quandt
+- Leah Findlater
+- Colin Lea
+year: 2026
+venue: EMNLP
+category: translation
+tags:
+- gloss-based
+links:
+  paper: https://aclanthology.org/2026.emnlp-main.183/
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-11-24'
+  url: https://aclanthology.org/2026.emnlp-main.183/
+  tags: auto

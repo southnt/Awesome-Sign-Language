@@ -1,0 +1,21 @@
+id: 2020-adversarial-training-for-multi-channel-sign-language
+title: Adversarial Training for Multi-Channel Sign Language Production
+authors:
+- Saunders
+- Camgoz
+- Bowden
+year: 2020
+venue: BMVC
+category: production
+links:
+  arxiv: '2008.12405'
+  code: https://github.com/BenSaunders27/ProgressiveTransformersSLP
+  paper: https://www.bmvc2020-conference.com/assets/papers/0223.pdf
+added: '2026-12-22'
+sources:
+- saunders
+- seshadri
+- zecheng
+verification:
+  status: imported
+  tags: auto

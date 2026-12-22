@@ -1,0 +1,25 @@
+id: interspeech-2027
+name: Interspeech 2027
+full_name: Interspeech 2027
+category: conference
+scope: general
+year: 2027
+location: São Paulo, Brazil
+start: '2027-08-29'
+end: '2027-09-02'
+website: https://interspeech2027.org/
+deadlines:
+- label: Paper submission
+  date: '2027-02-09'
+- label: Paper update
+  date: '2027-02-16'
+- label: Notification
+  date: '2027-06-02'
+- label: Camera-ready
+  date: '2027-06-09'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-21'
+  url: https://interspeech2027.org/calls/call_for_papers/
+  note: No timezone stated.

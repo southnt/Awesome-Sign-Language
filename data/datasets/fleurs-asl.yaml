@@ -1,0 +1,18 @@
+id: fleurs-asl
+name: FLEURS-ASL
+category: continuous
+sign_languages:
+- american
+year: 2024
+signers: 5 Certified Deaf Interpreters
+links:
+  arxiv: '2408.13585'
+  paper: https://aclanthology.org/2025.naacl-long.314
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2408.13585
+  tags: auto

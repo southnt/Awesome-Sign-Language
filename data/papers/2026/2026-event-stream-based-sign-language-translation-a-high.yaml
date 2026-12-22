@@ -1,0 +1,30 @@
+id: 2026-event-stream-based-sign-language-translation-a-high
+title: 'Event Stream-based Sign Language Translation: A High-Definition Benchmark Dataset and A Novel Baseline'
+authors:
+- Shiao Wang
+- Xiao Wang
+- Duoqing Yang
+- Yao Rong
+- Fuling Wang
+- Jianing Li
+- Lin Zhu
+- Bo Jiang
+year: 2026
+venue: ECCV
+category: dataset-benchmark
+tags:
+- event-camera
+links:
+  arxiv: '2408.10488'
+  code: https://github.com/Event-AHU/OpenESL/tree/main/EvSLT
+  paper: https://eccv.ecva.net/virtual/2026/poster/4859
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2408.10488
+  tags: auto

@@ -1,0 +1,17 @@
+id: wslp-2026-shared-task
+name: WSLP 2026 Shared Tasks
+full_name: Shared Tasks of the 2nd Workshop on Sign Language Processing
+category: shared-task
+scope: sign-language
+parent: wslp-2026
+year: 2026
+start: '2026-06-08'
+end: '2026-08-10'
+website: https://exploration-lab.github.io/WSLP-2026/task
+deadlines: []
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://exploration-lab.github.io/WSLP-2026/task
+  note: 'Dates are training start to testing end. Indian Sign Language: translation, isolated recognition, word/sign presence prediction. Past edition; its past deadlines are omitted.'

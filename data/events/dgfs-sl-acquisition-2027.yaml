@@ -1,0 +1,22 @@
+id: dgfs-sl-acquisition-2027
+name: DGfS 2027 Sign Language Learning Workshop
+full_name: Learning sign languages across the lifespan – diverse trajectories in first and second language learning
+category: workshop
+scope: sign-language
+parent: 49th Annual Meeting of the DGfS (2027)
+year: 2027
+location: Jena, Germany
+start: '2027-03-03'
+end: '2027-03-05'
+website: https://annikalingu.github.io/en/dgfs49_cfp/
+deadlines:
+- label: Abstract submission (extended)
+  date: '2026-08-16'
+- label: Notification
+  date: '2026-09-01'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://annikalingu.github.io/en/dgfs49_cfp/
+  note: Submission closed. The page still shows the original 1 August 2026 deadline in one section, but announces the extension to 16 August.

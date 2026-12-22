@@ -1,0 +1,26 @@
+id: 2021-skeleton-aware-neural-sign-language-translation
+title: Skeleton-Aware Neural Sign Language Translation
+authors:
+- Shiwei Gan
+- Yafeng Yin
+- Zhiwei Jiang
+- Lei Xie
+- Sanglu Lu
+year: 2021
+venue: ACM MM
+category: translation
+tags:
+- pose
+links:
+  doi: 10.1145/3474085.3475577
+  code: https://github.com/SignLanguageCode/SANet
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- hsing
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

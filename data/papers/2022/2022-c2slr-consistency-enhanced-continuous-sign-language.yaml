@@ -1,0 +1,18 @@
+id: 2022-c2slr-consistency-enhanced-continuous-sign-language
+title: 'C2SLR: Consistency-Enhanced Continuous Sign Language Recognition'
+authors:
+- Ronglai Zuo
+- Brian Mak
+year: 2022
+venue: CVPR
+category: continuous-recognition
+links:
+  paper: https://openaccess.thecvf.com/content/CVPR2022/html/Zuo_C2SLR_Consistency-Enhanced_Continuous_Sign_Language_Recognition_CVPR_2022_paper.html
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,11 @@
+id: cogvis-group-university-of-surrey
+name: CogVis Group, University of Surrey
+category: lab
+about: Bowden's group building AI that interprets, generates and annotates sign languages.
+links:
+  project: https://cogvis-cvssp.github.io/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported

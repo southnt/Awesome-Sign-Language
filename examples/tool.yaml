@@ -1,0 +1,11 @@
+# data/tools/my-tool.yaml   (data/resources/ uses the same fields, with its own categories)
+id: my-tool
+name: My Tool
+category: pose                # pose | modelling | evaluation | notation | annotation
+about: One neutral sentence on what it does.
+license: MIT
+links:
+  code: https://github.com/example/my-tool
+added: "2026-12-22"
+verification:
+  status: submitted

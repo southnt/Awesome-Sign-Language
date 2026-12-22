@@ -1,0 +1,18 @@
+id: 2026-disentangle-and-regularize-sign-language-production-with
+title: 'Disentangle and Regularize: Sign Language Production with Articulator-Based Disentanglement and Channel-Aware Regularization'
+authors:
+- Sumeyye Meryem Tasyurek
+- Tugce Kiziltepe
+- Hacer Yalim Keles
+year: 2026
+venue: WACV
+category: production
+links:
+  arxiv: '2504.06610'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+verification:
+  status: imported
+  tags: auto

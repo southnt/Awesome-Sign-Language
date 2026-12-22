@@ -1,0 +1,25 @@
+id: 2025-geo-sign-hyperbolic-contrastive-regularisation-for
+title: 'Geo-Sign: Hyperbolic Contrastive Regularisation for Geometrically Aware Sign Language Translation'
+authors:
+- Edward Fish
+- Richard Bowden
+year: 2025
+venue: NeurIPS
+category: translation
+tags:
+- contrastive
+- evaluation
+links:
+  paper: https://openreview.net/forum?id=WkUzrUsqR9
+  code: https://github.com/ed-fish/Geo-Sign
+  arxiv: '2506.00129'
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2506.00129
+  tags: auto

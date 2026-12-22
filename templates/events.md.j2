@@ -1,0 +1,21 @@
+<!-- Generated from data/ by scripts/build.py. Do not edit by hand. -->
+
+# Events
+
+Confirm every date on the official site before you rely on it. [Back to the README](../README.md)
+
+## Upcoming
+
+| Event | Dates | Place | Deadlines | Checked |
+|---|---|---|---|---|
+{% for e in upcoming %}
+| [{{ e.name|md }}]({{ e.website|md_url }}) | {{ date_range(e)|md }} | {{ e.location|default('')|md }} | {% for d in e.deadlines if d.date >= now %}{{ d.label|md }}: {{ d.date|nice_date }}{{ '; ' if not loop.last }}{% endfor %} | {{ e.verification.checked|default('')|nice_date }} |
+{% endfor %}
+
+## Past
+
+| Event | Dates | Place |
+|---|---|---|
+{% for e in past %}
+| [{{ e.name|md }}]({{ e.website|md_url }}) | {{ date_range(e)|md }} | {{ e.location|default('')|md }} |
+{% endfor %}

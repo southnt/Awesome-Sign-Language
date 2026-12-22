@@ -1,0 +1,16 @@
+id: 2026-grounding-or-guessing-visual-signals-for-detecting
+title: Grounding or Guessing? Visual Signals for Detecting Hallucinations in Sign Language Translation
+authors:
+- Hamidullah
+- et al.
+year: 2026
+venue: ICLR
+category: translation
+links:
+  paper: https://openreview.net/forum?id=bLFW2T3UHq
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

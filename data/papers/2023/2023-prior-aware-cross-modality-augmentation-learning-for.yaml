@@ -1,0 +1,19 @@
+id: 2023-prior-aware-cross-modality-augmentation-learning-for
+title: Prior-Aware Cross Modality Augmentation Learning for Continuous Sign Language Recognition
+authors:
+- Guo
+- et al.
+year: 2023
+venue: TMM
+category: continuous-recognition
+tags:
+- data-augmentation
+links:
+  paper: https://ieeexplore.ieee.org/document/10105511
+added: '2026-12-22'
+sources:
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

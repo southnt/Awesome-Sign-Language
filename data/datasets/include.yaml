@@ -1,0 +1,19 @@
+id: include
+name: INCLUDE
+category: isolated
+tags:
+- rgb-video
+sign_languages:
+- indian
+year: 2020
+size: 4,287 videos
+vocabulary: 263 signs
+signers: '7'
+links:
+  doi: 10.1145/3394171.3413528
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

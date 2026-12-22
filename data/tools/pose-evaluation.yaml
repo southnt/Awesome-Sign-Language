@@ -1,0 +1,15 @@
+id: pose-evaluation
+name: pose-evaluation
+category: evaluation
+about: Automatic evaluation for pose files (DTW-style, distance metrics)
+license: MIT
+links:
+  code: https://github.com/sign-language-processing/pose-evaluation
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/sign-language-processing/pose-evaluation
+  note: Repository found through the GitHub API, not archived.

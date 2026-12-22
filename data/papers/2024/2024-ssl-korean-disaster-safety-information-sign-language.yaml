@@ -1,0 +1,16 @@
+id: 2024-ssl-korean-disaster-safety-information-sign-language
+title: 'SSL: Korean Disaster Safety Information Sign Language Translation Benchmark Dataset'
+authors:
+- Kim
+- et al.
+year: 2024
+venue: LREC-COLING
+category: dataset-benchmark
+links:
+  paper: https://aclanthology.org/2024.lrec-main.869/
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

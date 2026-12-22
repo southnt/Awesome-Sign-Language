@@ -1,0 +1,18 @@
+id: 2024-cslnspeech-solving-the-extended-speech-separation-problem
+title: 'CSLNSpeech: Solving the extended speech separation problem with the help of Chinese sign language'
+authors:
+- Wu
+- et al.
+year: 2024
+venue: SPECOM
+category: representation-learning
+sign_languages:
+- chinese
+links:
+  doi: 10.1016/j.specom.2024.103131
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

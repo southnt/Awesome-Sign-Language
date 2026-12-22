@@ -1,0 +1,18 @@
+id: 2024-continuous-sign-language-recognition-using-intra-inter
+title: Continuous Sign Language Recognition Using Intra-Inter Gloss Attention
+authors:
+- Hossein Ranjbar
+- Alireza Taheri
+year: 2024
+venue: arXiv
+category: continuous-recognition
+links:
+  arxiv: '2406.18333'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2406.18333
+  tags: auto

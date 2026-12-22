@@ -1,0 +1,27 @@
+id: 2023-cico-domain-aware-sign-language-retrieval-via-cross-lingual
+title: 'CiCo: Domain-Aware Sign Language Retrieval via Cross-Lingual Contrastive Learning'
+authors:
+- Yiting Cheng
+- Fangyun Wei
+- Jianmin Bao
+- Dong Chen
+- Wenqiang Zhang
+year: 2023
+venue: CVPR
+category: retrieval-segmentation
+tags:
+- contrastive
+- multilingual
+links:
+  paper: https://openaccess.thecvf.com/content/CVPR2023/html/Bao_CiCo_Domain-Aware_Sign_Language_Retrieval_via_Cross-Lingual_Contrastive_Learning_CVPR_2023_paper.html
+  code: https://github.com/FangyunWei/SLRT/tree/main/CiCo
+  arxiv: '2303.12793'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

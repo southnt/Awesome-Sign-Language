@@ -1,0 +1,24 @@
+id: 2026-dexavatar-3d-sign-language-reconstruction-with-hand-and
+title: 'DexAvatar: 3D Sign Language Reconstruction with Hand and Body Pose Priors'
+authors:
+- Kaustubh Kundu
+- Hrishav Bakul Barua
+- Lucy Robertson-Bell
+- Zhixi Cai
+- Kalin Stefanov
+year: 2026
+venue: WACV
+category: production
+tags:
+- handshape
+- avatar-3d
+- pose
+links:
+  paper: https://openaccess.thecvf.com/content/WACV2026/papers/Kundu_DexAvatar_3D_Sign_Language_Reconstruction_with_Hand_and_Body_Pose_WACV_2026_paper.pdf
+  code: https://github.com/kaustesseract/DexAvatar
+added: '2026-12-22'
+sources:
+- vipl
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,18 @@
+id: 2025-hierarchical-feature-alignment-for-gloss-free-sign-language
+title: Hierarchical Feature Alignment for Gloss-Free Sign Language Translation
+authors:
+- Sobhan Asasi
+- et al.
+year: 2025
+venue: SLTAT
+category: translation
+tags:
+- gloss-free
+links:
+  arxiv: '2507.06732'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

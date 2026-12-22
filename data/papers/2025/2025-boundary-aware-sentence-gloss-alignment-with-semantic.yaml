@@ -1,0 +1,16 @@
+id: 2025-boundary-aware-sentence-gloss-alignment-with-semantic
+title: Boundary-Aware Sentence-Gloss Alignment With Semantic Similarity Measurement for Continuous Sign Language Recognition
+authors:
+- Li
+- et al.
+year: 2025
+venue: TCSVT
+category: continuous-recognition
+links:
+  doi: 10.1109/tcsvt.2025.3572520
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

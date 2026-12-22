@@ -1,0 +1,19 @@
+id: 2022-a-survey-on-sign-language-machine-translation
+title: A survey on Sign Language machine translation
+authors:
+- Adrián Núñez-Marcos
+- Olatz Perez-de-Viñaspre
+- Gorka Labaka
+year: 2022
+venue: Expert Systems with Applications
+category: survey
+links:
+  arxiv: '2301.07069'
+  paper: https://www.sciencedirect.com/science/article/pii/S0957417422020115
+added: '2026-12-22'
+sources:
+- hsing
+- yxyxyyx
+verification:
+  status: imported
+  tags: auto

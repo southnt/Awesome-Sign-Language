@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block body %} class="bench"{% endblock %}
+{% block script %}<script src="static/explore.js" defer></script>{% endblock %}
+{% block main %}
+<h1 class="sr">Explore sign language research</h1>
+<div class="switch panes" role="group" aria-label="Show"><button type="button" data-pane="left" aria-pressed="false">Deadlines and categories</button><button type="button" data-pane="mid" aria-pressed="true">Explore</button><button type="button" class="phone" data-pane="right" aria-pressed="false">New and saved</button></div>
+<div class="cols" data-pane="mid">
+  <section class="col left" aria-label="Deadlines and categories">
+    <div class="tabs" role="group" aria-label="Left column"><button type="button" data-left="due" aria-pressed="true">Deadlines</button><button type="button" data-left="cat" aria-pressed="false">Categories</button><button type="button" class="wide" data-wide="left" aria-pressed="false" aria-label="Show only the left column"></button></div>
+    <div class="scroll" data-due>
+      <label class="check"><input type="checkbox" data-slonly checked> Sign language events only</label>
+      <div data-duelist></div>
+      <p><a href="events.ics">Subscribe in your calendar</a><br><a href="timeline.html">See the year as a chart</a></p>
+    </div>
+    <div class="scroll" data-cats hidden></div>
+  </section>
+  <div class="gutter"><button type="button" class="fold" data-fold="left" aria-expanded="true" aria-label="Hide the left column"></button><div class="grip" data-grip="left" role="separator" aria-orientation="vertical" aria-label="Width of the left column" tabindex="0"></div></div>
+  <section class="col mid" aria-label="List">
+    <div class="tabs big" role="group" aria-label="What to list">
+      <button type="button" data-kind="papers" aria-pressed="true">Papers <small>{{ db.papers|length }}</small></button>
+      <button type="button" data-kind="datasets" aria-pressed="false">Datasets <small>{{ db.datasets|length }}</small></button>
+      <button type="button" data-kind="events" aria-pressed="false">Events <small>{{ db.events|length }}</small></button>
+      <button type="button" class="wide" data-wide="mid" aria-pressed="false" aria-label="Show only the middle column"></button>
+    </div>
+    <form class="finder" role="search">
+      <input type="search" name="q" aria-label="Search" placeholder="Search title, author, venue" autocomplete="off">
+      <select name="cat" aria-label="Category"></select>
+      <select name="lang" aria-label="Sign language"></select>
+      <div class="opens"><button type="button" data-open="venue" aria-expanded="false" aria-controls="opt-venue">Venue<span data-count></span></button><button type="button" data-open="year" aria-expanded="false" aria-controls="opt-year">Year<span data-count></span></button><button type="button" data-open="tag" aria-expanded="false" aria-controls="opt-tag">Tags<span data-count></span></button></div>
+      <div class="tags" id="opt-venue" data-options="venue" hidden></div>
+      <div class="tags" id="opt-year" data-options="year" hidden></div>
+      <div class="tags" id="opt-tag" data-options="tag" hidden></div>
+      <p class="result"><output data-result aria-live="polite">Loading</output><label class="check" title="This project's own short list, in data/taxonomy.yaml. Not a ranking."><input type="checkbox" name="major" value="1"> Major venues only</label><label class="check" title="Entries whose details were compared with the official page"><input type="checkbox" name="ok" value="1"> Checked only</label><button type="reset" hidden>Clear filters</button></p>
+    </form>
+    <div class="scroll" data-scroll><ol class="items" data-list></ol><p><button type="button" class="more" data-more hidden>Show more</button></p></div>
+  </section>
+  <div class="gutter"><button type="button" class="fold" data-fold="right" aria-expanded="true" aria-label="Hide the right column"></button><div class="grip" data-grip="right" role="separator" aria-orientation="vertical" aria-label="Width of the right column" tabindex="0"></div></div>
+  <section class="col right" aria-label="Details, new entries and saved entries">
+    <div class="tabs" role="group" aria-label="Right column"><button type="button" data-right="detail" aria-pressed="false">Details</button><button type="button" data-right="new" aria-pressed="true">New</button><button type="button" data-right="saved" aria-pressed="false">Saved <small data-savedcount></small></button><button type="button" class="wide" data-wide="right" aria-pressed="false" aria-label="Show only the right column"></button></div>
+    <div class="view" data-detail hidden></div>
+    <div class="view scroll" data-new></div>
+    <div class="view scroll" data-saved hidden></div>
+  </section>
+</div>
+<noscript><p>This view needs JavaScript. The same entries are on the <a href="papers.html">papers</a>, <a href="datasets.html">datasets</a> and <a href="events.html">events</a> pages.</p></noscript>
+<script type="application/json" id="meta">{{ explore|tojson }}</script>
+{% endblock %}

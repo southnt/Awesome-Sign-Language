@@ -1,0 +1,14 @@
+id: 2019-weakly-supervised-learning-with-multi-stream-cnn-lstm-hmms
+title: Weakly Supervised Learning with Multi-Stream CNN-LSTM-HMMs to Discover Sequential Parallelism in Sign Language Videos
+authors: []
+year: 2019
+venue: TPAMI
+category: continuous-recognition
+links:
+  paper: https://ieeexplore.ieee.org/document/8691602/
+added: '2026-12-22'
+sources:
+- zecheng
+verification:
+  status: imported
+  tags: auto

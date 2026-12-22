@@ -1,0 +1,22 @@
+id: 2025-augmenting-sign-language-translation-datasets-with-large
+title: Augmenting Sign Language Translation Datasets with Large Language Models
+authors:
+- Pedro Alejandro Dal Bianco
+- Jean Paul Nunes Reinhold
+- Facundo Manuel Quiroga
+- Franco Ronchetti
+year: 2025
+venue: WSLP
+category: translation
+tags:
+- llm
+links:
+  paper: https://aclanthology.org/2025.wslp-main.4/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2025.wslp-main.4/
+  tags: auto

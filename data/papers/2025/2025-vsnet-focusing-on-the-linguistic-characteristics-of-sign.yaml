@@ -1,0 +1,23 @@
+id: 2025-vsnet-focusing-on-the-linguistic-characteristics-of-sign
+title: 'VSNet: Focusing on the Linguistic Characteristics of Sign Language'
+authors:
+- YuHao Li
+- Xinyue Chen
+- Hongkai Li
+- Xiaorong Pu
+- Peng Jin
+- Yazhou Ren
+year: 2025
+venue: CVPR
+category: continuous-recognition
+links:
+  paper: https://openaccess.thecvf.com/content/CVPR2025/html/Li_VSNet_Focusing_on_the_Linguistic_Characteristics_of_Sign_Language_CVPR_2025_paper.html
+  code: https://github.com/atinyboy/VSNet
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,27 @@
+id: 2024-neural-sign-actors-a-diffusion-model-for-3d-sign-language
+title: 'Neural Sign Actors: A diffusion model for 3D sign language production from text'
+authors:
+- Vasileios Baltatzis
+- Rolandos Alexandros Potamias
+- Evangelos Ververas
+- Guanxiong Sun
+- Jiankang Deng
+- Stefanos Zafeiriou
+year: 2024
+venue: CVPR
+category: production
+tags:
+- diffusion
+- avatar-3d
+links:
+  paper: https://openaccess.thecvf.com/content/CVPR2024/html/Baltatzis_Neural_Sign_Actors_A_Diffusion_Model_for_3D_Sign_Language_CVPR_2024_paper.html
+  arxiv: '2312.02702'
+  project: https://baltatzisv.github.io/neural-sign-actors/
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+verification:
+  status: imported
+  tags: auto

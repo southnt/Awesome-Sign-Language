@@ -1,0 +1,16 @@
+id: 2005-automatic-sign-language-analysis-a-survey-and-the-future
+title: 'Automatic Sign Language Analysis: A Survey and the Future beyond Lexical Meaning'
+authors:
+- Sylvie Ong
+- Surendra Ranganath
+year: 2005
+venue: TPAMI
+category: survey
+links:
+  paper: https://www.researchgate.net/publication/7799837_Automatic_Sign_Language_Analysis_A_Survey_and_the_Future_beyond_Lexical_Meaning
+added: '2026-12-22'
+sources:
+- yxyxyyx
+verification:
+  status: imported
+  tags: auto

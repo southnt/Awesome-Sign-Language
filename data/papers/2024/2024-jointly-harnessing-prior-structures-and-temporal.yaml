@@ -1,0 +1,18 @@
+id: 2024-jointly-harnessing-prior-structures-and-temporal
+title: Jointly Harnessing Prior Structures and Temporal Consistency for Sign Language Video Generation
+authors:
+- Suo
+- et al.
+year: 2024
+venue: TOMM
+category: production
+tags:
+- photorealistic-video
+links:
+  doi: 10.1145/3648368
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

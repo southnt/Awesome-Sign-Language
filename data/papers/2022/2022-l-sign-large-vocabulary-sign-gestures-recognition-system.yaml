@@ -1,0 +1,16 @@
+id: 2022-l-sign-large-vocabulary-sign-gestures-recognition-system
+title: 'L-Sign: Large-Vocabulary Sign Gestures Recognition System'
+authors:
+- Zheng
+- et al.
+year: 2022
+venue: THMS
+category: isolated-recognition
+links:
+  doi: 10.1109/thms.2022.3146787
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

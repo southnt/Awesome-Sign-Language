@@ -1,0 +1,22 @@
+id: lsa64
+name: LSA64
+category: isolated
+tags:
+- rgb-video
+sign_languages:
+- argentine
+year: 2016
+size: 3,200 videos
+vocabulary: 64 signs
+signers: '10'
+links:
+  arxiv: '2310.17429'
+  project: https://facundoq.github.io/datasets/lsa64/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2310.17429
+  tags: auto

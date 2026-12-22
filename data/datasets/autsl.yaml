@@ -1,0 +1,24 @@
+id: autsl
+name: AUTSL
+category: isolated
+tags:
+- rgb-video
+- depth
+- pose
+sign_languages:
+- turkish
+year: 2020
+size: 38,336 videos
+vocabulary: 226 signs
+signers: '43'
+links:
+  arxiv: '2008.00932'
+  project: https://cvml.ankara.edu.tr/datasets/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2008.00932
+  tags: auto

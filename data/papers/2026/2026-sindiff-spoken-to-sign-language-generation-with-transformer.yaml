@@ -1,0 +1,19 @@
+id: 2026-sindiff-spoken-to-sign-language-generation-with-transformer
+title: 'SinDiff: Spoken-to-Sign Language Generation with Transformer-Based Diffusion Model'
+authors:
+- Liang
+- et al.
+year: 2026
+venue: ICASSP
+category: production
+tags:
+- transformer
+- diffusion
+links:
+  doi: 10.1109/icassp55912.2026.11462472
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

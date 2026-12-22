@@ -1,0 +1,55 @@
+# Lists whose entries were imported. Every imported entry names the lists it was found in.
+- id: vipl
+  name: VIPL-SLP/Awesome-Sign-Language-Processing
+  url: https://github.com/VIPL-SLP/Awesome-Sign-Language-Processing
+  license: CC0-1.0
+  read: '2026-12-22'
+  used: Bibliographic facts
+- id: zecheng
+  name: ZechengLi19/Awesome-Sign-Language
+  url: https://github.com/ZechengLi19/Awesome-Sign-Language
+  license: none shown
+  read: '2026-12-22'
+  used: Bibliographic facts only (title, authors, venue, year, links)
+- id: yclinhh
+  name: yclinhh/Awesome-Sign-Language
+  url: https://github.com/yclinhh/Awesome-Sign-Language
+  license: none shown
+  read: '2026-12-22'
+  used: Bibliographic facts only (title, authors, venue, year, links)
+- id: seshadri
+  name: seshadri-c/awesome-sign-language-understanding
+  url: https://github.com/seshadri-c/awesome-sign-language-understanding
+  license: CC0-1.0
+  read: '2026-12-22'
+  used: Bibliographic facts, dataset figures and tool descriptions
+- id: guozihang
+  name: guozihang/awesome-continuous-sign-language-recognition
+  url: https://github.com/guozihang/awesome-continuous-sign-language-recognition
+  license: none shown
+  read: '2026-12-22'
+  used: Bibliographic facts only (title, authors, venue, year, links)
+- id: hsing
+  name: hsing-wang/Awesome-Sign-Language-Translation
+  url: https://github.com/hsing-wang/Awesome-Sign-Language-Translation
+  license: none shown
+  read: '2026-12-22'
+  used: Bibliographic facts only (title, authors, venue, year, links)
+- id: biaofuxmu
+  name: biaofuxmu/Awesome-Sign-Language-Translation
+  url: https://github.com/biaofuxmu/Awesome-Sign-Language-Translation
+  license: none shown
+  read: '2026-12-22'
+  used: Bibliographic facts only (title, authors, venue, year, links)
+- id: saunders
+  name: BenSaunders27/Awesome-SLP
+  url: https://github.com/BenSaunders27/Awesome-SLP
+  license: none shown
+  read: '2026-12-22'
+  used: Bibliographic facts only (title, authors, venue, year, links)
+- id: yxyxyyx
+  name: yxyxyyx/awesome-signl-anguage-surveys
+  url: https://github.com/yxyxyyx/awesome-signl-anguage-surveys
+  license: none shown
+  read: '2026-12-22'
+  used: Bibliographic facts only (title, authors, venue, year, links)

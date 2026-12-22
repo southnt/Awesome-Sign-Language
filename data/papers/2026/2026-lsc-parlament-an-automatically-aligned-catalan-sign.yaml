@@ -1,0 +1,18 @@
+id: 2026-lsc-parlament-an-automatically-aligned-catalan-sign
+title: 'LSC-Parlament: An Automatically Aligned Catalan Sign Language Dataset from Parliament Videos'
+authors:
+- Escolano
+- et al.
+year: 2026
+venue: NeurIPS (D&B)
+category: dataset-benchmark
+sign_languages:
+- catalan
+links:
+  paper: https://openreview.net/forum?id=pPt0iqECnh
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

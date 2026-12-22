@@ -1,0 +1,11 @@
+id: wheelock-deaf-center-boston-university
+name: Wheelock Deaf Center, Boston University
+category: lab
+about: Creates evidence-based resources on language access for deaf and hard of hearing children; also publishes commentary on sign language AI data.
+links:
+  project: https://deafcenter.bu.edu/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported

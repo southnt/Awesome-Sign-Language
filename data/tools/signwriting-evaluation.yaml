@@ -1,0 +1,15 @@
+id: signwriting-evaluation
+name: signwriting-evaluation
+category: evaluation
+about: Automatic evaluation for SignWriting model outputs
+license: MIT
+links:
+  code: https://github.com/sign-language-processing/signwriting-evaluation
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/sign-language-processing/signwriting-evaluation
+  note: Repository found through the GitHub API, not archived.

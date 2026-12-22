@@ -1,0 +1,35 @@
+id: 2023-a-token-level-contrastive-framework-for-sign-language
+title: A Token-Level Contrastive Framework for Sign Language Translation
+authors:
+- Fu
+- Biao
+- Ye
+- Peigen
+- Zhang
+- Liang
+- Yu
+- Pei
+- Hu
+- Cong
+- Shi
+- Xiaodong
+- Chen
+- Yidong
+year: 2023
+venue: ICASSP
+category: translation
+tags:
+- contrastive
+- discrete-tokens
+links:
+  doi: 10.1109/icassp49357.2023.10095466
+  paper: https://ieeexplore.ieee.org/iel7/10094559/10094560/10095466.pdf
+  arxiv: '2204.04916'
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- hsing
+- yclinhh
+verification:
+  status: imported
+  tags: auto

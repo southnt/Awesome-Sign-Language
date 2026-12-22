@@ -1,0 +1,16 @@
+id: 2024-combinational-sign-language-recognition
+title: Combinational sign language recognition
+authors:
+- Gao
+- et al.
+year: 2024
+venue: CVIU
+category: isolated-recognition
+links:
+  doi: 10.1016/j.cviu.2024.103972
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

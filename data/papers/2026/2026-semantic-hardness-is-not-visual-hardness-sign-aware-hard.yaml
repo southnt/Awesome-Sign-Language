@@ -1,0 +1,26 @@
+id: 2026-semantic-hardness-is-not-visual-hardness-sign-aware-hard
+title: 'Semantic Hardness Is Not Visual Hardness: Sign-Aware Hard Negative Mining for Sign Language Retrieval'
+authors:
+- Junmyeong Lee
+- Chan Hur
+- ChangSu Choi
+- Sukmin Cho
+- Fitsum Gaim
+- Eui Jun Hwang
+- Hoyun Song
+- KyungTae Lim
+year: 2026
+venue: ACL
+category: retrieval-segmentation
+links:
+  paper: https://aclanthology.org/2026.acl-long.1302/
+  code: https://github.com/joonmy/SAN
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-12-16'
+  url: https://aclanthology.org/2026.acl-long.1302/
+  tags: auto

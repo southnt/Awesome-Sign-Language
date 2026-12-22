@@ -1,0 +1,17 @@
+id: 2021-skeleton-aware-multi-modal-sign-language-recognition
+title: Skeleton Aware Multi-modal Sign Language Recognition
+authors: []
+year: 2021
+venue: CVPRW
+category: isolated-recognition
+tags:
+- pose
+links:
+  arxiv: '2103.08833'
+  code: https://github.com/jackyjsy/CVPR21Chal-SLR
+added: '2026-12-22'
+sources:
+- zecheng
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,16 @@
+id: 2024-overcoming-modality-bias-in-question-driven-sign-language
+title: Overcoming Modality Bias in Question-Driven Sign Language Video Translation
+authors:
+- Gao
+- et al.
+year: 2024
+venue: TCSVT
+category: translation
+links:
+  doi: 10.1109/tcsvt.2024.3419089
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

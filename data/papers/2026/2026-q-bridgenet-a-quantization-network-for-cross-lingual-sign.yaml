@@ -1,0 +1,29 @@
+id: 2026-q-bridgenet-a-quantization-network-for-cross-lingual-sign
+title: 'Q-BridgeNet: A Quantization Network for Cross-Lingual Sign Language Translation'
+authors:
+- Liqian Feng
+- Lintao Wang
+- Xiaochen Liu
+- Anusha Withana
+- Ken-Tye Yong
+- Dehui Kong
+- Zhiyong Wang
+- Kun Hu
+year: 2026
+venue: ECCV
+category: translation
+tags:
+- multilingual
+links:
+  arxiv: '2607.11215'
+  paper: https://eccv.ecva.net/virtual/2026/poster/5559
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2607.11215
+  tags: auto

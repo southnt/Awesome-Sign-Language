@@ -1,0 +1,21 @@
+id: 2023-denoising-contrastive-alignment-for-continuous-sign
+title: Denoising-Contrastive Alignment for Continuous Sign Language Recognition
+authors:
+- Leming Guo
+- Wanli Xue
+- Shengyong Chen
+year: 2023
+venue: arXiv
+category: continuous-recognition
+tags:
+- contrastive
+links:
+  arxiv: '2305.03614'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2305.03614
+  tags: auto

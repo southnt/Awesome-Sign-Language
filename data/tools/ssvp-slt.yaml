@@ -1,0 +1,14 @@
+id: ssvp-slt
+name: SSVP-SLT
+category: modelling
+about: Privacy-aware SLT code and DailyMoth-70h
+links:
+  code: https://github.com/facebookresearch/ssvp_slt
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/facebookresearch/ssvp_slt
+  note: Repository found through the GitHub API, not archived.

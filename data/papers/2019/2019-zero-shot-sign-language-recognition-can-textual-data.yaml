@@ -1,0 +1,19 @@
+id: 2019-zero-shot-sign-language-recognition-can-textual-data
+title: 'Zero-Shot Sign Language Recognition: Can Textual Data Uncover Sign Languages?'
+authors:
+- Yunus Can Bilge
+- Nazli Ikizler-Cinbis
+- Ramazan Gokberk Cinbis
+year: 2019
+venue: BMVC
+category: recognition-other
+tags:
+- low-resource
+links:
+  paper: https://bmvc2019.org/wp-content/uploads/papers/0122-paper.pdf
+added: '2026-12-22'
+sources:
+- vipl
+verification:
+  status: imported
+  tags: auto

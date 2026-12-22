@@ -1,0 +1,16 @@
+id: 2026-kinematics-centric-continuous-sign-language-retrieval-with
+title: Kinematics-Centric Continuous Sign Language Retrieval with Gloss-Guided Boundary-Aware Alignment
+authors:
+- Liu
+- et al.
+year: 2026
+venue: ACM MM
+category: retrieval-segmentation
+links:
+  doi: 10.1145/3767308.3835973
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,18 @@
+id: 2023-auslan-daily-australian-sign-language-translation-for-daily
+title: 'Auslan-Daily: Australian Sign Language Translation for Daily Communication and News'
+authors:
+- Shen
+- et al.
+year: 2023
+venue: NeurIPS
+category: translation
+sign_languages:
+- australian
+links:
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/feb34ce77fc8b94c85d12e608b23ce67-Abstract.html
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

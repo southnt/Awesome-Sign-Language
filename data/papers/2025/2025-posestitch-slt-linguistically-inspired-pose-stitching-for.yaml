@@ -1,0 +1,26 @@
+id: 2025-posestitch-slt-linguistically-inspired-pose-stitching-for
+title: 'PoseStitch-SLT: Linguistically Inspired Pose-Stitching for End-to-End Sign Language Translation'
+authors:
+- Abhinav Joshi
+- Vaibhav Sharma
+- Sanjeet Singh
+- Ashutosh Modi
+year: 2025
+venue: EMNLP
+category: translation
+tags:
+- pose
+links:
+  paper: https://aclanthology.org/2025.emnlp-main.698/
+  code: https://github.com/Exploration-Lab/PoseStich-SLT
+  arxiv: '2511.00270'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-11-30'
+  url: https://aclanthology.org/2025.emnlp-main.698/
+  tags: auto

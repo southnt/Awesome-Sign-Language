@@ -1,0 +1,18 @@
+id: 2025-core-multi-link-graph-attention-network-with-inter-regional
+title: 'CORE: Multi-link graph attention network with inter-regional collaboration for continuous sign language recognition'
+authors:
+- Zhang
+- et al.
+year: 2025
+venue: PR
+category: continuous-recognition
+tags:
+- graph-network
+links:
+  doi: 10.1016/j.patcog.2025.111716
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

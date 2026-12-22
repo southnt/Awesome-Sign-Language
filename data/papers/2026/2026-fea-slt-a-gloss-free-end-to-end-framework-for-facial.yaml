@@ -1,0 +1,22 @@
+id: 2026-fea-slt-a-gloss-free-end-to-end-framework-for-facial
+title: 'FEA-SLT: A Gloss-Free End-to-End Framework for Facial-Expression-Aware Sign Language Translation'
+authors:
+- Guobin Tu
+- Di Weng
+year: 2026
+venue: EMNLP
+category: translation
+tags:
+- gloss-free
+- non-manuals
+links:
+  paper: https://aclanthology.org/2026.emnlp-main.1999/
+  code: https://github.com/TuGuobin/FEA-SLT
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-10-31'
+  url: https://aclanthology.org/2026.emnlp-main.1999/
+  tags: auto

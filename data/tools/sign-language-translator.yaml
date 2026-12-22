@@ -1,0 +1,15 @@
+id: sign-language-translator
+name: sign-language-translator
+category: modelling
+about: Python framework for text-to-sign and sign-to-text
+license: Apache-2.0
+links:
+  code: https://github.com/sign-language-translator/sign-language-translator
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/sign-language-translator/sign-language-translator
+  note: Repository found through the GitHub API, not archived.

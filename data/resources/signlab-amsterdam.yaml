@@ -1,0 +1,11 @@
+id: signlab-amsterdam
+name: SignLab Amsterdam
+category: lab
+about: University of Amsterdam lab (founded 2020) combining sign language research with AI, vision and graphics, with Deaf and hearing researchers.
+links:
+  project: https://www.signlab-amsterdam.nl/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported

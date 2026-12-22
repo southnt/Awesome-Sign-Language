@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block main %}
+<h1>Tools and community</h1>
+<p class="lede">Software for working with signing, and the people and organisations around it.</p>
+{% for col in ('resources', 'tools') %}
+{% for c in tax.categories[col] if count[col].category[c.id] and c.id != 'list' %}
+<section class="group"><div><h2>{{ c.name }}</h2><p>{{ c.about }}</p></div>
+<ul class="rows">
+{% for t in db[col] if t.category == c.id %}
+<li id="{{ t.id }}"><a href="{{ main_url(t) }}">{{ t.name }}</a>{% if t.license is defined %} <span class="lic">{{ t.license }}</span>{% endif %}<p>{{ t.about }}{% if t.verification.status != 'verified' %} <span class="todo">(not checked yet)</span>{% endif %}</p></li>
+{% endfor %}
+</ul></section>
+{% endfor %}
+{% endfor %}
+<section class="group"><div><h2>Lists we learned from</h2><p>The first data came from these. Thank you to their maintainers.</p></div>
+<ul class="rows">{% for s in db.sources %}<li><a href="{{ s.url }}">{{ s.name }}</a> <span class="lic">Licence: {{ s.license }}</span><p>{{ s.used }}.</p></li>{% endfor %}</ul></section>
+{% endblock %}

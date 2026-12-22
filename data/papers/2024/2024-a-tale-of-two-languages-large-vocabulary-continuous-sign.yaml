@@ -1,0 +1,23 @@
+id: 2024-a-tale-of-two-languages-large-vocabulary-continuous-sign
+title: 'A Tale of Two Languages: Large-Vocabulary Continuous Sign Language Recognition from Spoken Language Supervision'
+authors:
+- Charles Raude
+- K R Prajwal
+- Liliane Momeni
+- Hannah Bull
+- Samuel Albanie
+- Andrew Zisserman
+- Gül Varol
+year: 2024
+venue: arXiv
+category: continuous-recognition
+links:
+  arxiv: '2405.10266'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2405.10266
+  tags: auto

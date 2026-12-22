@@ -1,0 +1,20 @@
+id: 2026-blanc-adaptive-temporal-scheduling-for-sign-language
+title: 'BLANC: Adaptive Temporal Scheduling for Sign Language Production'
+authors:
+- Youngmin Kim
+- Seoyeong Hwang
+- Sujung Hong
+- Seong Jae Hwang
+year: 2026
+venue: arXiv
+category: production
+links:
+  arxiv: '2610.24109'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-25'
+  url: https://arxiv.org/abs/2610.24109
+  tags: auto

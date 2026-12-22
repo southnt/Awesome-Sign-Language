@@ -1,0 +1,22 @@
+id: 2026-simultaneous-translation-between-sign-languages
+title: Simultaneous Translation between Sign Languages
+authors:
+- Zetian Wu
+- Bowen Xie
+- Stefan Lee
+- Liang Huang
+year: 2026
+venue: arXiv
+category: translation
+tags:
+- real-time
+links:
+  arxiv: '2609.35608'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2609.35608
+  tags: auto

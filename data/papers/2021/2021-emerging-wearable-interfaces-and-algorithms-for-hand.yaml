@@ -1,0 +1,22 @@
+id: 2021-emerging-wearable-interfaces-and-algorithms-for-hand
+title: 'Emerging wearable interfaces and algorithms for hand gesture recognition: A survey'
+authors:
+- Shuo Jiang
+- Peiqi Kang
+- Xinyu Song
+- Benny PL Lo
+- Peter B Shull
+year: 2021
+venue: RBME
+category: survey
+tags:
+- handshape
+- wearable-sensor
+links:
+  paper: https://ieeexplore.ieee.org/abstract/document/9426433
+added: '2026-12-22'
+sources:
+- yxyxyyx
+verification:
+  status: imported
+  tags: auto

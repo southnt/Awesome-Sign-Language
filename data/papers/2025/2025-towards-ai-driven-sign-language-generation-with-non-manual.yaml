@@ -1,0 +1,18 @@
+id: 2025-towards-ai-driven-sign-language-generation-with-non-manual
+title: Towards AI-driven Sign Language Generation with Non-manual Markers
+authors:
+- Zhang
+- et al.
+year: 2025
+venue: CHI
+category: production
+tags:
+- non-manuals
+links:
+  doi: 10.1145/3706598.3713855
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

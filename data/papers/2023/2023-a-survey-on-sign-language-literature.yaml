@@ -1,0 +1,17 @@
+id: 2023-a-survey-on-sign-language-literature
+title: A survey on sign language literature
+authors:
+- Marie Alaghband
+- Hamid Reza Maghroor
+- Ivan Garibay
+year: 2023
+venue: MLwA
+category: survey
+links:
+  paper: https://www.sciencedirect.com/science/article/pii/S2666827023000579
+added: '2026-12-22'
+sources:
+- yxyxyyx
+verification:
+  status: imported
+  tags: auto

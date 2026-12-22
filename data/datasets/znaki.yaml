@@ -1,0 +1,21 @@
+id: znaki
+name: Znaki
+category: fingerspelling
+tags:
+- fingerspelling
+sign_languages:
+- russian
+year: 2026
+size: 37,252 video recordings, 35.4 hours
+vocabulary: 1,593 unique sequences; 33 Cyrillic handshapes
+signers: 68 signers (37 Deaf, 29 hard-of-hearing, 2 certified interpreters)
+links:
+  paper: https://aclanthology.org/2026.wslp-1.20/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-11-02'
+  url: https://aclanthology.org/2026.wslp-1.20/
+  tags: auto

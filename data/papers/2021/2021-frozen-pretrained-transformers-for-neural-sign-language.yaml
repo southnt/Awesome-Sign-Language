@@ -1,0 +1,24 @@
+id: 2021-frozen-pretrained-transformers-for-neural-sign-language
+title: Frozen Pretrained Transformers for Neural Sign Language Translation
+authors:
+- Mathieu De Coster
+- Karel D’Oosterlinck
+- Marija Pizurica
+- Paloma Rabaey
+- Severine Verlinden
+- Mieke Van Herreweghe
+- Joni Dambre
+year: 2021
+venue: AT4SSL
+category: translation
+tags:
+- transformer
+links:
+  code: https://github.com/m-decoster/fpt4slt
+  paper: https://aclanthology.org/2021.mtsummit-at4ssl.10.pdf
+added: '2026-12-22'
+sources:
+- hsing
+verification:
+  status: imported
+  tags: auto

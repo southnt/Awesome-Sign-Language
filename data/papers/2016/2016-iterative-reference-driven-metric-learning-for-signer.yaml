@@ -1,0 +1,21 @@
+id: 2016-iterative-reference-driven-metric-learning-for-signer
+title: Iterative Reference Driven Metric Learning for Signer Independent Isolated Sign
+authors:
+- Fang Yin
+- Xiujuan Chai
+- Xilin Chen
+year: 2016
+venue: ECCV
+category: isolated-recognition
+tags:
+- signer-independence
+- evaluation
+links:
+  paper: http://vipl.ict.ac.cn/uploadfile/upload/2018112115134267.pdf
+added: '2026-12-22'
+sources:
+- vipl
+- zecheng
+verification:
+  status: imported
+  tags: auto

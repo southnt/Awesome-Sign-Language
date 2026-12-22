@@ -1,0 +1,26 @@
+id: 2026-the-visual-iconicity-challenge-evaluating-vision-language
+title: 'The Visual Iconicity Challenge: Evaluating Vision-Language Models on Sign Language Form–Meaning Mapping'
+authors:
+- Onur Keleş
+- Asli Ozyurek
+- Gerardo Ortega
+- Kadir Gökgöz
+- Esam Ghaleb
+year: 2026
+venue: ACL
+category: dataset-benchmark
+tags:
+- evaluation
+- shared-task
+links:
+  paper: https://aclanthology.org/2026.acl-long.1907/
+  code: https://github.com/kelesonur/Visual_Iconicity_Challenge
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-12-05'
+  url: https://aclanthology.org/2026.acl-long.1907/
+  tags: auto

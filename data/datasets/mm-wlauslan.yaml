@@ -1,0 +1,24 @@
+id: mm-wlauslan
+name: MM-WLAuslan
+category: isolated
+tags:
+- rgb-video
+- depth
+- pose
+- multi-view
+sign_languages:
+- australian
+year: 2024
+size: 282,900 videos
+vocabulary: 3,215 glosses
+signers: '73'
+links:
+  arxiv: '2410.19488'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2410.19488
+  tags: auto

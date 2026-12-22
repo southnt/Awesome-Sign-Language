@@ -1,0 +1,20 @@
+id: phoenix-2014t
+name: PHOENIX-2014T
+category: continuous
+tags:
+- rgb-video
+sign_languages:
+- german
+year: 2018
+size: 8,257 sentences, 10.5 h
+vocabulary: 1,066 glosses; 2,887 words
+signers: '9'
+links:
+  doi: 10.1109/CVPR.2018.00812
+  project: https://www-i6.informatik.rwth-aachen.de/~koller/RWTH-PHOENIX-2014-T/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

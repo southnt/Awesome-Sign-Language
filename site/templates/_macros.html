@@ -1,0 +1,51 @@
+{% macro chips(e, cats, tag, lang) %}
+<ul class="chips">
+  <li class="cat">{{ cats[e.category].short }}</li>
+  {% for s in e.sign_languages|default([]) %}<li class="lang" title="{{ lang[s].name }}">{{ lang[s].abbr }}</li>{% endfor %}
+  {% for t in e.tags|default([]) %}<li>{{ tag[t].name }}</li>{% endfor %}
+</ul>
+{% endmacro %}
+
+{% macro status(e) %}
+{% set v = e.verification %}
+{% if v.status == 'verified' %}<span class="ok" title="Compared with the official page on {{ v.checked|nice_date }}">✓ checked</span>
+{% elif v.status == 'partial' %}<span class="part" title="{{ v.note|default('Some fields could not be confirmed') }}">partly checked</span>
+{% else %}<span class="todo" title="Imported from another list, not checked yet">not checked yet</span>{% endif %}
+{% endmacro %}
+
+{% macro links(e, label, skip='') %}
+{% for k, u in urls_of(e).items() if k != skip %}<a href="{{ u }}">{{ label[k] }}</a>{% endfor %}
+{% endmacro %}
+
+{% macro data(e, title) %}data-item data-cat="{{ e.category }}" data-tags="{{ e.tags|default([])|join(' ') }}" data-lang="{{ e.sign_languages|default([])|join(' ') }}" data-year="{{ e.year|default('') }}" data-major="{{ '1' if e.venue_id|default('') in major else '0' }}" data-ok="{{ '1' if e.verification.status == 'verified' else '0' }}" data-text="{{ title|lower }}"{% endmacro %}
+
+{% macro filters(col, noun, total, tax, count, tag_count, lang_count, years=[], placeholder='') %}
+<form class="filters" data-filters data-noun="{{ noun }}" role="search" aria-label="Filter {{ noun }}">
+  <label class="wide">Search <input type="search" name="q" placeholder="{{ placeholder }}" autocomplete="off"></label>
+  <label>Category <select name="cat"><option value="">All categories</option>
+    {% for c in tax.categories[col] if count[col].category[c.id] %}<option value="{{ c.id }}">{{ c.name }} ({{ count[col].category[c.id] }})</option>{% endfor %}
+  </select></label>
+  {% if lang_count[col] %}
+  <label>Sign language <select name="lang"><option value="">All sign languages</option>
+    {% for s in tax.sign_languages if lang_count[col][s.id] %}<option value="{{ s.id }}">{{ s.name }} ({{ lang_count[col][s.id] }})</option>{% endfor %}
+  </select></label>
+  {% endif %}
+  {% if years %}
+  <label>From year <select name="year"><option value="">Any year</option>{% for y in years %}<option>{{ y }}</option>{% endfor %}</select></label>
+  {% endif %}
+  {% if col == 'papers' %}<label class="check"><input type="checkbox" name="major" value="1"> Major venues only</label>{% endif %}
+
+  <label class="check"><input type="checkbox" name="ok" value="1"> Checked only</label>
+  <details class="tags"><summary>Tags <span data-tagcount></span></summary>
+    {% for f in tax.tags %}
+    {% if f['values']|selectattr('id', 'in', tag_count[col])|list %}
+    <fieldset><legend>{{ f.name }}</legend>
+      {% for v in f['values'] if tag_count[col][v.id] %}<label><input type="checkbox" name="tag" value="{{ v.id }}"><span>{{ v.name }} <small>{{ tag_count[col][v.id] }}</small></span></label>{% endfor %}
+    </fieldset>
+    {% endif %}
+    {% endfor %}
+  </details>
+  <p class="result"><output data-result>{{ total }} {{ noun }}</output> <button type="reset" hidden>Clear filters</button></p>
+</form>
+<p class="empty" data-empty hidden>Nothing matches these filters. Remove one, or <a href="contribute.html">suggest what is missing</a>.</p>
+{% endmacro %}

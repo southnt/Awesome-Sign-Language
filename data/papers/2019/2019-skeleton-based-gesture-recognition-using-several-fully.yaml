@@ -1,0 +1,17 @@
+id: 2019-skeleton-based-gesture-recognition-using-several-fully
+title: Skeleton-Based Gesture Recognition Using Several Fully Connected Layers with Path Signature Features and Temporal Transformer Module
+authors: []
+year: 2019
+venue: AAAI
+category: isolated-recognition
+tags:
+- transformer
+- pose
+links:
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/4878
+added: '2026-12-22'
+sources:
+- zecheng
+verification:
+  status: imported
+  tags: auto

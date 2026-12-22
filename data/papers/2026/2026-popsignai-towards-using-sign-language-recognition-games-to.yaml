@@ -1,0 +1,18 @@
+id: 2026-popsignai-towards-using-sign-language-recognition-games-to
+title: 'PopSignAI: Towards Using Sign Language Recognition Games to Improve American Sign Language Learning in Novice Signers'
+authors:
+- Martin
+- et al.
+year: 2026
+venue: IUI
+category: community-ethics
+sign_languages:
+- american
+links:
+  doi: 10.1145/3742413.3789164
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

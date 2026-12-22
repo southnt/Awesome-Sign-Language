@@ -1,0 +1,18 @@
+id: 2017-recurrent-convolutional-neural-networks-for-continuous-sign
+title: Recurrent Convolutional Neural Networks for Continuous Sign Language Recognition by Staged Optimization
+authors:
+- Runpeng Cui
+- Hu Liu
+- Changshui Zhang
+year: 2017
+venue: CVPR
+category: continuous-recognition
+links:
+  paper: http://openaccess.thecvf.com/content_cvpr_2017/papers/Cui_Recurrent_Convolutional_Neural_CVPR_2017_paper.pdf
+added: '2026-12-22'
+sources:
+- vipl
+- zecheng
+verification:
+  status: imported
+  tags: auto

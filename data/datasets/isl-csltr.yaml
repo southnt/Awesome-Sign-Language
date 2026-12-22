@@ -1,0 +1,19 @@
+id: isl-csltr
+name: ISL-CSLTR
+category: continuous
+sign_languages:
+- indian
+year: 2021
+size: 700 fully annotated videos; 18863 sentence-level frames; 1036 word-level images; 100 spoken language sentences
+signers: 7 different signers
+license: CC BY 4.0
+links:
+  project: https://data.mendeley.com/datasets/kcmpdxky7p/1
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-20'
+  url: https://data.mendeley.com/datasets/kcmpdxky7p/1
+  tags: auto

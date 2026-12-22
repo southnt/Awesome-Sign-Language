@@ -1,0 +1,18 @@
+id: 2022-cislr-corpus-for-indian-sign-language-recognition
+title: 'CISLR: Corpus for Indian Sign Language Recognition'
+authors:
+- Joshi
+- et al.
+year: 2022
+venue: EMNLP
+category: dataset-benchmark
+sign_languages:
+- indian
+links:
+  paper: https://aclanthology.org/2022.emnlp-main.707/
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

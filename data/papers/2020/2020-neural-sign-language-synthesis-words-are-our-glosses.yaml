@@ -1,0 +1,18 @@
+id: 2020-neural-sign-language-synthesis-words-are-our-glosses
+title: 'Neural Sign Language Synthesis: Words Are Our Glosses'
+authors:
+- Jan Zelinka
+- Jakub Kanis
+year: 2020
+venue: WACV
+category: production
+links:
+  paper: https://openaccess.thecvf.com/content_WACV_2020/papers/Zelinka_Neural_Sign_Language_Synthesis_Words_Are_Our_Glosses_WACV_2020_paper.pdf
+added: '2026-12-22'
+sources:
+- saunders
+- vipl
+- zecheng
+verification:
+  status: imported
+  tags: auto

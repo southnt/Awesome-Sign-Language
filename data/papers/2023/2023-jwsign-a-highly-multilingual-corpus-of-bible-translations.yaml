@@ -1,0 +1,20 @@
+id: 2023-jwsign-a-highly-multilingual-corpus-of-bible-translations
+title: 'JWSign: A Highly Multilingual Corpus of Bible Translations for more Diversity in Sign Language Processing'
+authors:
+- Shester Gueuwou
+- Sophie Siake
+- Colin Leong
+- Mathias Müller
+year: 2023
+venue: EMNLP Findings
+category: dataset-benchmark
+tags:
+- multilingual
+links:
+  paper: https://aclanthology.org/2023.findings-emnlp.664/
+added: '2026-12-22'
+sources:
+- vipl
+verification:
+  status: imported
+  tags: auto

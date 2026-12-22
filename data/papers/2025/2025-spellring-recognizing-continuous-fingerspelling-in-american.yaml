@@ -1,0 +1,22 @@
+id: 2025-spellring-recognizing-continuous-fingerspelling-in-american
+title: 'SpellRing: Recognizing Continuous Fingerspelling in American Sign Language using a Ring'
+authors:
+- Lim
+- et al.
+year: 2025
+venue: CHI
+category: recognition-other
+tags:
+- fingerspelling
+sign_languages:
+- american
+links:
+  doi: 10.1145/3706598.3713721
+  arxiv: '2502.10830'
+added: '2026-12-22'
+sources:
+- seshadri
+- yclinhh
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,26 @@
+id: 2026-segment-embed-and-align-a-universal-recipe-for-aligning
+title: 'Segment, Embed, and Align: A Universal Recipe for Aligning Subtitles to Signing'
+authors:
+- Zifan Jiang
+- Youngjoon Jang
+- Liliane Momeni
+- Gül Varol
+- Sarah Ebling
+- Andrew Zisserman
+year: 2026
+venue: ACL
+category: retrieval-segmentation
+links:
+  paper: https://aclanthology.org/2026.acl-long.1401/
+  code: https://github.com/J22Melody/SEA
+  arxiv: '2512.08094'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-12-01'
+  url: https://aclanthology.org/2026.acl-long.1401/
+  tags: auto

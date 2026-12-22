@@ -1,0 +1,22 @@
+id: lsa-t
+name: LSA-T
+category: continuous
+tags:
+- rgb-video
+- pose
+sign_languages:
+- argentine
+year: 2022
+size: 14,880 clips, 21.8 h
+vocabulary: 14,239 Spanish words
+signers: '103'
+links:
+  arxiv: '2211.15481'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2211.15481
+  tags: auto

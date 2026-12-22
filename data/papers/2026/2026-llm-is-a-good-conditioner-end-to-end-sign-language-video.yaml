@@ -1,0 +1,22 @@
+id: 2026-llm-is-a-good-conditioner-end-to-end-sign-language-video
+title: 'LLM Is a Good Conditioner: End-to-End Sign Language Video Generation with VQ-Diffusion'
+authors:
+- Liu
+- Gan
+year: 2026
+venue: NeurIPS
+category: production
+tags:
+- llm
+- diffusion
+- discrete-tokens
+- photorealistic-video
+links:
+  paper: https://openreview.net/forum?id=twBWaZ8FT0
+added: '2026-12-22'
+sources:
+- seshadri
+- yclinhh
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,18 @@
+id: 2026-saka-spatially-adaptive-and-keyframe-anchored-graph-network
+title: 'SAKA: Spatially-Adaptive and Keyframe-Anchored Graph Network for Continuous Sign Language Recognition'
+authors:
+- Ye
+- et al.
+year: 2026
+venue: ICASSP
+category: continuous-recognition
+tags:
+- graph-network
+links:
+  doi: 10.1109/icassp55912.2026.11461399
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

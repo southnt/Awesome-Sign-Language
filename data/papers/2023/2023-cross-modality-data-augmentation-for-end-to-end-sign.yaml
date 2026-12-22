@@ -1,0 +1,25 @@
+id: 2023-cross-modality-data-augmentation-for-end-to-end-sign
+title: Cross-modality Data Augmentation for End-to-End Sign Language Translation
+authors:
+- Jinhui Ye
+- Wenxiang Jiao
+- Xing Wang
+- Zhaopeng Tu
+- Hui Xiong
+year: 2023
+venue: EMNLP Findings
+category: translation
+tags:
+- data-augmentation
+links:
+  paper: https://aclanthology.org/2023.findings-emnlp.904/
+  arxiv: '2305.11096'
+  code: https://github.com/Atrewin/SignXmDA
+added: '2026-12-22'
+sources:
+- hsing
+- vipl
+- zecheng
+verification:
+  status: imported
+  tags: auto

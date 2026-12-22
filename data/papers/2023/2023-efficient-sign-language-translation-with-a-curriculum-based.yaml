@@ -1,0 +1,16 @@
+id: 2023-efficient-sign-language-translation-with-a-curriculum-based
+title: Efficient Sign Language Translation with a Curriculum-based Non-autoregressive Decoder
+authors:
+- Yu
+- et al.
+year: 2023
+venue: IJCAI
+category: translation
+links:
+  paper: https://www.ijcai.org/proceedings/2023/584
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

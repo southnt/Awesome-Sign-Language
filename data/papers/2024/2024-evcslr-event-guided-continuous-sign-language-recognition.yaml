@@ -1,0 +1,16 @@
+id: 2024-evcslr-event-guided-continuous-sign-language-recognition
+title: 'EvCSLR: Event-Guided Continuous Sign Language Recognition and Benchmark'
+authors:
+- Jiang
+- et al.
+year: 2024
+venue: TMM
+category: continuous-recognition
+links:
+  doi: 10.1109/tmm.2024.3521750
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

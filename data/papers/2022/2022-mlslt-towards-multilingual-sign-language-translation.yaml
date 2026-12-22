@@ -1,0 +1,27 @@
+id: 2022-mlslt-towards-multilingual-sign-language-translation
+title: 'MLSLT: Towards Multilingual Sign Language Translation'
+authors:
+- Aoxiong Yin
+- Zhou Zhao
+- Weike Jin
+- Meng Zhang
+- Xingshan Zeng
+- Xiaofei He
+year: 2022
+venue: CVPR
+category: translation
+tags:
+- multilingual
+links:
+  paper: https://openaccess.thecvf.com/content/CVPR2022/html/Yin_MLSLT_Towards_Multilingual_Sign_Language_Translation_CVPR_2022_paper.html
+  code: https://github.com/MLSLT/SP-10
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- hsing
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

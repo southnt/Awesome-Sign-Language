@@ -1,0 +1,16 @@
+id: 2026-variational-nearest-neighbor-sign-language-translation
+title: Variational Nearest Neighbor Sign Language Translation
+authors:
+- Zhao
+- et al.
+year: 2026
+venue: ICASSP
+category: translation
+links:
+  doi: 10.1109/icassp55912.2026.11462910
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

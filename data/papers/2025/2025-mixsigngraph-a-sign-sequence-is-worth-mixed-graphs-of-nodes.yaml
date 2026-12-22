@@ -1,0 +1,24 @@
+id: 2025-mixsigngraph-a-sign-sequence-is-worth-mixed-graphs-of-nodes
+title: 'MixSignGraph: A Sign Sequence is Worth Mixed Graphs of Nodes'
+authors:
+- Shiwei Gan
+- Yafeng Yin
+- Zhiwei Jiang
+- Lei Xie
+- Sanglu Lu
+- Hongkai Wen
+year: 2025
+venue: NeurIPS
+category: translation
+tags:
+- graph-network
+links:
+  paper: https://openreview.net/forum?id=YjZYMHvlRs
+  code: https://github.com/gswycf/SignLanguage/tree/main/MixSignGraph
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: imported
+  tags: auto

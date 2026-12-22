@@ -1,0 +1,20 @@
+id: bdslw60
+name: BdSLW60
+category: isolated
+sign_languages:
+- bangla
+year: 2024
+size: 9307 video trials
+vocabulary: 60 sign words
+signers: 18 signers
+links:
+  arxiv: '2402.08635'
+  project: https://www.kaggle.com/datasets/hasaniut/bdslw60
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2402.08635
+  tags: auto

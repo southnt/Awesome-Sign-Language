@@ -1,0 +1,33 @@
+id: acl-2027
+name: ACL 2027
+full_name: 65th Annual Meeting of the Association for Computational Linguistics
+category: conference
+scope: general
+year: 2027
+location: Kyoto, Japan
+start: '2027-08-17'
+end: '2027-08-22'
+website: https://2027.aclweb.org/
+deadlines:
+- label: ARR submission
+  date: '2027-01-04'
+  time: '23:59'
+  timezone: AoE
+- label: Commitment
+  date: '2027-03-15'
+  time: '23:59'
+  timezone: AoE
+- label: Notification
+  date: '2027-05-07'
+  time: '23:59'
+  timezone: AoE
+- label: Camera-ready
+  date: '2027-05-21'
+  time: '23:59'
+  timezone: AoE
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-21'
+  url: https://2027.aclweb.org/calls/main/
+  note: Workshops 18-19 August, main conference 20-22 August. City read on the home page.

@@ -1,0 +1,21 @@
+id: signavatars
+name: SignAvatars
+category: motion-production
+tags:
+- avatar-3d
+- pose
+sign_languages: []
+year: 2023
+size: 70,000 videos; 8.34 million frames
+signers: 153 signers
+links:
+  arxiv: '2310.20436'
+  code: https://github.com/ZhengdiYu/SignAvatars
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2310.20436
+  tags: auto

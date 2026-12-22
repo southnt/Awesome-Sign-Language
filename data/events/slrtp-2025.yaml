@@ -1,0 +1,18 @@
+id: slrtp-2025
+name: SLRTP 2025
+full_name: The 3rd Workshop on Sign Language Recognition, Translation and Production
+category: workshop
+scope: sign-language
+parent: CVPR 2025
+year: 2025
+location: Nashville, USA
+start: '2025-06-12'
+end: '2025-06-12'
+website: https://slrtpworkshop.github.io/
+deadlines: []
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://slrtpworkshop.github.io/
+  note: Past edition; its past deadlines are omitted. Latest edition found; the site mentions no 2026 or 2027 edition.

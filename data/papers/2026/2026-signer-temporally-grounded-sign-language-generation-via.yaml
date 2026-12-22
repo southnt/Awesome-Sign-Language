@@ -1,0 +1,22 @@
+id: 2026-signer-temporally-grounded-sign-language-generation-via
+title: 'SIGNER: Temporally Grounded Sign Language Generation via Time-Resolved Conditioning'
+authors:
+- Taeryung Lee
+- Hyeongjin Nam
+- Gyeongsik Moon
+- Kyoung Mu Lee
+year: 2026
+venue: ECCV
+category: production
+links:
+  arxiv: '2506.07460'
+  paper: https://eccv.ecva.net/virtual/2026/poster/4313
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2506.07460
+  tags: auto

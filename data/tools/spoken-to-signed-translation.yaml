@@ -1,0 +1,15 @@
+id: spoken-to-signed-translation
+name: spoken-to-signed-translation
+category: modelling
+about: Text-to-gloss-to-pose-to-video pipeline
+license: MIT
+links:
+  code: https://github.com/sign-language-processing/spoken-to-signed-translation
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/sign-language-processing/spoken-to-signed-translation
+  note: Repository found through the GitHub API, not archived.

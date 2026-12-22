@@ -1,0 +1,25 @@
+id: 2022-keypoint-based-sign-language-translation-without-glosses
+title: Keypoint based Sign Language Translation without Glosses
+authors:
+- Youngmin Kim
+- Minji Kwak
+- Dain Lee
+- Yeongeun Kim
+- Hyeongboo Baek
+year: 2022
+venue: IEEE Sensors Journals
+category: translation
+tags:
+- gloss-free
+- pose
+links:
+  arxiv: '2204.10511'
+  code: https://github.com/winston1214/Sign-Language-project
+added: '2026-12-22'
+sources:
+- biaofuxmu
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2204.10511
+  tags: auto

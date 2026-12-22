@@ -1,0 +1,17 @@
+id: icassp-2028
+name: ICASSP 2028
+full_name: 2028 IEEE International Conference on Acoustics, Speech, and Signal Processing
+category: conference
+scope: general
+year: 2028
+location: Tokyo, Japan
+start: '2028-05-28'
+end: '2028-06-02'
+website: https://2028.ieeeicassp.org/
+deadlines: []
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-22'
+  url: https://2028.ieeeicassp.org/
+  note: Deadlines not announced.

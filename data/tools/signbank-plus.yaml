@@ -1,0 +1,16 @@
+id: signbank-plus
+name: signbank-plus
+category: notation
+about: SignWriting-based translation dataset
+tags:
+- notation
+links:
+  code: https://github.com/sign-language-processing/signbank-plus
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/sign-language-processing/signbank-plus
+  note: Repository found through the GitHub API, not archived.

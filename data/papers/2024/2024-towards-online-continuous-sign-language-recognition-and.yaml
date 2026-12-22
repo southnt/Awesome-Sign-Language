@@ -1,0 +1,24 @@
+id: 2024-towards-online-continuous-sign-language-recognition-and
+title: Towards Online Continuous Sign Language Recognition and Translation
+authors:
+- Ronglai Zuo
+- Fangyun Wei
+- Brian Mak
+year: 2024
+venue: EMNLP
+category: continuous-recognition
+tags:
+- real-time
+links:
+  paper: https://aclanthology.org/2024.emnlp-main.619/
+  code: https://github.com/FangyunWei/SLRT/tree/main/Online
+  arxiv: '2401.05336'
+added: '2026-12-22'
+sources:
+- guozihang
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

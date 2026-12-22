@@ -1,0 +1,19 @@
+id: 2025-large-language-models-as-sign-language-interfaces
+title: 'Large Language Models as Sign Language Interfaces: Mitigating the Requests of Deaf Users of LLMs in a Hearing-Centric World'
+authors:
+- Mert Inan
+- Anthony Sicilia
+- Malihe Alikhani
+year: 2025
+venue: ACL Findings
+category: community-ethics
+tags:
+- llm
+links:
+  paper: https://openreview.net/forum?id=8HGvHrfFDx
+added: '2026-12-22'
+sources:
+- vipl
+verification:
+  status: imported
+  tags: auto

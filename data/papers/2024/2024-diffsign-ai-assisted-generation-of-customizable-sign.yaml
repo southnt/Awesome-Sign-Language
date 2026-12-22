@@ -1,0 +1,16 @@
+id: 2024-diffsign-ai-assisted-generation-of-customizable-sign
+title: 'DiffSign: AI-Assisted Generation of Customizable Sign Language Videos With Enhanced Realism'
+authors:
+- Sudha Krishnamurthy
+- et al.
+year: 2024
+venue: ECCV
+category: production
+links:
+  arxiv: '2412.03878'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

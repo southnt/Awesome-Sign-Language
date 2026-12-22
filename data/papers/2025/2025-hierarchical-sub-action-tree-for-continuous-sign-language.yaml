@@ -1,0 +1,23 @@
+id: 2025-hierarchical-sub-action-tree-for-continuous-sign-language
+title: Hierarchical Sub-action Tree for Continuous Sign Language Recognition
+authors:
+- Dejie Yang
+- Zhu Xu
+- Xinjie Gao
+- Yang Liu
+year: 2025
+venue: ICME
+category: continuous-recognition
+links:
+  doi: 10.1109/icme59968.2025.11209046
+  arxiv: '2506.20947'
+added: '2026-12-22'
+sources:
+- guozihang
+- seshadri
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2506.20947
+  tags: auto

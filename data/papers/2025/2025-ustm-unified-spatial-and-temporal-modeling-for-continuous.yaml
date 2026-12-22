@@ -1,0 +1,18 @@
+id: 2025-ustm-unified-spatial-and-temporal-modeling-for-continuous
+title: 'USTM: Unified Spatial and Temporal Modeling for Continuous Sign Language Recognition'
+authors:
+- Ahmed Abul Hasanaath
+- Hamzah Luqman
+year: 2025
+venue: arXiv
+category: continuous-recognition
+links:
+  arxiv: '2512.13415'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2512.13415
+  tags: auto

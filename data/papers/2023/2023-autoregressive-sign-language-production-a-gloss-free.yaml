@@ -1,0 +1,19 @@
+id: 2023-autoregressive-sign-language-production-a-gloss-free
+title: 'Autoregressive Sign Language Production: A Gloss-Free Approach with Discrete Representations'
+authors:
+- Eui Jun Hwang
+- et al.
+year: 2023
+venue: arXiv
+category: production
+tags:
+- gloss-free
+- discrete-tokens
+links:
+  arxiv: '2309.12179'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

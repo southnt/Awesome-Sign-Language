@@ -1,0 +1,21 @@
+id: 2024-g2p-ddm-generating-sign-pose-sequence-from-gloss-sequence
+title: 'G2P-DDM: Generating Sign Pose Sequence from Gloss Sequence with Discrete Diffusion Model'
+authors:
+- Pan Xie
+- et al.
+year: 2024
+venue: AAAI
+category: production
+tags:
+- diffusion
+- pose
+links:
+  arxiv: '2208.09141'
+  project: https://slpdiffusier.github.io/g2p-ddm/
+added: '2026-12-22'
+sources:
+- seshadri
+- zecheng
+verification:
+  status: imported
+  tags: auto

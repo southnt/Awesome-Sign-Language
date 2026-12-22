@@ -1,0 +1,11 @@
+id: language-technology-and-accessibility-group-university-of
+name: Language, Technology and Accessibility group, University of Zurich
+category: lab
+about: Ebling's group on language-based assistive technology including sign language processing.
+links:
+  project: https://cl.uzh.ch/en/research-groups/accessibility.html
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported

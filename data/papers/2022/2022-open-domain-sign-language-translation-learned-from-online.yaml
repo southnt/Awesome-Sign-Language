@@ -1,0 +1,24 @@
+id: 2022-open-domain-sign-language-translation-learned-from-online
+title: Open-Domain Sign Language Translation Learned from Online Video
+authors:
+- Bowen Shi
+- Diane Brentari
+- Greg Shakhnarovich
+- Karen Livescu
+year: 2022
+venue: EMNLP
+category: translation
+links:
+  arxiv: '2205.12870'
+  code: https://github.com/chevalierNoir/OpenASL
+  paper: https://aclanthology.org/2022.emnlp-main.427/
+  project: https://github.com/chevalierNoir/OpenASL
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

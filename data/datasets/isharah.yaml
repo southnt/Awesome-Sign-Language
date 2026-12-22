@@ -1,0 +1,19 @@
+id: isharah
+name: Isharah
+category: continuous
+tags:
+- rgb-video
+sign_languages:
+- saudi
+year: 2026
+size: 30,000 videos, 43.2 h
+vocabulary: 1,132 glosses
+signers: '18'
+links:
+  doi: 10.1109/TMM.2026.3664959
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

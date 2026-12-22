@@ -1,0 +1,25 @@
+id: 2026-isharah-selfie-continuous-sign-language-recognition-dataset
+title: 'Isharah-Selfie: Continuous Sign Language Recognition Dataset for One-handed Signing'
+authors:
+- Ahmed Abul Hasanaath
+- Murtadha Aljubran
+- Sarah Alyami
+- Muhammad Haris Khan
+- Hamzah Luqman
+year: 2026
+venue: NeurIPS (D&B)
+category: dataset-benchmark
+sign_languages:
+- saudi
+links:
+  paper: https://openreview.net/forum?id=l3pvG8AHwe
+  arxiv: '2610.33200'
+added: '2026-12-22'
+sources:
+- guozihang
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-11-21'
+  url: https://arxiv.org/abs/2610.33200
+  tags: auto

@@ -1,0 +1,20 @@
+id: 2020-word-level-deep-sign-language-recognition-from-video-a-new
+title: 'Word-level Deep Sign Language Recognition from Video: A New Large-scale Dataset and Methods Comparison'
+authors:
+- Dongxu Li
+- Cristian Rodriguez
+- Xin Yu
+- Hongdong Li
+year: 2020
+venue: WACV
+category: dataset-benchmark
+links:
+  paper: https://openaccess.thecvf.com/content_WACV_2020/html/Li_Word-level_Deep_Sign_Language_Recognition_from_Video_A_New_Large-scale_WACV_2020_paper.html
+  code: https://github.com/dxli94/WLASL
+added: '2026-12-22'
+sources:
+- vipl
+- zecheng
+verification:
+  status: imported
+  tags: auto

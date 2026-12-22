@@ -1,0 +1,33 @@
+id: 2025-meaningful-pose-based-sign-language-evaluation
+title: Meaningful Pose-Based Sign Language Evaluation
+authors:
+- Zifan Jiang
+- Colin Leong
+- Amit Moryossef
+- Oliver Cory
+- Maksym Ivashechkin
+- Neha Tarigopula
+- Biao Zhang
+- Anne Göhring
+- Annette Rios
+- Rico Sennrich
+- Sarah Ebling
+year: 2025
+venue: WMT
+category: dataset-benchmark
+tags:
+- evaluation
+- pose
+links:
+  paper: https://aclanthology.org/2025.wmt-1.4/
+  code: https://github.com/sign-language-processing/pose-evaluation
+  arxiv: '2510.07453'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+verification:
+  status: verified
+  checked: '2026-11-18'
+  url: https://aclanthology.org/2025.wmt-1.4/
+  tags: auto

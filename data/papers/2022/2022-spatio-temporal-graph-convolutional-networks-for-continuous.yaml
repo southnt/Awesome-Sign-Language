@@ -1,0 +1,18 @@
+id: 2022-spatio-temporal-graph-convolutional-networks-for-continuous
+title: Spatio-Temporal Graph Convolutional Networks for Continuous Sign Language Recognition
+authors:
+- Parelli
+- et al.
+year: 2022
+venue: ICASSP
+category: continuous-recognition
+tags:
+- graph-network
+links:
+  doi: 10.1109/icassp43922.2022.9746971
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

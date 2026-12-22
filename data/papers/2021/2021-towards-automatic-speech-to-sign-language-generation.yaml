@@ -1,0 +1,16 @@
+id: 2021-towards-automatic-speech-to-sign-language-generation
+title: Towards Automatic Speech to Sign Language Generation
+authors:
+- Kapoor
+- et al.
+year: 2021
+venue: Interspeech
+category: production
+links:
+  paper: https://www.isca-archive.org/interspeech_2021/kapoor21_interspeech.html
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,20 @@
+id: 2021-word-level-asl-recognition-and-trigger-sign-detection-with
+title: Word-Level ASL Recognition and Trigger Sign Detection with RF Sensors
+authors:
+- Rahman
+- et al.
+year: 2021
+venue: ICASSP
+category: isolated-recognition
+tags:
+- radar
+sign_languages:
+- american
+links:
+  doi: 10.1109/icassp39728.2021.9414063
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

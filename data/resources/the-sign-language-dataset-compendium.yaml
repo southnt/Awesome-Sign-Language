@@ -1,0 +1,11 @@
+id: the-sign-language-dataset-compendium
+name: The Sign Language Dataset Compendium
+category: reference
+about: Hamburg-hosted catalogue of corpora and lexical resources with a language index.
+links:
+  project: https://www.sign-lang.uni-hamburg.de/lr/compendium/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported

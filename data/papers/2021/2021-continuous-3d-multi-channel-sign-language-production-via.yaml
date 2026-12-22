@@ -1,0 +1,26 @@
+id: 2021-continuous-3d-multi-channel-sign-language-production-via
+title: Continuous 3D Multi-Channel Sign Language Production via Progressive Transformers and Mixture Density Networks
+authors:
+- Saunders
+- Camgoz
+- Bowden
+year: 2021
+venue: IJCV
+category: production
+tags:
+- transformer
+- avatar-3d
+links:
+  arxiv: '2103.06982'
+  doi: 10.1007/s11263-021-01457-9
+  code: https://github.com/BenSaunders27/ProgressiveTransformersSLP
+  paper: https://link.springer.com/content/pdf/10.1007/s11263-021-01457-9.pdf
+added: '2026-12-22'
+sources:
+- saunders
+- seshadri
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

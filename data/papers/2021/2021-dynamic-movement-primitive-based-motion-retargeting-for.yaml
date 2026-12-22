@@ -1,0 +1,16 @@
+id: 2021-dynamic-movement-primitive-based-motion-retargeting-for
+title: Dynamic Movement Primitive based Motion Retargeting for Dual-Arm Sign Language Motions
+authors:
+- Liang
+- et al.
+year: 2021
+venue: ICRA
+category: production
+links:
+  doi: 10.1109/icra48506.2021.9561120
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

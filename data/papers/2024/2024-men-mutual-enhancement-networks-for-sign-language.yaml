@@ -1,0 +1,18 @@
+id: 2024-men-mutual-enhancement-networks-for-sign-language
+title: 'MEN: Mutual Enhancement Networks for Sign Language Recognition and Education'
+authors:
+- Liu
+- et al.
+year: 2024
+venue: TNNLS
+category: recognition-other
+tags:
+- education
+links:
+  doi: 10.1109/tnnls.2022.3174031
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

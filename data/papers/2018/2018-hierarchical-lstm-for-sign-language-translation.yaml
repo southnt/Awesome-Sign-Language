@@ -1,0 +1,18 @@
+id: 2018-hierarchical-lstm-for-sign-language-translation
+title: Hierarchical LSTM for Sign Language Translation
+authors:
+- Dan Guo
+- Wengang Zhou
+- Houqiang Li
+- Meng Wang
+year: 2018
+venue: AAAI
+category: translation
+links:
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/12235
+added: '2026-12-22'
+sources:
+- hsing
+verification:
+  status: imported
+  tags: auto

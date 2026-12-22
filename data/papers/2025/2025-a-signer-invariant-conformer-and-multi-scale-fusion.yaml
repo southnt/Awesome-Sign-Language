@@ -1,0 +1,26 @@
+id: 2025-a-signer-invariant-conformer-and-multi-scale-fusion
+title: A Signer-Invariant Conformer and Multi-Scale Fusion Transformer for Continuous Sign Language Recognition
+authors:
+- Md Rezwanul Haque
+- Md. Milon Islam
+- S M Taslim Uddin Raju
+- Fakhri Karray
+year: 2025
+venue: ICCVW
+category: continuous-recognition
+tags:
+- transformer
+- signer-independence
+links:
+  arxiv: '2508.09372'
+  code: https://github.com/rezwanh001/MSLR-Pose86K-CSLR-Isharah
+added: '2026-12-22'
+sources:
+- guozihang
+- seshadri
+- zecheng
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2508.09372
+  tags: auto

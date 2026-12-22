@@ -1,0 +1,27 @@
+id: 2025-signx-continuous-sign-recognition-in-compact-pose-rich
+title: 'SignX: Continuous Sign Recognition in Compact Pose-Rich Latent Space'
+authors:
+- Sen Fang
+- Yalin Feng
+- Chunyu Sui
+- Hongbin Zhong
+- Yanxin Zhang
+- Hongwei Yi
+- Hezhen Hu
+- Dimitris N. Metaxas
+year: 2025
+venue: arXiv
+category: continuous-recognition
+tags:
+- pose
+links:
+  arxiv: '2504.16315'
+added: '2026-12-22'
+sources:
+- guozihang
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2504.16315
+  tags: auto

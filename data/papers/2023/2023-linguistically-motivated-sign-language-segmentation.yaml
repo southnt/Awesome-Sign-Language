@@ -1,0 +1,19 @@
+id: 2023-linguistically-motivated-sign-language-segmentation
+title: Linguistically Motivated Sign Language Segmentation
+authors:
+- Amit Moryossef
+- Zifan Jiang
+- Mathias Müller
+- Sarah Ebling
+- Yoav Goldberg
+year: 2023
+venue: EMNLP Findings
+category: retrieval-segmentation
+links:
+  paper: https://aclanthology.org/2023.findings-emnlp.846/
+added: '2026-12-22'
+sources:
+- vipl
+verification:
+  status: imported
+  tags: auto

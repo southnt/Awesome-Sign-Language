@@ -1,0 +1,22 @@
+id: 2021-spatial-temporal-multi-cue-network-for-sign-language
+title: Spatial-Temporal Multi-Cue Network for Sign Language Recognition and Translation
+authors:
+- Hao Zhou
+- Wengang Zhou
+- Yun Zhou
+- Houqiang Li
+year: 2021
+venue: TMM
+category: translation
+links:
+  arxiv: '2002.03187'
+  paper: https://ieeexplore.ieee.org/document/9354538
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- hsing
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,14 @@
+id: sign-language-datasets
+name: sign-language-datasets
+category: modelling
+about: TFDS loaders for sign language datasets
+links:
+  code: https://github.com/sign-language-processing/datasets
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/sign-language-processing/datasets
+  note: Repository found through the GitHub API, not archived.

@@ -1,0 +1,21 @@
+id: fsboard
+name: FSboard
+category: fingerspelling
+tags:
+- fingerspelling
+sign_languages:
+- american
+year: 2024
+size: over 3 million characters, over 250 h
+signers: 147 paid, consenting Deaf signers
+links:
+  arxiv: '2407.15806'
+  project: https://www.kaggle.com/datasets/googleai/fsboard
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2407.15806
+  tags: auto

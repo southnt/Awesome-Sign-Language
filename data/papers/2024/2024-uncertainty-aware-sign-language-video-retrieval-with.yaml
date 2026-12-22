@@ -1,0 +1,24 @@
+id: 2024-uncertainty-aware-sign-language-video-retrieval-with
+title: Uncertainty-aware sign language video retrieval with probability distribution modeling
+authors:
+- Xuan Wu
+- Hongxiang Li
+- yuanjiang luo
+- Xuxin Cheng
+- Xianwei Zhuang
+- Meng Cao
+- Keren Fu
+year: 2024
+venue: ECCV
+category: retrieval-segmentation
+links:
+  paper: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/06074.pdf
+  code: https://github.com/xua222/UPRet
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

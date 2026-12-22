@@ -1,0 +1,23 @@
+id: 2021-content4all-open-research-sign-language-translation-datasets
+title: Content4All Open Research Sign Language Translation Datasets
+authors:
+- Necati Cihan Camgoz
+- Ben Saunders
+- Guillaume Rochette
+- Marco Giovanelli
+- Giacomo Inches
+- Robin Nachtrab-Ribback
+- Richard Bowden
+year: 2021
+venue: FG
+category: dataset-benchmark
+links:
+  arxiv: '2105.02351'
+added: '2026-12-22'
+sources:
+- biaofuxmu
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2105.02351
+  tags: auto

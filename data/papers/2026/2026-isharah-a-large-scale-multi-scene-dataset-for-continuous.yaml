@@ -1,0 +1,26 @@
+id: 2026-isharah-a-large-scale-multi-scene-dataset-for-continuous
+title: 'Isharah: A Large-Scale Multi-Scene Dataset for Continuous Sign Language Recognition'
+authors:
+- Sarah Alyami
+- Hamzah Luqman
+- Sadam Al-Azani
+- Maad Alowaifeer
+- Yazeed Alharbi
+- Yaser Alonaizan
+year: 2026
+venue: TMM
+category: dataset-benchmark
+sign_languages:
+- saudi
+links:
+  doi: 10.1109/tmm.2026.3664959
+  arxiv: '2506.03615'
+added: '2026-12-22'
+sources:
+- guozihang
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-11-07'
+  url: https://arxiv.org/abs/2506.03615
+  tags: auto

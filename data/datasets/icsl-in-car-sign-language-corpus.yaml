@@ -1,0 +1,17 @@
+id: icsl-in-car-sign-language-corpus
+name: ICSL (In-Car Sign Language Corpus)
+category: continuous
+sign_languages:
+- brazilian
+year: 2026
+size: exceeding 1.5 million frames
+links:
+  arxiv: '2607.11341'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2607.11341
+  tags: auto

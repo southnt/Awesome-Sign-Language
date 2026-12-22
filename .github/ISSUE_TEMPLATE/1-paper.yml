@@ -1,0 +1,92 @@
+name: Suggest a paper
+description: Add a paper about sign language.
+title: '[paper] '
+labels:
+- suggestion
+- paper
+body:
+- type: input
+  attributes:
+    label: Title
+  validations:
+    required: true
+- type: textarea
+  attributes:
+    label: Authors
+    description: Full names in order, comma separated. End with "et al." if you leave some out.
+  validations:
+    required: true
+- type: input
+  attributes:
+    label: Year
+    placeholder: '2026'
+  validations:
+    required: true
+- type: input
+  attributes:
+    label: Venue
+    description: Short name, or arXiv.
+    placeholder: CVPR
+  validations:
+    required: true
+- type: dropdown
+  attributes:
+    label: Category
+    description: The one that fits the main contribution.
+    options:
+    - isolated-recognition (Isolated sign recognition)
+    - continuous-recognition (Continuous sign recognition)
+    - recognition-other (Recognition (general and fingerspelling))
+    - translation (Sign language translation)
+    - production (Sign language production)
+    - retrieval-segmentation (Retrieval, spotting and segmentation)
+    - representation-learning (Pre-training and unified models)
+    - dataset-benchmark (Dataset and benchmark papers)
+    - linguistics (Linguistics, notation and cognition)
+    - community-ethics (Deaf community, ethics and accessibility)
+    - survey (Surveys and overviews)
+  validations:
+    required: true
+- type: input
+  attributes:
+    label: Tags
+    description: Comma separated, optional. The full list is in data/taxonomy.yaml.
+    placeholder: gloss-free, llm
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Sign languages
+    description: Ids from data/taxonomy.yaml, comma separated.
+    placeholder: german, chinese
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: arXiv id
+    description: Give at least one of arXiv id, DOI or paper link.
+    placeholder: '2501.15187'
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: DOI
+    placeholder: 10.1109/...
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Paper link
+    placeholder: https://aclanthology.org/...
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Code link
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Project or dataset page
+  validations:
+    required: false

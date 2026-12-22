@@ -1,0 +1,25 @@
+id: 2026-stable-signer-hierarchical-sign-language-generative-model
+title: 'Stable Signer: Hierarchical Sign Language Generative Model'
+authors:
+- Sen Fang
+- Yalin Feng
+- Hongbin Zhong
+- Yanxin Zhang
+- Dimitris N. Metaxas
+year: 2026
+venue: ACL
+category: production
+links:
+  paper: https://aclanthology.org/2026.acl-long.659/
+  arxiv: '2512.04048'
+  project: https://stablesigner.github.io
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-10-22'
+  url: https://aclanthology.org/2026.acl-long.659/
+  tags: auto

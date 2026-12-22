@@ -1,0 +1,16 @@
+id: 2022-exploring-collection-of-sign-language-videos-through
+title: Exploring Collection of Sign Language Videos through Crowdsourcing
+authors:
+- Bragg
+- et al.
+year: 2022
+venue: CSCW
+category: dataset-benchmark
+links:
+  doi: 10.1145/3555627
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

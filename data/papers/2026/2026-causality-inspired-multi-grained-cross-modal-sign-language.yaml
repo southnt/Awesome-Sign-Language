@@ -1,0 +1,16 @@
+id: 2026-causality-inspired-multi-grained-cross-modal-sign-language
+title: Causality-inspired multi-grained cross-modal sign language retrieval
+authors:
+- Yang
+- et al.
+year: 2026
+venue: CVIU
+category: retrieval-segmentation
+links:
+  doi: 10.1016/j.cviu.2025.104631
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

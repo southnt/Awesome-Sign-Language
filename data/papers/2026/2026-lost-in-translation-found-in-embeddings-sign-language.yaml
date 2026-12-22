@@ -1,0 +1,24 @@
+id: 2026-lost-in-translation-found-in-embeddings-sign-language
+title: 'Lost in Translation, Found in Embeddings: Sign Language Translation and Alignment'
+authors:
+- Youngjoon Jang
+- Liliane Momeni
+- Zifan Jiang
+- Joon Son Chung
+- Gül Varol
+- Andrew Zisserman
+year: 2026
+venue: NeurIPS
+category: translation
+links:
+  paper: https://openreview.net/forum?id=aELeAvEd3r
+  arxiv: '2512.08040'
+added: '2026-12-22'
+sources:
+- seshadri
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2512.08040
+  tags: auto

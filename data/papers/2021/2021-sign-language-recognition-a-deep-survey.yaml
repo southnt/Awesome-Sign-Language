@@ -1,0 +1,17 @@
+id: 2021-sign-language-recognition-a-deep-survey
+title: 'Sign language recognition: A deep survey'
+authors:
+- Razieh Rastgoo
+- Kourosh Kiani
+- Sergio Escalera
+year: 2021
+venue: ESA
+category: survey
+links:
+  paper: https://www.sciencedirect.com/science/article/abs/pii/S095741742030614X
+added: '2026-12-22'
+sources:
+- yxyxyyx
+verification:
+  status: imported
+  tags: auto

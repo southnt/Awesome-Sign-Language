@@ -1,0 +1,25 @@
+id: 2026-from-clips-to-streams-a-unified-framework-for-streaming
+title: 'From Clips to Streams: A Unified Framework for Streaming Sign Language Translation'
+authors:
+- Hoang Quan Dang
+- Xin Shen
+- Yanbin Liu
+- Xin Yu
+- Ling Chen
+year: 2026
+venue: NeurIPS
+category: translation
+tags:
+- real-time
+links:
+  paper: https://openreview.net/forum?id=8cWsEeaaN5
+  arxiv: '2611.00055'
+added: '2026-12-22'
+sources:
+- seshadri
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-11-21'
+  url: https://arxiv.org/abs/2611.00055
+  tags: auto

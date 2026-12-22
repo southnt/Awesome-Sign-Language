@@ -1,0 +1,27 @@
+id: 2024-t2s-gpt-dynamic-vector-quantization-for-autoregressive-sign
+title: 'T2S-GPT: Dynamic Vector Quantization for Autoregressive Sign Language Production from Text'
+authors:
+- Aoxiong Yin
+- Haoyuan Li
+- Kai Shen
+- Siliang Tang
+- Yueting Zhuang
+year: 2024
+venue: ACL
+category: production
+tags:
+- llm
+- discrete-tokens
+links:
+  paper: https://aclanthology.org/2024.acl-long.183/
+  arxiv: '2406.07119'
+  project: https://t2sgpt-demo.yinaoxiong.cn/
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

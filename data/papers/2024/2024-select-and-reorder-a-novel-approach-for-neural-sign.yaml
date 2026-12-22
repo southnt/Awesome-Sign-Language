@@ -1,0 +1,19 @@
+id: 2024-select-and-reorder-a-novel-approach-for-neural-sign
+title: 'Select and Reorder: A Novel Approach for Neural Sign Language Production'
+authors:
+- Walsh
+- et al.
+year: 2024
+venue: LREC-COLING
+category: production
+links:
+  paper: https://aclanthology.org/2024.lrec-main.1266/
+  arxiv: '2404.11532'
+  project: https://t2sgpt-demo.yinaoxiong.cn/
+added: '2026-12-22'
+sources:
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,18 @@
+id: 2024-skim-skeleton-based-isolated-sign-language-recognition-with
+title: 'SKIM: Skeleton-Based Isolated Sign Language Recognition With Part Mixing'
+authors:
+- Lin
+- et al.
+year: 2024
+venue: TMM
+category: isolated-recognition
+tags:
+- pose
+links:
+  doi: 10.1109/tmm.2023.3321502
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

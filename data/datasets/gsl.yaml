@@ -1,0 +1,23 @@
+id: gsl
+name: GSL
+category: continuous
+tags:
+- rgb-video
+- depth
+sign_languages:
+- greek
+year: 2022
+size: 10,295 sentences
+vocabulary: 310 glosses
+signers: '7'
+links:
+  arxiv: '2007.12530'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: partial
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2007.12530
+  tags: auto
+  note: The linked page was read, but it does not name the dataset or state all of its figures.

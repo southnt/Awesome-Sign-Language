@@ -1,0 +1,16 @@
+id: 2024-motion-capture-analysis-of-verb-and-adjective-types-in
+title: Motion Capture Analysis of Verb and Adjective Types in Austrian Sign Language (ÖGS)
+authors:
+- Krebs
+- et al.
+year: 2024
+venue: LREC-COLING
+category: linguistics
+links:
+  paper: https://aclanthology.org/2024.lrec-main.1015/
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

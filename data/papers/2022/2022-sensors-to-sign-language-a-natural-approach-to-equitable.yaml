@@ -1,0 +1,16 @@
+id: 2022-sensors-to-sign-language-a-natural-approach-to-equitable
+title: 'Sensors to Sign Language: A Natural Approach to Equitable Communication'
+authors:
+- Fouts
+- et al.
+year: 2022
+venue: ICASSP
+category: isolated-recognition
+links:
+  doi: 10.1109/icassp43922.2022.9747385
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

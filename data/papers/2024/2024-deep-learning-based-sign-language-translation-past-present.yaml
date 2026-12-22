@@ -1,0 +1,20 @@
+id: 2024-deep-learning-based-sign-language-translation-past-present
+title: 'Deep Learning--Based Sign Language Translation: Past, Present, and Future'
+authors:
+- Lei Zhang
+- Zhenyu Wang
+- Shuaishuai Lian
+- Bingqian Pu
+- Yutao Liu
+- Mingzhe Qin
+year: 2024
+venue: ARC
+category: survey
+links:
+  paper: https://www.arocmag.cn/abs/2025.01.0001
+added: '2026-12-22'
+sources:
+- yxyxyyx
+verification:
+  status: imported
+  tags: auto

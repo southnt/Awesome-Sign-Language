@@ -1,0 +1,22 @@
+id: 2025-greg-geometry-aware-region-refinement-for-sign-language
+title: 'GReg: Geometry-Aware Region Refinement for Sign Language Video Generation'
+authors:
+- Tongkai Shi
+- Lianyu Hu
+- Fanhua Shang
+- Liqing Gao
+- Wei Feng
+year: 2025
+venue: ICCV
+category: production
+tags:
+- photorealistic-video
+links:
+  paper: https://openaccess.thecvf.com/content/ICCV2025/html/Shi_GReg_Geometry-Aware_Region_Refinement_for_Sign_Language_Video_Generation_ICCV_2025_paper.html
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: imported
+  tags: auto

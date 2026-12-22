@@ -1,0 +1,21 @@
+id: 2026-signrr-retrieve-and-refine-real-motion-for-sign-language
+title: 'SignRR: Retrieve and Refine Real Motion for Sign Language Production'
+authors:
+- Fidel Omar Tito Cruz
+- Angie Sanchez Marquina
+- Summy Farfan
+- Gissella Bejarano
+year: 2026
+venue: BMVC
+category: production
+links:
+  arxiv: '2608.28568'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+verification:
+  status: verified
+  checked: '2026-11-21'
+  url: https://arxiv.org/abs/2608.28568
+  tags: auto

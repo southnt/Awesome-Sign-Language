@@ -1,0 +1,21 @@
+id: 2019-deep-gesture-video-generation-with-learning-on-regions-of
+title: Deep Gesture Video Generation With Learning on Regions of Interest
+authors:
+- Cui
+- Cao
+- Pan
+- Zhang
+- Wang
+year: 2019
+venue: TMM
+category: production
+tags:
+- photorealistic-video
+links:
+  paper: https://ieeexplore.ieee.org/document/8936484/media#media
+added: '2026-12-22'
+sources:
+- saunders
+verification:
+  status: imported
+  tags: auto

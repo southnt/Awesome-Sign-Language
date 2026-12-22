@@ -1,0 +1,27 @@
+id: 2022-explore-more-guidance-a-task-aware-instruction-network-for
+title: 'Explore More Guidance: A Task-aware Instruction Network for Sign Language Translation Enhanced with Data Augmentation'
+authors:
+- Yong Cao
+- Wei Li
+- Xianzhi Li
+- Min Chen
+- Guangyong Chen
+- Long Hu
+- Zhengdao Li
+- Hwang Kai
+year: 2022
+venue: NAACL Findings
+category: translation
+tags:
+- data-augmentation
+links:
+  arxiv: '2204.05953'
+  code: https://github.com/yongcaoplus/TIN-SLT
+added: '2026-12-22'
+sources:
+- biaofuxmu
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2204.05953
+  tags: auto

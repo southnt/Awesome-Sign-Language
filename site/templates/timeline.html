@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block main %}
+<section class="hero">
+  <h1>What is coming up in sign language research</h1>
+  <p class="lede">{{ cfg.tagline }}</p>
+  <div class="tl-scroll" tabindex="0" role="region" aria-label="Timeline of sign language events and deadlines for the next 12 months">
+  <div class="tl" style="--today:{{ timeline.today }}%">
+    <div class="tl-axis" aria-hidden="true"><span></span><div>{% for t in timeline.ticks %}<i style="left:{{ t.x }}%">{{ t.label }}</i>{% endfor %}<b style="left:{{ timeline.today }}%">Today</b></div></div>
+    {% for r in timeline.rows %}
+    <div class="tl-row">
+      <a href="{{ r.event.website }}">{{ r.event.name }}</a>
+      <div class="tier">
+        {% for t in timeline.ticks %}<s style="left:{{ t.x }}%"></s>{% endfor %}
+        {% if r.bar %}<span class="bar{{ ' flip' if r.bar.x > 72 }}" style="left:{{ r.bar.x }}%;width:{{ r.bar.w }}%"><em>{{ r.bar.text }}</em></span>{% endif %}
+        {% for d in r.deadlines %}<span class="dl{{ ' flip' if d.x > 72 }}" style="left:{{ d.x }}%"><em>{{ d.text }}</em></span>{% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  </div>
+  <p class="key"><span class="k-dl"></span> submission deadline <span class="k-bar"></span> event dates. Always confirm on the event’s own site. <a href="events.html">All events, including CVPR, ACL and ICIP</a></p>
+</section>
+
+<section class="split">
+  <div>
+    <h2>Latest papers</h2>
+    <ol class="papers short">
+    {% for p in latest[:8] %}
+      <li><h3><a href="{{ main_url(p) }}">{{ p.title }}</a></h3><p class="by">{{ p|authors }}{{ ' / ' if p.authors }}{{ p.venue }} {{ p.year }}</p>{{ m.chips(p, cat.papers, tag, lang) }}</li>
+    {% endfor %}
+    </ol>
+    <p><a class="button" href="papers.html">Browse all {{ db.papers|length }} papers</a></p>
+  </div>
+  <aside>
+    <h2>Papers by category</h2>
+    <ul class="cats">
+    {% for c in tax.categories.papers %}
+      <li><a href="papers.html?cat={{ c.id }}">{{ c.name }}</a><span>{{ count.papers.category[c.id] }}</span></li>
+    {% endfor %}
+    </ul>
+    <h2>Datasets by type</h2>
+    <ul class="cats">
+    {% for c in tax.categories.datasets %}
+      <li><a href="datasets.html?cat={{ c.id }}">{{ c.name }}</a><span>{{ count.datasets.category[c.id] }}</span></li>
+    {% endfor %}
+    </ul>
+    <h2>Something missing?</h2>
+    <p>Fill in a short form, or open a pull request with one small file. <a href="contribute.html">See how</a>.</p>
+  </aside>
+</section>
+{% endblock %}

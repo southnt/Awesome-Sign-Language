@@ -1,0 +1,20 @@
+id: jwsign
+name: JWSign
+category: continuous
+tags:
+- rgb-video
+- multilingual
+sign_languages: []
+year: 2023
+size: 2530 h, 98 sign languages
+signers: '1500'
+links:
+  doi: 10.18653/v1/2023.findings-emnlp.664
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-11-21'
+  url: https://aclanthology.org/2023.findings-emnlp.664/
+  tags: auto

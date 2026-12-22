@@ -1,0 +1,90 @@
+name: Suggest a dataset
+description: Add a sign language dataset, corpus or dictionary.
+title: '[dataset] '
+labels:
+- suggestion
+- dataset
+body:
+- type: input
+  attributes:
+    label: Name
+  validations:
+    required: true
+- type: input
+  attributes:
+    label: Year
+  validations:
+    required: true
+- type: dropdown
+  attributes:
+    label: Category
+    options:
+    - isolated (Isolated signs)
+    - continuous (Continuous signing and translation)
+    - fingerspelling (Fingerspelling and alphabet)
+    - lexicon-corpus (Lexicons and linguistic corpora)
+    - motion-production (3D motion and production)
+  validations:
+    required: true
+- type: input
+  attributes:
+    label: Sign languages
+    description: Ids from data/taxonomy.yaml, comma separated.
+    placeholder: german
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Tags
+    description: Comma separated, optional. The full list is in data/taxonomy.yaml.
+    placeholder: rgb-video, pose
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Size
+    description: As the official page states it.
+    placeholder: 10,000 clips, 25 h
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Vocabulary
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Signers
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Licence
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Project or dataset page
+    description: Give at least one link.
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: arXiv id
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: DOI
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Paper link
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Code link
+  validations:
+    required: false

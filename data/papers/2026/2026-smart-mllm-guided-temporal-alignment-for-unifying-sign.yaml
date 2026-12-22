@@ -1,0 +1,24 @@
+id: 2026-smart-mllm-guided-temporal-alignment-for-unifying-sign
+title: 'SMART: MLLM-guided Temporal Alignment for Unifying Sign Language Recognition and Spotting'
+authors:
+- Eunjee Choi
+- JungHoon Sung
+- Seongwhan Cho
+- Chu Xin
+- Younggeun Choi
+year: 2026
+venue: BMVC
+category: retrieval-segmentation
+tags:
+- llm
+links:
+  arxiv: '2608.25493'
+added: '2026-12-22'
+sources:
+- guozihang
+- vipl
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2608.25493
+  tags: auto

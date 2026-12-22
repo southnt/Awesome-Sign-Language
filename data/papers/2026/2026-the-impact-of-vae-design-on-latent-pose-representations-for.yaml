@@ -1,0 +1,23 @@
+id: 2026-the-impact-of-vae-design-on-latent-pose-representations-for
+title: The Impact of VAE Design on Latent Pose Representations for Diffusion-based Sign Language Production
+authors:
+- Guilhem Fauré
+- Mostafa Sadeghi
+- Sam Bigeard
+- Slim Ouni
+year: 2026
+venue: CVPR
+category: production
+tags:
+- diffusion
+- pose
+links:
+  arxiv: '2606.22959'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2606.22959
+  tags: auto

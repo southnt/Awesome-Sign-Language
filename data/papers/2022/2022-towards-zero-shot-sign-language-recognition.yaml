@@ -1,0 +1,18 @@
+id: 2022-towards-zero-shot-sign-language-recognition
+title: Towards Zero-Shot Sign Language Recognition
+authors:
+- Bilge
+- et al.
+year: 2022
+venue: TPAMI
+category: isolated-recognition
+tags:
+- low-resource
+links:
+  doi: 10.1109/tpami.2022.3143074
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,18 @@
+id: 2026-no-blind-alignment-but-generation-a-different-view-of
+title: 'No blind alignment but generation: A different view of continuous sign language recognition based on diffusion'
+authors:
+- Geng
+- et al.
+year: 2026
+venue: PR
+category: continuous-recognition
+tags:
+- diffusion
+links:
+  doi: 10.1016/j.patcog.2025.111960
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

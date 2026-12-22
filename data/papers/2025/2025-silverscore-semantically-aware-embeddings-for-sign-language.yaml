@@ -1,0 +1,22 @@
+id: 2025-silverscore-semantically-aware-embeddings-for-sign-language
+title: 'SiLVERScore: Semantically-Aware Embeddings for Sign Language Generation Evaluation'
+authors:
+- Saki Imai
+- Mert İnan
+- Anthony Sicilia
+- Malihe Alikhani
+year: 2025
+venue: RANLP
+category: dataset-benchmark
+tags:
+- evaluation
+links:
+  arxiv: '2509.03791'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2509.03791
+  tags: auto

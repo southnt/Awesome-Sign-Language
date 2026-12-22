@@ -1,0 +1,18 @@
+<!-- Generated from data/ by scripts/build.py. Do not edit by hand. -->
+
+# Datasets
+
+✓ means the entry was compared with its official page. An empty cell means nobody has filled it in yet, not that the value does not exist. [Back to the README](../README.md)
+
+{% for c in tax.categories.datasets %}
+## {{ c.name }}
+
+{{ c.about }}
+
+| Dataset | Year | Sign language | Size | Vocabulary | Signers | Licence |
+|---|---:|---|---|---|---|---|
+{% for d in db.datasets if d.category == c.id %}
+| [{{ d.name|md }}]({{ (d.links.project or main_url(d))|md_url if d.links.project is defined else main_url(d)|md_url }}){{ ' ✓' if d.verification.status == 'verified' }} | {{ d.year }} | {% for s in d.sign_languages %}{{ lang[s].abbr }}{{ ', ' if not loop.last }}{% endfor %} | {{ d.size|default('')|md }} | {{ d.vocabulary|default('')|md }} | {{ d.signers|default('')|md }} | {{ d.license|default('')|md }} |
+{% endfor %}
+
+{% endfor %}

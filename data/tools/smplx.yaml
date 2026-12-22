@@ -1,0 +1,14 @@
+id: smplx
+name: smplx
+category: pose
+about: SMPL-X body model
+links:
+  code: https://github.com/vchoutas/smplx
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/vchoutas/smplx
+  note: Repository found through the GitHub API, not archived.

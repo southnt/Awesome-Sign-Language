@@ -1,0 +1,27 @@
+id: 2025-sign-idd-iconicity-disentangled-diffusion-for-sign-language
+title: 'Sign-IDD: Iconicity Disentangled Diffusion for Sign Language Production'
+authors:
+- Shengeng Tang
+- Jiayi He
+- Dan Guo
+- Yanyan Wei
+- Feng Li
+- Richang Hong
+year: 2025
+venue: AAAI
+category: production
+tags:
+- diffusion
+links:
+  arxiv: '2412.13609'
+  code: https://github.com/NaVi-start/Sign-IDD
+added: '2026-12-22'
+sources:
+- seshadri
+- yclinhh
+- zecheng
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2412.13609
+  tags: auto

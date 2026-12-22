@@ -1,0 +1,25 @@
+id: 2026-signpr-a-progressive-vector-quantized-diffusion-framework
+title: 'SignPR: A Progressive Vector-Quantized Diffusion Framework for Sign Language Production'
+authors:
+- Xiao Liu
+- Shiwei Gan
+- Yafeng Yin
+- Bowen Guo
+- Zhiwei Jiang
+- Shunmei Meng
+- Lei Xie
+- Sanglu Lu
+year: 2026
+venue: CVPR
+category: production
+tags:
+- diffusion
+links:
+  paper: https://cvpr.thecvf.com/virtual/2026/poster/38631
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: imported
+  tags: auto

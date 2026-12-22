@@ -1,0 +1,28 @@
+id: 2023-cvt-slr-contrastive-visual-textual-transformation-for-sign
+title: 'CVT-SLR: Contrastive Visual-Textual Transformation for Sign Language Recognition with Variational Alignment'
+authors:
+- Jiangbin Zheng
+- Yile Wang
+- Cheng Tan
+- Siyuan Li
+- Ge Wang
+- Jun Xia
+- Yidong Chen
+- Stan Li
+year: 2023
+venue: CVPR
+category: isolated-recognition
+tags:
+- contrastive
+links:
+  paper: https://openaccess.thecvf.com/content/CVPR2023/html/Zheng_CVT-SLR_Contrastive_Visual-Textual_Transformation_for_Sign_Language_Recognition_With_Variational_CVPR_2023_paper.html
+  arxiv: '2303.05725'
+  code: https://github.com/binbinjiang/CVT-SLR
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

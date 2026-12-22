@@ -1,0 +1,18 @@
+id: 2023-sign-language-to-text-dictionary-with-lightweight
+title: Sign Language-to-Text Dictionary with Lightweight Transformer Models
+authors:
+- Fink
+- et al.
+year: 2023
+venue: IJCAI (AI for Good)
+category: isolated-recognition
+tags:
+- transformer
+links:
+  paper: https://www.ijcai.org/proceedings/2023/662
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

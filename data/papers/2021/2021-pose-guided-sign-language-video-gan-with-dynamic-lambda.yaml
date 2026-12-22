@@ -1,0 +1,20 @@
+id: 2021-pose-guided-sign-language-video-gan-with-dynamic-lambda
+title: Pose-Guided Sign Language Video GAN with Dynamic Lambda
+authors:
+- Kissel
+- Kümmel
+- Ritter
+- Hildebrand
+year: 2021
+venue: arXiv
+category: production
+tags:
+- pose
+links:
+  arxiv: '2105.02742'
+added: '2026-12-22'
+sources:
+- saunders
+verification:
+  status: imported
+  tags: auto

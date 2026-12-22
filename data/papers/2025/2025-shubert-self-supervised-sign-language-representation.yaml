@@ -1,0 +1,27 @@
+id: 2025-shubert-self-supervised-sign-language-representation
+title: 'SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction'
+authors:
+- Shester Gueuwou
+- Xiaodan Du
+- Greg Shakhnarovich
+- Karen Livescu
+- Alexander H. Liu
+year: 2025
+venue: ACL
+category: representation-learning
+tags:
+- self-supervised
+links:
+  paper: https://aclanthology.org/2025.acl-long.1397/
+  code: https://github.com/ShesterG/SHuBERT
+  arxiv: '2411.16765'
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: verified
+  checked: '2026-11-26'
+  url: https://aclanthology.org/2025.acl-long.1397/
+  tags: auto

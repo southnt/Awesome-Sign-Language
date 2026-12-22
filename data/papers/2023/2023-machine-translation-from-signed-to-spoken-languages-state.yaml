@@ -1,0 +1,19 @@
+id: 2023-machine-translation-from-signed-to-spoken-languages-state
+title: 'Machine translation from signed to spoken languages: state of the art and challenges'
+authors:
+- Mathieu De Coster
+- Dimitar Shterionov
+- Mieke Van Herreweghe
+- Joni Dambre
+year: 2023
+venue: Universal Access in the Information Society
+category: survey
+links:
+  arxiv: '2202.03086'
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- hsing
+verification:
+  status: imported
+  tags: auto

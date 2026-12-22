@@ -1,0 +1,18 @@
+id: 2022-phonology-recognition-in-american-sign-language
+title: Phonology Recognition in American Sign Language
+authors:
+- Tavella
+- et al.
+year: 2022
+venue: ICASSP
+category: isolated-recognition
+sign_languages:
+- american
+links:
+  doi: 10.1109/icassp43922.2022.9747212
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

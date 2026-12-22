@@ -1,0 +1,15 @@
+id: 2022-signing-outside-the-studio-benchmarking-background
+title: 'Signing Outside the Studio: Benchmarking Background Robustness for Continuous Sign Language Recognition'
+authors: []
+year: 2022
+venue: BMVC
+category: continuous-recognition
+links:
+  paper: https://bmvc2022.mpi-inf.mpg.de/322/
+  code: https://github.com/art-jang/Signing-Outside-the-Studio
+added: '2026-12-22'
+sources:
+- zecheng
+verification:
+  status: imported
+  tags: auto

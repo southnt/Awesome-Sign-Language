@@ -1,0 +1,24 @@
+id: 2027-mv-sign-multi-view-3d-motion-integration-and-enhanced-text
+title: 'MV-Sign: Multi-View 3D Motion Integration and Enhanced Text-to-Motion Conditioning for Sign Language Production'
+authors:
+- Singyu Muk
+- Kaustubh Kundu
+- Kunyuan Xie
+- Weijie Wang
+- Kalin Stefanov
+year: 2027
+venue: WACV
+category: production
+tags:
+- avatar-3d
+- multi-view
+links:
+  arxiv: '2611.07811'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-11-21'
+  url: https://arxiv.org/abs/2611.07811
+  tags: auto

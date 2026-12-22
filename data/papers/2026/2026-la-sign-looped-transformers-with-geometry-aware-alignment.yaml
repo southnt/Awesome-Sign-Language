@@ -1,0 +1,23 @@
+id: 2026-la-sign-looped-transformers-with-geometry-aware-alignment
+title: 'LA-Sign: Looped Transformers with Geometry-aware Alignment for Skeleton-based Sign Language Recognition'
+authors:
+- Muxin Pu
+- Mei Kuan Lim
+- Chun Yong Chong
+- Chen Change Loy
+year: 2026
+venue: arXiv
+category: recognition-other
+tags:
+- transformer
+- pose
+links:
+  arxiv: '2603.29057'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2603.29057
+  tags: auto

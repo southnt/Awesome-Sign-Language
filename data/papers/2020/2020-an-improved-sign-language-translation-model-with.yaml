@@ -1,0 +1,14 @@
+id: 2020-an-improved-sign-language-translation-model-with
+title: An Improved Sign Language Translation Model with Explainable Adaptations for Processing Long Sign Sentences
+authors: []
+year: 2020
+venue: Computational Intelligence and Neuroscience
+category: translation
+links:
+  paper: https://www.hindawi.com/journals/cin/2020/8816125/
+added: '2026-12-22'
+sources:
+- biaofuxmu
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,20 @@
+id: 2026-beyond-temporal-overlap-consumer-aware-evaluation-of-sign
+title: 'Beyond Temporal Overlap: Consumer-Aware Evaluation of Sign-Language Segmentation across Three Corpora'
+authors:
+- Guohou Zhang
+- Kalin Stefanov
+year: 2026
+venue: arXiv
+category: dataset-benchmark
+tags:
+- evaluation
+links:
+  arxiv: '2611.00823'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-11-21'
+  url: https://arxiv.org/abs/2611.00823
+  tags: auto

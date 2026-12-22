@@ -1,0 +1,20 @@
+id: 2026-asl-educators-perspectives-on-ai-for-enhancing-student
+title: ASL Educators' Perspectives on AI for Enhancing Student Learning in American Sign Language Education
+authors:
+- Hassan
+- et al.
+year: 2026
+venue: CHI
+category: community-ethics
+tags:
+- education
+sign_languages:
+- american
+links:
+  doi: 10.1145/3772318.3791928
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

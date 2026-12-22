@@ -1,0 +1,24 @@
+id: 2021-fingerspelling-detection-in-american-sign-language
+title: Fingerspelling Detection in American Sign Language
+authors:
+- Bowen Shi
+- Diane Brentari
+- Greg Shakhnarovich
+- Karen Livescu
+year: 2021
+venue: CVPR
+category: recognition-other
+tags:
+- fingerspelling
+sign_languages:
+- american
+links:
+  arxiv: '2104.01291'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+verification:
+  status: imported
+  tags: auto

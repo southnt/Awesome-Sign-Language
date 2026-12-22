@@ -1,0 +1,22 @@
+id: 2025-pose-based-sign-language-spotting-via-an-end-to-end-encoder
+title: Pose-Based Sign Language Spotting via an End-to-End Encoder Architecture
+authors:
+- Samuel Ebimobowei Johnny
+- Blessed Guda
+- Emmanuel Enejo Aaron
+- Assane Gueye
+year: 2025
+venue: WSLP
+category: retrieval-segmentation
+tags:
+- pose
+links:
+  arxiv: '2512.08738'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2512.08738
+  tags: auto

@@ -1,0 +1,16 @@
+id: 2023-unraveling-a-decade-a-comprehensive-survey-on-isolated-sign
+title: 'Unraveling a decade: A comprehensive survey on isolated sign language recognition'
+authors:
+- Noha Sarhan
+- Simone Frintrop
+year: 2023
+venue: CVPR
+category: survey
+links:
+  paper: https://openaccess.thecvf.com/content/ICCV2023W/AMFG/html/Sarhan_Unraveling_a_Decade_A_Comprehensive_Survey_on_Isolated_Sign_Language_ICCVW_2023_paper.html
+added: '2026-12-22'
+sources:
+- yxyxyyx
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,25 @@
+id: 2026-recognising-bsl-fingerspelling-in-continuous-signing
+title: Recognising BSL Fingerspelling in Continuous Signing Sequences
+authors:
+- Alyssa Chan
+- Taein Kwon
+- Andrew Zisserman
+year: 2026
+venue: BMVC
+category: recognition-other
+tags:
+- fingerspelling
+sign_languages:
+- british
+links:
+  arxiv: '2603.19523'
+  code: https://github.com/chan-alyssa/Fingerspelling-Recognition
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2603.19523
+  tags: auto

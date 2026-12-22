@@ -1,0 +1,18 @@
+id: 2024-slowfast-network-for-continuous-sign-language-recognition
+title: Slowfast Network for Continuous Sign Language Recognition
+authors:
+- Ahn
+- et al.
+year: 2024
+venue: ICASSP
+category: continuous-recognition
+links:
+  doi: 10.1109/icassp48485.2024.10445841
+  arxiv: '2309.12304'
+added: '2026-12-22'
+sources:
+- guozihang
+- yclinhh
+verification:
+  status: imported
+  tags: auto

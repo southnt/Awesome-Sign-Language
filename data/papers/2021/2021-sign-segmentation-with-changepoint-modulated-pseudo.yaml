@@ -1,0 +1,16 @@
+id: 2021-sign-segmentation-with-changepoint-modulated-pseudo
+title: Sign Segmentation with Changepoint-Modulated Pseudo-Labelling
+authors:
+- Katrin Renz
+- et al.
+year: 2021
+venue: CVPRW
+category: retrieval-segmentation
+links:
+  arxiv: '2104.13817'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

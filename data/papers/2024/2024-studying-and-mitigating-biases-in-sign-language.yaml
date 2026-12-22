@@ -1,0 +1,18 @@
+id: 2024-studying-and-mitigating-biases-in-sign-language
+title: Studying and Mitigating Biases in Sign Language Understanding Models
+authors:
+- Katherine Atwell
+- Danielle Bragg
+- Malihe Alikhani
+year: 2024
+venue: EMNLP
+category: community-ethics
+links:
+  paper: https://aclanthology.org/2024.emnlp-main.17/
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: imported
+  tags: auto

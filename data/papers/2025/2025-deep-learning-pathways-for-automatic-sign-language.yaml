@@ -1,0 +1,20 @@
+id: 2025-deep-learning-pathways-for-automatic-sign-language
+title: Deep learning pathways for automatic sign language processing
+authors:
+- Mukhiddin Toshpulatov
+- Wookey Lee
+- Jaesung Jun
+- Suan Lee
+year: 2025
+venue: PR
+category: survey
+links:
+  doi: 10.1016/j.patcog.2025.111475
+  paper: https://www.sciencedirect.com/science/article/pii/S0031320325001359
+added: '2026-12-22'
+sources:
+- yclinhh
+- yxyxyyx
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,22 @@
+id: 2024-sign-language-recognition-and-translation-methods-promote
+title: 'Sign Language Recognition and Translation Methods Promote Sign Language Education: A Review'
+authors:
+- Jingchen Zou
+- Jianqiang Li
+- Jing Tang
+- Yuning Huang
+- Shujie Ding
+- Xi Xu
+year: 2024
+venue: SMC
+category: survey
+tags:
+- education
+links:
+  paper: https://ieeexplore.ieee.org/abstract/document/10831194
+added: '2026-12-22'
+sources:
+- yxyxyyx
+verification:
+  status: imported
+  tags: auto

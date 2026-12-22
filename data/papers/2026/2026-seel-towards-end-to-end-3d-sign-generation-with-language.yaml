@@ -1,0 +1,24 @@
+id: 2026-seel-towards-end-to-end-3d-sign-generation-with-language
+title: 'SEEL: Towards End-to-End 3D Sign Generation with Language Models'
+authors:
+- Ronglai Zuo
+- Fei Ni
+- Junpeng Jing
+- Rolandos Alexandros Potamias
+- Jiankang Deng
+- Stefanos Zafeiriou
+year: 2026
+venue: arXiv
+category: production
+tags:
+- avatar-3d
+links:
+  arxiv: '2611.33588'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-01'
+  url: https://arxiv.org/abs/2611.33588
+  tags: auto

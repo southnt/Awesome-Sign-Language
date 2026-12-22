@@ -1,0 +1,11 @@
+id: linguistic-and-assistive-technologies-laboratory-rit
+name: Linguistic and Assistive Technologies Laboratory, RIT
+category: lab
+about: Computational linguistics and accessibility lab directed by Huenerfauth.
+links:
+  project: https://latlab.ist.rit.edu/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported

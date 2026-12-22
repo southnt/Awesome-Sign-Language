@@ -1,0 +1,23 @@
+id: 2026-sign-language-recognition-in-the-age-of-llms
+title: Sign Language Recognition in the Age of LLMs
+authors:
+- Vaclav Javorek
+- Jakub Honzik
+- Ivan Gruber
+- Tomas Zelezny
+- Marek Hruz
+year: 2026
+venue: CVPRW
+category: translation
+tags:
+- llm
+links:
+  arxiv: '2604.11225'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2604.11225
+  tags: auto

@@ -1,0 +1,14 @@
+id: sign-vq
+name: sign-vq
+category: modelling
+about: Vector quantizer for MediaPipe sign poses
+links:
+  code: https://github.com/sign-language-processing/sign-vq
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/sign-language-processing/sign-vq
+  note: Repository found through the GitHub API, not archived.

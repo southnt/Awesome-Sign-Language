@@ -1,0 +1,20 @@
+id: 2026-signdpo-multi-level-direct-preference-optimisation-for
+title: 'SignDPO: Multi-level Direct Preference Optimisation for Skeleton-based Gloss-free Sign Language Translation'
+authors:
+- Pu
+- et al.
+year: 2026
+venue: ACM MM
+category: translation
+tags:
+- gloss-free
+- reinforcement-learning
+- pose
+links:
+  doi: 10.1145/3767308.3835728
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

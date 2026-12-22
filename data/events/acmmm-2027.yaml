@@ -1,0 +1,17 @@
+id: acmmm-2027
+name: ACM MM 2027
+full_name: ACM International Conference on Multimedia 2027
+category: conference
+scope: general
+year: 2027
+location: Hong Kong
+start: '2027-11-08'
+end: '2027-11-12'
+website: https://2027.acmmm.org/
+deadlines: []
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-21'
+  url: https://2027.acmmm.org/
+  note: Submission deadlines not announced.

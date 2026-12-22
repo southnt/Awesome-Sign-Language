@@ -1,0 +1,15 @@
+id: signeval-2026
+name: SignEval 2026
+full_name: SignEval 2026 Challenge
+category: shared-task
+scope: sign-language
+parent: mslr-2026
+year: 2026
+website: https://m-slrt.github.io/MSLR2026/
+deadlines: []
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content/CVPR2026W/MSLR/papers/Hasanaath_SignEval_2026_Challenge_Results_CVPRW_2026_paper.pdf
+  note: 'Past. Tracks: continuous SLR (Isharah, Saudi SL) and radar-only isolated SLR (MultiMeDaLIS, Italian SL). Timeline not readable on the challenge site or Kaggle. Results paper is a stored copy of unknown date.'

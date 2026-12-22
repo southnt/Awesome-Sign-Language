@@ -1,0 +1,26 @@
+id: 2025-kd-mslrt-lightweight-sign-language-recognition-model-based
+title: 'KD-MSLRT: Lightweight Sign Language Recognition Model Based on Mediapipe and 3D to 1D Knowledge Distillation'
+authors:
+- Yulong Li
+- Bolin Ren
+- Ke Hu
+- Changyuan Liu
+- Zhengyong Jiang
+- Kang Dang
+- Jionglong Su
+year: 2025
+venue: AAAI
+category: continuous-recognition
+tags:
+- knowledge-distillation
+- avatar-3d
+links:
+  arxiv: '2501.02321'
+added: '2026-12-22'
+sources:
+- zecheng
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2501.02321
+  tags: auto

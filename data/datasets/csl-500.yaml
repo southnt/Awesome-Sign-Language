@@ -1,0 +1,21 @@
+id: csl-500
+name: CSL-500
+category: isolated
+tags:
+- rgb-video
+- depth
+- pose
+sign_languages:
+- chinese
+year: 2018
+size: 125,000 videos
+vocabulary: 500 words
+signers: '50'
+links:
+  doi: 10.1109/TCSVT.2018.2870740
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

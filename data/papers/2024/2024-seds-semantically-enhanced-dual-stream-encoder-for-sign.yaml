@@ -1,0 +1,19 @@
+id: 2024-seds-semantically-enhanced-dual-stream-encoder-for-sign
+title: 'SEDS: Semantically Enhanced Dual-Stream Encoder for Sign Language Retrieval'
+authors:
+- Zhou
+- et al.
+year: 2024
+venue: ACM MM
+category: retrieval-segmentation
+links:
+  arxiv: '2407.16394'
+  code: https://github.com/longtaojiang/SEDS
+added: '2026-12-22'
+sources:
+- seshadri
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,19 @@
+id: 2022-changing-the-representation-examining-language
+title: 'Changing the Representation: Examining Language Representation for Neural Sign Language Production'
+authors:
+- Walsh
+- Saunders
+- Bowden
+year: 2022
+venue: SLTAT
+category: production
+links:
+  paper: https://openresearch.surrey.ac.uk/esploro/outputs/conferencePaper/Changing-the-Representation-Examining-Language-Representation/99652965902346
+  arxiv: '2210.06312'
+added: '2026-12-22'
+sources:
+- saunders
+- seshadri
+verification:
+  status: imported
+  tags: auto

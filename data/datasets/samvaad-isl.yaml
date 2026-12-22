@@ -1,0 +1,20 @@
+id: samvaad-isl
+name: Samvaad_ISL
+category: fingerspelling
+tags:
+- fingerspelling
+sign_languages:
+- indian
+year: 2026
+size: roughly 150–200 videos per letter (words); about six images per character
+license: Creative Commons Attribution
+links:
+  project: https://ieee-dataport.org/documents/samvaadisl-multi-modal-indian-sign-language-dataset
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://ieee-dataport.org/documents/samvaadisl-multi-modal-indian-sign-language-dataset
+  tags: auto

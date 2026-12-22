@@ -1,0 +1,22 @@
+id: 2025-improving-handshape-representations-for-sign-language
+title: 'Improving Handshape Representations for Sign Language Processing: A Graph Neural Network Approach'
+authors:
+- Alessa Carbo
+- Eric Nalisnick
+year: 2025
+venue: EMNLP
+category: representation-learning
+tags:
+- graph-network
+- handshape
+links:
+  paper: https://aclanthology.org/2025.emnlp-main.1483/
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-10-21'
+  url: https://aclanthology.org/2025.emnlp-main.1483/
+  tags: auto

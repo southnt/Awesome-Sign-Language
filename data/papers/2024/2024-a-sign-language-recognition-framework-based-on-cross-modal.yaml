@@ -1,0 +1,16 @@
+id: 2024-a-sign-language-recognition-framework-based-on-cross-modal
+title: A Sign Language Recognition Framework Based on Cross-Modal Complementary Information Fusion
+authors:
+- Zhang
+- et al.
+year: 2024
+venue: TMM
+category: isolated-recognition
+links:
+  doi: 10.1109/tmm.2024.3377095
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

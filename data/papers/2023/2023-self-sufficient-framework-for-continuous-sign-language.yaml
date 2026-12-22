@@ -1,0 +1,18 @@
+id: 2023-self-sufficient-framework-for-continuous-sign-language
+title: Self-Sufficient Framework for Continuous Sign Language Recognition
+authors:
+- Jang
+- et al.
+year: 2023
+venue: ICASSP
+category: continuous-recognition
+links:
+  doi: 10.1109/icassp49357.2023.10095732
+  arxiv: '2303.11771'
+added: '2026-12-22'
+sources:
+- guozihang
+- yclinhh
+verification:
+  status: imported
+  tags: auto

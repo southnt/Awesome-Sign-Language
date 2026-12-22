@@ -1,0 +1,20 @@
+id: 2022-openhands-making-sign-language-recognition-accessible-with
+title: 'OpenHands: Making Sign Language Recognition Accessible with Pose-based Pretrained Models across Languages'
+authors:
+- Selvaraj
+- et al.
+year: 2022
+venue: ACL
+category: representation-learning
+tags:
+- accessibility
+- pose
+links:
+  paper: https://aclanthology.org/2022.acl-long.150/
+  code: https://github.com/AI4Bharat/OpenHands
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

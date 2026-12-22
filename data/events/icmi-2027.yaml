@@ -1,0 +1,17 @@
+id: icmi-2027
+name: ICMI 2027
+full_name: 29th ACM International Conference on Multimodal Interaction
+category: conference
+scope: general
+year: 2027
+location: Rapperswil-Jona, Switzerland
+start: '2027-10-04'
+end: '2027-10-08'
+website: https://icmi.acm.org/2027/
+deadlines: []
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-22'
+  url: https://icmi.acm.org/2027/
+  note: No deadlines readable on the page.

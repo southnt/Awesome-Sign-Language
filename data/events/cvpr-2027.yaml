@@ -1,0 +1,34 @@
+id: cvpr-2027
+name: CVPR 2027
+full_name: IEEE/CVF Conference on Computer Vision and Pattern Recognition 2027
+category: conference
+scope: general
+year: 2027
+location: Seattle, USA
+start: '2027-06-20'
+end: '2027-06-24'
+website: https://cvpr.thecvf.com/
+deadlines:
+- label: Paper registration
+  date: '2026-11-10'
+  timezone: AoE
+- label: Paper submission
+  date: '2026-11-16'
+  timezone: AoE
+- label: Supplementary material
+  date: '2026-11-23'
+  timezone: AoE
+- label: Rebuttal
+  date: '2027-02-01'
+- label: Notification
+  date: '2027-02-25'
+  timezone: AoE
+- label: Camera-ready
+  date: '2027-04-23'
+  timezone: AoE
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://cvpr.thecvf.com/Conferences/2027/Dates
+  note: Submission closed; workshops 20-21 June, their papers have separate deadlines. City read on the home page.

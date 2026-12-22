@@ -1,0 +1,24 @@
+id: 2026-corpus-augmentation-for-sign-language-translation-via-llm
+title: Corpus Augmentation for Sign Language Translation via LLM-Guided Video Stitching
+authors:
+- Zsolt Robotka
+- Ádám Rák
+- Jalal Al-Afandi
+- András Horváth
+- György Cserey
+year: 2026
+venue: arXiv
+category: translation
+tags:
+- llm
+- data-augmentation
+links:
+  arxiv: '2606.11925'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2606.11925
+  tags: auto

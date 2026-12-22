@@ -1,0 +1,22 @@
+id: 2025-improving-multilingual-sign-language-translation-with
+title: Improving Multilingual Sign Language Translation with Automatically Clustered Language Family Information
+authors:
+- Ruiquan Zhang
+- Cong Hu
+- Pei Yu
+- Yidong Chen
+year: 2025
+venue: COLING
+category: translation
+tags:
+- multilingual
+links:
+  paper: https://aclanthology.org/2025.coling-main.241/
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-11-23'
+  url: https://aclanthology.org/2025.coling-main.241/
+  tags: auto

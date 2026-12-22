@@ -1,0 +1,16 @@
+id: 2025-olmd-orientation-aware-long-term-motion-decoupling-for
+title: 'OLMD: Orientation-aware Long-term Motion Decoupling for Continuous Sign Language Recognition'
+authors:
+- Yu
+- et al.
+year: 2025
+venue: AAAI
+category: continuous-recognition
+links:
+  doi: 10.1609/aaai.v39i9.33052
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

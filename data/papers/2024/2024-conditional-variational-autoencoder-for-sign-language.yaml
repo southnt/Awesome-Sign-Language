@@ -1,0 +1,19 @@
+id: 2024-conditional-variational-autoencoder-for-sign-language
+title: Conditional Variational Autoencoder for Sign Language Translation with Cross-Modal Alignment
+authors:
+- Zhao
+- et al.
+year: 2024
+venue: AAAI
+category: translation
+links:
+  doi: 10.1609/aaai.v38i17.29937
+  arxiv: '2312.15645'
+  code: https://github.com/rzhao-zhsq/CV-SLT
+added: '2026-12-22'
+sources:
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

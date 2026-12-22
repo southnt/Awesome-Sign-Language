@@ -1,0 +1,24 @@
+id: 2024-llms-are-good-sign-language-translators
+title: LLMs are Good Sign Language Translators
+authors:
+- Jia Gong
+- Lin Geng Foo
+- Yixuan He
+- Hossein Rahmani
+- Jun Liu
+year: 2024
+venue: CVPR
+category: translation
+tags:
+- llm
+links:
+  paper: https://openaccess.thecvf.com/content/CVPR2024/html/Gong_LLMs_are_Good_Sign_Language_Translators_CVPR_2024_paper.html
+  arxiv: '2404.00925'
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

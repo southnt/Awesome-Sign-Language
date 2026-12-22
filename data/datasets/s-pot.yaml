@@ -1,0 +1,21 @@
+id: s-pot
+name: S-pot
+category: lexicon-corpus
+tags:
+- rgb-video
+sign_languages:
+- finnish
+year: 2014
+size: 5,539 videos
+vocabulary: 1,211 signs
+signers: '5'
+links:
+  doi: 10.63317/5mv9tjhfyy5j
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://lrec.elra.info/lrec2014-main-377
+  tags: auto

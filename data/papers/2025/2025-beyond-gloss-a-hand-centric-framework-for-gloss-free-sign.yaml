@@ -1,0 +1,26 @@
+id: 2025-beyond-gloss-a-hand-centric-framework-for-gloss-free-sign
+title: 'Beyond Gloss: A Hand-Centric Framework for Gloss-Free Sign Language Translation'
+authors:
+- Sobhan Asasi
+- Mohamed Ilyas Lakhal
+- Ozge Mercanoglu Sincan
+- Richard Bowden
+year: 2025
+venue: BMVC
+category: translation
+tags:
+- gloss-free
+- handshape
+links:
+  paper: https://bmvc2025.bmva.org/proceedings/626/
+  code: https://github.com/elsobhano/BeyondGloss
+  arxiv: '2507.23575'
+added: '2026-12-22'
+sources:
+- vipl
+- zecheng
+verification:
+  status: verified
+  checked: '2026-10-09'
+  url: https://arxiv.org/abs/2507.23575
+  tags: auto

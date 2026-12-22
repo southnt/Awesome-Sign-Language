@@ -1,0 +1,20 @@
+id: 2024-extending-azee-with-non-manual-gesture-rules-for-french
+title: Extending AZee with Non-manual Gesture Rules for French Sign Language
+authors:
+- Challant
+- Filhol
+year: 2024
+venue: LREC-COLING
+category: linguistics
+tags:
+- non-manuals
+sign_languages:
+- french
+links:
+  paper: https://aclanthology.org/2024.lrec-main.614/
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

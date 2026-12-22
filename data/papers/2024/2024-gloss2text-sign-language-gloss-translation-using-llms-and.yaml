@@ -1,0 +1,23 @@
+id: 2024-gloss2text-sign-language-gloss-translation-using-llms-and
+title: 'Gloss2Text: Sign Language Gloss translation using LLMs and Semantically Aware Label Smoothing'
+authors:
+- Pooya Fayyazsanavi
+- Antonios Anastasopoulos
+- Jana Kosecka
+year: 2024
+venue: EMNLP Findings
+category: translation
+tags:
+- gloss-based
+- llm
+links:
+  paper: https://aclanthology.org/2024.findings-emnlp.947/
+  code: https://github.com/pooyafayyaz/Gloss2Text
+  arxiv: '2407.01394'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+verification:
+  status: imported
+  tags: auto

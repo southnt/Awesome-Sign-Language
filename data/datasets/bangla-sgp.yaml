@@ -1,0 +1,17 @@
+id: bangla-sgp
+name: Bangla-SGP
+category: continuous
+sign_languages:
+- bangla
+year: 2025
+size: 1,000 human-annotated sentence-gloss pairs; around 3,000 synthetically generated pairs
+links:
+  arxiv: '2511.08507'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2511.08507
+  tags: auto

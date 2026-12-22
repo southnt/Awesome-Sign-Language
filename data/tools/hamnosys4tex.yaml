@@ -1,0 +1,17 @@
+id: hamnosys4tex
+name: HamNoSys4TeX
+category: notation
+about: HamNoSys in LaTeX
+tags:
+- notation
+license: LPPL-1.3c
+links:
+  code: https://github.com/DGS-Korpus/HamNoSys4TeX
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/DGS-Korpus/HamNoSys4TeX
+  note: Repository found through the GitHub API, not archived.

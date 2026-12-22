@@ -1,0 +1,19 @@
+id: 2025-cslrconformer-a-data-centric-conformer-approach-for
+title: 'CSLRConformer: A Data-Centric Conformer Approach for Continuous Arabic Sign Language Recognition on the Isharah Dataset'
+authors:
+- Fatimah Mohamed Emad Elden
+year: 2025
+venue: arXiv
+category: continuous-recognition
+sign_languages:
+- saudi
+links:
+  arxiv: '2508.01791'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2508.01791
+  tags: auto

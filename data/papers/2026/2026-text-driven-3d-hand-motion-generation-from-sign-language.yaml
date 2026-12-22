@@ -1,0 +1,25 @@
+id: 2026-text-driven-3d-hand-motion-generation-from-sign-language
+title: Text-Driven 3D Hand Motion Generation from Sign Language Data
+authors:
+- Léore Bensabath
+- Mathis Petrovich
+- Gül Varol
+year: 2026
+venue: CVPR
+category: production
+tags:
+- handshape
+- avatar-3d
+links:
+  arxiv: '2508.15902'
+  code: https://github.com/leorebensabath/HandMDM
+  paper: https://openaccess.thecvf.com/content/CVPR2026/html/Bensabath_Text-Driven_3D_Hand_Motion_Generation_from_Sign_Language_Data_CVPR_2026_paper.html
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2508.15902
+  tags: auto

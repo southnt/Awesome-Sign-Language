@@ -1,0 +1,25 @@
+id: 2022-a-simple-multi-modality-transfer-learning-baseline-for-sign
+title: A Simple Multi-Modality Transfer Learning Baseline for Sign Language Translation
+authors:
+- Yutong Chen
+- Fangyun Wei
+- Xiao Sun
+- Zhirong Wu
+- Stephen Lin
+year: 2022
+venue: CVPR
+category: translation
+links:
+  paper: https://openaccess.thecvf.com/content/CVPR2022/html/Chen_A_Simple_Multi-Modality_Transfer_Learning_Baseline_for_Sign_Language_Translation_CVPR_2022_paper.html
+  arxiv: '2203.04287'
+  code: https://github.com/FangyunWei/SLRT
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- hsing
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

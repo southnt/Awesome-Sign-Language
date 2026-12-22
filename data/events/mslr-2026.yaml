@@ -1,0 +1,18 @@
+id: mslr-2026
+name: MSLR 2026
+full_name: 2nd Workshop on Multimodal Sign Language Recognition
+category: workshop
+scope: sign-language
+parent: CVPR 2026
+year: 2026
+location: Denver, USA
+start: '2026-06-03'
+end: '2026-06-03'
+website: https://m-slrt.github.io/MSLR2026/
+deadlines: []
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-07'
+  url: https://cvpr.thecvf.com/virtual/2026/workshop/36106
+  note: Date from the CVPR 2026 page; the workshop site shows no readable dates (script-rendered). No 2027 edition found.

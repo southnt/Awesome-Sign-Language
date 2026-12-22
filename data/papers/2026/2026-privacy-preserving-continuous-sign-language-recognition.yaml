@@ -1,0 +1,18 @@
+id: 2026-privacy-preserving-continuous-sign-language-recognition
+title: Privacy-Preserving Continuous Sign Language Recognition
+authors:
+- Xue
+- et al.
+year: 2026
+venue: TMM
+category: continuous-recognition
+tags:
+- privacy
+links:
+  doi: 10.1109/tmm.2026.3668639
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

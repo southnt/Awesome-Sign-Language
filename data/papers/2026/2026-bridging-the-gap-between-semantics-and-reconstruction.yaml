@@ -1,0 +1,26 @@
+id: 2026-bridging-the-gap-between-semantics-and-reconstruction
+title: 'Bridging the Gap Between Semantics and Reconstruction: Unifying Sign Language Translation and Production'
+authors:
+- Xiao Liu
+- Shiwei Gan
+- Yafeng Yin
+- Jiaxin Yin
+- Bowen Guo
+- Yaqi Sun
+- Zhiwei Jiang
+- Lei Xie
+year: 2026
+venue: ACM MM
+category: production
+links:
+  doi: 10.1145/3767308.3835086
+  arxiv: '2608.09045'
+added: '2026-12-22'
+sources:
+- guozihang
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2608.09045
+  tags: auto

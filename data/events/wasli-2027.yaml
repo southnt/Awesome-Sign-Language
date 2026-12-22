@@ -1,0 +1,27 @@
+id: wasli-2027
+name: WASLI 2027
+full_name: World Association of Sign Language Interpreters Conference 2027
+category: conference
+scope: sign-language
+year: 2027
+location: Abu Dhabi, United Arab Emirates
+start: '2027-09-12'
+end: '2027-09-16'
+website: https://www.wasli2027uae.ae/index.php
+deadlines:
+- label: Abstract submission
+  date: '2027-01-08'
+- label: Notification
+  date: '2027-02-28'
+- label: Presenter confirmation
+  date: '2027-03-28'
+- label: Proceedings papers
+  date: '2027-10-15'
+tags:
+- accessibility
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.wasli2027uae.ae/call-for-submissions.php
+  note: Interpreting practice and research. No timezone stated. Another section of the page gives 15 Dec 2026 for notification and 15 Jan 2027 for confirmation. Conference dates read on the home page.

@@ -1,0 +1,15 @@
+id: 2025-end-to-end-text-to-sign-language-generation-using-multigau
+title: End to End Text to Sign Language Generation using MultiGAU
+authors:
+- Khan
+year: 2025
+venue: ICME
+category: production
+links:
+  doi: 10.1109/icme59968.2025.11209296
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

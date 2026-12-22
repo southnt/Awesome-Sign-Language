@@ -1,0 +1,18 @@
+id: 2025-using-sign-language-production-as-data-augmentation-to
+title: Using Sign Language Production as Data Augmentation to enhance Sign Language Translation
+authors:
+- Harry Walsh
+- et al.
+year: 2025
+venue: arXiv
+category: production
+tags:
+- data-augmentation
+links:
+  arxiv: '2506.09643'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

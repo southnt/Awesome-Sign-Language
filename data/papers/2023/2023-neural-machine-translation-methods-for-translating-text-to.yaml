@@ -1,0 +1,19 @@
+id: 2023-neural-machine-translation-methods-for-translating-text-to
+title: Neural Machine Translation Methods for Translating Text to Sign Language Glosses
+authors:
+- Dele Zhu
+- Vera Czehmann
+- Eleftherios Avramidis
+year: 2023
+venue: ACL
+category: translation
+links:
+  paper: https://aclanthology.org/2023.acl-long.700/
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

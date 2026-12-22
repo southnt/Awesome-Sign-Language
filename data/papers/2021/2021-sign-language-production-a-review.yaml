@@ -1,0 +1,20 @@
+id: 2021-sign-language-production-a-review
+title: 'Sign Language Production: A Review'
+authors:
+- Razieh Rastgoo
+- Kourosh Kiani
+- Sergio Escalera
+- Mohammad Sabokrou
+year: 2021
+venue: CVPR
+category: survey
+links:
+  arxiv: '2103.15910'
+  paper: https://openaccess.thecvf.com/content/CVPR2021W/ChaLearn/html/Rastgoo_Sign_Language_Production_A_Review_CVPRW_2021_paper.html
+added: '2026-12-22'
+sources:
+- seshadri
+- yxyxyyx
+verification:
+  status: imported
+  tags: auto

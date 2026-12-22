@@ -1,0 +1,25 @@
+id: 2020-finehand-learning-hand-shapes-for-american-sign-language
+title: 'FineHand: Learning Hand Shapes for American Sign Language Recognition'
+authors:
+- Al Amin Hosain
+- Panneer Selvam Santhalingam
+- Parth Pathak
+- Huzefa Rangwala
+- Jana Košecká
+year: 2020
+venue: FG
+category: isolated-recognition
+tags:
+- handshape
+sign_languages:
+- american
+links:
+  arxiv: '2003.08753'
+  paper: https://ieeexplore.ieee.org/document/9320289
+added: '2026-12-22'
+sources:
+- vipl
+- zecheng
+verification:
+  status: imported
+  tags: auto

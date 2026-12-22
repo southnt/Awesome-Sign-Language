@@ -1,0 +1,19 @@
+id: 2024-sign-language-recognition-based-on-deep-learning-and-low
+title: Sign language recognition based on deep learning and low-cost handcrafted descriptors
+authors:
+- Alvaro Leandro Cavalcante Carneiro
+- Denis Henrique Pinheiro Salvadeo
+- Lucas de Brito Silva
+year: 2024
+venue: arXiv
+category: continuous-recognition
+links:
+  arxiv: '2408.07244'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2408.07244
+  tags: auto

@@ -1,0 +1,19 @@
+id: 2014-improvement-tracking-dynamic-programming-using-replication
+title: Improvement Tracking Dynamic Programming using Replication Function for Continuous Sign Language Recognition
+authors:
+- S. Ildarabadi
+- M. Ebrahimi
+- H. R. Pourreza
+year: 2014
+venue: arXiv
+category: continuous-recognition
+links:
+  arxiv: '1406.0909'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/1406.0909
+  tags: auto

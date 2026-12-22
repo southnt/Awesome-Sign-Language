@@ -1,0 +1,21 @@
+id: 2023-isltranslate-dataset-for-translating-indian-sign-language
+title: 'ISLTranslate: Dataset for Translating Indian Sign Language'
+authors:
+- Abhinav Joshi
+- Susmit Agrawal
+- Ashutosh Modi
+year: 2023
+venue: ACL
+category: dataset-benchmark
+sign_languages:
+- indian
+links:
+  paper: https://aclanthology.org/2023.findings-acl.665/
+  code: https://github.com/Exploration-Lab/ISLTranslate
+added: '2026-12-22'
+sources:
+- vipl
+- zecheng
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,22 @@
+id: 2025-fleurs-asl-including-american-sign-language-in-massively
+title: 'FLEURS-ASL: Including American Sign Language in Massively Multilingual Multitask Evaluation'
+authors:
+- Garrett Tanzer
+year: 2025
+venue: NAACL
+category: dataset-benchmark
+tags:
+- multilingual
+- evaluation
+sign_languages:
+- american
+links:
+  paper: https://aclanthology.org/2025.naacl-long.314/
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2025.naacl-long.314/
+  tags: auto

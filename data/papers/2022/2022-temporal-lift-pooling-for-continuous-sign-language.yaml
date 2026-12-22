@@ -1,0 +1,21 @@
+id: 2022-temporal-lift-pooling-for-continuous-sign-language
+title: Temporal Lift Pooling for Continuous Sign Language Recognition
+authors:
+- Lianyu Hu
+- Liqing Gao
+- Zekang Liu
+- Wei Feng
+year: 2022
+venue: ECCV
+category: continuous-recognition
+links:
+  paper: https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/160_ECCV_2022_paper.php
+  code: https://github.com/hulianyuyy/Temporal-Lift-Pooling
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

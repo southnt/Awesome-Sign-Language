@@ -1,0 +1,20 @@
+id: 2022-cartoonized-anonymization-of-sign-language-videos
+title: Cartoonized Anonymization of Sign Language Videos
+authors:
+- Tze
+- Filntisis
+- Roussos
+- Maragos
+year: 2022
+venue: IVMSP
+category: community-ethics
+tags:
+- privacy
+links:
+  paper: https://ieeexplore.ieee.org/abstract/document/9816293
+added: '2026-12-22'
+sources:
+- saunders
+verification:
+  status: imported
+  tags: auto

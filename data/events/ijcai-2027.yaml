@@ -1,0 +1,41 @@
+id: ijcai-2027
+name: IJCAI 2027
+full_name: International Joint Conference on Artificial Intelligence 2027
+category: conference
+scope: general
+year: 2027
+location: Kyoto, Japan
+start: '2027-08-07'
+end: '2027-08-13'
+website: https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/
+deadlines:
+- label: Abstract submission
+  date: '2027-01-04'
+  time: '23:59'
+  timezone: AoE
+- label: Paper submission
+  date: '2027-01-11'
+  time: '23:59'
+  timezone: AoE
+- label: Summary reject notification
+  date: '2027-02-25'
+  time: '23:59'
+  timezone: AoE
+- label: Rebuttal
+  date: '2027-04-02'
+  time: '23:59'
+  timezone: AoE
+- label: Notification
+  date: '2027-04-21'
+  time: '23:59'
+  timezone: AoE
+- label: Camera-ready
+  date: '2027-05-07'
+  time: '23:59'
+  timezone: AoE
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-21'
+  url: https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/
+  note: Satellite event in Hengqin, China, 15-17 August 2027.

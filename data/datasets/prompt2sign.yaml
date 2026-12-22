@@ -1,0 +1,26 @@
+id: prompt2sign
+name: Prompt2Sign
+category: motion-production
+tags:
+- pose
+- multilingual
+sign_languages:
+- american
+- german
+- swiss-german
+- argentine
+- korean
+- turkish
+year: 2024
+links:
+  arxiv: '2405.10718'
+  code: https://github.com/SignLLM/Prompt2Sign
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: partial
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2405.10718
+  tags: auto
+  note: The linked page was read, but it does not state all the figures given here, which come from another list.

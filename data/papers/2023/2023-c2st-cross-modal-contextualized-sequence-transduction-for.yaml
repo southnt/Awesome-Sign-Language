@@ -1,0 +1,21 @@
+id: 2023-c2st-cross-modal-contextualized-sequence-transduction-for
+title: 'C2ST: Cross-modal Contextualized Sequence Transduction for Continuous Sign Language Recognition'
+authors:
+- Huaiwen Zhang
+- Zihang Guo
+- Yang Yang
+- Xin Liu
+- De Hu
+year: 2023
+venue: ICCV
+category: continuous-recognition
+links:
+  paper: https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_C2ST_Cross-Modal_Contextualized_Sequence_Transduction_for_Continuous_Sign_Language_Recognition_ICCV_2023_paper.html
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

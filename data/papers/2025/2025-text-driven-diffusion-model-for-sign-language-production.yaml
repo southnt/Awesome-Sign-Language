@@ -1,0 +1,24 @@
+id: 2025-text-driven-diffusion-model-for-sign-language-production
+title: Text-Driven Diffusion Model for Sign Language Production
+authors:
+- Jiayi He
+- Xu Wang
+- Ruobei Zhang
+- Shengeng Tang
+- Yaxiong Wang
+- Lechao Cheng
+year: 2025
+venue: arXiv
+category: production
+tags:
+- diffusion
+links:
+  arxiv: '2503.15914'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2503.15914
+  tags: auto

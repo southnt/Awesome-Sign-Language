@@ -1,0 +1,19 @@
+id: 2023-handshape-aware-sign-language-recognition-extended-datasets
+title: 'Handshape-Aware Sign Language Recognition: Extended Datasets and Exploration of Handshape-Inclusive Methods'
+authors:
+- Xuan Zhang
+- Kevin Duh
+year: 2023
+venue: EMNLP Findings
+category: dataset-benchmark
+tags:
+- handshape
+links:
+  paper: https://aclanthology.org/2023.findings-emnlp.198/
+  code: https://github.com/Este1le/slr_handshape
+added: '2026-12-22'
+sources:
+- vipl
+verification:
+  status: imported
+  tags: auto

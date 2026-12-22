@@ -1,0 +1,22 @@
+id: 2025-isolated-sign-language-recognition-with-segmentation-and
+title: Isolated Sign Language Recognition with Segmentation and Pose Estimation
+authors:
+- Daniel Perkins
+- Davis Hunter
+- Dhrumil Patel
+- Galen Flanagan
+year: 2025
+venue: arXiv
+category: isolated-recognition
+tags:
+- pose
+links:
+  arxiv: '2512.14876'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2512.14876
+  tags: auto

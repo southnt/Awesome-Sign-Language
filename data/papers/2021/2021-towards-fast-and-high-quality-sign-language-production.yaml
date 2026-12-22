@@ -1,0 +1,21 @@
+id: 2021-towards-fast-and-high-quality-sign-language-production
+title: Towards Fast and High-Quality Sign Language Production
+authors:
+- Wencan Huang
+- Wenwen Pan
+- Zhou Zhao
+- Qi Tian
+year: 2021
+venue: ACM MM
+category: production
+links:
+  doi: 10.1145/3474085.3475463
+added: '2026-12-22'
+sources:
+- saunders
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,19 @@
+id: slrtp-2025-challenge
+name: SLRTP 2025 Production Challenge
+full_name: SLRTP 2025 Sign Language Production Challenge
+category: shared-task
+scope: sign-language
+parent: slrtp-2025
+year: 2025
+start: '2025-01-13'
+end: '2025-03-03'
+website: https://slrtpworkshop.github.io/challenge
+deadlines: []
+tags:
+- evaluation
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://slrtpworkshop.github.io/challenge
+  note: Dates are development phase start to challenge end. Past edition; its past deadlines are omitted.

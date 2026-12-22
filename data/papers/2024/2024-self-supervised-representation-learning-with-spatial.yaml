@@ -1,0 +1,20 @@
+id: 2024-self-supervised-representation-learning-with-spatial
+title: Self-Supervised Representation Learning with Spatial-Temporal Consistency for Sign Language Recognition
+authors:
+- Zhao
+- et al.
+year: 2024
+venue: TIP
+category: representation-learning
+tags:
+- self-supervised
+links:
+  arxiv: '2406.10501'
+  code: https://github.com/sakura2233565548/Self-Supervised-Representation-Learning-with-Spatial-Temporal-Consistency-for-SLR
+added: '2026-12-22'
+sources:
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

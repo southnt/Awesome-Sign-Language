@@ -1,0 +1,23 @@
+id: 2024-unsupervised-discrete-representations-of-american-sign
+title: Unsupervised Discrete Representations of American Sign Language
+authors:
+- Artem Abzaliev
+- Rada Mihalcea
+year: 2024
+venue: EMNLP
+category: representation-learning
+tags:
+- discrete-tokens
+sign_languages:
+- american
+links:
+  paper: https://aclanthology.org/2024.emnlp-main.1104/
+  code: https://github.com/MichiganNLP/discrete_asl
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,11 @@
+id: institute-of-german-sign-language-dgs-korpus-universitat
+name: Institute of German Sign Language (DGS-Korpus), Universitat Hamburg
+category: lab
+about: Long-term corpus and dictionary project on DGS, running to 2027.
+links:
+  project: https://www.sign-lang.uni-hamburg.de/dgs-korpus/index_en.html
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported

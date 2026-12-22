@@ -1,0 +1,14 @@
+id: uni-sign
+name: Uni-Sign
+category: modelling
+about: Unified SLR/CSLR/SLT (ICLR 2025), CSL-News
+links:
+  code: https://github.com/ZechengLi19/Uni-Sign
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/ZechengLi19/Uni-Sign
+  note: Repository found through the GitHub API, not archived.

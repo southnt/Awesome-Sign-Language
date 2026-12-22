@@ -1,0 +1,25 @@
+id: 2026-target-side-paraphrase-augmentation-for-sign-language
+title: Target-Side Paraphrase Augmentation for Sign Language Translation with Large Language Models
+authors:
+- Pedro Dal Bianco
+- Jean Paul Nunes Reinhold
+- Oscar Stanchi
+- Facundo Quiroga
+- Franco Ronchetti
+- Ulisses Brisolara Corrêa
+year: 2026
+venue: GenSign @ CVPR
+category: translation
+tags:
+- llm
+- data-augmentation
+links:
+  arxiv: '2605.31393'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2605.31393
+  tags: auto

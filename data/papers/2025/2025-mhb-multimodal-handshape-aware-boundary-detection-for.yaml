@@ -1,0 +1,25 @@
+id: 2025-mhb-multimodal-handshape-aware-boundary-detection-for
+title: 'MHB: Multimodal Handshape-aware Boundary Detection for Continuous Sign Language Recognition'
+authors:
+- Mingyu Zhao
+- Zhanfu Yang
+- Yang Zhou
+- Zhaoyang Xia
+- Can Jin
+- Xiaoxiao He
+- Dimitris N. Metaxas
+year: 2025
+venue: arXiv
+category: continuous-recognition
+tags:
+- handshape
+links:
+  arxiv: '2511.19907'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2511.19907
+  tags: auto

@@ -1,0 +1,15 @@
+id: openhands
+name: OpenHands
+category: modelling
+about: Pose-based SLR library, ISL-focused origin; README says no longer actively maintained
+license: Apache-2.0
+links:
+  code: https://github.com/AI4Bharat/OpenHands
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/AI4Bharat/OpenHands
+  note: Repository found through the GitHub API, not archived.

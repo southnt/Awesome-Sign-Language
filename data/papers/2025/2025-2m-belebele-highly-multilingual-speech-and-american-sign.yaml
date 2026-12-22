@@ -1,0 +1,31 @@
+id: 2025-2m-belebele-highly-multilingual-speech-and-american-sign
+title: '2M-BELEBELE: Highly Multilingual Speech and American Sign Language Comprehension Dataset'
+authors:
+- Marta R. Costa-jussà
+- Bokai Yu
+- Pierre Andrews
+- Belen Alastruey
+- Necati Cihan Camgoz
+- Joe Chuang
+- Jean Maillard
+- Christophe Ropers
+- Arina Turkatenko
+- Carleigh Wood
+year: 2025
+venue: ACL Findings
+category: dataset-benchmark
+tags:
+- multilingual
+sign_languages:
+- american
+links:
+  paper: https://aclanthology.org/2025.findings-acl.569/
+  code: https://github.com/facebookresearch/belebele/tree/main/2M-belebele
+added: '2026-12-22'
+sources:
+- vipl
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2025.findings-acl.569/
+  tags: auto

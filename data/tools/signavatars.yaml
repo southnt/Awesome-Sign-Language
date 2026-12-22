@@ -1,0 +1,14 @@
+id: signavatars
+name: SignAvatars
+category: modelling
+about: 3D holistic annotations and benchmarks
+links:
+  code: https://github.com/ZhengdiYu/SignAvatars
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/ZhengdiYu/SignAvatars
+  note: Repository found through the GitHub API, not archived.

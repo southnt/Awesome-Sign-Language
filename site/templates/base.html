@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ cfg.title if page == cfg.home else page_title ~ ' | ' ~ cfg.title }}</title>
+<meta name="description" content="{{ cfg.tagline }}">
+<link rel="stylesheet" href="static/style.css">
+<link rel="alternate" type="application/atom+xml" title="New papers" href="feed.xml">
+{% block script %}<script src="static/filter.js" defer></script>{% endblock %}
+</head>
+<body{% block body %}{% endblock %}>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html">{{ cfg.title }}</a>
+  <nav aria-label="Main">
+  {% for p, t in pages %}
+    <a href="{{ p }}.html"{{ raw(' aria-current="page"') if p == page }}>{{ t }}</a>
+  {% endfor %}
+  </nav>
+</header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer>
+  <p>Built {{ now|nice_date }} from <a href="{{ repo_url }}">open data on GitHub</a>. Data is CC0. <a href="data.json">Download it as JSON</a>, <a href="events.ics">subscribe to deadlines</a> or <a href="feed.xml">follow new papers</a>.</p>
+</footer>
+</body>
+</html>

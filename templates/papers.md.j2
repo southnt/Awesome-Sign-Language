@@ -1,0 +1,15 @@
+<!-- Generated from data/ by scripts/build.py. Do not edit by hand. -->
+
+# {{ c.name }}
+
+{{ c.about }} {{ entries|length }} papers. ✓ means the entry was compared with its official page; a venue in **bold** is on this project's short list of [major venues](../data/taxonomy.yaml). [Back to the README](../README.md)
+
+{% for year, group in entries|groupby('year')|reverse %}
+## {{ year }}
+
+{% for p in group %}
+- [{{ p.title|md }}]({{ main_url(p)|md_url }}){{ ' ✓' if p.verification.status == 'verified' }}. {{ p|authors|md }}{{ '. ' if p.authors and not (p|authors).endswith('.') else ' ' }}{{ '**' if p.venue_id in major else '*' }}{{ p.venue|md }}{{ '**' if p.venue_id in major else '*' }}{% for k, u in urls_of(p).items() if k in ('code','project') %} · [{{ label[k] }}]({{ u|md_url }}){% endfor %}
+
+{% endfor %}
+
+{% endfor %}

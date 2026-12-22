@@ -1,0 +1,25 @@
+id: 2024-improving-gloss-free-sign-language-translation-by-reducing
+title: Improving Gloss-free Sign Language Translation by Reducing Representation Density
+authors:
+- Jinhui Ye
+- Xing Wang
+- Wenxiang Jiao
+- Junwei Liang
+- Hui Xiong
+year: 2024
+venue: NeurIPS
+category: translation
+tags:
+- gloss-free
+links:
+  paper: https://openreview.net/forum?id=FtzLbGoHW2
+  arxiv: '2405.14312'
+  code: https://github.com/JinhuiYE/SignCL
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

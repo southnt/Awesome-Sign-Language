@@ -1,0 +1,20 @@
+id: 2020-fully-convolutional-networks-for-continuous-sign-language
+title: Fully Convolutional Networks for Continuous Sign Language Recognition
+authors:
+- Ka Leong Cheng
+- Zhaoyang Yang
+- Qifeng Chen
+- Yu-Wing Tai
+year: 2020
+venue: ECCV
+category: continuous-recognition
+links:
+  arxiv: '2007.12402'
+  paper: https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/4763_ECCV_2020_paper.php
+added: '2026-12-22'
+sources:
+- vipl
+- zecheng
+verification:
+  status: imported
+  tags: auto

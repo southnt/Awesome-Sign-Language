@@ -1,0 +1,22 @@
+id: asl-lex-2-0
+name: ASL-LEX 2.0
+category: lexicon-corpus
+tags:
+- rgb-video
+sign_languages:
+- american
+year: 2021
+size: 2,723 entries
+vocabulary: 2,723 signs
+signers: '1'
+links:
+  doi: 10.1093/deafed/enaa038
+  project: http://asl-lex.org/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-12'
+  url: https://academic.oup.com/jdsde/article/26/2/263/6142509
+  tags: auto

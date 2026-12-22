@@ -1,0 +1,29 @@
+id: icme-2027
+name: ICME 2027
+full_name: IEEE International Conference on Multimedia and Expo 2027
+category: conference
+scope: general
+year: 2027
+location: Xiamen, China
+start: '2027-07-13'
+end: '2027-07-17'
+website: https://2027.ieeeicme.org/
+deadlines:
+- label: Paper submission
+  date: '2026-12-30'
+- label: Rebuttal
+  date: '2027-03-04'
+- label: Notification
+  date: '2027-03-24'
+- label: Workshop paper submission
+  date: '2027-04-09'
+- label: Workshop paper notification
+  date: '2027-05-05'
+- label: Camera-ready
+  date: '2027-05-10'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-21'
+  url: https://2027.ieeeicme.org/about/important-dates
+  note: No timezone stated for these deadlines.

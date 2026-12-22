@@ -1,0 +1,26 @@
+id: 2023-gloss-attention-for-gloss-free-sign-language-translation
+title: Gloss Attention for Gloss-free Sign Language Translation
+authors:
+- Aoxiong Yin
+- Tianyun Zhong
+- Li Tang
+- Weike Jin
+- Tao Jin
+- Zhou Zhao
+year: 2023
+venue: CVPR
+category: translation
+tags:
+- gloss-free
+links:
+  paper: https://openaccess.thecvf.com/content/CVPR2023/html/Yin_Gloss_Attention_for_Gloss-Free_Sign_Language_Translation_CVPR_2023_paper.html
+  arxiv: '2307.07361'
+  code: https://github.com/YinAoXiong/GASLT
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

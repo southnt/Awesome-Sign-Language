@@ -1,0 +1,18 @@
+id: 2026-sen-semantic-enhanced-network-for-gloss-free-sign-language
+title: 'SEN: Semantic-Enhanced Network for Gloss-Free Sign Language Translation'
+authors:
+- Liu
+- et al.
+year: 2026
+venue: TMM
+category: translation
+tags:
+- gloss-free
+links:
+  doi: 10.1109/tmm.2026.3724355
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

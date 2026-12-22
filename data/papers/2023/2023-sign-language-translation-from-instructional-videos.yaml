@@ -1,0 +1,16 @@
+id: 2023-sign-language-translation-from-instructional-videos
+title: Sign Language Translation from Instructional Videos
+authors: []
+year: 2023
+venue: CVPRW
+category: translation
+links:
+  paper: https://openaccess.thecvf.com/content/CVPR2023W/WiCV/papers/Tarres_Sign_Language_Translation_from_Instructional_Videos_CVPRW_2023_paper.pdf
+  project: https://imatge-upc.github.io/slt_how2sign_wicv2023/
+  code: https://github.com/imatge-upc/slt_how2sign_wicv2023
+added: '2026-12-22'
+sources:
+- zecheng
+verification:
+  status: imported
+  tags: auto

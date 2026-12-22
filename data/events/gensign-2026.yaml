@@ -1,0 +1,20 @@
+id: gensign-2026
+name: GenSign 2026
+full_name: The 1st Workshop on Generative AI for Sign Language
+category: workshop
+scope: sign-language
+parent: CVPR 2026
+year: 2026
+location: Denver, USA
+start: '2026-06-03'
+end: '2026-06-03'
+website: https://genai4sl.github.io/
+deadlines: []
+tags:
+- evaluation
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-21'
+  url: https://genai4sl.github.io/
+  note: Past edition; its past deadlines are omitted. No 2027 edition found; CVPR 2027 workshop decisions are due 22-23 Dec 2026.

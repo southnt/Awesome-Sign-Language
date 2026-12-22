@@ -1,0 +1,45 @@
+id: icip-2027
+name: ICIP 2027
+full_name: 2027 IEEE International Conference on Image Processing
+category: conference
+scope: general
+year: 2027
+location: Singapore
+start: '2027-11-29'
+end: '2027-12-03'
+website: https://2027.ieeeicip.org/
+deadlines:
+- label: Special session proposals
+  date: '2027-02-24'
+  time: '23:59'
+  timezone: AoE
+- label: Paper submission
+  date: '2027-03-31'
+  time: '23:59'
+  timezone: AoE
+- label: Satellite workshop proposals
+  date: '2027-04-14'
+  time: '23:59'
+  timezone: AoE
+- label: Rebuttal
+  date: '2027-07-07'
+  time: '23:59'
+  timezone: AoE
+- label: Notification
+  date: '2027-08-06'
+  time: '23:59'
+  timezone: AoE
+- label: Satellite workshop papers
+  date: '2027-08-11'
+  time: '23:59'
+  timezone: AoE
+- label: Camera-ready
+  date: '2027-08-11'
+  time: '23:59'
+  timezone: AoE
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-21'
+  url: https://2027.ieeeicip.org/important-dates/
+  note: Conference dates read on the home page.

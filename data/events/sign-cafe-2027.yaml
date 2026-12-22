@@ -1,0 +1,25 @@
+id: sign-cafe-2027
+name: Sign CAFÉ 4 (2027)
+full_name: 4th Workshop on Cognitive and Functional Explorations in Sign Language Linguistics
+category: workshop
+scope: sign-language
+year: 2027
+location: Jyväskylä, Finland
+start: '2027-09-23'
+end: '2027-09-24'
+website: https://www.jyu.fi/en/events/sign-cafe-4
+deadlines:
+- label: Abstract submission
+  date: '2027-02-28'
+- label: Notification
+  date: '2027-04-09'
+- label: Presenter registration
+  date: '2027-05-31'
+- label: Registration closes
+  date: '2027-09-09'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.jyu.fi/en/events/sign-cafe-4
+  note: No timezone stated.

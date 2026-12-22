@@ -1,0 +1,18 @@
+id: 2022-mdhandnet-a-lightweight-deep-neural-network-for-hand
+title: 'MDHandNet: a lightweight deep neural network for hand gesture/sign language recognition based on micro-doppler images'
+authors:
+- Yang
+- et al.
+year: 2022
+venue: World Wide Web (journal)
+category: isolated-recognition
+tags:
+- handshape
+links:
+  doi: 10.1007/s11280-021-00985-1
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto

@@ -1,0 +1,25 @@
+id: 2022-sign-language-translation-with-hierarchical-spatio-temporal
+title: Sign Language Translation With Hierarchical Spatio-Temporal Graph Neural Network
+authors:
+- Jichao Kan
+- Kun Hu
+- Markus Hagenbuchner
+- Ah Chung Tsoi
+- Mohammed Bennamoun
+- Zhiyong Wang
+year: 2022
+venue: WACV
+category: translation
+tags:
+- graph-network
+links:
+  paper: https://openaccess.thecvf.com/content/WACV2022/html/Kan_Sign_Language_Translation_With_Hierarchical_Spatio-Temporal_Graph_Neural_Network_WACV_2022_paper.html
+added: '2026-12-22'
+sources:
+- biaofuxmu
+- hsing
+- vipl
+- zecheng
+verification:
+  status: imported
+  tags: auto

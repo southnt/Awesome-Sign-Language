@@ -1,0 +1,30 @@
+id: 2026-backtranslation2-0-a-linguistically-motivated-metric-to
+title: BackTranslation2.0 -- A Linguistically Motivated Metric to Assess Sign Language Production
+authors:
+- Oliver Cory
+- Maksym Ivashechkin
+- Karahan Sahin
+- Oline Ranum
+- Jianhe Low
+- Edward Fish
+- Anton Pelykh
+- Ozge Mercanoglu Sincan
+- Richard Bowden
+year: 2026
+venue: ECCV
+category: dataset-benchmark
+tags:
+- evaluation
+links:
+  paper: https://eccv.ecva.net/virtual/2026/poster/4935
+  arxiv: '2606.28673'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2606.28673
+  tags: auto

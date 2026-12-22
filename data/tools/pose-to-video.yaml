@@ -1,0 +1,14 @@
+id: pose-to-video
+name: pose-to-video
+category: modelling
+about: Renders pose sequences as photorealistic video
+links:
+  code: https://github.com/sign-language-processing/pose-to-video
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/sign-language-processing/pose-to-video
+  note: Repository found through the GitHub API, not archived.

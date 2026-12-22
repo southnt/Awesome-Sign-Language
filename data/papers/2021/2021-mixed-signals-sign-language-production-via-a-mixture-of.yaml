@@ -1,0 +1,22 @@
+id: 2021-mixed-signals-sign-language-production-via-a-mixture-of
+title: 'Mixed SIGNals: Sign Language Production via a Mixture of Motion Primitives'
+authors:
+- Ben Saunders
+- Necati Cihan Camgoz
+- Richard Bowden
+year: 2021
+venue: ICCV
+category: production
+links:
+  paper: https://openaccess.thecvf.com/content/ICCV2021/html/Saunders_Mixed_SIGNals_Sign_Language_Production_via_a_Mixture_of_Motion_ICCV_2021_paper.html
+  arxiv: '2107.11317'
+added: '2026-12-22'
+sources:
+- saunders
+- seshadri
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

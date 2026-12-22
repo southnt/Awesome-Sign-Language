@@ -1,0 +1,21 @@
+id: 2020-include-a-large-scale-dataset-for-indian-sign-language
+title: 'INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition'
+authors:
+- Sridhar
+- Advaith
+- Rohith Gandhi Ganesan
+- Pratyush Kumar
+- Mitesh Khapra
+year: 2020
+venue: ACM MM
+category: dataset-benchmark
+sign_languages:
+- indian
+links:
+  doi: 10.1145/3394171.3413528
+added: '2026-12-22'
+sources:
+- vipl
+verification:
+  status: imported
+  tags: auto

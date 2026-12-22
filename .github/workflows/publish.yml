@@ -1,0 +1,44 @@
+name: Publish README and website
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 1 * * *"   # daily, so that passed deadlines move away
+  workflow_dispatch:
+concurrency: {group: publish, cancel-in-progress: false}
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # commits README.md and lists/
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13", cache: pip}
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/validate.py
+      - run: python scripts/build.py
+      - name: Save the generated lists
+        run: |
+          git add README.md lists
+          if ! git diff --cached --quiet; then
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Rebuild README and lists"
+            git pull --rebase
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v5
+        with: {path: _site}
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

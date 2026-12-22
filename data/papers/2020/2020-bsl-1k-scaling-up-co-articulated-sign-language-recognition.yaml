@@ -1,0 +1,26 @@
+id: 2020-bsl-1k-scaling-up-co-articulated-sign-language-recognition
+title: 'BSL-1K: Scaling up co-articulated sign language recognition using mouthing cues'
+authors:
+- Samuel Albanie
+- Gül Varol
+- Liliane Momeni
+- Triantafyllos Afouras
+- Joon Son Chung
+- Neil Fox
+- Andrew Zisserman
+year: 2020
+venue: ECCV
+category: isolated-recognition
+tags:
+- non-manuals
+sign_languages:
+- british
+links:
+  paper: http://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123560035.pdf
+added: '2026-12-22'
+sources:
+- vipl
+- zecheng
+verification:
+  status: imported
+  tags: auto

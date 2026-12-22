@@ -1,0 +1,20 @@
+id: 2025-bridging-sign-and-spoken-languages-pseudo-gloss-generation
+title: 'Bridging Sign and Spoken Languages: Pseudo Gloss Generation for Sign Language Translation'
+authors:
+- Jianyuan Guo
+- Peike Li
+- Trevor Cohn
+year: 2025
+venue: NeurIPS
+category: translation
+tags:
+- gloss-based
+links:
+  paper: https://openreview.net/forum?id=p6Huickfj7
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: imported
+  tags: auto

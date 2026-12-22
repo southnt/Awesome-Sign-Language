@@ -1,0 +1,14 @@
+id: sapiens-meta
+name: Sapiens (Meta)
+category: pose
+about: High-resolution human-centric models incl. 308-keypoint pose
+links:
+  code: https://github.com/facebookresearch/sapiens
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/facebookresearch/sapiens
+  note: Repository found through the GitHub API, not archived.

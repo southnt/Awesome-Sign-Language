@@ -1,0 +1,15 @@
+id: global-signbank
+name: Global-signbank
+category: annotation
+about: Django sign dictionary / database system for research, fork of NGT-Signbank
+license: BSD-3-Clause
+links:
+  code: https://github.com/Signbank/Global-signbank
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://github.com/Signbank/Global-signbank
+  note: Repository found through the GitHub API, not archived.

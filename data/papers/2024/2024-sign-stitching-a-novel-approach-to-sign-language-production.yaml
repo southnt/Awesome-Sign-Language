@@ -1,0 +1,16 @@
+id: 2024-sign-stitching-a-novel-approach-to-sign-language-production
+title: 'Sign Stitching: A Novel Approach to Sign Language Production'
+authors:
+- Harry Walsh
+- et al.
+year: 2024
+venue: BMVC
+category: production
+links:
+  arxiv: '2405.07663'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

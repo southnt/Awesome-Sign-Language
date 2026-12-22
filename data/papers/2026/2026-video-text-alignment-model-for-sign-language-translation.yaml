@@ -1,0 +1,24 @@
+id: 2026-video-text-alignment-model-for-sign-language-translation
+title: 'VTaMo: Video-Text Alignment Model for Sign Language Translation'
+authors:
+- Junyi Hu
+- Zhewen He
+- Haomian Huang
+- Aoxiang Yang
+- Yi Fang
+year: 2026
+venue: ECCV
+category: translation
+links:
+  arxiv: '2607.09126'
+  code: https://github.com/junyi2005/vtamo
+  paper: https://eccv.ecva.net/virtual/2026/poster/3633
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2607.09126
+  tags: auto

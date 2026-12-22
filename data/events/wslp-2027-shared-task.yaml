@@ -1,0 +1,16 @@
+id: wslp-2027-shared-task
+name: WSLP 2027 Shared Tasks
+full_name: Shared Tasks of the 3rd Workshop on Sign Language Processing
+category: shared-task
+scope: sign-language
+parent: wslp-2027
+year: 2027
+dates_text: TBA
+website: https://exploration-lab.github.io/WSLP-2027/task
+deadlines: []
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-22'
+  url: https://exploration-lab.github.io/WSLP-2027/task
+  note: Page says "Coming soon"; tasks, datasets and dates not announced, topics listed are those of the workshop.

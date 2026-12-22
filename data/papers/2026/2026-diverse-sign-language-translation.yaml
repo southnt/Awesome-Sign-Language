@@ -1,0 +1,24 @@
+id: 2026-diverse-sign-language-translation
+title: Diverse Sign Language Translation
+authors:
+- Xin Shen
+- Lei Shen
+- Shaozu Yuan
+- Heming Du
+- Haiyang Sun
+- Xin Yu
+year: 2026
+venue: IJCV
+category: translation
+links:
+  doi: 10.1007/s11263-026-02900-5
+  arxiv: '2410.19586'
+added: '2026-12-22'
+sources:
+- seshadri
+- yclinhh
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2410.19586
+  tags: auto

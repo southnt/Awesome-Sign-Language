@@ -1,0 +1,19 @@
+id: 2025-contrastive-pretraining-with-dual-visual-encoders-for-gloss
+title: Contrastive Pretraining with Dual Visual Encoders for Gloss-Free Sign Language Translation
+authors:
+- Ozge Mercanoglu Sincan
+- et al.
+year: 2025
+venue: SLTAT
+category: translation
+tags:
+- gloss-free
+- contrastive
+links:
+  arxiv: '2507.10306'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported
+  tags: auto

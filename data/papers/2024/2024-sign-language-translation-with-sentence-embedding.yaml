@@ -1,0 +1,21 @@
+id: 2024-sign-language-translation-with-sentence-embedding
+title: Sign Language Translation with Sentence Embedding Supervision
+authors:
+- HAMIDULLAH Yasser
+- Josef van Genabith
+- Cristina España-Bonet
+year: 2024
+venue: ACL
+category: translation
+links:
+  paper: https://aclanthology.org/2024.acl-short.40/
+  arxiv: '2510.19367'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

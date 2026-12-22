@@ -1,0 +1,24 @@
+id: 2026-signverse-2m-a-two-million-clip-pose-native-universe-of-55
+title: 'SignVerse-2M: A Two-Million-Clip Pose-Native Universe of 55+ Sign Languages'
+authors:
+- Sen Fang
+- Hongbin Zhong
+- Yanxin Zhang
+- Liwei Che
+- Dimitris N. Metaxas
+year: 2026
+venue: arXiv
+category: production
+tags:
+- contrastive
+- pose
+links:
+  arxiv: '2605.01720'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-11-21'
+  url: https://arxiv.org/abs/2605.01720
+  tags: auto

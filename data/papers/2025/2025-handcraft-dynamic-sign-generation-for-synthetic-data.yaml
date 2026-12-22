@@ -1,0 +1,25 @@
+id: 2025-handcraft-dynamic-sign-generation-for-synthetic-data
+title: 'HandCraft: Dynamic Sign Generation for Synthetic Data Augmentation'
+authors:
+- Gaston Gustavo Rios
+- Pedro Dal Bianco
+- Franco Ronchetti
+- Facundo Quiroga
+- Oscar Stanchi
+- Santiago Ponte Ahón
+- Waldo Hasperué
+year: 2025
+venue: arXiv
+category: production
+tags:
+- data-augmentation
+links:
+  arxiv: '2508.14345'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-09-26'
+  url: https://arxiv.org/abs/2508.14345
+  tags: auto

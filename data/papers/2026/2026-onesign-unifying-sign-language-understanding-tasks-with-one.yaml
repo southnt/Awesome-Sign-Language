@@ -1,0 +1,22 @@
+id: 2026-onesign-unifying-sign-language-understanding-tasks-with-one
+title: 'OneSign: Unifying Sign Language Understanding Tasks with One Model'
+authors:
+- Shiwei Gan
+- Yafeng Yin
+- Xiao Liu
+- Desibieer Tuerdaken
+- Lei Xie
+- Sanglu Lu
+year: 2026
+venue: arXiv
+category: representation-learning
+links:
+  arxiv: '2609.33090'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2609.33090
+  tags: auto

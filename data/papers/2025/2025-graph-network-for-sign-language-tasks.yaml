@@ -1,0 +1,24 @@
+id: 2025-graph-network-for-sign-language-tasks
+title: Graph Network for Sign Language Tasks
+authors:
+- Shiwei Gan
+- Yafeng Yin
+- Zhiwei Jiang
+- Hongkai Wen
+- Lei Xie
+- Sanglu Lu
+year: 2025
+venue: arXiv
+category: representation-learning
+tags:
+- graph-network
+links:
+  arxiv: '2504.12020'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-15'
+  url: https://arxiv.org/abs/2504.12020
+  tags: auto

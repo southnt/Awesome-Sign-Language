@@ -1,0 +1,21 @@
+id: 2021-self-mutual-distillation-learning-for-continuous-sign
+title: Self-Mutual Distillation Learning for Continuous Sign Language Recognition
+authors:
+- Aiming Hao
+- Yuecong Min
+- Xilin Chen
+year: 2021
+venue: ICCV
+category: continuous-recognition
+tags:
+- knowledge-distillation
+links:
+  paper: https://openaccess.thecvf.com/content/ICCV2021/html/Hao_Self-Mutual_Distillation_Learning_for_Continuous_Sign_Language_Recognition_ICCV_2021_paper.html
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

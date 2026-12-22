@@ -1,0 +1,11 @@
+id: slovo
+name: Slovo
+category: modelling
+about: RSL dataset tools and models
+links:
+  code: https://github.com/ai-forever/slovo
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported

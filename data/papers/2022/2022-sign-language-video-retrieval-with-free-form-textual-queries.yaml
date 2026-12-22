@@ -1,0 +1,19 @@
+id: 2022-sign-language-video-retrieval-with-free-form-textual-queries
+title: Sign Language Video Retrieval with Free-Form Textual Queries
+authors:
+- Duarte
+- et al.
+year: 2022
+venue: CVPR
+category: retrieval-segmentation
+links:
+  arxiv: '2201.02495'
+  paper: https://openaccess.thecvf.com/content/CVPR2022/papers/Duarte_Sign_Language_Video_Retrieval_With_Free-Form_Textual_Queries_CVPR_2022_paper.pdf
+  project: https://imatge-upc.github.io/sl_retrieval/
+added: '2026-12-22'
+sources:
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

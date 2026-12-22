@@ -1,0 +1,25 @@
+id: 2025-evaluation-of-a-sign-language-avatar-on-comprehensibility
+title: Evaluation of a Sign Language Avatar on Comprehensibility, User Experience & Acceptability
+authors:
+- Fenya Wasserroth
+- Eleftherios Avramidis
+- Vera Czehmann
+- Tanja Kojic
+- Fabrizio Nunnari
+- Sebastian Möller
+year: 2025
+venue: arXiv
+category: community-ethics
+tags:
+- avatar-3d
+- evaluation
+links:
+  arxiv: '2508.05358'
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2508.05358
+  tags: auto

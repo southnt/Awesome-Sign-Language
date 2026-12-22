@@ -1,0 +1,20 @@
+id: 2022-multi-scale-temporal-network-for-continuous-sign-language
+title: Multi-scale temporal network for continuous sign language recognition
+authors:
+- Qidan Zhu
+- Jing Li
+- Fei Yuan
+- Quan Gan
+year: 2022
+venue: arXiv
+category: continuous-recognition
+links:
+  arxiv: '2204.03864'
+added: '2026-12-22'
+sources:
+- guozihang
+verification:
+  status: verified
+  checked: '2026-10-07'
+  url: https://arxiv.org/abs/2204.03864
+  tags: auto

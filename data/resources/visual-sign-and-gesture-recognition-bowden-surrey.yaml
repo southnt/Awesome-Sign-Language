@@ -1,0 +1,11 @@
+id: visual-sign-and-gesture-recognition-bowden-surrey
+name: Visual Sign and Gesture Recognition (Bowden, Surrey)
+category: lab
+about: Longstanding research page on sign and gesture recognition.
+links:
+  project: http://personalpages.surrey.ac.uk/r.bowden/sign/
+added: '2026-12-22'
+sources:
+- seshadri
+verification:
+  status: imported

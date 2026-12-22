@@ -1,0 +1,21 @@
+id: 2026-m3t-discrete-multi-modal-motion-tokens-for-sign-language
+title: 'M3T: Discrete Multi-Modal Motion Tokens for Sign Language Production'
+authors:
+- Alexandre Symeonidis-Herzig
+- Jianhe Low
+- Ozge Mercanoglu Sincan
+- Richard Bowden
+year: 2026
+venue: BMVC
+category: production
+tags:
+- discrete-tokens
+links:
+  arxiv: '2603.23617'
+added: '2026-12-22'
+sources:
+- seshadri
+- vipl
+verification:
+  status: imported
+  tags: auto

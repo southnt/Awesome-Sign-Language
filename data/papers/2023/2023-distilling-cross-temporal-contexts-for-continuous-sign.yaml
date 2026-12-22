@@ -1,0 +1,25 @@
+id: 2023-distilling-cross-temporal-contexts-for-continuous-sign
+title: Distilling Cross-Temporal Contexts for Continuous Sign Language Recognition
+authors:
+- Leming Guo
+- Wanli Xue
+- Qing Guo
+- Bo Liu
+- Kaihua Zhang
+- Tiantian Yuan
+- Shengyong Chen
+year: 2023
+venue: CVPR
+category: continuous-recognition
+tags:
+- knowledge-distillation
+links:
+  paper: https://openaccess.thecvf.com/content/CVPR2023/html/Guo_Distilling_Cross-Temporal_Contexts_for_Continuous_Sign_Language_Recognition_CVPR_2023_paper.html
+added: '2026-12-22'
+sources:
+- vipl
+- yclinhh
+- zecheng
+verification:
+  status: imported
+  tags: auto

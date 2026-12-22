@@ -1,0 +1,16 @@
+id: 2026-signbot-learning-human-to-humanoid-sign-language-interaction
+title: 'SignBot: Learning Human-to-Humanoid Sign Language Interaction'
+authors:
+- Qiao
+- et al.
+year: 2026
+venue: ICRA
+category: production
+links:
+  doi: 10.1109/icra57385.2026.11696513
+added: '2026-12-22'
+sources:
+- yclinhh
+verification:
+  status: imported
+  tags: auto
