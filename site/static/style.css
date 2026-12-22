@@ -129,7 +129,7 @@ nav a[aria-current]{color:#1a1f50;background:var(--due);font-weight:650}
 .legend{display:flex;flex-wrap:wrap;gap:.1rem 1.4rem;margin:0 0 .5rem;font-size:.9rem;color:var(--soft)}.legend i{display:inline-block;width:.7rem;height:.7rem;border-radius:50%;background:var(--on);margin-right:.2rem}.legend b{color:var(--ink);font-weight:700;margin-right:.15rem}
 table{border-collapse:separate;border-spacing:0;width:100%;font-size:.9rem}
 th,td{text-align:left;vertical-align:middle;padding:.32rem .36rem;border-bottom:1px solid var(--line);line-height:1.3;font-weight:400}
-thead th{position:sticky;top:var(--bar,0);z-index:2;background:var(--paper);color:var(--soft);font-weight:600;font-size:.89rem;padding-block:.5rem;border-bottom:1.5px solid var(--edge);white-space:nowrap}
+tbody{scroll-margin-top:4px}thead th{position:sticky;top:var(--bar,0);z-index:2;background:var(--paper);color:var(--soft);font-weight:600;font-size:.89rem;padding-block:.5rem;border-bottom:1.5px solid var(--edge);white-space:nowrap}
 thead button{border:0;background:none;padding:.15rem 0;font-weight:inherit;border-radius:3px}thead button:hover{color:var(--ink);text-decoration:underline;text-underline-offset:.2em}
 thead button{position:relative}thead button::after{position:absolute;right:-.62rem;font-size:.85em;top:.2rem}.first button::after{right:-1rem}thead [aria-sort]{color:var(--ink);font-weight:760}thead [aria-sort] button::after{content:"\2193"}thead [aria-sort=ascending] button::after{content:"\2191"}
 .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.n{font-weight:560}td small{color:var(--soft);font-size:.86em;font-weight:400}td i{display:inline-block;width:0;font-style:normal;color:var(--soft);font-weight:700}
@@ -149,7 +149,7 @@ th.c-langs,td.c-langs{padding-left:.55rem}.c-license{min-width:7.75rem}.c-kind{m
 .grp th{padding:1rem 0 .4rem;font-weight:720;border-bottom:1px solid var(--edge)}.grp span{position:sticky;left:0}
 @media (max-width:1399px){
 /* Too narrow for every column: the table scrolls inside its own frame, with names and column heads always in view. */
-.grid{overflow:auto;max-height:calc(100dvh - 4.5rem);border:1px solid var(--line);border-radius:10px;overscroll-behavior-x:contain}.grid thead th{top:0}
+.grid{overflow:auto;scroll-padding-top:2.8rem;max-height:calc(100dvh - 4.5rem);border:1px solid var(--line);border-radius:10px;overscroll-behavior-x:contain}.grid thead th{top:0}
 .wide .filters{position:static}
 .grid .first{position:sticky;left:0;z-index:1;background:var(--paper);padding-left:.75rem;box-shadow:1px 0 var(--line)}.grid thead .first{z-index:3}.grp th{padding-left:.75rem}.grp span{left:.75rem}.more div{max-width:min(48rem,calc(100vw - 5rem));position:sticky;left:1.5rem}.grid tbody:has([name=pick]:checked)>tr:first-child>.first{padding-left:.75rem;box-shadow:inset 3px 0 var(--link),1px 0 var(--line)}
 }
