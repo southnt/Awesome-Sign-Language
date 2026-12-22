@@ -1,5 +1,6 @@
 id: 2020-multi-channel-transformers-for-multi-articulatory-sign
 title: Multi-channel Transformers for Multi-articulatory Sign Language Translation
+summary: Models hands, face and body as separate transformer channels that attend to each other, translating competitively without needing gloss labels.
 authors:
 - Necati Cihan Camgoz
 - Oscar Koller
@@ -9,7 +10,13 @@ year: 2020
 venue: ECCV
 category: translation
 tags:
+- gloss-free
 - transformer
+- non-manuals
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   arxiv: '2009.00299'
 added: '2026-12-22'
@@ -17,6 +24,6 @@ sources:
 - biaofuxmu
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2009.00299
-  tags: auto
+  tags: page

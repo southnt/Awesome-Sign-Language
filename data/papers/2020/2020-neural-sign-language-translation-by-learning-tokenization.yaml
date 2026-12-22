@@ -1,14 +1,12 @@
 id: 2020-neural-sign-language-translation-by-learning-tokenization
 title: Neural Sign Language Translation by Learning Tokenization
+summary: Compares adversarial, multitask and transfer learning for getting sign tokens from video without extra gloss labels, reaching 13.25 BLEU-4 from sentence labels alone.
 authors:
-- Orbay
-- Alptekin
+- Alptekin Orbay
 - Lale Akarun
 year: 2020
 venue: FG
 category: translation
-tags:
-- discrete-tokens
 links:
   arxiv: '2002.00479'
   paper: https://ieeexplore.ieee.org/document/9320278?denied=
@@ -19,5 +17,7 @@ sources:
 - vipl
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2002.00479
+  tags: page

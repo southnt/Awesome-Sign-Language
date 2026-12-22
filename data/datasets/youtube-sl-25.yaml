@@ -1,11 +1,11 @@
 id: youtube-sl-25
 name: YouTube-SL-25
+year: 2025
 category: continuous
 tags:
 - rgb-video
 - multilingual
 sign_languages: []
-year: 2025
 size: 39,197 videos, 3207 h, 25+ sign languages
 signers: '3072'
 links:
@@ -15,8 +15,7 @@ added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: partial
-  checked: '2026-10-07'
-  url: https://arxiv.org/abs/2407.11144
-  tags: auto
-  note: The linked page was read, but it does not state all the figures given here, which come from another list.
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/html/2407.11144v1
+  tags: page

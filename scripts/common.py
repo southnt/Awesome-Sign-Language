@@ -80,6 +80,17 @@ def venue_ids(db: dict) -> None:
         e["venue_id"] = of(e) or "other"
 
 
+def add_tasks(db: dict) -> None:
+    """Put the task tag of the category in front of the entry's own tags, and all tags in taxonomy order."""
+    order = {v["id"]: i for i, v in enumerate(v for f in db["taxonomy"]["tags"] for v in f["values"])}
+    for col in ("papers", "datasets"):
+        task = {c["id"]: c.get("task") for c in db["taxonomy"]["categories"][col]}
+        for e in db[col]:
+            tags = {*e.get("tags", []), task.get(e["category"])} - {None}
+            if tags:
+                e["tags"] = sorted(tags, key=order.__getitem__)
+
+
 def slugify(text: str, limit: int = 60) -> str:
     t = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
     t = re.sub(r"[^a-z0-9]+", "-", t).strip("-")

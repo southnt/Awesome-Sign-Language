@@ -1,16 +1,27 @@
 id: 2022-local-context-aware-self-attention-for-continuous-sign
 title: Local Context-aware Self-attention for Continuous Sign Language Recognition
+summary: Biases Transformer attention toward nearby frames using adaptive Gaussian windows and temporal convolutions, with gains on PHOENIX-2014 and CSL.
 authors:
-- Zuo
-- Mak
+- Ronglai Zuo
+- Brian Mak
 year: 2022
 venue: Interspeech
 category: continuous-recognition
+tags:
+- transformer
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-continuous
+- phoenix-2014
 links:
   paper: https://www.isca-archive.org/interspeech_2022/zuo22_interspeech.html
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.isca-archive.org/interspeech_2022/zuo22_interspeech.html
+  tags: page

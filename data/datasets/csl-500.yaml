@@ -1,5 +1,6 @@
 id: csl-500
 name: CSL-500
+year: 2018
 category: isolated
 tags:
 - rgb-video
@@ -7,15 +8,19 @@ tags:
 - pose
 sign_languages:
 - chinese
-year: 2018
 size: 125,000 videos
 vocabulary: 500 words
 signers: '50'
+license: Research only, for universities and institutes, under a release agreement
+access: on-request
 links:
   doi: 10.1109/TCSVT.2018.2870740
+  project: https://ustc-slr.github.io/datasets/2015_csl/
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://ustc-slr.github.io/datasets/2015_csl/
+  tags: page

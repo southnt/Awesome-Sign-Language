@@ -1,5 +1,6 @@
 id: 2024-isign-a-benchmark-for-indian-sign-language-processing
 title: 'iSign: A Benchmark for Indian Sign Language Processing'
+summary: Releases a large Indian Sign Language and English corpus with five tasks, from video translation to pose generation, each with baselines.
 authors:
 - Abhinav Joshi
 - Romit Mohanty
@@ -11,13 +12,23 @@ authors:
 year: 2024
 venue: ACL Findings
 category: dataset-benchmark
+tags:
+- slt
+- slp
+- rgb-video
+- pose
+- low-resource
 sign_languages:
 - indian
+datasets:
+- isign
 links:
   paper: https://aclanthology.org/2024.findings-acl.643/
 added: '2026-12-22'
 sources:
 - vipl
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.findings-acl.643/
+  tags: page

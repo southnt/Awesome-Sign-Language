@@ -1,19 +1,24 @@
 id: 2023-making-body-movement-in-sign-language-corpus-accessible-for
 title: Making Body Movement in Sign Language Corpus Accessible for Linguists and Machines with Three-Dimensional Normalization of MediaPipe
+summary: Turns 2D MediaPipe poses into normalised 3D ones that people can read; recognition improves, and signers prove identifiable from their movement alone.
 authors:
-- Houda Bouamor
-- Juan Pino
-- Kalika Bali
+- Victor Skobov
+- Mayumi Bono
 year: 2023
 venue: EMNLP Findings
 category: dataset-benchmark
 tags:
-- accessibility
+- pose
+- privacy
+sign_languages:
+- japanese
 links:
   paper: https://aclanthology.org/2023.findings-emnlp.124/
 added: '2026-12-22'
 sources:
 - vipl
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2023.findings-emnlp.124/
+  tags: page

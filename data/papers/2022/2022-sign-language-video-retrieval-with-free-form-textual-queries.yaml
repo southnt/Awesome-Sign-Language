@@ -1,11 +1,28 @@
 id: 2022-sign-language-video-retrieval-with-free-form-textual-queries
-title: Sign Language Video Retrieval with Free-Form Textual Queries
+title: Sign Language Video Retrieval With Free-Form Textual Queries
+summary: Searches signing video with free text, using signs labelled automatically in How2Sign by repeated spotting and retraining to learn better features.
 authors:
-- Duarte
-- et al.
+- Amanda Duarte
+- Samuel Albanie
+- Xavier Giró-i-Nieto
+- Gül Varol
 year: 2022
 venue: CVPR
 category: retrieval-segmentation
+tags:
+- slret
+- spotting
+- rgb-video
+sign_languages:
+- american
+- german
+- british
+datasets:
+- bobsl
+- how2sign
+- ms-asl
+- phoenix-2014t
+- wlasl
 links:
   arxiv: '2201.02495'
   paper: https://openaccess.thecvf.com/content/CVPR2022/papers/Duarte_Sign_Language_Video_Retrieval_With_Free-Form_Textual_Queries_CVPR_2022_paper.pdf
@@ -15,5 +32,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2201.02495
+  tags: page

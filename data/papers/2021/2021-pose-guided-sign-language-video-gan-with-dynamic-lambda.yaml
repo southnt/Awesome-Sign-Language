@@ -1,20 +1,28 @@
 id: 2021-pose-guided-sign-language-video-gan-with-dynamic-lambda
 title: Pose-Guided Sign Language Video GAN with Dynamic Lambda
+summary: Synthesises signing video from target poses with a GAN using body-region layouts and a periodically varied loss weight, scoring 0.893 SSIM on MS-ASL.
 authors:
-- Kissel
-- Kümmel
-- Ritter
-- Hildebrand
+- Christopher Kissel
+- Christopher Kümmel
+- Dennis Ritter
+- Kristian Hildebrand
 year: 2021
 venue: arXiv
 category: production
 tags:
 - pose
+- photorealistic-video
+sign_languages:
+- american
+datasets:
+- ms-asl
 links:
   arxiv: '2105.02742'
 added: '2026-12-22'
 sources:
 - saunders
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2105.02742
+  tags: page

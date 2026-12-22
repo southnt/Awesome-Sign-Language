@@ -1,5 +1,6 @@
 id: 2026-beacon-distilled-begin-end-aware-structured-decoding-for
 title: 'BEACON: Distilled Begin/End-Aware Structured Decoding for Continuous Sign Language Segmentation'
+summary: Labels frames as outside, begin, inside or end of a sign with valid-order decoding, raising segment F1 by about 14.6 points on two corpora.
 authors:
 - Guohou Zhang
 - Kalin Stefanov
@@ -7,7 +8,16 @@ year: 2026
 venue: arXiv
 category: retrieval-segmentation
 tags:
+- slseg
+- cslr
 - knowledge-distillation
+- evaluation
+sign_languages:
+- german
+- british
+datasets:
+- bsl-corpus
+- phoenix-2014
 links:
   arxiv: '2610.39553'
 added: '2026-12-22'
@@ -15,6 +25,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-11-21'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2610.39553
-  tags: auto
+  tags: page

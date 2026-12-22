@@ -1,5 +1,6 @@
 id: 2022-open-domain-sign-language-translation-learned-from-online
 title: Open-Domain Sign Language Translation Learned from Online Video
+summary: Collects 288 hours of ASL web video from over 200 signers and improves translation with sign-search pre-training plus mouthing and handshape features.
 authors:
 - Bowen Shi
 - Diane Brentari
@@ -8,6 +9,14 @@ authors:
 year: 2022
 venue: EMNLP
 category: translation
+tags:
+- gloss-free
+- non-manuals
+- handshape
+sign_languages:
+- american
+datasets:
+- openasl
 links:
   arxiv: '2205.12870'
   code: https://github.com/chevalierNoir/OpenASL
@@ -20,5 +29,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2205.12870
+  tags: page

@@ -1,0 +1,22 @@
+id: swisstxt-weather
+name: SWISSTXT-WEATHER
+year: 2021
+category: continuous
+tags:
+- rgb-video
+- pose
+sign_languages:
+- swiss-german
+size: 811 sentence pairs, 0.9 h
+vocabulary: 1,248 words
+license: CC BY-NC-SA 4.0
+access: on-request
+links:
+  arxiv: '2105.02351'
+  project: https://www.cvssp.org/data/c4a-news-corpus
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/pdf/2105.02351
+  tags: page

@@ -1,5 +1,6 @@
 id: 2024-ms2sl-multimodal-spoken-data-driven-continuous-sign
 title: 'MS2SL: Multimodal Spoken Data-Driven Continuous Sign Language Production'
+summary: Generates signing directly from either text or speech with a diffusion model, and a shared embedding space keeps training possible when audio is missing.
 authors:
 - Jian Ma
 - Wenguan Wang
@@ -8,6 +9,14 @@ authors:
 year: 2024
 venue: ACL Findings
 category: production
+tags:
+- diffusion
+sign_languages:
+- american
+- german
+datasets:
+- how2sign
+- phoenix-2014t
 links:
   paper: https://aclanthology.org/2024.findings-acl.432/
   arxiv: '2407.12842'
@@ -17,5 +26,7 @@ sources:
 - seshadri
 - vipl
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2407.12842
+  tags: page

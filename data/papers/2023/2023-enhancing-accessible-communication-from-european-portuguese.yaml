@@ -1,5 +1,6 @@
 id: 2023-enhancing-accessible-communication-from-european-portuguese
 title: 'Enhancing Accessible Communication: from European Portuguese to Portuguese Sign Language'
+summary: Builds rule-based and neural systems turning European Portuguese into LGP glosses, plus a five-domain corpus; the rules beat the earlier PE2LGP tool.
 authors:
 - Catarina Sousa
 - Luisa Coheur
@@ -8,7 +9,10 @@ year: 2023
 venue: EMNLP Findings
 category: production
 tags:
+- gloss-based
 - accessibility
+sign_languages:
+- portuguese
 links:
   paper: https://aclanthology.org/2023.findings-emnlp.766/
   code: https://github.com/lcoheur/EP2LGP5.0
@@ -16,5 +20,7 @@ added: '2026-12-22'
 sources:
 - vipl
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2023.findings-emnlp.766/
+  tags: page

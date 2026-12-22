@@ -1,8 +1,9 @@
 id: 2022-sensors-to-sign-language-a-natural-approach-to-equitable
 title: 'Sensors to Sign Language: A Natural Approach to Equitable Communication'
 authors:
-- Fouts
-- et al.
+- Thomas Fouts
+- Ali Hindy
+- Chris Tanner
 year: 2022
 venue: ICASSP
 category: isolated-recognition
@@ -12,5 +13,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icassp43922.2022.9747385
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

@@ -1,20 +1,28 @@
 id: 2022-cartoonized-anonymization-of-sign-language-videos
 title: Cartoonized Anonymization of Sign Language Videos
+summary: Hides a signer's identity by moving their pose onto a cartoon figure; hands and body carry over well, but facial expression and mouthing do not yet.
 authors:
-- Tze
-- Filntisis
-- Roussos
-- Maragos
+- Christina O. Tze
+- Panagiotis P. Filntisis
+- Anastasios Roussos
+- Petros Maragos
 year: 2022
 venue: IVMSP
 category: community-ethics
 tags:
+- rgb-video
+- pose
 - privacy
+- real-time
+sign_languages:
+- american
 links:
   paper: https://ieeexplore.ieee.org/abstract/document/9816293
 added: '2026-12-22'
 sources:
 - saunders
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://robotics.ntua.gr/wp-content/uploads/sites/2/Tze_IVMSP2022_Cartoonized-Anonymization-Sign-Videos_paper.pdf
+  tags: page

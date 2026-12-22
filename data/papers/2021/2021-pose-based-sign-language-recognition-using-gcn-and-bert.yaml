@@ -1,17 +1,28 @@
 id: 2021-pose-based-sign-language-recognition-using-gcn-and-bert
-title: Pose-based Sign Language Recognition using GCN and BERT
-authors: []
+title: Pose-Based Sign Language Recognition Using GCN and BERT
+summary: Pairs a graph network for joint layout with BERT for motion over time, lifting pose-only accuracy on WLASL by as much as 5%.
+authors:
+- Anirudh Tunga
+- Sai Vidyaranya Nuthalapati
+- Juan Wachs
 year: 2021
 venue: WACVW
 category: isolated-recognition
 tags:
-- graph-network
 - pose
+- graph-network
+- transformer
+sign_languages:
+- american
+datasets:
+- wlasl
 links:
   paper: https://openaccess.thecvf.com/content/WACV2021W/HBU/html/Tunga_Pose-Based_Sign_Language_Recognition_Using_GCN_and_BERT_WACVW_2021_paper.html
 added: '2026-12-22'
 sources:
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content/WACV2021W/HBU/html/Tunga_Pose-Based_Sign_Language_Recognition_Using_GCN_and_BERT_WACVW_2021_paper.html
+  tags: page

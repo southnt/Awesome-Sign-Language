@@ -1,0 +1,20 @@
+id: 2026-how-do-lexical-senses-correspond-between-spoken-german
+title: How Do Lexical Senses Correspond Between Spoken German and German Sign Language?
+summary: Links 1,404 uses of 32 German words to 49 DGS signs by hand; matching by meaning finds the right sign far more often than exact matching.
+authors:
+- Melis Çelikkol
+- Wei Zhao
+year: 2026
+venue: EACL SRW
+category: linguistics
+sign_languages:
+- german
+links:
+  doi: 10.18653/v1/2026.eacl-srw.54
+  paper: https://aclanthology.org/2026.eacl-srw.54/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.eacl-srw.54/
+  tags: page

@@ -1,0 +1,26 @@
+id: 2026-leveraging-unannotated-sign-language-data-via-a-robust
+title: Leveraging Unannotated Sign Language Data via a Robust Data Augmentation Method for Contrastive Representation Learning
+summary: Designs sign-specific augmentation for contrastive learning on unlabelled signing; recognition improves even with only 30% of the labels.
+authors:
+- Ariel Basso Madjoukeng
+- Pierre Poitier
+- Belise Edith Kenmogne
+- Adelaide Couplet
+- Margaux Leleu
+- Frenay Benoit
+year: 2026
+venue: sign-lang@LREC
+category: representation-learning
+tags:
+- contrastive
+- self-supervised
+- data-augmentation
+links:
+  doi: 10.63317/4qnrmhtbv9cz
+  paper: https://aclanthology.org/2026.signlang-1.2/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.2/
+  tags: page

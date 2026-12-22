@@ -1,5 +1,6 @@
 id: 2024-a-simple-baseline-for-spoken-language-to-sign-language
 title: A Simple Baseline for Spoken Language to Sign Language Translation with 3D Avatars
+summary: Builds a dictionary of 3D signs, retrieves them for the predicted glosses and joins them on an avatar, scoring 25.46 BLEU-4 in back-translation on PHOENIX14T.
 authors:
 - Ronglai Zuo
 - Fangyun Wei
@@ -11,7 +12,19 @@ year: 2024
 venue: ECCV
 category: production
 tags:
+- rgb-video
+- pose
+- gloss-based
 - avatar-3d
+sign_languages:
+- german
+- chinese
+- american
+datasets:
+- csl-daily
+- ms-asl
+- phoenix-2014t
+- wlasl
 links:
   paper: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/06499.pdf
   code: https://github.com/FangyunWei/SLRT/tree/main/Spoken2Sign
@@ -21,5 +34,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/06499.pdf
+  tags: page

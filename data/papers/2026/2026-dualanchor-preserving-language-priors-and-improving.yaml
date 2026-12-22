@@ -1,0 +1,30 @@
+id: 2026-dualanchor-preserving-language-priors-and-improving
+title: 'DualAnchor: Preserving Language Priors and Improving Lexical Fidelity in Gloss-Free Sign Language Translation'
+summary: Trains LLM-based translation while holding it close to the frozen text model and matching video tokens to words by optimal transport, for fewer word errors.
+authors:
+- Hongbin Zhang
+- Junhao Liu
+- Xuefeng Bai
+- Youcheng Pan
+- Yang Xiang
+- Kehai Chen
+year: 2026
+venue: arXiv
+category: translation
+tags:
+- gloss-free
+- llm
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014t
+links:
+  arxiv: '2607.27614'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2607.27614v1
+  tags: page

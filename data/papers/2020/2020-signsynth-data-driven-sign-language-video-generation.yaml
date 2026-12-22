@@ -1,13 +1,15 @@
 id: 2020-signsynth-data-driven-sign-language-video-generation
-title: 'SignSynth : Data-Driven Sign Language Video Generation'
+title: 'SignSynth: Data-Driven Sign Language Video Generation'
+summary: Turns glosses into poses and then, with an adversarial network, into high-definition signing video; pose error falls about 18-fold against earlier work.
 authors:
-- Stoll
-- Hadfield
-- Bowden
+- Stephanie Stoll
+- Simon Hadfield
+- Richard Bowden
 year: 2020
 venue: ACV Workshop
 category: production
 tags:
+- pose
 - photorealistic-video
 links:
   paper: https://epubs.surrey.ac.uk/858501/
@@ -15,5 +17,7 @@ added: '2026-12-22'
 sources:
 - saunders
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://openresearch.surrey.ac.uk/esploro/outputs/conferencePresentation/SignSynth-Data-Driven-Sign-Language-Video-Generation/99512209502346
+  tags: page

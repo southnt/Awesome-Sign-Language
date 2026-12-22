@@ -1,5 +1,6 @@
 id: 2026-signpr-a-progressive-vector-quantized-diffusion-framework
 title: 'SignPR: A Progressive Vector-Quantized Diffusion Framework for Sign Language Production'
+summary: Generates sign poses from text by coding body regions as discrete tokens and refining them block by block with causal diffusion, ahead of earlier systems.
 authors:
 - Xiao Liu
 - Shiwei Gan
@@ -13,7 +14,9 @@ year: 2026
 venue: CVPR
 category: production
 tags:
+- pose
 - diffusion
+- discrete-tokens
 links:
   paper: https://cvpr.thecvf.com/virtual/2026/poster/38631
 added: '2026-12-22'
@@ -21,5 +24,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://cvpr.thecvf.com/virtual/2026/poster/38631
+  tags: page

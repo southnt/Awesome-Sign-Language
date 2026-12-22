@@ -1,11 +1,18 @@
 id: 2024-continuous-sign-language-recognition-using-intra-inter
 title: Continuous Sign Language Recognition Using Intra-Inter Gloss Attention
+summary: Applies attention first inside short frame chunks and then between them, with the background removed, for a 20.4% word error rate on PHOENIX-2014.
 authors:
 - Hossein Ranjbar
 - Alireza Taheri
 year: 2024
 venue: arXiv
 category: continuous-recognition
+tags:
+- rgb-video
+sign_languages:
+- german
+datasets:
+- phoenix-2014
 links:
   arxiv: '2406.18333'
 added: '2026-12-22'
@@ -15,4 +22,4 @@ verification:
   status: verified
   checked: '2026-12-22'
   url: https://arxiv.org/abs/2406.18333
-  tags: auto
+  tags: page

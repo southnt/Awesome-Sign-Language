@@ -1,5 +1,6 @@
 id: 2021-read-and-attend-temporal-localisation-in-sign-language
 title: 'Read and Attend: Temporal Localisation in Sign Language Videos'
+summary: Trains on loosely subtitled signing and reads sign positions off the attention maps, yielding many automatic labels that improve sign recognition.
 authors:
 - Gül Varol
 - Liliane Momeni
@@ -9,6 +10,14 @@ authors:
 year: 2021
 venue: CVPR
 category: retrieval-segmentation
+tags:
+- spotting
+- islr
+- transformer
+sign_languages:
+- british
+datasets:
+- bsl-1k
 links:
   arxiv: '2103.16481'
 added: '2026-12-22'
@@ -17,5 +26,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2103.16481
+  tags: page

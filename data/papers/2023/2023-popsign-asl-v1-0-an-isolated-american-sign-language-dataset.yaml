@@ -1,18 +1,49 @@
 id: 2023-popsign-asl-v1-0-an-isolated-american-sign-language-dataset
 title: 'PopSign ASL v1.0: An Isolated American Sign Language Dataset Collected via Smartphones'
+summary: Records 250 ASL signs from 47 Deaf adults on phone selfie cameras for a learning game; an LSTM baseline reaches 84.2% test accuracy.
 authors:
-- Starner
-- et al.
+- Thad Starner
+- Sean Forbes
+- Matthew So
+- David R. Martin
+- Rohit Sridhar
+- Gururaj Deshpande
+- Sam Sepah
+- Sahir Shahryar
+- Khushi Bhardwaj
+- Tyler Kwok
+- Daksh Sehgal
+- Saad Hassan
+- Bill Neubauer
+- Sofia Vempala
+- Alec Tan
+- Jocelyn Heath
+- Unnathi Kumar
+- Priyanka Mosur
+- Tavenner Hall
+- Rajandeep Singh
+- Christopher Cui
+- Glenn Cameron
+- Sohier Dane
+- Garrett Tanzer
 year: 2023
 venue: NeurIPS
 category: dataset-benchmark
+tags:
+- islr
+- rgb-video
+- education
 sign_languages:
 - american
+datasets:
+- popsign-asl-v1-0
 links:
   paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/00dada608b8db212ea7d9d92b24c68de-Abstract-Datasets_and_Benchmarks.html
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://proceedings.neurips.cc/paper_files/paper/2023/hash/00dada608b8db212ea7d9d92b24c68de-Abstract-Datasets_and_Benchmarks.html
+  tags: page

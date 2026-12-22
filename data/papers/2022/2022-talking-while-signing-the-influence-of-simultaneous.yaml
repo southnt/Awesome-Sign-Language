@@ -1,18 +1,20 @@
 id: 2022-talking-while-signing-the-influence-of-simultaneous
 title: 'Talking While Signing: The Influence of Simultaneous Communication on the Spoken Language of Bimodal Bilinguals'
+summary: Forty teachers of deaf students retold a story with and without signing; speaking while signing made their speech slower, simpler and less varied.
 authors:
-- Rozen-Blay
-- et al.
+- Or Rozen-Blay
+- Rama Novogrodsky
+- Tamar Degani
 year: 2022
 venue: JSLHR
 category: linguistics
-tags:
-- real-time
 links:
   doi: 10.1044/2021_jslhr-21-00326
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1044/2021_jslhr-21-00326
+  tags: page

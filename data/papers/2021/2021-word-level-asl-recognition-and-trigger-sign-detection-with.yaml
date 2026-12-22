@@ -1,13 +1,23 @@
 id: 2021-word-level-asl-recognition-and-trigger-sign-detection-with
 title: Word-Level ASL Recognition and Trigger Sign Detection with RF Sensors
+summary: Reads signs from 77 GHz radar, adding generated samples to scarce native data; about 91% word accuracy on 20 ASL signs, plus wake-sign detection.
 authors:
-- Rahman
-- et al.
+- M. Mahbubur Rahman
+- Emre Kurtoglu
+- Robiulhossain Mdrafi
+- Ali C. Gurbuz
+- Evie Malaia
+- Chris Crawford
+- Darrin Griffin
+- Sevgi Z. Gurbuz
 year: 2021
 venue: ICASSP
 category: isolated-recognition
 tags:
+- spotting
 - radar
+- data-augmentation
+- privacy
 sign_languages:
 - american
 links:
@@ -16,5 +26,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://par.nsf.gov/servlets/purl/10296376
+  tags: page

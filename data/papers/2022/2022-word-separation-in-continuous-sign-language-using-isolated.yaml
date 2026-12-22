@@ -1,5 +1,6 @@
 id: 2022-word-separation-in-continuous-sign-language-using-isolated
 title: Word separation in continuous sign language using isolated signs and post-processing
+summary: Finds word boundaries in joined-up sign clips by sliding a classifier trained on single signs and discarding windows where its confidence is low.
 authors:
 - Razieh Rastgoo
 - Kourosh Kiani
@@ -7,6 +8,16 @@ authors:
 year: 2022
 venue: arXiv
 category: continuous-recognition
+tags:
+- islr
+- slseg
+- rgb-video
+- pose
+sign_languages:
+- persian
+- american
+datasets:
+- asllvd
 links:
   arxiv: '2204.00923'
 added: '2026-12-22'
@@ -16,4 +27,4 @@ verification:
   status: verified
   checked: '2026-12-22'
   url: https://arxiv.org/abs/2204.00923
-  tags: auto
+  tags: page

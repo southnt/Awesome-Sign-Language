@@ -1,19 +1,30 @@
 id: 2022-modeling-intensification-for-sign-language-generation-a
 title: 'Modeling Intensification for Sign Language Generation: A Computational Approach'
+summary: Marks intensity on PHOENIX-2014T glosses by hand and with a tagger, then trains generators whose videos people preferred over the baseline.
 authors:
-- Inan
-- Zhong
-- Hassan
-- Quandt
-- Alikhani
+- Mert İnan
+- Yang Zhong
+- Sabit Hassan
+- Lorna Quandt
+- Malihe Alikhani
 year: 2022
-venue: arXiv
+venue: ACL Findings
 category: production
+tags:
+- transformer
+- gloss-based
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   arxiv: '2203.09679'
+  doi: 10.18653/v1/2022.findings-acl.228
 added: '2026-12-22'
 sources:
 - saunders
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2203.09679
+  tags: page

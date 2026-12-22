@@ -1,17 +1,27 @@
 id: 2021-non-autoregressive-sign-language-production-with-gaussian
 title: Non-Autoregressive Sign Language Production with Gaussian Space
+summary: Generates whole sign pose sequences in parallel from text or glosses through a learned Gaussian latent space, beating the Progressive Transformer on PHOENIX-2014T.
 authors:
-- Hwang
-- Kim
-- Park
+- Eui Jun Hwang
+- Jung-Ho Kim
+- Jong C. Park
 year: 2021
 venue: BMVC
 category: production
+tags:
+- pose
+- transformer
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
-  paper: https://www.bmvc2021-virtualconference.com/assets/papers/1102.pdf
+  paper: https://www.bmva-archive.org.uk/bmvc/2021/assets/papers/1102.pdf
 added: '2026-12-22'
 sources:
 - saunders
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.bmva-archive.org.uk/bmvc/2021/assets/papers/1102.pdf
+  tags: page

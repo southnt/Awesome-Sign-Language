@@ -1,17 +1,25 @@
 id: 2020-tspnet-hierarchical-feature-learning-via-temporal-semantic
 title: 'TSPNet: Hierarchical Feature Learning via Temporal Semantic Pyramid for Sign Language Translation'
+summary: Encodes video segments at several time scales with attention across and within scales, lifting gloss-free BLEU-4 on PHOENIX14T from 9.58 to 13.41.
 authors:
-- Li
-- Dongxu
+- Dongxu Li
 - Chenchen Xu
 - Xin Yu
 - Kaihao Zhang
-- Benjamin Swift
+- Ben Swift
 - Hanna Suominen
 - Hongdong Li
 year: 2020
 venue: NeurIPS
 category: translation
+tags:
+- rgb-video
+- gloss-free
+- transformer
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   paper: https://proceedings.neurips.cc/paper/2020/file/8c00dee24c9878fea090ed070b44f1ab-Paper.pdf
   code: https://github.com/verashira/TSPNet
@@ -22,5 +30,7 @@ sources:
 - vipl
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://proceedings.neurips.cc/paper/2020/file/8c00dee24c9878fea090ed070b44f1ab-Paper.pdf
+  tags: page

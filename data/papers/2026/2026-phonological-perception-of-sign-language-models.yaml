@@ -1,0 +1,27 @@
+id: 2026-phonological-perception-of-sign-language-models
+title: Phonological Perception of Sign Language Models
+summary: 'Probes ASL recognisers with near-identical sign pairs: pose models notice handshape changes more, pixel models notice location changes more.'
+authors:
+- Kayo Yin
+- Jessica Carter
+- Alex Xijie Lu
+- Annemarie Kocab
+year: 2026
+venue: arXiv
+category: linguistics
+tags:
+- islr
+- pose
+- rgb-video
+- handshape
+- evaluation
+sign_languages:
+- american
+links:
+  arxiv: '2606.28667'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2606.28667v1
+  tags: page

@@ -1,5 +1,6 @@
 id: 2021-hand-model-aware-sign-language-recognition
 title: Hand-Model-Aware Sign Language Recognition
+summary: Maps cropped hand video to a hand model pose without pose labels, using weak supervision, and improves isolated sign recognition on four benchmarks.
 authors:
 - Hezhen Hu
 - Wengang Zhou
@@ -8,7 +9,16 @@ year: 2021
 venue: AAAI
 category: isolated-recognition
 tags:
+- rgb-video
 - handshape
+sign_languages:
+- american
+- chinese
+datasets:
+- csl-500
+- ms-asl
+- nmfs-csl
+- wlasl
 links:
   paper: https://ojs.aaai.org/index.php/AAAI/article/view/16247
 added: '2026-12-22'
@@ -18,4 +28,4 @@ sources:
 - zecheng
 verification:
   status: imported
-  tags: auto
+  tags: page

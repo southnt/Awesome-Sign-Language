@@ -1,26 +1,26 @@
 id: 2023-a-token-level-contrastive-framework-for-sign-language
-title: A Token-Level Contrastive Framework for Sign Language Translation
+title: A Token-level Contrastive Framework for Sign Language Translation
+summary: Applies contrastive learning to individual decoder tokens to stop their representations collapsing on small corpora, beating strong baselines on two datasets.
 authors:
-- Fu
-- Biao
-- Ye
-- Peigen
-- Zhang
-- Liang
-- Yu
-- Pei
-- Hu
-- Cong
-- Shi
-- Xiaodong
-- Chen
-- Yidong
+- Biao Fu
+- Peigen Ye
+- Liang Zhang
+- Pei Yu
+- Cong Hu
+- Yidong Chen
+- Xiaodong Shi
 year: 2023
 venue: ICASSP
 category: translation
 tags:
 - contrastive
-- discrete-tokens
+- low-resource
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014t
 links:
   doi: 10.1109/icassp49357.2023.10095466
   paper: https://ieeexplore.ieee.org/iel7/10094559/10094560/10095466.pdf
@@ -31,5 +31,7 @@ sources:
 - hsing
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2204.04916
+  tags: page

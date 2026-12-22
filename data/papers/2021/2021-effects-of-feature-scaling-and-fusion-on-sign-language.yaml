@@ -1,16 +1,22 @@
 id: 2021-effects-of-feature-scaling-and-fusion-on-sign-language
 title: Effects of Feature Scaling and Fusion on Sign Language Translation
+summary: Fuses 3D CNN features from overlapping video segments of several lengths, which raises BLEU-3 and BLEU-4 over earlier translation models.
 authors:
-- Ananthanarayana
-- et al.
+- Tejaswini Ananthanarayana
+- Lipisha Chaudhary
+- Ifeoma Nwogu
 year: 2021
 venue: Interspeech
 category: translation
+tags:
+- rgb-video
 links:
   paper: https://www.isca-archive.org/interspeech_2021/ananthanarayana21_interspeech.html
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.isca-archive.org/interspeech_2021/ananthanarayana21_interspeech.html
+  tags: page

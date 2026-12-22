@@ -1,11 +1,24 @@
 id: 2021-conditional-sentence-generation-and-cross-modal-reranking
 title: Conditional Sentence Generation and Cross-Modal Reranking for Sign Language Translation
+summary: Detects which words a signing video contains, lets a pretrained text model build candidate sentences from them, and picks the one closest to the video.
 authors:
-- Zhao
-- et al.
+- Jian Zhao
+- Weizhen Qi
+- Wengang Zhou
+- Nan Duan
+- Ming Zhou
+- Houqiang Li
 year: 2021
 venue: TMM
 category: translation
+tags:
+- rgb-video
+sign_languages:
+- chinese
+- german
+datasets:
+- csl-continuous
+- phoenix-2014t
 links:
   paper: https://ieeexplore.ieee.org/document/9447976
 added: '2026-12-22'
@@ -13,5 +26,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://ustc-slr.github.io/publication/zhao2021conditional
+  tags: page

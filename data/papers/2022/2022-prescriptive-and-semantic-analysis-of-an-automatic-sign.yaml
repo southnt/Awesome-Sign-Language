@@ -1,12 +1,19 @@
 id: 2022-prescriptive-and-semantic-analysis-of-an-automatic-sign
 title: 'Prescriptive and Semantic Analysis of an Automatic Sign Language Translation: Cases on VLibras Avatar Translation Using Video Interviews and Textual Interactions With a Chatbot'
+summary: Two expert-interpreter studies of the VLibras avatar find it mostly swaps signs into Portuguese word order, with too many pauses and too much fingerspelling.
 authors:
-- Silva
-- et al.
+- André Luiz da Cunha Silva
+- Tatiane Militão de Sá
+- Ruan Sousa Diniz
+- Simone Bacellar Leal Ferreira
+- Sean Wolfgand Matsui Siqueira
+- Saulo Cabral Bourguignon
 year: 2022
 venue: IWC
 category: production
 tags:
+- evaluation
+- accessibility
 - avatar-3d
 sign_languages:
 - brazilian
@@ -16,5 +23,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1093/iwc/iwac020
+  tags: page

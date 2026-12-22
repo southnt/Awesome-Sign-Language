@@ -1,0 +1,35 @@
+id: 2026-sigma-asl-sensor-integrated-multimodal-dataset-for
+title: 'SIGMA-ASL: Sensor-Integrated Multimodal Dataset for Sign Language Recognition'
+summary: Records 160 ASL signs from 20 people with depth camera, radar and wrist sensors in sync, giving 93,545 clips and test protocols for single or fused sensors.
+authors:
+- Xiaofang Xiao
+- Guangchao Li
+- Guangrong Zhao
+- Qi Lin
+- Wen Ma
+- Hongkai Wen
+- Yanxiang Wang
+- Yiran Shen
+year: 2026
+venue: arXiv
+category: dataset-benchmark
+tags:
+- islr
+- rgb-video
+- depth
+- radar
+- wearable-sensor
+- signer-independence
+- privacy
+sign_languages:
+- american
+datasets:
+- sigma-asl
+links:
+  arxiv: '2605.06351'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2605.06351
+  tags: page

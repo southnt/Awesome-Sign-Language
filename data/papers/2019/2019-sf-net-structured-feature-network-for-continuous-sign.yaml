@@ -1,14 +1,29 @@
 id: 2019-sf-net-structured-feature-network-for-continuous-sign
 title: 'SF-Net: Structured Feature Network for Continuous Sign Language Recognition'
-authors: []
+summary: Encodes signing at frame, gloss and sentence level in one network trained end to end, reaching 3.8% word error rate on CSL.
+authors:
+- Zhaoyang Yang
+- Zhenmei Shi
+- Xiaoyong Shen
+- Yu-Wing Tai
 year: 2019
 venue: arXiv
 category: continuous-recognition
+tags:
+- rgb-video
+sign_languages:
+- chinese
+- german
+datasets:
+- csl-continuous
+- phoenix-2014
 links:
   arxiv: '1908.01341'
 added: '2026-12-22'
 sources:
 - guozihang
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/1908.01341
+  tags: page

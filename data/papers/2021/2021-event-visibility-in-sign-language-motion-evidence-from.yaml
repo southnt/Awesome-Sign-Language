@@ -1,16 +1,25 @@
 id: 2021-event-visibility-in-sign-language-motion-evidence-from
 title: 'Event visibility in sign language motion: Evidence from Austrian Sign Language (ÖGS)'
+summary: Records ÖGS signers with 3D motion capture and finds that a verb's event type shows in how long and how sharply the dominant hand moves.
 authors:
-- Krebs
-- et al.
+- Julia Krebs
+- Gerda Strutzenberger
+- Hermann Schwameder
+- Ronnie B. Wilbur
+- Evie Malaia
+- Dietmar Roehm
 year: 2021
 venue: CogSci
 category: linguistics
+sign_languages:
+- austrian
 links:
   paper: https://escholarship.org/uc/item/67r14298
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://escholarship.org/uc/item/67r14298
+  tags: page

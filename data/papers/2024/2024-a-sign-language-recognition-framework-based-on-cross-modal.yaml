@@ -1,8 +1,9 @@
 id: 2024-a-sign-language-recognition-framework-based-on-cross-modal
 title: A Sign Language Recognition Framework Based on Cross-Modal Complementary Information Fusion
 authors:
-- Zhang
-- et al.
+- Jiangtao Zhang
+- Qingshan Wang
+- Qi Wang
 year: 2024
 venue: TMM
 category: isolated-recognition
@@ -12,5 +13,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/tmm.2024.3377095
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

@@ -1,5 +1,6 @@
 id: 2023-cosign-exploring-co-occurrence-signals-in-skeleton-based
 title: 'CoSign: Exploring Co-occurrence Signals in Skeleton-based Continuous Sign Language Recognition'
+summary: Runs a separate graph network per body-part group in two skeleton streams, matching video-based recognizers on three datasets at lower training cost.
 authors:
 - Peiqi Jiao
 - Yuecong Min
@@ -12,6 +13,14 @@ venue: ICCV
 category: continuous-recognition
 tags:
 - pose
+- graph-network
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014
+- phoenix-2014t
 links:
   paper: https://openaccess.thecvf.com/content/ICCV2023/html/Jiao_CoSign_Exploring_Co-occurrence_Signals_in_Skeleton-based_Continuous_Sign_Language_Recognition_ICCV_2023_paper.html
 added: '2026-12-22'
@@ -20,5 +29,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content/ICCV2023/html/Jiao_CoSign_Exploring_Co-occurrence_Signals_in_Skeleton-based_Continuous_Sign_Language_Recognition_ICCV_2023_paper.html
+  tags: page

@@ -1,5 +1,6 @@
 id: 2025-signmusketeers-an-efficient-multi-stream-approach-for-sign
 title: 'SignMusketeers: An Efficient Multi-Stream Approach for Sign Language Translation at Scale'
+summary: Learns face, hand and body features from single frames without pose tracking, matching a leading How2Sign translator with under 3% of its compute.
 authors:
 - Shester Gueuwou
 - Xiaodan Du
@@ -8,6 +9,14 @@ authors:
 year: 2025
 venue: ACL Findings
 category: translation
+tags:
+- self-supervised
+- non-manuals
+- handshape
+sign_languages:
+- american
+datasets:
+- how2sign
 links:
   paper: https://aclanthology.org/2025.findings-acl.1157/
 added: '2026-12-22'
@@ -15,6 +24,6 @@ sources:
 - vipl
 verification:
   status: verified
-  checked: '2026-11-20'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2025.findings-acl.1157/
-  tags: auto
+  tags: page

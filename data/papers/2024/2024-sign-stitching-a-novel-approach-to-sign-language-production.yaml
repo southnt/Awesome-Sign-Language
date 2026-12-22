@@ -1,16 +1,22 @@
 id: 2024-sign-stitching-a-novel-approach-to-sign-language-production
 title: 'Sign Stitching: A Novel Approach to Sign Language Production'
+summary: Joins dictionary signs into continuous signing through seven smoothing and timing steps, then renders realistic video; it beats earlier systems.
 authors:
 - Harry Walsh
-- et al.
+- Ben Saunders
+- Richard Bowden
 year: 2024
 venue: BMVC
 category: production
+tags:
+- photorealistic-video
 links:
   arxiv: '2405.07663'
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2405.07663
+  tags: page

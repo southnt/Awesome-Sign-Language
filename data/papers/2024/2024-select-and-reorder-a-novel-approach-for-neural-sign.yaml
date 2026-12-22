@@ -1,11 +1,19 @@
 id: 2024-select-and-reorder-a-novel-approach-for-neural-sign
 title: 'Select and Reorder: A Novel Approach for Neural Sign Language Production'
+summary: Splits text-to-gloss translation into choosing glosses and then putting them in signing order, running about three times faster than a plain transformer.
 authors:
 - Walsh
 - et al.
 year: 2024
 venue: LREC-COLING
 category: production
+tags:
+- gloss-based
+- transformer
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   paper: https://aclanthology.org/2024.lrec-main.1266/
   arxiv: '2404.11532'
@@ -16,4 +24,4 @@ sources:
 - zecheng
 verification:
   status: imported
-  tags: auto
+  tags: page

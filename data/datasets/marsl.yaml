@@ -1,0 +1,21 @@
+id: marsl
+name: mArSL
+year: 2021
+category: isolated
+tags:
+- non-manuals
+sign_languages:
+- arabic
+size: 6,748 samples
+vocabulary: 50 signs
+signers: '4'
+links:
+  project: https://hamzah-luqman.github.io/marsl/
+  paper: https://www.mdpi.com/2079-9292/10/14/1739
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-22'
+  url: https://hamzah-luqman.github.io/AraSLP/datasets.html
+  tags: page
+  note: Read on the authors' overview page of Arabic sign language datasets.

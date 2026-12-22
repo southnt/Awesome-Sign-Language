@@ -41,9 +41,13 @@ def check(root: Path) -> list[str]:
     if len({v["id"] for v in tax["venues"]}) != len(tax["venues"]):
         problems.append("data/taxonomy.yaml: a venue id is used twice")
 
+    tasks = {v["id"] for f in tax["tags"] if f["facet"] == "task" for v in f["values"]}
+    problems += [f"data/taxonomy.yaml: category '{c['id']}' has an unknown task '{c['task']}'" for col in COLLECTIONS for c in tax["categories"][col] if c.get("task") and c["task"] not in tasks]
+    dataset_ids = {p.stem for p in (root / "data" / "datasets").glob("*.yaml")}
+
     for col in COLLECTIONS:
         schema = Draft202012Validator(json.loads((ROOT / "schema" / f"{col}.schema.json").read_text(encoding="utf-8")))
-        cats = {c["id"] for c in tax["categories"][col]}
+        cats = {c["id"]: c for c in tax["categories"][col]}
         seen: dict[tuple, str] = {}
         for path in sorted((root / "data" / col).rglob("*")):
             if path.is_dir():
@@ -71,6 +75,12 @@ def check(root: Path) -> list[str]:
             for t in e.get("tags", []):
                 if t not in tags:
                     say(f"unknown tag '{t}'. Use a tag from data/taxonomy.yaml, or add it there")
+            given = cats.get(e["category"], {}).get("task")
+            if given and given in e.get("tags", []):
+                say(f"leave out the tag '{given}': the category '{e['category']}' already gives it")
+            for d in e.get("datasets", []):
+                if d not in dataset_ids:
+                    say(f"unknown dataset '{d}'. Use the file name of an entry in data/datasets, or add that entry first")
             for s in e.get("sign_languages", []):
                 if s not in langs:
                     say(f"unknown sign language '{s}'. Use an id from data/taxonomy.yaml, or add it there")

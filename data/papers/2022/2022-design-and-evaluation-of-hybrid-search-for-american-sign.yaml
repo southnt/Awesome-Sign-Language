@@ -1,13 +1,17 @@
 id: 2022-design-and-evaluation-of-hybrid-search-for-american-sign
-title: Design and Evaluation of Hybrid Search for American Sign Language to English Dictionaries
+title: 'Design and Evaluation of Hybrid Search for American Sign Language to English Dictionaries: Making the Most of Imperfect Sign Recognition'
 authors:
-- Hassan
-- et al.
+- Saad Hassan
+- Akhter Al Amin
+- Alexis Gordon
+- Sooyeon Lee
+- Matt Huenerfauth
 year: 2022
 venue: CHI
 category: community-ethics
 tags:
 - evaluation
+- slret
 sign_languages:
 - american
 links:
@@ -16,5 +20,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3491102.3501986
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

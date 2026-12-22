@@ -1,5 +1,6 @@
 id: 2019-neural-sign-language-translation-based-on-human-keypoint
-title: Neural Sign Language Translation Based on Human Keypoint Estimation
+title: Neural Sign Language Translation based on Human Keypoint Estimation
+summary: Builds the KETI corpus of 14,672 Korean signing videos and translates body, hand and face keypoints into sentences, scoring 55.28% on the test set.
 authors:
 - Sang-Ki Ko
 - Chang Jo Kim
@@ -9,7 +10,13 @@ year: 2019
 venue: Applied Sciences
 category: translation
 tags:
+- rgb-video
 - pose
+- low-resource
+sign_languages:
+- korean
+datasets:
+- keti
 links:
   paper: https://www.mdpi.com/2076-3417/9/13/2683
   arxiv: '1811.11436'
@@ -18,5 +25,7 @@ sources:
 - biaofuxmu
 - hsing
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/1811.11436
+  tags: page

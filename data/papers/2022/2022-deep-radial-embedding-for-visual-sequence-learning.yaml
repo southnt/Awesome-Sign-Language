@@ -1,16 +1,21 @@
 id: 2022-deep-radial-embedding-for-visual-sequence-learning
 title: Deep Radial Embedding for Visual Sequence Learning
+summary: Constrains CTC sequence features to arcs around the blank class on a hypersphere, controlling peaky alignments and reaching 20.2% test WER on PHOENIX-2014.
 authors:
 - Yuecong Min
 - Peiqi Jiao
 - Yanan Li
-- Wang Xiaotao
+- Xiaotao Wang
 - Lei Lei
 - Xiujuan Chai
 - Xilin Chen
 year: 2022
 venue: ECCV
 category: continuous-recognition
+sign_languages:
+- german
+datasets:
+- phoenix-2014
 links:
   paper: https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/5670_ECCV_2022_paper.php
 added: '2026-12-22'
@@ -19,5 +24,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136660234.pdf
+  tags: page

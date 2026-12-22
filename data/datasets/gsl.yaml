@@ -1,13 +1,13 @@
 id: gsl
 name: GSL
+year: 2022
 category: continuous
 tags:
 - rgb-video
 - depth
 sign_languages:
 - greek
-year: 2022
-size: 10,295 sentences
+size: 10,295 sentences (331 unique), 9.59 h
 vocabulary: 310 glosses
 signers: '7'
 links:
@@ -16,8 +16,7 @@ added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: partial
-  checked: '2026-10-07'
-  url: https://arxiv.org/abs/2007.12530
-  tags: auto
-  note: The linked page was read, but it does not name the dataset or state all of its figures.
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/pdf/2007.12530
+  tags: page

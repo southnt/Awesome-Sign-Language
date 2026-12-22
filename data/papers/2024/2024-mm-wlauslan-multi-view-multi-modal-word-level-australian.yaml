@@ -1,5 +1,6 @@
 id: 2024-mm-wlauslan-multi-view-multi-modal-word-level-australian
 title: 'MM-WLAuslan: Multi-View Multi-Modal Word-Level Australian Sign Language Recognition Dataset'
+summary: Records 3,215 Auslan glosses from 73 signers with four cameras, about 282K videos, and shows that existing word-level recognisers find the set hard.
 authors:
 - Xin Shen
 - Heming Du
@@ -17,9 +18,12 @@ year: 2024
 venue: NeurIPS
 category: dataset-benchmark
 tags:
+- islr
 - multi-view
 sign_languages:
 - australian
+datasets:
+- mm-wlauslan
 links:
   paper: https://openreview.net/forum?id=tPsw4NeLZx
   arxiv: '2410.19488'
@@ -28,5 +32,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2410.19488
+  tags: page

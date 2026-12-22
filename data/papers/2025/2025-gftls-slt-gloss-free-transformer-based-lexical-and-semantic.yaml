@@ -1,8 +1,9 @@
 id: 2025-gftls-slt-gloss-free-transformer-based-lexical-and-semantic
 title: 'GFTLS-SLT: Gloss-Free Transformer Based Lexical and Semantic Awareness Framework for Multimodal Sign Language Translation'
 authors:
-- Zhang
-- et al.
+- Jiangtao Zhang
+- Qingshan Wang
+- Qi Wang
 year: 2025
 venue: TMM
 category: translation
@@ -15,5 +16,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/tmm.2025.3542990
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

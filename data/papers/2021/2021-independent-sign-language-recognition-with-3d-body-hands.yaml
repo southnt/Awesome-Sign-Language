@@ -1,20 +1,24 @@
 id: 2021-independent-sign-language-recognition-with-3d-body-hands
 title: Independent Sign Language Recognition with 3d Body, Hands, and Face Reconstruction
+summary: Recognises isolated signs from a joint 3D model of body, hands and face, beating RGB, optical flow and 2D skeleton inputs; removing any part hurts.
 authors:
-- Kratimenos
-- et al.
+- Agelos Kratimenos
+- Georgios Pavlakos
+- Petros Maragos
 year: 2021
 venue: ICASSP
 category: isolated-recognition
 tags:
+- rgb-video
+- pose
 - non-manuals
-- handshape
-- avatar-3d
 links:
   doi: 10.1109/icassp39728.2021.9414278
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icassp39728.2021.9414278
+  tags: page

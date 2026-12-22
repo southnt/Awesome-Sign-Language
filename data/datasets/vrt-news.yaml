@@ -1,21 +1,23 @@
 id: vrt-news
 name: VRT-NEWS
+year: 2021
 category: continuous
 tags:
 - rgb-video
 - pose
 sign_languages:
 - flemish
-year: 2021
 size: 7,174 sentence pairs, 9.0 h
+vocabulary: 6,875 words
+license: CC BY-NC-SA 4.0
+access: on-request
 links:
   arxiv: '2105.02351'
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: partial
+  status: verified
   checked: '2026-12-22'
-  url: https://arxiv.org/abs/2105.02351
-  tags: auto
-  note: The linked page was read, but it does not name the dataset or state all of its figures.
+  url: https://arxiv.org/pdf/2105.02351
+  tags: page

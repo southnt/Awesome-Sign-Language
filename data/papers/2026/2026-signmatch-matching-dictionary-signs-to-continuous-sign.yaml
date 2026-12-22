@@ -1,5 +1,6 @@
 id: 2026-signmatch-matching-dictionary-signs-to-continuous-sign
 title: 'SignMatch: Matching Dictionary Signs to Continuous Sign Language Video'
+summary: Learns one prototype per sign from continuous signing so that dictionary clips, including unseen signs, can be matched to it across three languages.
 authors:
 - Ryan Wong
 - Youngjoon Jang
@@ -9,6 +10,17 @@ authors:
 year: 2026
 venue: BMVC
 category: retrieval-segmentation
+tags:
+- slret
+- spotting
+- cslr
+sign_languages:
+- american
+- british
+- spanish
+datasets:
+- asl-citizen
+- bobsl
 links:
   arxiv: '2609.01886'
 added: '2026-12-22'
@@ -16,5 +28,7 @@ sources:
 - guozihang
 - vipl
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2609.01886
+  tags: page

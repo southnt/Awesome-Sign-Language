@@ -1,5 +1,6 @@
 id: 2024-improving-gloss-free-sign-language-translation-by-reducing
 title: Improving Gloss-free Sign Language Translation by Reducing Representation Density
+summary: Shows that unlike signs crowd together in gloss-free features and adds a contrastive loss to spread them out, lifting CSL-Daily BLEU-4 from 11.10 to 16.16.
 authors:
 - Jinhui Ye
 - Xing Wang
@@ -10,7 +11,15 @@ year: 2024
 venue: NeurIPS
 category: translation
 tags:
+- rgb-video
 - gloss-free
+- contrastive
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014t
 links:
   paper: https://openreview.net/forum?id=FtzLbGoHW2
   arxiv: '2405.14312'
@@ -22,4 +31,4 @@ sources:
 - zecheng
 verification:
   status: imported
-  tags: auto
+  tags: page

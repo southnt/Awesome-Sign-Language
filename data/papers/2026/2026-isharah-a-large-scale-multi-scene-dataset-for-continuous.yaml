@@ -1,5 +1,6 @@
 id: 2026-isharah-a-large-scale-multi-scene-dataset-for-continuous
 title: 'Isharah: A Large-Scale Multi-Scene Dataset for Continuous Sign Language Recognition'
+summary: Releases 30,000 smartphone clips by 18 signers filmed in everyday settings with gloss labels, and sets recognition and translation benchmarks.
 authors:
 - Sarah Alyami
 - Hamzah Luqman
@@ -10,8 +11,17 @@ authors:
 year: 2026
 venue: TMM
 category: dataset-benchmark
+tags:
+- cslr
+- slt
+- rgb-video
+- signer-independence
+- gloss-free
+- gloss-based
 sign_languages:
 - saudi
+datasets:
+- isharah
 links:
   doi: 10.1109/tmm.2026.3664959
   arxiv: '2506.03615'
@@ -22,6 +32,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-11-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2506.03615
-  tags: auto
+  tags: page

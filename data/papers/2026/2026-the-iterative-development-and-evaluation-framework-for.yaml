@@ -1,0 +1,24 @@
+id: 2026-the-iterative-development-and-evaluation-framework-for
+title: The Iterative Development and Evaluation Framework for Kazakh-Russian Signing Avatars Targeted to Native Deaf Signers
+summary: Builds a Kazakh-Russian signing avatar in rounds, alongside a questionnaire that lets deaf signers judge it without relying on written text.
+authors:
+- Alfarabi Imashev
+- Tohid Alizadeh
+year: 2026
+venue: sign-lang@LREC
+category: production
+tags:
+- avatar-3d
+- evaluation
+- accessibility
+sign_languages:
+- kazakh-russian
+links:
+  doi: 10.63317/234kquyfezqr
+  paper: https://aclanthology.org/2026.signlang-1.23/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.23/
+  tags: page

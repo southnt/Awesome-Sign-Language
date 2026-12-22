@@ -1,5 +1,6 @@
 id: 2021-how2sign-a-large-scale-multimodal-dataset-for-continuous
-title: 'How2Sign: A Large-Scale Multimodal Dataset for Continuous American Sign Language'
+title: 'How2Sign: A Large-scale Multimodal Dataset for Continuous American Sign Language'
+summary: Releases 80+ hours of ASL video with speech, transcripts and depth, part of it captured for 3D pose, and has signers judge videos synthesised from it.
 authors:
 - Amanda Duarte
 - Shruti Palaskar
@@ -12,8 +13,16 @@ authors:
 year: 2021
 venue: CVPR
 category: dataset-benchmark
+tags:
+- slp
+- rgb-video
+- multi-view
+- depth
+- pose
 sign_languages:
 - american
+datasets:
+- how2sign
 links:
   arxiv: '2008.08143'
   paper: https://openaccess.thecvf.com/content/CVPR2021/html/Duarte_How2Sign_A_Large-Scale_Multimodal_Dataset_for_Continuous_American_Sign_Language_CVPR_2021_paper.html
@@ -26,5 +35,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2008.08143
+  tags: page

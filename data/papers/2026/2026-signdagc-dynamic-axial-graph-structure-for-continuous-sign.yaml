@@ -1,18 +1,27 @@
 id: 2026-signdagc-dynamic-axial-graph-structure-for-continuous-sign
 title: 'SignDAGC: Dynamic axial graph structure for continuous sign language recognition and translation'
 authors:
-- Hu
-- et al.
+- Hong-Xiang Hu
+- Xu-Hua Yang
+- Dong Wei
+- Gang-Feng Ma
+- Sheng Liu
+- Yuan Feng
+- Yong Wang
 year: 2026
 venue: PR
 category: continuous-recognition
 tags:
 - graph-network
+- slt
 links:
   doi: 10.1016/j.patcog.2026.113947
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.patcog.2026.113947
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

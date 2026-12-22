@@ -1,0 +1,21 @@
+id: 2026-the-community-and-ethics-shaping-the-norwegian-sign
+title: The Community and Ethics Shaping the Norwegian Sign Language Corpus
+summary: Discusses how a corpus of over 100 Norwegian signers weighs personal data protection, open access, Deaf community interests and commercial use.
+authors:
+- Lindsay Ferrara
+year: 2026
+venue: sign-lang@LREC
+category: community-ethics
+tags:
+- privacy
+sign_languages:
+- norwegian
+links:
+  doi: 10.63317/5mp34ud7f5bp
+  paper: https://aclanthology.org/2026.signlang-1.16/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.16/
+  tags: page

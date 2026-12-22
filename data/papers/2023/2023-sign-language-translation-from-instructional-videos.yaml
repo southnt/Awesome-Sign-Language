@@ -1,9 +1,23 @@
 id: 2023-sign-language-translation-from-instructional-videos
 title: Sign Language Translation from Instructional Videos
-authors: []
+summary: Sets the first published translation baselines on How2Sign, reaching 8.03 BLEU, and proposes a reduced BLEU that ignores frequent words to pick checkpoints.
+authors:
+- Laia Tarrés
+- Gerard I. Gállego
+- Amanda Duarte
+- Jordi Torres
+- Xavier Giró-i-Nieto
 year: 2023
 venue: CVPRW
 category: translation
+tags:
+- rgb-video
+- gloss-free
+- transformer
+sign_languages:
+- american
+datasets:
+- how2sign
 links:
   paper: https://openaccess.thecvf.com/content/CVPR2023W/WiCV/papers/Tarres_Sign_Language_Translation_from_Instructional_Videos_CVPRW_2023_paper.pdf
   project: https://imatge-upc.github.io/slt_how2sign_wicv2023/
@@ -12,5 +26,7 @@ added: '2026-12-22'
 sources:
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content/CVPR2023W/WiCV/papers/Tarres_Sign_Language_Translation_from_Instructional_Videos_CVPRW_2023_paper.pdf
+  tags: page

@@ -1,5 +1,6 @@
 id: 2025-mhb-multimodal-handshape-aware-boundary-detection-for
 title: 'MHB: Multimodal Handshape-aware Boundary Detection for Continuous Sign Language Recognition'
+summary: Finds where signs start and end in ASL sentences from 3D skeletons and handshape cues, then recognises each segment; it improves on prior work on ASLLRP.
 authors:
 - Mingyu Zhao
 - Zhanfu Yang
@@ -12,7 +13,11 @@ year: 2025
 venue: arXiv
 category: continuous-recognition
 tags:
+- slseg
+- pose
 - handshape
+sign_languages:
+- american
 links:
   arxiv: '2511.19907'
 added: '2026-12-22'
@@ -20,6 +25,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2511.19907
-  tags: auto
+  tags: page

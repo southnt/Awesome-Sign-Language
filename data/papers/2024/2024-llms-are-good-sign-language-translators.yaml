@@ -1,5 +1,6 @@
 id: 2024-llms-are-good-sign-language-translators
 title: LLMs are Good Sign Language Translators
+summary: Turns sign videos into character-like and word-like tokens that an off-the-shelf LLM can translate, with top gloss-free scores on two benchmarks.
 authors:
 - Jia Gong
 - Lin Geng Foo
@@ -10,7 +11,10 @@ year: 2024
 venue: CVPR
 category: translation
 tags:
+- rgb-video
+- gloss-free
 - llm
+- discrete-tokens
 links:
   paper: https://openaccess.thecvf.com/content/CVPR2024/html/Gong_LLMs_are_Good_Sign_Language_Translators_CVPR_2024_paper.html
   arxiv: '2404.00925'
@@ -20,5 +24,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2404.00925
+  tags: page

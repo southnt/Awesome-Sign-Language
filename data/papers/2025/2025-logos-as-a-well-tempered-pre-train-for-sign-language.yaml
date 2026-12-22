@@ -1,5 +1,6 @@
 id: 2025-logos-as-a-well-tempered-pre-train-for-sign-language
 title: Logos as a Well-Tempered Pre-train for Sign Language Recognition
+summary: Releases a large Russian Sign Language dataset and shows an encoder pre-trained on it transfers well to other languages, beating earlier results on WLASL.
 authors:
 - Ilya Ovodov
 - Petr Surovtsev
@@ -9,6 +10,17 @@ authors:
 year: 2025
 venue: EMNLP
 category: representation-learning
+tags:
+- islr
+- rgb-video
+- low-resource
+sign_languages:
+- russian
+- american
+- turkish
+datasets:
+- autsl
+- wlasl
 links:
   paper: https://aclanthology.org/2025.emnlp-main.1238/
   code: https://github.com/ai-forever/Logos
@@ -19,6 +31,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-21'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2025.emnlp-main.1238/
-  tags: auto
+  tags: page

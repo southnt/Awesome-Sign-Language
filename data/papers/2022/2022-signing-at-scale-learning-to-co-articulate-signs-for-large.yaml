@@ -1,5 +1,6 @@
 id: 2022-signing-at-scale-learning-to-co-articulate-signs-for-large
 title: 'Signing at Scale: Learning to Co-Articulate Signs for Large-Scale Photo-Realistic Sign Language Production'
+summary: Learns to blend dictionary signs into continuous pose sequences and renders them as realistic video, which native deaf signers understood better than baselines.
 authors:
 - Ben Saunders
 - Necati Cihan Camgoz
@@ -8,7 +9,12 @@ year: 2022
 venue: CVPR
 category: production
 tags:
+- pose
 - photorealistic-video
+sign_languages:
+- german
+datasets:
+- public-dgs-corpus
 links:
   paper: https://openaccess.thecvf.com/content/CVPR2022/html/Saunders_Signing_at_Scale_Learning_to_Co-Articulate_Signs_for_Large-Scale_Photo-Realistic_CVPR_2022_paper.html
   arxiv: '2203.15354'
@@ -20,5 +26,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2203.15354
+  tags: page

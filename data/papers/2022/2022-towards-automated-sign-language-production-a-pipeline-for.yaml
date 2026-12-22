@@ -1,18 +1,42 @@
 id: 2022-towards-automated-sign-language-production-a-pipeline-for
 title: 'Towards Automated Sign Language Production: A Pipeline for Creating Inclusive Virtual Humans'
 authors:
-- Bernhard
-- Nunnari
-- Unger
-- et al.
+- Lucas Bernhard
+- Fabrizio Nunnari
+- Amelie Unger
+- Judith Bauerdiek
+- Christian Dold
+- Marcel Hauck
+- Alexander Stricker
+- Tobias Baur
+- Alexander Heimerl
+- Elisabeth André
+- Melissa Reinecker
+- Cristina España-Bonet
+- Yasser Hamidullah
+- Stephan Busemann
+- Patrick Gebhard
+- Corinna Jäger
+- Sonja Wecker
+- Yvonne Kossel
+- Henrik Müller
+- Kristoffer Waldow
+- Arnulph Fuhrmann
+- Martin Misiak
+- Dieter Wallach
 year: 2022
 venue: PETRA
 category: production
+tags:
+- avatar-3d
 links:
   doi: 10.1145/3529190.3529202
 added: '2026-12-22'
 sources:
 - saunders
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3529190.3529202
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

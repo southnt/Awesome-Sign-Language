@@ -1,5 +1,6 @@
 id: 2025-2m-belebele-highly-multilingual-speech-and-american-sign
 title: '2M-BELEBELE: Highly Multilingual Speech and American Sign Language Comprehension Dataset'
+summary: Extends a reading comprehension test to speech in 91 languages and to ASL; models answer about 10% less accurately from speech than from text.
 authors:
 - Marta R. Costa-jussà
 - Bokai Yu
@@ -28,4 +29,4 @@ verification:
   status: verified
   checked: '2026-12-22'
   url: https://aclanthology.org/2025.findings-acl.569/
-  tags: auto
+  tags: page

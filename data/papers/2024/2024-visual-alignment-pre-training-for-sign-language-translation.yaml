@@ -1,5 +1,6 @@
 id: 2024-visual-alignment-pre-training-for-sign-language-translation
 title: Visual Alignment Pre-training for Sign Language Translation
+summary: Pre-trains a skeleton encoder by matching visual tokens to words in place of gloss labels, lifting PHOENIX-2014T BLEU-4 from 21.44 to 26.16.
 authors:
 - Peiqi Jiao
 - Yuecong Min
@@ -7,6 +8,21 @@ authors:
 year: 2024
 venue: ECCV
 category: translation
+tags:
+- slret
+- pose
+- gloss-free
+- contrastive
+- transformer
+sign_languages:
+- german
+- chinese
+- american
+datasets:
+- csl-daily
+- how2sign
+- openasl
+- phoenix-2014t
 links:
   paper: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/05894.pdf
 added: '2026-12-22'
@@ -15,5 +31,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/05894.pdf
+  tags: page

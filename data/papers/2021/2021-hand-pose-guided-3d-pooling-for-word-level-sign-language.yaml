@@ -1,18 +1,22 @@
 id: 2021-hand-pose-guided-3d-pooling-for-word-level-sign-language
 title: Hand Pose Guided 3D Pooling for Word-level Sign Language Recognition
+summary: Pools 3D ConvNet features around estimated hand positions at several layers and fuses the scores, beating the I3D baseline on all four WLASL subsets.
 authors:
 - Al Amin Hosain
 - Panneer Selvam Santhalingam
 - Parth Pathak
 - Huzefa Rangwala
-- Jana Kosecka
+- Jana Košecká
 year: 2021
 venue: WACV
 category: isolated-recognition
 tags:
-- handshape
-- avatar-3d
+- rgb-video
 - pose
+sign_languages:
+- american
+datasets:
+- wlasl
 links:
   paper: https://openaccess.thecvf.com/content/WACV2021/papers/Hosain_Hand_Pose_Guided_3D_Pooling_for_Word-Level_Sign_Language_Recognition_WACV_2021_paper.pdf
 added: '2026-12-22'
@@ -20,5 +24,7 @@ sources:
 - vipl
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content/WACV2021/papers/Hosain_Hand_Pose_Guided_3D_Pooling_for_Word-Level_Sign_Language_Recognition_WACV_2021_paper.pdf
+  tags: page

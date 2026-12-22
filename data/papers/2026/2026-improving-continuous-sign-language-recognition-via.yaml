@@ -1,8 +1,11 @@
 id: 2026-improving-continuous-sign-language-recognition-via
 title: Improving Continuous Sign Language Recognition via Lightweight Adaptive Temporal Mixing
 authors:
-- Jiang
-- et al.
+- Yining Jiang
+- Sheng Liu
+- Yuan Feng
+- Min Xu
+- Yiheng Yu
 year: 2026
 venue: ICASSP
 category: continuous-recognition
@@ -12,5 +15,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icassp55912.2026.11462513
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

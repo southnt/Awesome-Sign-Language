@@ -1,5 +1,6 @@
 id: 2021-simulslt-end-to-end-simultaneous-sign-language-translation
 title: 'SimulSLT: End-to-End Simultaneous Sign Language Translation'
+summary: Translates signing into text while the video is still arriving by predicting gloss boundaries, beating an offline end-to-end model in BLEU at low delay.
 authors:
 - Aoxiong Yin
 - Zhou Zhao
@@ -13,6 +14,10 @@ venue: ACM MM
 category: translation
 tags:
 - real-time
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   arxiv: '2112.04228'
   doi: 10.1145/3474085.3475544
@@ -25,5 +30,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2112.04228
+  tags: page

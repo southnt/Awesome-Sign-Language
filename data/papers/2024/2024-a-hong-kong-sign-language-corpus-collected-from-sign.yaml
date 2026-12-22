@@ -1,11 +1,17 @@
 id: 2024-a-hong-kong-sign-language-corpus-collected-from-sign
 title: A Hong Kong Sign Language Corpus Collected from Sign-interpreted TV News
+summary: Gathers 16 hours of interpreted news from two signers with 6,515 glosses; a baseline reaches 34.08% word error rate and 23.58 BLEU-4.
 authors:
-- Niu
-- et al.
+- Zhe Niu
+- Ronglai Zuo
+- Brian Mak
+- Fangyun Wei
 year: 2024
 venue: LREC-COLING
 category: dataset-benchmark
+tags:
+- cslr
+- slt
 sign_languages:
 - hong-kong
 links:
@@ -16,5 +22,7 @@ sources:
 - guozihang
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2405.00980
+  tags: page

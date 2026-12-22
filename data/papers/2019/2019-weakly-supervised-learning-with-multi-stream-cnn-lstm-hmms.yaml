@@ -1,14 +1,30 @@
 id: 2019-weakly-supervised-learning-with-multi-stream-cnn-lstm-hmms
 title: Weakly Supervised Learning with Multi-Stream CNN-LSTM-HMMs to Discover Sequential Parallelism in Sign Language Videos
-authors: []
+summary: Aligns parallel gloss, mouth shape and hand shape streams in one HMM trained from weak labels, reaching 26.0% word error on PHOENIX-2014.
+authors:
+- Oscar Koller
+- Necati Cihan Camgoz
+- Hermann Ney
+- Richard Bowden
 year: 2019
 venue: TPAMI
 category: continuous-recognition
+tags:
+- rgb-video
+- non-manuals
+- handshape
+sign_languages:
+- german
+datasets:
+- phoenix-2014
+- phoenix-2014t
 links:
   paper: https://ieeexplore.ieee.org/document/8691602/
 added: '2026-12-22'
 sources:
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://personalpages.surrey.ac.uk/r.bowden/publications/2019/koller_TPAMI2019preprint.pdf
+  tags: page

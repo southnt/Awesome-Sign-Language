@@ -1,16 +1,29 @@
 id: 2022-sign-language-translation-based-on-transformers-for-the
 title: Sign Language Translation based on Transformers for the How2Sign Dataset
-authors: []
+summary: Trains a transformer on How2Sign videos re-aligned to English sentences and sets a first baseline of about 2.2 BLEU-4, far under the PHOENIX-2014T score.
+authors:
+- Patricia Cabot Álvarez
+- Xavier Giró Nieto
+- Laia Tarrés Benet
 year: 2022
 venue: Report
 category: translation
 tags:
+- rgb-video
 - transformer
+sign_languages:
+- american
+- german
+datasets:
+- how2sign
+- phoenix-2014t
 links:
   paper: https://imatge.upc.edu/web/sites/default/files/pub/xCabot22.pdf
 added: '2026-12-22'
 sources:
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://imatge.upc.edu/web/sites/default/files/pub/xCabot22.pdf
+  tags: page

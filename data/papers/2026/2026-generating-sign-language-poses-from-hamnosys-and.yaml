@@ -1,0 +1,23 @@
+id: 2026-generating-sign-language-poses-from-hamnosys-and
+title: Generating Sign Language Poses from HamNoSys and Natural Language Descriptions
+summary: Turns HamNoSys codes into plain descriptions for a fine-tuned language model that outputs pose tokens; even simple descriptions improve the poses.
+authors:
+- Santiago Máximo
+- Luis Chiruzzo
+year: 2026
+venue: LREC
+category: production
+tags:
+- pose
+- llm
+- discrete-tokens
+- notation
+links:
+  doi: 10.63317/466di7tv7dpd
+  paper: https://aclanthology.org/2026.lrec-1.735/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.lrec-1.735/
+  tags: page

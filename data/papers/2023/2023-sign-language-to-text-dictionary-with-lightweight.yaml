@@ -1,18 +1,30 @@
 id: 2023-sign-language-to-text-dictionary-with-lightweight
 title: Sign Language-to-Text Dictionary with Lightweight Transformer Models
+summary: Builds a web dictionary for a bilingual deaf school in Belgium that looks up signs from ordinary camera video, with 83% top-10 accuracy on 700 signs.
 authors:
-- Fink
-- et al.
+- Jérôme Fink
+- Pierre Poitier
+- Maxime André
+- Loup Meurice
+- Benoît Frénay
+- Anthony Cleve
+- Bruno Dumas
+- Laurence Meurant
 year: 2023
 venue: IJCAI (AI for Good)
 category: isolated-recognition
 tags:
+- rgb-video
 - transformer
+- education
+- accessibility
 links:
   paper: https://www.ijcai.org/proceedings/2023/662
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.ijcai.org/proceedings/2023/662
+  tags: page

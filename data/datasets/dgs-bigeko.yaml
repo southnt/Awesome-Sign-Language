@@ -1,0 +1,18 @@
+id: dgs-bigeko
+name: DGS-BIGEKO
+year: 2026
+category: continuous
+sign_languages:
+- german
+size: One crisis dialogue, 14 sentences, 108 further concepts
+signers: '1'
+access: open
+links:
+  doi: 10.63317/2kkcv47dtm53
+  download: https://doi.org/10.5281/zenodo.18458557
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.32/
+  tags: page

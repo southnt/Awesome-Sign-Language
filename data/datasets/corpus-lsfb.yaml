@@ -1,0 +1,21 @@
+id: corpus-lsfb
+name: Corpus LSFB
+year: 2015
+category: lexicon-corpus
+tags:
+- rgb-video
+sign_languages:
+- french-belgian
+size: 150 h recorded, 12 h annotated (104,000 tokens)
+signers: '100'
+license: CC BY-NC-SA 4.0
+access: on-request
+links:
+  project: https://www.corpus-lsfb.be
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-22'
+  url: https://www.sign-lang.uni-hamburg.de/lr/compendium/corpus/lsfbcorpus.html
+  tags: page
+  note: Read in the Sign Language Dataset Compendium of the University of Hamburg, not on the corpus site.

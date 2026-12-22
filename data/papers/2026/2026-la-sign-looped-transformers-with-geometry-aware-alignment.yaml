@@ -1,5 +1,6 @@
 id: 2026-la-sign-looped-transformers-with-geometry-aware-alignment
 title: 'LA-Sign: Looped Transformers with Geometry-aware Alignment for Skeleton-based Sign Language Recognition'
+summary: Reuses the same transformer layers in a loop to refine skeleton features and aligns them with text in hyperbolic space, using fewer distinct layers.
 authors:
 - Muxin Pu
 - Mei Kuan Lim
@@ -9,8 +10,15 @@ year: 2026
 venue: arXiv
 category: recognition-other
 tags:
-- transformer
+- islr
 - pose
+- transformer
+- contrastive
+sign_languages:
+- american
+datasets:
+- ms-asl
+- wlasl
 links:
   arxiv: '2603.29057'
 added: '2026-12-22'
@@ -18,6 +26,6 @@ sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2603.29057
-  tags: auto
+  tags: page

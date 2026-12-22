@@ -2,7 +2,7 @@
 <ul class="chips">
   <li class="cat h-{{ hue(e.category) }}" title="{{ cats[e.category].name }}">{{ cats[e.category].short }}</li>
   {% for s in e.sign_languages|default([]) %}<li class="lang" title="{{ lang[s].name }}">{{ lang[s].abbr }}</li>{% endfor %}
-  {% for t in e.tags|default([]) %}<li>{{ tag[t].name }}</li>{% endfor %}
+  {% for t in e.tags|default([]) if t != cats[e.category].task|default('') %}<li{% if tag[t].full is defined %} class="task" title="{{ tag[t].full }}"{% endif %}>{{ tag[t].name }}</li>{% endfor %}
 </ul>
 {% endmacro %}
 
@@ -17,7 +17,7 @@
 {% for k, u in urls_of(e).items() if k != skip %}<a href="{{ u }}"{{ raw(' class="codelink"') if k == 'code' }}>{{ label[k] }}</a>{% endfor %}
 {% endmacro %}
 
-{% macro data(e, title) %}data-item data-cat="{{ e.category }}" data-tags="{{ e.tags|default([])|join(' ') }}" data-lang="{{ e.sign_languages|default([])|join(' ') }}" data-year="{{ e.year|default('') }}" data-major="{{ '1' if e.venue_id|default('') in major else '0' }}" data-code="{{ '1' if e.links|default({}) and e.links.code|default('') else '0' }}" data-ok="{{ '1' if e.verification.status == 'verified' else '0' }}" data-text="{{ title|lower }}"{% endmacro %}
+{% macro data(e, title) %}data-item data-cat="{{ e.category }}" data-tags="{{ e.tags|default([])|join(' ') }}" data-lang="{{ e.sign_languages|default([])|join(' ') }}" data-year="{{ e.year|default('') }}" data-major="{{ '1' if e.venue_id|default('') in major else '0' }}" data-code="{{ '1' if e.links|default({}) and e.links.code|default('') else '0' }}" data-ok="{{ '1' if e.verification.status == 'verified' else '0' }}" data-text="{{ title|lower }}{% for t in e.tags|default([]) if tag[t].full is defined %} {{ tag[t].name|lower }} {{ tag[t].full|lower }}{% endfor %}{% for d in e.datasets|default([]) %} {{ dataset[d].name|lower }}{% endfor %}"{% endmacro %}
 
 {# Every category as wide as its share of the entries: a filter and a picture of the field at once. #}
 {% macro rail(col, tax, count, total) %}
@@ -32,7 +32,7 @@
 <li class="row"{{ attrs }}>
   <p class="where{{ ' major' if p.venue_id|default('') in major }}"><b>{{ p.venue }}</b> <span>{{ p.year }}</span></p>
   <{{ h }}><a href="{{ main_url(p) }}">{{ p.title }}</a></{{ h }}>
-  <p class="by">{{ p|authors(n) }}</p>
+  <p class="by">{{ p|authors(n) }}{% if p.summary|default('') %}<span class="sum">{{ p.summary }}</span>{% endif %}</p>
   {{ chips(p, cat.papers, tag, lang) }}
   {% if label %}<p class="links">{{ links(p, label) }}{{ status(p) }}</p>{% endif %}
 </li>
@@ -58,8 +58,8 @@
   <div class="tags" id="tagpanel" data-tagpanel hidden>
     {% for f in tax.tags %}
     {% if f['values']|selectattr('id', 'in', tag_count[col])|list %}
-    <fieldset><legend>{{ f.name }}</legend>
-      {% for v in f['values'] if tag_count[col][v.id] %}<label><input type="checkbox" name="tag" value="{{ v.id }}"><span>{{ v.name }} <small>{{ tag_count[col][v.id] }}</small></span></label>{% endfor %}
+    <fieldset{{ raw(' class="tasks"') if f.facet == 'task' }}><legend>{{ f.name }}</legend>
+      {% for v in f['values'] if tag_count[col][v.id] %}<label><input type="checkbox" name="tag" value="{{ v.id }}"><span>{{ v.name }}{% if v.full is defined %} <em>{{ v.full }}</em>{% endif %} <small>{{ tag_count[col][v.id] }}</small></span></label>{% endfor %}
     </fieldset>
     {% endif %}
     {% endfor %}

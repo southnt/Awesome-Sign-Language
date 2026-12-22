@@ -1,11 +1,27 @@
 id: 2021-skeleton-aware-multi-modal-sign-language-recognition
-title: Skeleton Aware Multi-modal Sign Language Recognition
-authors: []
+title: Skeleton Aware Multi-Modal Sign Language Recognition
+summary: Fuses a skeleton graph network with RGB and depth streams and tops both tracks of a signer-independent challenge at about 98.5% accuracy.
+authors:
+- Songyao Jiang
+- Bin Sun
+- Lichen Wang
+- Yue Bai
+- Kunpeng Li
+- Yun Fu
 year: 2021
 venue: CVPRW
 category: isolated-recognition
 tags:
+- rgb-video
 - pose
+- depth
+- graph-network
+- signer-independence
+- shared-task
+sign_languages:
+- turkish
+datasets:
+- autsl
 links:
   arxiv: '2103.08833'
   code: https://github.com/jackyjsy/CVPR21Chal-SLR
@@ -13,5 +29,7 @@ added: '2026-12-22'
 sources:
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content/CVPR2021W/ChaLearn/html/Jiang_Skeleton_Aware_Multi-Modal_Sign_Language_Recognition_CVPRW_2021_paper.html
+  tags: page

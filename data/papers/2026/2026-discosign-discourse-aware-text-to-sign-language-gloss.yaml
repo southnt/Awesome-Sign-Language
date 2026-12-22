@@ -1,5 +1,6 @@
 id: 2026-discosign-discourse-aware-text-to-sign-language-gloss
 title: 'DiscoSign: Discourse-Aware Text to Sign Language Gloss Translation'
+summary: Translates connected English text into ASL glosses with LLM modules that track referents in space and keep glosses consistent across sentences.
 authors:
 - Vasileios Baltatzis
 - Mert Inan
@@ -12,7 +13,10 @@ year: 2026
 venue: EMNLP
 category: translation
 tags:
+- llm
 - gloss-based
+sign_languages:
+- american
 links:
   paper: https://aclanthology.org/2026.emnlp-main.183/
 added: '2026-12-22'
@@ -20,6 +24,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-11-24'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2026.emnlp-main.183/
-  tags: auto
+  tags: page

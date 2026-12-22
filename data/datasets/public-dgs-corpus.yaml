@@ -1,0 +1,23 @@
+id: public-dgs-corpus
+name: Public DGS Corpus
+year: 2020
+category: lexicon-corpus
+tags:
+- rgb-video
+- multi-view
+- pose
+sign_languages:
+- german
+size: 50 h of video
+vocabulary: More than 373,800 tokens (Release 2)
+license: Research use under the corpus licence conditions
+access: open
+links:
+  project: https://www.sign-lang.uni-hamburg.de/meinedgs/ling/start_en.html
+  paper: https://www.sign-lang.uni-hamburg.de/lrec/pub/20016.pdf
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.sign-lang.uni-hamburg.de/meinedgs/ling/start_en.html
+  tags: page

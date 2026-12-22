@@ -1,11 +1,19 @@
 id: 2022-wlasl-lex-a-dataset-for-recognising-phonological-properties
 title: 'WLASL-LEX: a Dataset for Recognising Phonological Properties in American Sign Language'
+summary: Labels ASL signs with six phonological properties; graph networks on skeletons can predict them, including for signs absent from training.
 authors:
-- Tavella
-- et al.
+- Federico Tavella
+- Viktor Schlegel
+- Marta Romeo
+- Aphrodite Galata
+- Angelo Cangelosi
 year: 2022
 venue: ACL
 category: dataset-benchmark
+tags:
+- rgb-video
+- pose
+- graph-network
 sign_languages:
 - american
 links:
@@ -14,5 +22,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2022.acl-short.49/
+  tags: page

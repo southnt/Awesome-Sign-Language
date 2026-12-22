@@ -1,11 +1,20 @@
 id: 2020-stochastic-fine-grained-labeling-of-multi-state-sign
 title: Stochastic Fine-grained Labeling of Multi-state Sign Glosses for Continuous Sign Language Recognition
+summary: Learns how many states each gloss needs and randomly drops frames and gradients, reaching 25.3% test WER on PHOENIX-2014 at lower training cost.
 authors:
-- Niu Zhe
+- Zhe Niu
 - Brian Mak
 year: 2020
 venue: ECCV
 category: continuous-recognition
+tags:
+- rgb-video
+- transformer
+sign_languages:
+- german
+datasets:
+- phoenix-2014
+- phoenix-2014t
 links:
   paper: http://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123610171.pdf
 added: '2026-12-22'
@@ -13,5 +22,7 @@ sources:
 - vipl
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: http://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123610171.pdf
+  tags: page

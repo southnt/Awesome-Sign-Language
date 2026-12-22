@@ -1,5 +1,6 @@
 id: 2024-continuous-sign-language-recognition-system-using-deep
 title: Continuous Sign Language Recognition System using Deep Learning with MediaPipe Holistic
+summary: An LSTM reads face, hand and body landmarks from MediaPipe and recognises Indian signing live, with 88.23% accuracy on a self-made dataset.
 authors:
 - Sharvani Srivastava
 - Sudhakar Singh
@@ -8,6 +9,11 @@ authors:
 year: 2024
 venue: arXiv
 category: continuous-recognition
+tags:
+- pose
+- real-time
+sign_languages:
+- indian
 links:
   arxiv: '2411.04517'
 added: '2026-12-22'
@@ -15,6 +21,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2411.04517
-  tags: auto
+  tags: page

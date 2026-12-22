@@ -1,0 +1,22 @@
+id: sigma-asl
+name: SIGMA-ASL
+year: 2026
+category: isolated
+tags:
+- rgb-video
+- depth
+- radar
+- wearable-sensor
+sign_languages:
+- american
+size: 93,545 clips
+vocabulary: 160 signs
+signers: '20'
+links:
+  arxiv: '2605.06351'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2605.06351
+  tags: page

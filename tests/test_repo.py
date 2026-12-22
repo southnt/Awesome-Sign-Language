@@ -15,7 +15,7 @@ import build  # noqa: E402
 import find_new_papers  # noqa: E402
 import issue_to_entry  # noqa: E402
 import validate  # noqa: E402
-from common import dump_yaml, entry_path, load, read_yaml, venue_ids  # noqa: E402
+from common import add_tasks, dump_yaml, entry_path, load, read_yaml, venue_ids  # noqa: E402
 
 GOOD = {
     "id": "2030-a-good-paper", "title": "A Good Paper", "authors": ["Ann Example"], "year": 2030, "venue": "ACL", "category": "translation",
@@ -47,6 +47,7 @@ class Entries(unittest.TestCase):
         for change, reason in [
             ({"category": "translating"}, "unknown category"), ({"category": ["translation", "production"]}, "category"), ({"category": None}, "'category' is a required"),
             ({"tags": ["glossfree"]}, "unknown tag"), ({"sign_languages": ["ISL"]}, "sign_languages"), ({"sign_languages": ["martian"]}, "unknown sign language"),
+            ({"tags": ["gloss-free", "slt"]}, "the category 'translation' already gives it"), ({"datasets": ["no-such-dataset"]}, "unknown dataset"), ({"summary": "Short"}, "summary"),
             ({"links": {}}, "links"), ({"links": {"paper": "javascript:alert(1)"}}, "links.paper"), ({"links": {"arxiv": "https://arxiv.org/abs/3001.00001"}}, "links.arxiv"),
             ({"title": "<img src=x onerror=alert(1)>"}, "title"), ({"year": "2030"}, "year"), ({"added": "2030-02-31"}, "not a real date"),
             ({"extra": 1}, "extra"), ({"verification": {"status": "verified"}}, "needs verification.checked"),
@@ -70,6 +71,8 @@ class Entries(unittest.TestCase):
         self.assertIn("file should be data/papers/2030/2030-a-good-paper.yaml", "\n".join(validate.check(self.root)))
 
     def test_examples_are_valid(self):
+        for d in ("csl-news", "csl-daily"):
+            shutil.copy(ROOT / "data/datasets" / f"{d}.yaml", self.root / "data/datasets")
         for name, col in [("paper", "papers"), ("dataset", "datasets"), ("event", "events"), ("tool", "tools")]:
             e = read_yaml(ROOT / "examples" / f"{name}.yaml")
             p = entry_path(self.root, col, e)
@@ -89,12 +92,17 @@ class Forms(unittest.TestCase):
             self.assertEqual([o.split(" ")[0] for o in body["Category"]["attributes"]["options"]], [c["id"] for c in tax["categories"][kind]])
             for label in body:
                 self.assertIn(label.lower(), issue_to_entry.FIELDS)
+            if "Tasks" in body:
+                tasks = [v for f in tax["tags"] if f["facet"] == "task" for v in f["values"]]
+                self.assertEqual(body["Tasks"]["attributes"]["options"], [f"{v['id']} ({v['full']})" for v in tasks])
+                self.assertNotIn(",", "".join(v["full"] for v in tasks), "GitHub joins the chosen tasks with commas")
 
     def test_paper_form(self):
         body = ("### Title\n\nA  New `$(touch x)` Paper\n\n### Authors\n\nAnn Example, Bo Example\n\n### Year\n\n2030\n\n### Venue\n\nACL\n\n### Category\n\ntranslation (Sign language translation)\n\n"
-                "### Tags\n\ngloss-free, LLM\n\n### Sign languages\n\n_No response_\n\n### arXiv id\n\nhttps://arxiv.org/abs/3001.00002v2\n\n### DOI\n\nhttps://doi.org/10.1000/abc\n\n### Code link\n\n_No response_\n")
+                "### Tasks\n\ncslr (Continuous sign language recognition), slt (Sign language translation)\n\n### Datasets used\n\nPHOENIX-2014T, csl-daily\n\n### Tags\n\ngloss-free, LLM\n\n### Sign languages\n\n_No response_\n\n### arXiv id\n\nhttps://arxiv.org/abs/3001.00002v2\n\n### DOI\n\nhttps://doi.org/10.1000/abc\n\n### Code link\n\n_No response_\n")
         e = issue_to_entry.to_entry("paper", issue_to_entry.parse(body))
-        self.assertEqual((e["id"], e["category"], e["tags"]), ("2030-a-new-touch-x-paper", "translation", ["gloss-free", "llm"]))
+        self.assertEqual((e["id"], e["category"], e["tags"]), ("2030-a-new-touch-x-paper", "translation", ["cslr", "gloss-free", "llm"]))
+        self.assertEqual(e["datasets"], ["phoenix-2014t", "csl-daily"])
         self.assertEqual(e["links"], {"arxiv": "3001.00002", "doi": "10.1000/abc"})
         self.assertNotIn("sign_languages", e)
 
@@ -124,6 +132,15 @@ class Readme(unittest.TestCase):
         text = (ROOT / "README.md").read_text(encoding="utf-8")
         for s in load()["sources"]:
             self.assertIn(s["url"], text)
+
+
+class Tasks(unittest.TestCase):
+    def test_the_category_gives_the_task_and_the_entry_adds_more(self):
+        papers = [{"category": "translation", "tags": ["gloss-free", "cslr"]}, {"category": "production"}, {"category": "survey"}]
+        db = {"taxonomy": load()["taxonomy"], "papers": papers, "datasets": [{"category": "isolated", "tags": ["pose"]}]}
+        add_tasks(db)
+        self.assertEqual([p.get("tags") for p in papers], [["cslr", "slt", "gloss-free"], ["slp"], None])
+        self.assertEqual(db["datasets"][0]["tags"], ["islr", "pose"])
 
 
 class Output(unittest.TestCase):

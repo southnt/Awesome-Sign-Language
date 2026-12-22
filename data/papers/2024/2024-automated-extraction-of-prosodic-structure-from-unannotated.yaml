@@ -1,8 +1,10 @@
 id: 2024-automated-extraction-of-prosodic-structure-from-unannotated
 title: Automated Extraction of Prosodic Structure from Unannotated Sign Language Video
+summary: Tracks points in raw signing video to plot how fast the dominant hand moves, exposing rhythm for linguists; accuracy has only been checked by eye.
 authors:
-- Sevilla
-- et al.
+- Antonio F. G. Sevilla
+- José María Lahoz-Bengoechea
+- Alberto Diaz
 year: 2024
 venue: LREC-COLING
 category: linguistics
@@ -12,5 +14,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.lrec-main.161/
+  tags: page

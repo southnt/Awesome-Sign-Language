@@ -1,8 +1,9 @@
 id: 2026-a-representational-analysis-of-numeration-systems-in-sign
 title: A Representational Analysis of Numeration Systems in Sign Languages
+summary: Compares number systems across 63 sign languages and finds that many mix several ways of representing a number within one system.
 authors:
-- Anceschi
-- Bender
+- Chiara Anceschi
+- Andrea Bender
 year: 2026
 venue: CogSci
 category: linguistics
@@ -12,5 +13,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://escholarship.org/uc/item/7wr256pq
+  tags: page

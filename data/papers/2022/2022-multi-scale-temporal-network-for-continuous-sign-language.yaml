@@ -1,5 +1,6 @@
 id: 2022-multi-scale-temporal-network-for-continuous-sign-language
 title: Multi-scale temporal network for continuous sign language recognition
+summary: Extracts motion features over several time spans, refines them with a transformer and trains with CTC losses at multiple levels for continuous recognition.
 authors:
 - Qidan Zhu
 - Jing Li
@@ -8,6 +9,8 @@ authors:
 year: 2022
 venue: arXiv
 category: continuous-recognition
+tags:
+- transformer
 links:
   arxiv: '2204.03864'
 added: '2026-12-22'
@@ -15,6 +18,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2204.03864
-  tags: auto
+  tags: page

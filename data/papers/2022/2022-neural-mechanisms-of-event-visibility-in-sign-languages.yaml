@@ -1,8 +1,11 @@
 id: 2022-neural-mechanisms-of-event-visibility-in-sign-languages
-title: Neural mechanisms of event visibility in sign languages
+title: Neural mechanisms of Event Visibility in sign languages
+summary: An EEG study in which hearing people with no signing experience could tell signs for completed events from ongoing ones by their motion, above chance.
 authors:
-- Krebs
-- et al.
+- Julia Krebs
+- Evie Malaia
+- Ronnie Wilbur
+- Dietmar Roehm
 year: 2022
 venue: CogSci
 category: linguistics
@@ -12,5 +15,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://escholarship.org/content/qt5gk5r0jq/qt5gk5r0jq.pdf?t=reckco
+  tags: page

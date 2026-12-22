@@ -1,5 +1,6 @@
 id: 2023-jwsign-a-highly-multilingual-corpus-of-bible-translations
 title: 'JWSign: A Highly Multilingual Corpus of Bible Translations for more Diversity in Sign Language Processing'
+summary: Gathers about 2,530 hours of signed Bible translations in 98 sign languages and finds that multilingual translation systems beat bilingual ones.
 authors:
 - Shester Gueuwou
 - Sophie Siake
@@ -9,12 +10,18 @@ year: 2023
 venue: EMNLP Findings
 category: dataset-benchmark
 tags:
+- slt
 - multilingual
+- low-resource
+datasets:
+- jwsign
 links:
   paper: https://aclanthology.org/2023.findings-emnlp.664/
 added: '2026-12-22'
 sources:
 - vipl
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2023.findings-emnlp.664/
+  tags: page

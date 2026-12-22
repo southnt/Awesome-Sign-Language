@@ -1,0 +1,20 @@
+id: niasl2021
+name: NIASL2021
+year: 2022
+category: continuous
+tags:
+- rgb-video
+- pose
+- non-manuals
+sign_languages:
+- korean
+size: 201,026 Korean-KSL pairs
+vocabulary: 7,989 signs
+links:
+  paper: https://aclanthology.org/2022.sltat-1.9/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2022.sltat-1.9
+  tags: page

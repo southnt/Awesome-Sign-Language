@@ -1,16 +1,32 @@
 id: 2021-sign-segmentation-with-changepoint-modulated-pseudo
 title: Sign Segmentation with Changepoint-Modulated Pseudo-Labelling
+summary: Adapts a sign boundary detector to unlabelled footage by cleaning pseudo-labels with motion changepoints, tested from BSL Corpus to BSL-1K and PHOENIX.
 authors:
 - Katrin Renz
-- et al.
+- Nicolaj C. Stache
+- Neil Fox
+- Gül Varol
+- Samuel Albanie
 year: 2021
 venue: CVPRW
 category: retrieval-segmentation
+tags:
+- slseg
+- rgb-video
+sign_languages:
+- british
+- german
+datasets:
+- bsl-1k
+- bsl-corpus
+- phoenix-2014
 links:
   arxiv: '2104.13817'
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2104.13817
+  tags: page

@@ -7,7 +7,8 @@
   const cols = $(".cols"), form = $(".finder"), list = $("[data-list]"), detail = $("[data-detail]"), more = $("[data-more]");
   const PAGE = 50, KINDS = ["papers", "datasets", "events"], LABEL = { paper: "Paper", doi: "DOI", arxiv: "arXiv", code: "Code", project: "Page", download: "Download", website: "Website" };
   const MONTH = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-  const tagName = Object.fromEntries(meta.facets.flatMap((f) => f.values.map((v) => [v.id, v.name])));
+  const tag = Object.fromEntries(meta.facets.flatMap((f) => f.values.map((v) => [v.id, v])));
+  const tagName = Object.fromEntries(Object.values(tag).map((v) => [v.id, v.name]));
   const venue = Object.fromEntries(meta.venues.flatMap((f) => f.values.map((v) => [v.id, v])));
   const cat = Object.fromEntries(KINDS.map((k) => [k, Object.fromEntries(meta.tax[k].map((c) => [c.id, c]))]));
 
@@ -44,6 +45,10 @@
     e.text = fold([e.label, e.full_name, (e.authors || []).join(" "), e.venue, e.year, e.location, ...(e.sign_languages || []).flatMap((s) => meta.langs[s])].join(" "));
     byId[e.id] = e;
   }
+  // A paper names the datasets it uses; the way back is worked out here. Both can be searched for, and so can task names.
+  const usedBy = {};
+  for (const p of db.papers) for (const d of p.datasets || []) (usedBy[d] ||= []).push(p);
+  for (const k of KINDS) for (const e of db[k]) e.text += " " + fold([...(e.tags || []).filter((t) => tag[t].full).flatMap((t) => [tag[t].name, tag[t].full]), ...(e.datasets || []).map((d) => byId[d].name)].join(" "));
 
   // ---- dates
   const AOE = 12 * 36e5;
@@ -92,19 +97,20 @@
   }
   function drawControls() {
     const all = db[state.kind], n = (f) => { const c = {}; for (const e of all) for (const x of f(e)) c[x] = (c[x] || 0) + 1; return c; };
-    const cats = n((e) => [e.category]), langs = n((e) => e.sign_languages || []), tags = n((e) => e.tags || []), venues = n((e) => (e.venue_id ? [e.venue_id] : [])), years = n((e) => [e.year]);
+    const data = n((e) => e.datasets || []), cats = n((e) => [e.category]), langs = n((e) => e.sign_languages || []), tags = n((e) => e.tags || []), venues = n((e) => (e.venue_id ? [e.venue_id] : [])), years = n((e) => [e.year]);
     form.cat.replaceChildren(option("", "All categories"), ...meta.tax[state.kind].filter((c) => cats[c.id]).map((c) => option(c.id, `${c.name} (${cats[c.id]})`)));
     form.lang.replaceChildren(option("", "All sign languages"), ...Object.keys(meta.langs).filter((s) => langs[s]).map((s) => option(s, `${meta.langs[s][1]} (${langs[s]})`)));
     form.lang.hidden = !Object.keys(langs).length;
     const options = (name, groups, count) => {
       const some = groups.map((g) => ({ ...g, values: g.values.filter((v) => count[v.id]) })).filter((g) => g.values.length);
       $(`[data-open=${name}]`).hidden = !some.length;
-      $(`[data-options=${name}]`).replaceChildren(...some.map((g) => el("fieldset", {}, el("legend", {}, g.name), g.values.map((v) => el("label", {}, el("input", { type: "checkbox", name, value: v.id }), el("span", { className: v.major ? "major" : "" }, v.name + " ", el("small", {}, String(count[v.id]))))))));
+      $(`[data-options=${name}]`).replaceChildren(...some.map((g) => el("fieldset", { className: g.values[0].full ? "tasks" : "" }, el("legend", {}, g.name), g.values.map((v) => el("label", {}, el("input", { type: "checkbox", name, value: v.id }), el("span", { className: v.major ? "major" : "" }, v.name + " ", v.full ? el("em", {}, v.full + " ") : null, el("small", {}, String(count[v.id]))))))));
     };
     openPanel(null);
     options("venue", meta.venues, venues);
     $("[data-options=venue]").prepend(el("p", { className: "hint" }, "Bold: this project's own short list of major venues, not a ranking. An event counts under the conference that hosts it."));
     options("year", [{ name: "Published or held in", values: Object.keys(years).sort().reverse().map((y) => ({ id: y, name: y })) }], years);
+    options("data", meta.tax.datasets.map((c) => ({ name: c.name, values: db.datasets.filter((d) => d.category === c.id && data[d.id]).sort((a, b) => data[b.id] - data[a.id]).map((d) => ({ id: d.id, name: d.name })) })), data);
     options("tag", meta.facets, tags);
     // A toggle that does not apply to this kind is disabled as well as hidden, so it cannot filter out of sight.
     const toggle = (box, on) => { box.closest("label").hidden = !on; box.disabled = !on; };
@@ -113,7 +119,7 @@
     for (const b of $$("[data-kind]")) b.setAttribute("aria-pressed", String(b.dataset.kind === state.kind));
   }
   const by = (e) => e.kind === "papers" ? [(e.authors || []).slice(0, 3).join(", ") + ((e.authors || []).length > 3 ? ", et al." : "")]
-    : e.kind === "datasets" ? [(e.sign_languages || []).map((s) => meta.langs[s][1]).join(", "), e.size, /^\d+$/.test(e.signers || "") ? e.signers + " signers" : e.signers].filter(Boolean).join(", ")
+    : e.kind === "datasets" ? [(e.sign_languages || []).map((s) => meta.langs[s][1]).join(", "), e.size, /^\d+$/.test(e.signers || "") ? e.signers + (e.signers === "1" ? " signer" : " signers") : e.signers, usedBy[e.id] ? `used by ${usedBy[e.id].length} paper${usedBy[e.id].length > 1 ? "s" : ""}` : ""].filter(Boolean).join(", ")
     : [range(e), e.location].filter(Boolean).join(", ");
   // The first cell of a row: what people scan for before the title.
   const where = (e) => {
@@ -126,15 +132,15 @@
   const isMajor = (e) => !!venue[e.venue_id]?.major;
   function item(e) {
     const due = e.kind === "events" && nextDue(e);
-    return el("li", { className: "row", "data-id": e.id }, where(e), el("a", { href: "#" + e.id }, e.label), el("div", { className: "acts" }, codeLink(e), saveButton(e)), el("p", { className: "by" }, by(e)),
-      el("ul", { className: "chips" }, el("li", { className: "cat h-" + cat[e.kind][e.category].hue, title: cat[e.kind][e.category].name }, cat[e.kind][e.category].short), due ? el("li", { className: "duechip" }, `${due.label}, ${nice(due.date)}`) : null, e.kind === "papers" ? (e.sign_languages || []).map((s) => el("li", { className: "lang", title: meta.langs[s][1] }, meta.langs[s][0])) : null, (e.tags || []).filter((t) => t !== e.category).map((t) => el("li", {}, tagName[t]))));
+    return el("li", { className: "row", "data-id": e.id }, where(e), el("a", { href: "#" + e.id }, e.label), el("div", { className: "acts" }, codeLink(e), saveButton(e)), el("p", { className: "by" }, by(e), e.summary ? el("span", { className: "sum" }, e.summary) : null),
+      el("ul", { className: "chips" }, el("li", { className: "cat h-" + cat[e.kind][e.category].hue, title: cat[e.kind][e.category].name }, cat[e.kind][e.category].short), due ? el("li", { className: "duechip" }, `${due.label}, ${nice(due.date)}`) : null, e.kind === "papers" ? (e.sign_languages || []).map((s) => el("li", { className: "lang", title: meta.langs[s][1] }, meta.langs[s][0])) : null, (e.tags || []).filter((t) => t !== cat[e.kind][e.category].task).map((t) => el("li", { className: tag[t].full ? "task" : "", title: tag[t].full || null }, tagName[t]))));
   }
   const today = new Date().toISOString().slice(0, 10);
   const group = (e) => (state.kind !== "events" ? String(e.year) : nextDue(e) ? "Deadline ahead" : e.end >= today || meta.undated.includes(e.id) || (!e.end && e.year > +today.slice(0, 4)) ? "Coming up" : "Past");
   let found = [];
   function drawList() {
-    const f = new FormData(form), words = fold(f.get("q") || "").split(/\s+/).filter(Boolean), c = f.get("cat"), lang = f.get("lang"), ok = f.has("ok"), major = f.has("major"), code = f.has("code"), tags = f.getAll("tag"), venues = f.getAll("venue"), years = f.getAll("year");
-    found = db[state.kind].filter((e) => (!c || e.category === c) && (!lang || (e.sign_languages || []).includes(lang)) && (!ok || e.verification.status === "verified") && (!major || isMajor(e)) && (!code || e.links?.code) && (!venues.length || venues.includes(e.venue_id)) && (!years.length || years.includes(String(e.year))) && tags.every((t) => (e.tags || []).includes(t)) && words.every((w) => e.text.includes(w)));
+    const f = new FormData(form), words = fold(f.get("q") || "").split(/\s+/).filter(Boolean), c = f.get("cat"), lang = f.get("lang"), ok = f.has("ok"), major = f.has("major"), code = f.has("code"), tags = f.getAll("tag"), venues = f.getAll("venue"), years = f.getAll("year"), data = f.getAll("data");
+    found = db[state.kind].filter((e) => (!c || e.category === c) && (!lang || (e.sign_languages || []).includes(lang)) && (!ok || e.verification.status === "verified") && (!major || isMajor(e)) && (!code || e.links?.code) && (!venues.length || venues.includes(e.venue_id)) && (!years.length || years.includes(String(e.year))) && tags.every((t) => (e.tags || []).includes(t)) && data.every((d) => (e.datasets || []).includes(d)) && words.every((w) => e.text.includes(w)));
     if (state.kind === "events") {
       const key = (e) => nextDue(e)?.date || (e.end >= new Date().toISOString().slice(0, 10) ? "5" + e.start : e.start || e.year > new Date().getFullYear() ? "7" + (e.start ? 9999 - +e.start.slice(0, 4) : "") : "8");
       found.sort((a, b) => (key(a) < key(b) ? -1 : 1));
@@ -142,9 +148,9 @@
     const active = [...f].filter(([, v]) => v);
     $("[data-result]").textContent = active.length ? `${found.length} of ${db[state.kind].length} ${state.kind}` : `${found.length} ${state.kind}`;
     $("[type=reset]", form).hidden = !active.length;
-    $("[data-chosen]").hidden = !(venues.length + years.length + tags.length);
+    $("[data-chosen]").hidden = !(venues.length + years.length + tags.length + data.length);
     // What is chosen in the three panels, each with its own way out.
-    const chosen = [["venue", venues, (v) => venue[v].name], ["year", years, String], ["tag", tags, (t) => tagName[t]]];
+    const chosen = [["venue", venues, (v) => venue[v].name], ["year", years, String], ["data", data, (d) => byId[d].name], ["tag", tags, (t) => tagName[t]]];
     for (const [name, ids] of chosen) $(`[data-open=${name}] [data-count]`).textContent = ids.length ? ` ${ids.length}` : "";
     $("[data-active]").replaceChildren(...chosen.flatMap(([name, ids, text]) => ids.map((id) => el("button", { type: "button", "aria-label": "Remove filter " + text(id), onclick: () => { $(`[name=${name}][value="${id}"]`).checked = false; changed(); } }, text(id)))));
     let last;
@@ -203,12 +209,12 @@
     return `@${pre ? "misc" : "inproceedings"}{${first}${e.year}${fold(e.title).split(/[^a-z0-9]+/).find((w) => w.length > 3) || ""},\n` + row("title", `{${e.title}}`) + row("author", names) + row(pre ? "howpublished" : "booktitle", e.venue) + row("year", e.year) + row("doi", e.links.doi) + row("eprint", e.links.arxiv) + row("archivePrefix", e.links.arxiv && "arXiv") + "}";
   }
   function similar(e) {
-    const score = (x) => (x.category === e.category ? 2 : 0) + (x.tags || []).filter((t) => (e.tags || []).includes(t)).length * 2 + (x.sign_languages || []).filter((s) => (e.sign_languages || []).includes(s)).length;
+    const score = (x) => (x.category === e.category ? 2 : 0) + (x.tags || []).filter((t) => (e.tags || []).includes(t)).length * 2 + (x.datasets || []).filter((d) => (e.datasets || []).includes(d)).length + (x.sign_languages || []).filter((s) => (e.sign_languages || []).includes(s)).length;
     return db[e.kind].filter((x) => x !== e).map((x) => [score(x), x]).filter(([s]) => s > 2).sort((a, b) => b[0] - a[0] || b[1].year - a[1].year).slice(0, 5).map(([, x]) => x);
   }
   function checked(e) {
     const v = e.verification;
-    return v.status === "verified" ? `Compared with its official page on ${nice(v.checked)}.` : v.status === "partial" ? `Partly checked${v.checked ? " on " + nice(v.checked) : ""}.` : v.status === "submitted" ? "Suggested by a contributor, not checked yet." : "Imported from another list, not checked yet.";
+    return v.status === "verified" ? `Compared with its official page on ${nice(v.checked)}.${v.tags === "page" ? " Tags, languages and datasets were taken from that page by a tool." : v.tags === "auto" && e.kind === "papers" ? " Tags were guessed from the title." : ""}` : v.status === "partial" ? `Partly checked${v.checked ? " on " + nice(v.checked) : ""}.` : v.status === "submitted" ? "Suggested by a contributor, not checked yet." : "Imported from another list, not checked yet.";
   }
   function drawDetail(move) {
     const e = current();
@@ -224,12 +230,14 @@
       el("button", { type: "button", className: "back", onclick: close }, "Close"),
       el("h2", { tabIndex: -1 }, e.label),
       e.kind === "papers" ? el("p", { className: "by" }, (e.authors || []).join(", ")) : e.full_name ? el("p", { className: "by" }, e.full_name) : null,
+      e.summary ? el("p", { className: "sum" }, e.summary) : null,
       el("p", { className: "go" }, urls(e).map(([t, u], i) => el("a", { href: u, className: i ? "button second" : "button" }, i ? t : "Open " + (t === "DOI" || t === "arXiv" ? t : t.toLowerCase()))), saveButton(e)),
       chips,
-      e.kind === "papers" ? facts([["Venue", `${e.venue} ${e.year}`], ["Sign language", (e.sign_languages || []).map((s) => meta.langs[s][1]).join(", ")]])
+      e.kind === "papers" ? facts([["Venue", `${e.venue} ${e.year}`], ["Sign language", (e.sign_languages || []).map((s) => meta.langs[s][1]).join(", ")], ["Datasets", (e.datasets || []).flatMap((d, i) => [i ? ", " : "", el("a", { href: "#" + d }, byId[d].name)])]])
         : e.kind === "datasets" ? facts([["Sign language", (e.sign_languages || []).map((s) => meta.langs[s][1]).join(", ")], ["Size", e.size], ["Vocabulary", e.vocabulary], ["Signers", e.signers], ["Licence", e.license], ["Year", String(e.year)]])
         : facts([["Dates", range(e)], ["Place", e.location], ["Part of", byId[e.parent] ? el("a", { href: "#" + e.parent }, byId[e.parent].name) : e.parent]]),
       e.kind === "events" ? [el("h3", {}, "Deadlines"), e.deadlines.length ? el("ul", { className: "mini" }, e.deadlines.map((d) => el("li", { className: isPast(d) ? "gone" : "" }, el("strong", {}, d.label), el("span", {}, [nice(d.date), d.time, d.timezone].filter(Boolean).join(" ") + (isPast(d) ? "" : ` (${left(daysLeft(d))})`)), !isPast(d) && local(d) ? el("span", {}, `Your time: ${local(d)}`) : null))) : el("p", {}, "None published when we looked.")] : null,
+      usedBy[e.id] ? [el("h3", {}, "Papers that use it"), mini(usedBy[e.id].slice(0, 6)), usedBy[e.id].length > 6 ? el("p", {}, el("button", { type: "button", className: "button second", onclick: () => usersOf(e.id) }, `Show all ${usedBy[e.id].length} papers`)) : null] : null,
       kin.length ? [el("h3", {}, "Related " + e.kind), el("ul", { className: "mini" }, kin.map((x) => el("li", {}, el("a", { href: "#" + x.id }, x.label), el("span", {}, x.kind === "papers" ? `${x.venue} ${x.year}` : by(x)))))] : null,
       e.kind === "papers" ? cite(e) : null,
       el("h3", {}, "About this entry"),
@@ -240,10 +248,16 @@
     showRight("detail");
     if (move) $("h2", body).focus({ preventScroll: true });
   }
+  function usersOf(id) {
+    state.kind = "papers"; form.reset(); drawControls();
+    const b = $(`[name=data][value="${id}"]`);
+    if (b) b.checked = true;
+    changed(); close(); showPane("mid");
+  }
   function filterableChips(e) {
     const same = e.kind === state.kind;
     const mk = (n, v, t, c) => { const x = same ? filterButton(n, v, t) : el("span", { className: "chip" }, t); if (c) x.classList.add("cat", "h-" + c); return x; };
-    return [mk("cat", e.category, cat[e.kind][e.category].name, cat[e.kind][e.category].hue), e.venue_id && e.venue_id !== "other" ? mk("venue", e.venue_id, venue[e.venue_id].name) : null, mk("year", e.year, String(e.year)), ...(e.tags || []).map((t) => mk("tag", t, tagName[t]))];
+    return [mk("cat", e.category, cat[e.kind][e.category].name, cat[e.kind][e.category].hue), e.venue_id && e.venue_id !== "other" ? mk("venue", e.venue_id, venue[e.venue_id].name) : null, mk("year", e.year, String(e.year)), ...(e.tags || []).map((t) => { const x = mk("tag", t, tagName[t]); if (tag[t].full) x.title = tag[t].full; return x; })];
   }
   function cite(e) {
     const text = bibtex(e), pre = el("pre", {}, el("code", {}, text)), note = el("span", { role: "status" });
@@ -319,7 +333,7 @@
   for (const k of ["q", "cat", "lang"]) if (params.has(k)) form[k].value = params.get(k);
   for (const c of [form.cat, form.lang]) if (c.selectedIndex < 0) c.selectedIndex = 0;
   for (const k of ["ok", "major", "code"]) form[k].checked = params.has(k);
-  for (const k of ["tag", "venue", "year"]) for (const t of params.getAll(k)) { const b = $$(`[name=${k}]`, form).find((x) => x.value === t); if (b) b.checked = true; }
+  for (const k of ["tag", "venue", "year", "data"]) for (const t of params.getAll(k)) { const b = $$(`[name=${k}]`, form).find((x) => x.value === t); if (b) b.checked = true; }
   drawNew();
   drawSaved();
   drawDue();

@@ -1,5 +1,6 @@
 id: 2023-denoising-contrastive-alignment-for-continuous-sign
 title: Denoising-Contrastive Alignment for Continuous Sign Language Recognition
+summary: Aligns video with gloss sequences by contrastive matching plus a denoising objective guided by video, which improves features for recognition.
 authors:
 - Leming Guo
 - Wanli Xue
@@ -9,6 +10,7 @@ venue: arXiv
 category: continuous-recognition
 tags:
 - contrastive
+- gloss-based
 links:
   arxiv: '2305.03614'
 added: '2026-12-22'
@@ -16,6 +18,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2305.03614
-  tags: auto
+  tags: page

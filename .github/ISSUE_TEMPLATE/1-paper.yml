@@ -47,6 +47,24 @@ body:
     - survey (Surveys and overviews)
   validations:
     required: true
+- type: dropdown
+  attributes:
+    label: Tasks
+    description: Pick every task the paper works on.
+    multiple: true
+    options:
+    - islr (Isolated sign language recognition)
+    - cslr (Continuous sign language recognition)
+    - slt (Sign language translation)
+    - slp (Sign language production)
+    - fsr (Fingerspelling recognition)
+    - slret (Sign language retrieval)
+    - spotting (Finding signs in long video)
+    - slseg (Splitting into signs or phrases)
+    - assessment (Judging the quality of signing)
+    - detection (Which sign language is used)
+  validations:
+    required: false
 - type: input
   attributes:
     label: Tags
@@ -59,6 +77,13 @@ body:
     label: Sign languages
     description: Ids from data/taxonomy.yaml, comma separated.
     placeholder: german, chinese
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Datasets used
+    description: Names of files in data/datasets without .yaml, comma separated.
+    placeholder: phoenix-2014t, csl-daily
   validations:
     required: false
 - type: input

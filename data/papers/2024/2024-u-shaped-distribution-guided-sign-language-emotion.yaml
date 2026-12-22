@@ -1,8 +1,9 @@
 id: 2024-u-shaped-distribution-guided-sign-language-emotion
 title: U-Shaped Distribution Guided Sign Language Emotion Recognition With Semantic and Movement Features
 authors:
-- Zhang
-- et al.
+- Jiangtao Zhang
+- Qingshan Wang
+- Qi Wang
 year: 2024
 venue: TAC
 category: recognition-other
@@ -12,5 +13,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/taffc.2024.3409357
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

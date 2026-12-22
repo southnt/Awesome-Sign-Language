@@ -1,5 +1,6 @@
 id: 2024-semi-supervised-spoken-language-glossification
 title: Semi-Supervised Spoken Language Glossification
+summary: S3LG turns text into sign glosses, repeatedly labelling plain text by rules and by model so that scarce paired data goes further.
 authors:
 - Huijie Yao
 - Wengang Zhou
@@ -8,6 +9,10 @@ authors:
 year: 2024
 venue: ACL
 category: translation
+tags:
+- slp
+- gloss-based
+- data-augmentation
 links:
   paper: https://aclanthology.org/2024.acl-long.504/
   code: https://github.com/yaohj11/S3LG
@@ -16,5 +21,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.acl-long.504/
+  tags: page

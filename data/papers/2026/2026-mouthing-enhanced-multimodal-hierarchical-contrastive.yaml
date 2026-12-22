@@ -1,8 +1,11 @@
 id: 2026-mouthing-enhanced-multimodal-hierarchical-contrastive
 title: Mouthing-Enhanced Multimodal Hierarchical Contrastive Learning for Gloss-Free Sign Language Translation
 authors:
-- Wu
-- et al.
+- Wenfang Wu
+- Tingting Yuan
+- Yupeng Li
+- Daling Wang
+- Xiaoming Fu
 year: 2026
 venue: ICASSP
 category: translation
@@ -16,5 +19,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icassp55912.2026.11463378
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

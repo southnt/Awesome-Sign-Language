@@ -1,11 +1,19 @@
 id: 2021-context-matters-self-attention-for-sign-language-recognition
 title: 'Context Matters: Self-Attention for Sign Language Recognition'
+summary: Combines hand features with their surrounding context through self-attention; the model focuses on the dominant hand and face and scores competitively.
 authors:
 - Fares Ben Slimane
 - Mohamed Bouguessa
 year: 2021
 venue: arXiv
 category: continuous-recognition
+tags:
+- transformer
+- handshape
+sign_languages:
+- german
+datasets:
+- phoenix-2014
 links:
   arxiv: '2101.04632'
 added: '2026-12-22'
@@ -13,6 +21,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2101.04632
-  tags: auto
+  tags: page

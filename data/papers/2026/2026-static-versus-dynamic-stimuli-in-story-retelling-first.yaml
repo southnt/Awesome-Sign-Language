@@ -1,16 +1,21 @@
 id: 2026-static-versus-dynamic-stimuli-in-story-retelling-first
 title: 'Static Versus Dynamic Stimuli in Story Retelling: First Mentions of Main Characters in Sign Language Narratives'
+summary: Twenty early signers of Turkish Sign Language retold stories from pictures and from video; how they first named characters did not differ reliably.
 authors:
-- Gür
-- Sümer
+- Cansu Gür
+- Beyza Sümer
 year: 2026
 venue: JSLHR
 category: linguistics
+sign_languages:
+- turkish
 links:
   doi: 10.1044/2026_jslhr-25-00732
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1044/2026_jslhr-25-00732
+  tags: page

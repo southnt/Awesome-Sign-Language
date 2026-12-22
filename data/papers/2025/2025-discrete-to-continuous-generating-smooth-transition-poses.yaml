@@ -1,5 +1,6 @@
 id: 2025-discrete-to-continuous-generating-smooth-transition-poses
 title: 'Discrete to Continuous: Generating Smooth Transition Poses from Sign Language Observation'
+summary: Fills the gaps between isolated signs with a conditional diffusion model trained on long signing videos whose segments were masked out.
 authors:
 - Shengeng Tang
 - Jiayi He
@@ -11,7 +12,14 @@ year: 2025
 venue: CVPR
 category: production
 tags:
-- pose
+- diffusion
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-500
+- csl-continuous
+- phoenix-2014t
 links:
   paper: https://openaccess.thecvf.com/content/CVPR2025/html/Tang_Discrete_to_Continuous_Generating_Smooth_Transition_Poses_from_Sign_Language_CVPR_2025_paper.html
   arxiv: '2411.16810'
@@ -22,6 +30,6 @@ sources:
 - zecheng
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2411.16810
-  tags: auto
+  tags: page

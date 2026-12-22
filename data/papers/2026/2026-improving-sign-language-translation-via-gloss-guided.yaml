@@ -1,15 +1,25 @@
 id: 2026-improving-sign-language-translation-via-gloss-guided
 title: Improving Sign Language Translation via Gloss Guided Temporal and Representation Alignment
 authors:
-- Feng
+- Jichao Feng
+- Zekang Liu
+- Tongkai Shi
+- Peidong Liu
+- Fanhua Shang
+- Wei Feng
 year: 2026
 venue: ICASSP
 category: translation
+tags:
+- gloss-based
 links:
   doi: 10.1109/icassp55912.2026.11464175
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icassp55912.2026.11464175
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

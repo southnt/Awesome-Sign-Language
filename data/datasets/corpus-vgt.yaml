@@ -1,0 +1,22 @@
+id: corpus-vgt
+name: Corpus VGT
+year: 2015
+category: lexicon-corpus
+tags:
+- rgb-video
+- multi-view
+sign_languages:
+- flemish
+size: 140 h
+signers: '120'
+license: CC BY-NC-SA 3.0
+access: open
+links:
+  project: https://www.corpusvgt.be/
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-22'
+  url: https://www.sign-lang.uni-hamburg.de/lr/compendium/corpus/corpusvgt.html
+  tags: page
+  note: Read in the Sign Language Dataset Compendium of the University of Hamburg, not on the corpus site.

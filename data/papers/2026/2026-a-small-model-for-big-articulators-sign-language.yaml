@@ -1,0 +1,28 @@
+id: 2026-a-small-model-for-big-articulators-sign-language
+title: 'A Small Model for Big Articulators: Sign Language Detection With a Tiny Machine Learning Model'
+summary: Marks when a person is signing from brightness changes alone with about 1,000 parameters, to cut lab recordings into clips on modest hardware.
+authors:
+- Frederick Chan
+- Gina-Anne Levow
+- Qi Cheng
+year: 2026
+venue: sign-lang@LREC
+category: retrieval-segmentation
+tags:
+- detection
+- slseg
+- rgb-video
+- real-time
+sign_languages:
+- american
+datasets:
+- asl-lex-2-0
+links:
+  doi: 10.63317/4s65esyxekat
+  paper: https://aclanthology.org/2026.signlang-1.8/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.8/
+  tags: page

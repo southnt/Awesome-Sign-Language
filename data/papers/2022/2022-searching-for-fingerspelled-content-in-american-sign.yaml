@@ -1,12 +1,17 @@
 id: 2022-searching-for-fingerspelled-content-in-american-sign
-title: Searching for Fingerspelled Content in American Sign Language
+title: Searching for fingerspelled content in American Sign Language
+summary: FSS-Net finds fingerspelled keywords or phrases in untrimmed ASL video by learning detection and text matching together, ahead of adapted baselines.
 authors:
-- Shi
-- et al.
+- Bowen Shi
+- Diane Brentari
+- Greg Shakhnarovich
+- Karen Livescu
 year: 2022
 venue: ACL
 category: recognition-other
 tags:
+- slret
+- spotting
 - fingerspelling
 sign_languages:
 - american
@@ -16,5 +21,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2022.acl-long.119/
+  tags: page

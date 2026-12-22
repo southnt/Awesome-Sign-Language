@@ -1,5 +1,6 @@
 id: 2014-improvement-tracking-dynamic-programming-using-replication
 title: Improvement Tracking Dynamic Programming using Replication Function for Continuous Sign Language Recognition
+summary: Rescales image gray levels so skin stands out, which lowers hand and face tracking error by 11% when the two overlap.
 authors:
 - S. Ildarabadi
 - M. Ebrahimi
@@ -14,6 +15,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/1406.0909
-  tags: auto
+  tags: page

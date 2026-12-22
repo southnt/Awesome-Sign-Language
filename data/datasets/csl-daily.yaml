@@ -1,14 +1,16 @@
 id: csl-daily
 name: CSL-Daily
+year: 2021
 category: continuous
 tags:
 - rgb-video
 sign_languages:
 - chinese
-year: 2021
 size: 20,654 sentences, 23.3 h
 vocabulary: 2,000 glosses; 2,343 words
 signers: '10'
+license: Research only, for universities and institutes, under a release agreement
+access: on-request
 links:
   doi: 10.1109/CVPR46437.2021.00137
   project: http://home.ustc.edu.cn/~zhouh156/dataset/csl-daily/
@@ -16,5 +18,8 @@ added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: partial
+  checked: '2026-12-22'
+  url: https://ustc-slr.github.io/datasets/2021_csl_daily/
+  tags: page
+  note: 'Not on the page we read: size, vocabulary, signers.'

@@ -1,0 +1,32 @@
+id: 2026-dgs-bigeko-a-dataset-for-hypothetical-emergency
+title: 'DGS-BIGEKO: A Dataset for Hypothetical Emergency Scenarios in German Sign Language'
+summary: 'Shares German Sign Language recordings for emergency calls: one interpreter signs a crisis dialogue, 14 common sentences and 108 further concepts.'
+authors:
+- Cristina Luna Jimenez
+- Lennart Eing
+- Daksitha Senel Withanage Don
+- Marco González
+- Fabrizio Nunnari
+- Pamela Perniss
+- Patrick Gebhard
+- Elisabeth Andre
+year: 2026
+venue: sign-lang@LREC
+category: dataset-benchmark
+tags:
+- low-resource
+- accessibility
+sign_languages:
+- german
+datasets:
+- dgs-bigeko
+links:
+  doi: 10.63317/2kkcv47dtm53
+  paper: https://aclanthology.org/2026.signlang-1.32/
+  project: https://doi.org/10.5281/zenodo.18458557
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.32/
+  tags: page

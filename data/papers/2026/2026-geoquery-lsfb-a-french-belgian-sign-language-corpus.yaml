@@ -1,0 +1,28 @@
+id: 2026-geoquery-lsfb-a-french-belgian-sign-language-corpus
+title: 'GeoQuery-LSFB: A French Belgian Sign Language Corpus with Procedural Semantic Annotations'
+summary: Adds French Belgian signed versions, transcribed in HamNoSys and glossed in French, to a multilingual corpus of formally annotated geography questions.
+authors:
+- Liesbet De Vos
+- Laurence Meurant
+- Paul Van Eecke
+- Katrien Beuls
+year: 2026
+venue: sign-lang@LREC
+category: dataset-benchmark
+tags:
+- rgb-video
+- notation
+- low-resource
+sign_languages:
+- french-belgian
+datasets:
+- geoquery-lsfb
+links:
+  doi: 10.63317/3beia2n27dp3
+  paper: https://aclanthology.org/2026.signlang-1.11/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.11/
+  tags: page

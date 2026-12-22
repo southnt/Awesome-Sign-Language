@@ -1,0 +1,19 @@
+id: slu-2k
+name: SLU-2K
+year: 2026
+category: continuous
+tags:
+- evaluation
+sign_languages:
+- german
+- chinese
+size: 2,350 video question-answer pairs
+links:
+  arxiv: '2606.03788'
+  code: https://github.com/ZenoTsT/SLU-2K
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2606.03788
+  tags: page

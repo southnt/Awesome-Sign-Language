@@ -1,5 +1,6 @@
 id: 2024-unsupervised-sign-language-translation-and-generation
 title: Unsupervised Sign Language Translation and Generation
+summary: Learns to translate signing and to generate it from unpaired text and video through back-translation, with results close to supervised baselines.
 authors:
 - Zhengsheng Guo
 - Zhiwei He
@@ -13,11 +14,22 @@ authors:
 year: 2024
 venue: ACL Findings
 category: translation
+tags:
+- slp
+- low-resource
+sign_languages:
+- american
+- british
+datasets:
+- bobsl
+- openasl
 links:
   paper: https://aclanthology.org/2024.findings-acl.835/
 added: '2026-12-22'
 sources:
 - vipl
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.findings-acl.835/
+  tags: page

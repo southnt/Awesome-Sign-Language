@@ -1,5 +1,6 @@
 id: 2023-a-comparative-analysis-of-techniques-and-algorithms-for
 title: A Comparative Analysis of Techniques and Algorithms for Recognising Sign Language
+summary: Surveys recent deep learning approaches to recognising sign language from video and the difficulties that vision-based systems still face.
 authors:
 - Rupesh Kumar
 - Ayush Sinha
@@ -15,6 +16,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2305.13941
-  tags: auto
+  tags: page

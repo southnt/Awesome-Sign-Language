@@ -1,5 +1,6 @@
 id: 2026-focalgeneral-diffusion-model-with-semantic-consistent
 title: Focal–General Diffusion Model with Semantic Consistent Guidance for Sign Language Production
+summary: Turns glosses into sign poses by denoising joint detail first and whole-sequence coherence second, tested on PHOENIX-2014T and USTC-CSL.
 authors:
 - Yiheng Yu
 - Sheng Liu
@@ -11,7 +12,16 @@ year: 2026
 venue: CVPR
 category: production
 tags:
+- pose
 - diffusion
+- graph-network
+- transformer
+- gloss-based
+sign_languages:
+- german
+- chinese
+datasets:
+- phoenix-2014t
 links:
   paper: https://cvpr.thecvf.com/virtual/2026/poster/39783
   code: https://github.com/yuyiheng-eu/FGDM-main
@@ -20,5 +30,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://cvpr.thecvf.com/virtual/2026/poster/39783
+  tags: page

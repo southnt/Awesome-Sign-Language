@@ -1,0 +1,26 @@
+id: 2025-low-resource-sign-language-glossing-profits-from-data
+title: Low-Resource Sign Language Glossing Profits From Data Augmentation
+summary: Turns Spanish text into Mexican Sign Language glosses; mixing in ASL gloss data lifts BLEU from 62 to 85 over the small corpus alone.
+authors:
+- Diana Vania Lara Ortiz
+- Sebastian Padó
+year: 2025
+venue: WSLP
+category: production
+tags:
+- gloss-based
+- low-resource
+- data-augmentation
+- transformer
+sign_languages:
+- mexican
+- american
+links:
+  doi: 10.18653/v1/2025.wslp-main.3
+  paper: https://aclanthology.org/2025.wslp-main.3/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2025.wslp-main.3/
+  tags: page

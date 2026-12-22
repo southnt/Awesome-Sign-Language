@@ -1,13 +1,17 @@
 id: 2024-dynamic-spatial-temporal-aggregation-for-skeleton-aware
 title: Dynamic Spatial-Temporal Aggregation for Skeleton-Aware Sign Language Recognition
+summary: Learns how body joints relate for each input instead of using a fixed graph, and models motion at several scales; beats most RGB methods at far lower cost.
 authors:
-- Hu
-- et al.
+- Lianyu Hu
+- Liqing Gao
+- Zekang Liu
+- Wei Feng
 year: 2024
 venue: LREC-COLING
 category: isolated-recognition
 tags:
 - pose
+- graph-network
 links:
   paper: https://aclanthology.org/2024.lrec-main.484/
   code: https://github.com/hulianyuyy/DSTA-SLR
@@ -15,5 +19,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.lrec-main.484/
+  tags: page

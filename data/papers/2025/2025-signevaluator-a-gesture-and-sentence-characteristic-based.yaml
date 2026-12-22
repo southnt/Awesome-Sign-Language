@@ -1,18 +1,24 @@
 id: 2025-signevaluator-a-gesture-and-sentence-characteristic-based
 title: 'SignEvaluator: A Gesture and Sentence Characteristic-Based Sign Language Quality Assessment System'
 authors:
-- Zheng
-- et al.
+- Zhiwen Zheng
+- Qingshan Wang
+- Qi Wang
+- Dazhu Deng
 year: 2025
 venue: THMS
 category: dataset-benchmark
 tags:
 - evaluation
+- assessment
 links:
   doi: 10.1109/thms.2025.3552476
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/thms.2025.3552476
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

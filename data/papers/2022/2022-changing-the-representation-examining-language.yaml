@@ -1,12 +1,22 @@
 id: 2022-changing-the-representation-examining-language
 title: 'Changing the Representation: Examining Language Representation for Neural Sign Language Production'
+summary: Tests word embeddings and tokenisers for text-to-gloss and text-to-HamNoSys translation, with hand shape supervision, on MineDGS and PHOENIX14T.
 authors:
-- Walsh
-- Saunders
-- Bowden
+- Harry Walsh
+- Ben Saunders
+- Richard Bowden
 year: 2022
 venue: SLTAT
 category: production
+tags:
+- gloss-based
+- handshape
+- notation
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
+- public-dgs-corpus
 links:
   paper: https://openresearch.surrey.ac.uk/esploro/outputs/conferencePaper/Changing-the-Representation-Examining-Language-Representation/99652965902346
   arxiv: '2210.06312'
@@ -15,5 +25,7 @@ sources:
 - saunders
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2210.06312
+  tags: page

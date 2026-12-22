@@ -1,0 +1,24 @@
+id: 2026-a-critical-study-of-automatic-evaluation-in-sign
+title: A Critical Study of Automatic Evaluation in Sign Language Translation
+summary: Tests six text metrics on paraphrased, hallucinated and length-varied translations; LLM judges grasp meaning better yet can favour LLM-style wording.
+authors:
+- Shakib Yazdani
+- Yasser Hamidullah
+- Cristina España-Bonet
+- Eleftherios Avramidis
+- Josef van Genabith
+year: 2026
+venue: LREC
+category: translation
+tags:
+- evaluation
+- llm
+links:
+  doi: 10.63317/4n2sooe4fb2i
+  paper: https://aclanthology.org/2026.lrec-1.749/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.lrec-1.749/
+  tags: page

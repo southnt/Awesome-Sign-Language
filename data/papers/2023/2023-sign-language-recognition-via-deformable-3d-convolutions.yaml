@@ -1,19 +1,30 @@
 id: 2023-sign-language-recognition-via-deformable-3d-convolutions
 title: Sign Language Recognition via Deformable 3D Convolutions and Modulated Graph Convolutional Networks
+summary: 'Fuses a deformable 3D video network with a skeleton graph network for isolated signs by unseen signers: 97.85% on Greek and 96.67% on Turkish data.'
 authors:
-- Papadimitriou
-- Potamianos
+- Katerina Papadimitriou
+- Gerasimos Potamianos
 year: 2023
 venue: ICASSP
 category: isolated-recognition
 tags:
+- rgb-video
+- pose
 - graph-network
-- avatar-3d
+- signer-independence
+sign_languages:
+- turkish
+- greek
+datasets:
+- autsl
+- gsl
 links:
   doi: 10.1109/icassp49357.2023.10096714
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icassp49357.2023.10096714
+  tags: page

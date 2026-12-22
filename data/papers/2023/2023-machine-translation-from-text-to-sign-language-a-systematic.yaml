@@ -1,14 +1,21 @@
 id: 2023-machine-translation-from-text-to-sign-language-a-systematic
 title: 'Machine translation from text to sign language: a systematic review'
-authors: []
+authors:
+- Navroz Kaur Kahlon
+- Williamjeet Singh
 year: 2023
 venue: UAIS
 category: survey
+tags:
+- slp
 links:
   doi: 10.1007/s10209-021-00823-1
 added: '2026-12-22'
 sources:
 - yxyxyyx
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1007/s10209-021-00823-1
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

@@ -1,16 +1,24 @@
 id: 2024-comparative-analysis-of-sign-language-interpreting-agents
 title: 'Comparative Analysis of Sign Language Interpreting Agents Perception: A Study of the Deaf'
+summary: Asks deaf signers to compare a sign generation system with a skilled human interpreter, and checks how usable existing questionnaires are for them.
 authors:
-- Imashev
-- et al.
+- Alfarabi Imashev
+- Nurziya Oralbayeva
+- Gulmira Baizhanova
+- Anara Sandygulova
 year: 2024
 venue: LREC-COLING
 category: community-ethics
+tags:
+- slp
+- evaluation
 links:
   paper: https://aclanthology.org/2024.lrec-main.319/
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.lrec-main.319/
+  tags: page

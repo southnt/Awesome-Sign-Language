@@ -1,20 +1,25 @@
 id: fdmse-isl
 name: FDMSE-ISL
+year: 2024
 category: isolated
+tags:
+- rgb-video
+- depth
+- multi-view
 sign_languages:
 - indian
-year: 2024
-size: 40033 videos
+size: 40,033 videos, about 36.2 h
 vocabulary: 2002 words
 signers: 20 deaf adult signers (10 male, 10 female)
+license: Research purposes only, with permission
+access: open
 links:
   arxiv: '2407.14224'
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: partial
-  checked: '2026-10-07'
-  url: https://arxiv.org/abs/2407.14224
-  tags: auto
-  note: The linked page was read, but it does not name the dataset or state all of its figures.
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/pdf/2407.14224
+  tags: page

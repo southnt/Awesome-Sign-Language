@@ -1,16 +1,30 @@
 id: 2023-multi-scale-local-temporal-similarity-fusion-for-continuous
-title: Multi-scale local-temporal similarity fusion for continuous sign language recognition
+title: Multi-Scale Local-Temporal Similarity Fusion for Continuous Sign Language Recognition
+summary: Merges only similar neighbouring frames at several time scales instead of plain 1D convolution, and matches strong recognisers on PHOENIX-2014.
 authors:
-- Xie
-- et al.
+- Pan Xie
+- Zhi Cui
+- Yao Du
+- Mengyi Zhao
+- Jianwei Cui
+- Bin Wang
+- Xiaohui Hu
 year: 2023
 venue: PR
 category: continuous-recognition
+tags:
+- rgb-video
+sign_languages:
+- german
+datasets:
+- phoenix-2014
 links:
   doi: 10.1016/j.patcog.2022.109233
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2107.12762v1
+  tags: page

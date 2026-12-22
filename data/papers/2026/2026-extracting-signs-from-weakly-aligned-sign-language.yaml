@@ -1,0 +1,30 @@
+id: 2026-extracting-signs-from-weakly-aligned-sign-language
+title: 'Extracting Signs from Weakly Aligned Sign Language Corpora: A Study on LSF and LSM'
+summary: Finds signs automatically in loosely subtitled video, giving about 25,000 examples of 2,000 French signs and 1,000 of 41 Mexican ones.
+authors:
+- Lorena de la Garza
+- Julie Halbout
+- Julie Lascar
+- Niels Martinez
+- Arturo Curiel
+- Michèle Gouiffès
+- Annelies Braffort
+year: 2026
+venue: sign-lang@LREC
+category: retrieval-segmentation
+tags:
+- spotting
+- slseg
+- contrastive
+sign_languages:
+- french
+- mexican
+links:
+  doi: 10.63317/38kfot52b4dz
+  paper: https://aclanthology.org/2026.signlang-1.19/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.19/
+  tags: page

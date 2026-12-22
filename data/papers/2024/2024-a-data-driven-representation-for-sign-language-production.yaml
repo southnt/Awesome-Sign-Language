@@ -1,16 +1,30 @@
 id: 2024-a-data-driven-representation-for-sign-language-production
 title: A Data-Driven Representation for Sign Language Production
+summary: Learns a codebook of short motion units and has a transformer map text to them, raising back-translation BLEU-1 by up to 72% on two German corpora.
 authors:
 - Harry Walsh
-- et al.
+- Abolfazl Ravanshad
+- Mariam Rahmani
+- Richard Bowden
 year: 2024
 venue: FG
 category: production
+tags:
+- pose
+- transformer
+- discrete-tokens
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
+- public-dgs-corpus
 links:
   arxiv: '2404.11499'
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2404.11499
+  tags: page

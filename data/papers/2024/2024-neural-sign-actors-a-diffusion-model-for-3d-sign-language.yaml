@@ -1,5 +1,6 @@
 id: 2024-neural-sign-actors-a-diffusion-model-for-3d-sign-language
 title: 'Neural Sign Actors: A diffusion model for 3D sign language production from text'
+summary: Generates 3D signing avatar motion from free text with a diffusion model and a graph network over the SMPL-X skeleton, trained on curated 4D avatar data.
 authors:
 - Vasileios Baltatzis
 - Rolandos Alexandros Potamias
@@ -11,6 +12,7 @@ year: 2024
 venue: CVPR
 category: production
 tags:
+- graph-network
 - diffusion
 - avatar-3d
 links:
@@ -23,5 +25,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2312.02702
+  tags: page

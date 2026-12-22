@@ -1,0 +1,31 @@
+id: 2025-continuous-fingerspelling-dataset-for-indian-sign
+title: Continuous Fingerspelling Dataset for Indian Sign Language
+summary: Gathers 1,308 Indian fingerspelling segments (71 minutes) from YouTube news with on-screen text; a ByT5 baseline still has an 83% character error rate.
+authors:
+- Kirandevraj R
+- Vinod K. Kurmi
+- Vinay P. Namboodiri
+- C.V. Jawahar
+year: 2025
+venue: WSLP
+category: dataset-benchmark
+tags:
+- fsr
+- rgb-video
+- fingerspelling
+- low-resource
+- transformer
+sign_languages:
+- indian
+datasets:
+- isl-fs-indian-sl-fingerspelling
+links:
+  doi: 10.18653/v1/2025.wslp-main.6
+  paper: https://aclanthology.org/2025.wslp-main.6/
+  project: https://kirandevraj.github.io/ISL-Fingerspelling/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2025.wslp-main.6/
+  tags: page

@@ -1,0 +1,28 @@
+id: 2026-a-sacred-bird-called-the-phoenix-auditing-the-most
+title: '"A Sacred Bird Called the Phoenix". Auditing the most-used Parallel Corpus for German Sign Language Recognition and Translation'
+summary: Has people check and back-translate PHOENIX-2014T, finding lost information and wording errors that make word-overlap scores on its test set unreliable.
+authors:
+- Vera Czehmann
+- Shakib Yazdani
+- Yasser Hamidullah
+- Fabrizio Nunnari
+- Eleftherios Avramidis
+year: 2026
+venue: sign-lang@LREC
+category: dataset-benchmark
+tags:
+- slt
+- evaluation
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
+links:
+  doi: 10.63317/3xftynuw7i5c
+  paper: https://aclanthology.org/2026.signlang-1.9/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.9/
+  tags: page

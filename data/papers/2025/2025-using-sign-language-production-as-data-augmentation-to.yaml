@@ -1,5 +1,6 @@
 id: 2025-using-sign-language-production-as-data-augmentation-to
 title: Using Sign Language Production as Data Augmentation to enhance Sign Language Translation
+summary: Pretrains translation on signing stitched from dictionary clips and rendered with new signers; pose-to-text BLEU-1 rose from 32.41 to 37.86.
 authors:
 - Harry Walsh
 - et al.
@@ -7,7 +8,16 @@ year: 2025
 venue: arXiv
 category: production
 tags:
+- slt
+- rgb-video
+- pose
+- photorealistic-video
 - data-augmentation
+- low-resource
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   arxiv: '2506.09643'
 added: '2026-12-22'
@@ -15,4 +25,4 @@ sources:
 - seshadri
 verification:
   status: imported
-  tags: auto
+  tags: page

@@ -1,5 +1,6 @@
 id: 2021-content4all-open-research-sign-language-translation-datasets
 title: Content4All Open Research Sign Language Translation Datasets
+summary: Collects about 190 hours of interpreted news as six datasets, 20 hours of them annotated and released, with first translation baselines.
 authors:
 - Necati Cihan Camgoz
 - Ben Saunders
@@ -11,6 +12,12 @@ authors:
 year: 2021
 venue: FG
 category: dataset-benchmark
+tags:
+- slt
+datasets:
+- swisstxt-news
+- swisstxt-weather
+- vrt-news
 links:
   arxiv: '2105.02351'
 added: '2026-12-22'
@@ -20,4 +27,4 @@ verification:
   status: verified
   checked: '2026-12-22'
   url: https://arxiv.org/abs/2105.02351
-  tags: auto
+  tags: page

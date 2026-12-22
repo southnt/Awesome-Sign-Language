@@ -1,5 +1,6 @@
 id: 2022-continuous-sign-language-recognition-via-temporal-super
 title: Continuous Sign Language Recognition via Temporal Super-Resolution Network
+summary: Rebuilds dense frame features from sparsely sampled ones to cut computation in continuous recognition, and proposes a measure of the accuracy lost.
 authors:
 - Qidan Zhu
 - Jing Li
@@ -8,6 +9,8 @@ authors:
 year: 2022
 venue: arXiv
 category: continuous-recognition
+tags:
+- real-time
 links:
   arxiv: '2207.00928'
 added: '2026-12-22'
@@ -15,6 +18,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2207.00928
-  tags: auto
+  tags: page

@@ -1,5 +1,6 @@
 id: 2024-signclip-connecting-text-and-sign-language-by-contrastive
 title: 'SignCLIP: Connecting Text and Sign Language by Contrastive Learning'
+summary: Aligns text and signing clips from a dictionary of up to 44 sign languages in one space, giving strong retrieval and usable few-shot recognition.
 authors:
 - Zifan Jiang
 - Gerard Sant
@@ -11,7 +12,11 @@ year: 2024
 venue: EMNLP
 category: representation-learning
 tags:
+- slret
+- islr
+- rgb-video
 - contrastive
+- multilingual
 links:
   paper: https://aclanthology.org/2024.emnlp-main.518/
   code: https://github.com/J22Melody/fairseq/tree/main/examples/MMPT
@@ -23,5 +28,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2407.01264
+  tags: page

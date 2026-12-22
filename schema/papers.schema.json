@@ -38,6 +38,16 @@
       },
       "uniqueItems": true
     },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+        "maxLength": 90
+      },
+      "uniqueItems": true,
+      "description": "Ids of entries in data/datasets that the paper trains on, evaluates on, extends or introduces."
+    },
     "sources": {
       "type": "array",
       "items": {
@@ -76,8 +86,10 @@
         "tags": {
           "enum": [
             "auto",
+            "page",
             "reviewed"
-          ]
+          ],
+          "description": "auto: guessed from the title. page: tags, languages and datasets were taken by a tool from the official page. reviewed: a person read the paper and agrees."
         },
         "note": {
           "type": "string",
@@ -101,6 +113,13 @@
       "minLength": 1,
       "maxLength": 300,
       "pattern": "^[^<>\\n]+$"
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 220,
+      "pattern": "^[^<>\\n]+$",
+      "description": "One sentence in your own words: what was done and what came of it. Never copied from the abstract."
     },
     "authors": {
       "type": "array",

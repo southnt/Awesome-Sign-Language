@@ -1,8 +1,9 @@
 id: 2026-sign4davatar-a-priori-decoder-enhanced-transformer-with
 title: 'Sign4DAvatar: A Priori Decoder-Enhanced Transformer With Pose Smooth Filter for 4D Sign Avatar Recovery'
 authors:
-- Chen
-- et al.
+- Sheng Chen
+- Qingshan Wang
+- Qi Wang
 year: 2026
 venue: TMM
 category: production
@@ -16,5 +17,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/TMM.2026.3724730
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

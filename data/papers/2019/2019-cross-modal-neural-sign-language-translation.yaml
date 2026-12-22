@@ -1,15 +1,27 @@
 id: 2019-cross-modal-neural-sign-language-translation
 title: Cross-modal Neural Sign Language Translation
+summary: Doctoral plan for turning speech into American Sign Language through glosses and skeletons, supported by the new How2Sign parallel corpus.
 authors:
-- Duarte
+- Amanda Duarte
 year: 2019
 venue: ACM MM
 category: production
+tags:
+- gloss-based
+- pose
+- multi-view
+- depth
+sign_languages:
+- american
+datasets:
+- how2sign
 links:
   paper: https://imatge.upc.edu/web/sites/default/files/pub/cDuarteb.pdf
 added: '2026-12-22'
 sources:
 - saunders
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://imatge.upc.edu/web/sites/default/files/pub/cDuarteb.pdf
+  tags: page

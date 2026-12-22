@@ -1,14 +1,24 @@
 id: 2024-sign2gpt-leveraging-large-language-models-for-gloss-free
 title: 'Sign2GPT: Leveraging Large Language Models for Gloss-Free Sign Language Translation'
+summary: Links frozen vision and GPT-style models through small adapters and pre-trains on glosses mined from subtitles, reaching 22.52 BLEU-4 on PHOENIX14T.
 authors:
-- Wong
-- et al.
+- Ryan Wong
+- Necati Cihan Camgoz
+- Richard Bowden
 year: 2024
 venue: ICLR
 category: translation
 tags:
+- rgb-video
 - gloss-free
 - llm
+- transformer
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014t
 links:
   paper: https://openreview.net/forum?id=LqaEEs3UxU
   arxiv: '2405.04164'
@@ -19,5 +29,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/pdf/2405.04164
+  tags: page

@@ -1,0 +1,23 @@
+id: swedish-sign-language-corpus
+name: Swedish Sign Language Corpus
+year: 2011
+category: lexicon-corpus
+tags:
+- rgb-video
+- multi-view
+sign_languages:
+- swedish
+size: 24 h, 190,000 tokens
+vocabulary: 18,800 annotated types
+signers: '42'
+license: CC BY-NC-SA
+access: open
+links:
+  project: https://teckensprakskorpus.su.se
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-22'
+  url: https://www.sign-lang.uni-hamburg.de/lr/compendium/corpus/sslcorpus.html
+  tags: page
+  note: Read in the Sign Language Dataset Compendium of the University of Hamburg, not on the corpus site.

@@ -1,5 +1,6 @@
 id: 2025-pose-based-sign-language-spotting-via-an-end-to-end-encoder
 title: Pose-Based Sign Language Spotting via an End-to-End Encoder Architecture
+summary: Predicts from keypoints alone whether a query sign occurs in a signed sentence, scoring 61.88% accuracy on the WSLP 2025 word presence data.
 authors:
 - Samuel Ebimobowei Johnny
 - Blessed Guda
@@ -9,7 +10,9 @@ year: 2025
 venue: WSLP
 category: retrieval-segmentation
 tags:
+- spotting
 - pose
+- shared-task
 links:
   arxiv: '2512.08738'
 added: '2026-12-22'
@@ -17,6 +20,6 @@ sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2512.08738
-  tags: auto
+  tags: page

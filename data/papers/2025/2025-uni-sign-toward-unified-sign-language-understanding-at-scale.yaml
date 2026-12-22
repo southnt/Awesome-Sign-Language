@@ -1,5 +1,6 @@
 id: 2025-uni-sign-toward-unified-sign-language-understanding-at-scale
 title: 'Uni-Sign: Toward Unified Sign Language Understanding at Scale'
+summary: Pre-trains one model on 1,985 hours of Chinese signing news and fine-tunes every task as translation, with leading scores on several tasks.
 authors:
 - Zecheng Li
 - Wengang Zhou
@@ -10,6 +11,14 @@ authors:
 year: 2025
 venue: ICLR
 category: representation-learning
+tags:
+- slt
+- rgb-video
+- pose
+sign_languages:
+- chinese
+datasets:
+- csl-news
 links:
   paper: https://openreview.net/forum?id=0Xt7uT04cQ
   arxiv: '2501.15187'
@@ -21,6 +30,6 @@ sources:
 - zecheng
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2501.15187
-  tags: auto
+  tags: page

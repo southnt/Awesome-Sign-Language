@@ -1,5 +1,6 @@
 id: 2026-scalable-video-based-search-in-the-vgt-dictionary
 title: Scalable Video-Based Search in the VGT Dictionary
+summary: Adds search by recorded video to the Flemish Sign Language dictionary of over 11,000 signs; new entries can be added without retraining the system.
 authors:
 - Toon Vandendriessche
 - Caro Brosens
@@ -9,6 +10,10 @@ authors:
 year: 2026
 venue: EAMT
 category: retrieval-segmentation
+tags:
+- slret
+sign_languages:
+- flemish
 links:
   paper: https://aclanthology.org/2026.eamt-2.15/
 added: '2026-12-22'
@@ -18,4 +23,4 @@ verification:
   status: verified
   checked: '2026-12-22'
   url: https://aclanthology.org/2026.eamt-2.15/
-  tags: auto
+  tags: page

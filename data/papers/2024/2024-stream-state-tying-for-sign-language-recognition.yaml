@@ -1,5 +1,6 @@
 id: 2024-stream-state-tying-for-sign-language-recognition
 title: Stream State-tying for Sign Language Recognition
+summary: Shares HMM states within six hand data streams from sensor gloves to decode 5,177 Chinese signs quickly, with 94.8% isolated and 91.4% continuous accuracy.
 authors:
 - Jiyong Ma
 - Wen Gao
@@ -7,6 +8,12 @@ authors:
 year: 2024
 venue: arXiv
 category: continuous-recognition
+tags:
+- islr
+- wearable-sensor
+- real-time
+sign_languages:
+- chinese
 links:
   arxiv: '2407.10975'
 added: '2026-12-22'
@@ -16,4 +23,4 @@ verification:
   status: verified
   checked: '2026-12-22'
   url: https://arxiv.org/abs/2407.10975
-  tags: auto
+  tags: page

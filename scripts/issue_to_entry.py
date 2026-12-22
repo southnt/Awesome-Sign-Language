@@ -12,12 +12,12 @@ import os
 import re
 import sys
 
-from common import ROOT, dump_yaml, entry_path, slugify, today
+from common import ROOT, dump_yaml, entry_path, read_yaml, slugify, today
 
 # Form heading -> field name. The headings must match .github/ISSUE_TEMPLATE/*.yml.
 FIELDS = {
     "title": "title", "name": "name", "full name": "full_name", "authors": "authors", "year": "year", "venue": "venue",
-    "category": "category", "tags": "tags", "sign languages": "sign_languages", "arxiv id": "arxiv", "doi": "doi",
+    "category": "category", "tasks": "tasks", "tags": "tags", "datasets used": "datasets", "sign languages": "sign_languages", "arxiv id": "arxiv", "doi": "doi",
     "paper link": "paper", "code link": "code", "project or dataset page": "project", "size": "size",
     "vocabulary": "vocabulary", "signers": "signers", "licence": "license", "official website": "website",
     "place": "location", "first day": "start", "last day": "end", "deadlines": "deadlines", "scope": "scope",
@@ -54,8 +54,14 @@ def to_entry(kind: str, f: dict) -> dict:
         e["scope"] = f.get("scope", "sign-language").split(" ")[0]
     e["year"] = int(year[0])
     e["category"] = f.get("category", "").split(" ")[0]
-    if f.get("tags"):
-        e["tags"] = [t.lower() for t in split(f["tags"])]
+    tax = read_yaml(ROOT / "data" / "taxonomy.yaml")
+    given = {c["id"]: c.get("task") for c in tax["categories"][KIND[kind]]}.get(e["category"])
+    tasks = [t[0].lower() for t in (x.split(" ", 1) for x in split(f.get("tasks", "")))]
+    tags = [t for t in dict.fromkeys(tasks + [t.lower() for t in split(f.get("tags", ""))]) if t != given]
+    if tags:
+        e["tags"] = tags
+    if f.get("datasets"):
+        e["datasets"] = [d.lower() for d in split(f["datasets"])]
     if f.get("sign_languages") or kind == "dataset":
         e["sign_languages"] = [s.lower() for s in split(f.get("sign_languages", ""))]
     for k in ("venue", "size", "vocabulary", "signers", "license", "location", "start", "end", "website"):

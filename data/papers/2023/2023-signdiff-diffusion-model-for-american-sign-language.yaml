@@ -1,15 +1,27 @@
 id: 2023-signdiff-diffusion-model-for-american-sign-language
 title: 'SignDiff: Diffusion Model for American Sign Language Production'
+summary: Converts text to skeleton poses and then to signer video with a diffusion model, giving a first ASL baseline of 12.85 BLEU-4 on the How2Sign test set.
 authors:
 - Sen Fang
-- et al.
+- Chunyu Sui
+- Yanghao Zhou
+- Xuedong Zhang
+- Hongbin Zhong
+- Yapeng Tian
+- Chen Chen
 year: 2023
 venue: arXiv
 category: production
 tags:
+- pose
 - diffusion
+- photorealistic-video
 sign_languages:
 - american
+- german
+datasets:
+- how2sign
+- phoenix-2014t
 links:
   arxiv: '2308.16082'
   project: https://signdiff.github.io
@@ -17,5 +29,7 @@ added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2308.16082
+  tags: page

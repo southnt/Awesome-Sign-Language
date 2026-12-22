@@ -1,13 +1,19 @@
 id: 2024-self-supervised-representation-learning-with-spatial
 title: Self-Supervised Representation Learning with Spatial-Temporal Consistency for Sign Language Recognition
+summary: Pretrains on pose sequences by contrasting hand and trunk features and letting joint and motion views teach each other; leads on four recognition benchmarks.
 authors:
-- Zhao
-- et al.
+- Weichao Zhao
+- Wengang Zhou
+- Hezhen Hu
+- Min Wang
+- Houqiang Li
 year: 2024
 venue: TIP
 category: representation-learning
 tags:
+- pose
 - self-supervised
+- contrastive
 links:
   arxiv: '2406.10501'
   code: https://github.com/sakura2233565548/Self-Supervised-Representation-Learning-with-Spatial-Temporal-Consistency-for-SLR
@@ -16,5 +22,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2406.10501
+  tags: page

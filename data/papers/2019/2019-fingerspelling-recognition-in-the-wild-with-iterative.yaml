@@ -1,18 +1,31 @@
 id: 2019-fingerspelling-recognition-in-the-wild-with-iterative
 title: Fingerspelling recognition in the wild with iterative visual attention
+summary: Reads ASL fingerspelling from online videos by zooming attention step by step onto the hands, skipping a hand detector; extra crowd-labelled data helped further.
 authors:
 - Bowen Shi
-- et al.
+- Aurora Martinez Del Rio
+- Jonathan Keane
+- Diane Brentari
+- Greg Shakhnarovich
+- Karen Livescu
 year: 2019
 venue: ICCV
 category: recognition-other
 tags:
+- fsr
+- rgb-video
 - fingerspelling
+sign_languages:
+- american
+datasets:
+- chicagofswild-plus
 links:
   arxiv: '1908.10546'
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/1908.10546
+  tags: page

@@ -1,19 +1,25 @@
 id: 2023-autoregressive-sign-language-production-a-gloss-free
 title: 'Autoregressive Sign Language Production: A Gloss-Free Approach with Discrete Representations'
+summary: Quantizes sign poses into discrete codes and generates them one after another from text without glosses, scoring above earlier production systems.
 authors:
 - Eui Jun Hwang
-- et al.
+- Huije Lee
+- Jong C. Park
 year: 2023
 venue: arXiv
 category: production
 tags:
+- pose
 - gloss-free
 - discrete-tokens
+- non-manuals
 links:
   arxiv: '2309.12179'
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2309.12179
+  tags: page

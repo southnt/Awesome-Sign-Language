@@ -1,14 +1,31 @@
 id: 2020-an-improved-sign-language-translation-model-with
 title: An Improved Sign Language Translation Model with Explainable Adaptations for Processing Long Sign Sentences
-authors: []
+summary: Drops near-duplicate video frames and pairs temporal convolution with layered GRUs, gaining about 1.5 BLEU-4 and doing better on long sentences.
+authors:
+- Jiangbin Zheng
+- Zheng Zhao
+- Min Chen
+- Jing Chen
+- Chong Wu
+- Yidong Chen
+- Xiaodong Shi
+- Yiqi Tong
 year: 2020
 venue: Computational Intelligence and Neuroscience
 category: translation
+tags:
+- rgb-video
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   paper: https://www.hindawi.com/journals/cin/2020/8816125/
 added: '2026-12-22'
 sources:
 - biaofuxmu
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7604584/
+  tags: page

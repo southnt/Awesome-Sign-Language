@@ -1,14 +1,39 @@
 id: 2021-deep-learning-methods-for-sign-language-translation
-title: Deep learning methods for sign language translation
-authors: []
+title: Deep Learning Methods for Sign Language Translation
+summary: Compares input features and model types for translating German, American and Chinese signing without glosses; a transformer on image or pose features did best.
+authors:
+- Tejaswini Ananthanarayana
+- Priyanshu Srivastava
+- Akash Chintha
+- Akhil Santha
+- Brian Landy
+- Joseph Panaro
+- Andre Webster
+- Nikunj Kotecha
+- Shagan Sah
+- Thomastine Sarchet
+- Raymond Ptucha
+- Ifeoma Nwogu
 year: 2021
 venue: TACCESS
 category: survey
+tags:
+- slt
+- pose
+- gloss-free
+- transformer
+- reinforcement-learning
+sign_languages:
+- german
+- american
+- chinese
 links:
   doi: 10.1145/3477498
 added: '2026-12-22'
 sources:
 - yxyxyyx
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3477498
+  tags: page

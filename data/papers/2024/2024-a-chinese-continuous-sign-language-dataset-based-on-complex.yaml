@@ -1,5 +1,6 @@
 id: 2024-a-chinese-continuous-sign-language-dataset-based-on-complex
 title: A Chinese Continuous Sign Language Dataset Based on Complex Environments
+summary: Collects 5,988 Chinese signing clips over 70 or more everyday backgrounds and adds a model that reads time and frequency features together.
 authors:
 - Jing Li
 - Qidan Zhu
@@ -9,13 +10,19 @@ authors:
 year: 2024
 venue: arXiv
 category: dataset-benchmark
+tags:
+- cslr
+- rgb-video
+sign_languages:
+- chinese
 links:
   arxiv: '2409.11960'
+  code: https://github.com/woshisad159/TFNet
 added: '2026-12-22'
 sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-12-15'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2409.11960
-  tags: auto
+  tags: page

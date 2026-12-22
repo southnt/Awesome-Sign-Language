@@ -1,13 +1,24 @@
 id: 2018-sign-language-production-using-neural-machine-translation
 title: Sign Language Production using Neural Machine Translation and Generative Adversarial Networks
+summary: Translates German text to glosses, looks up averaged skeleton motion and renders signing video with a generative network, with no avatar or motion capture.
 authors:
-- Stephanie M Stoll
+- Stephanie Stoll
 - Necati Cihan Camgoz
 - Simon Hadfield
 - Richard Bowden
 year: 2018
 venue: BMVC
 category: production
+tags:
+- gloss-based
+- pose
+- photorealistic-video
+sign_languages:
+- german
+- swiss-german
+datasets:
+- phoenix-2014t
+- smile
 links:
   paper: http://bmvc2018.org/contents/papers/0906.pdf
 added: '2026-12-22'
@@ -15,5 +26,7 @@ sources:
 - saunders
 - vipl
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://personalpages.surrey.ac.uk/r.bowden/publications/2018/Stoll_BMVC2018pp.pdf
+  tags: page

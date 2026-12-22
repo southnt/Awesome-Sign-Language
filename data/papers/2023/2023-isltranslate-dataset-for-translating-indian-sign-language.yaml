@@ -1,5 +1,6 @@
 id: 2023-isltranslate-dataset-for-translating-indian-sign-language
 title: 'ISLTranslate: Dataset for Translating Indian Sign Language'
+summary: Releases 31k sentence and phrase pairs linking continuous Indian Sign Language to English, analyses them and trains a transformer translation baseline.
 authors:
 - Abhinav Joshi
 - Susmit Agrawal
@@ -7,8 +8,14 @@ authors:
 year: 2023
 venue: ACL
 category: dataset-benchmark
+tags:
+- slt
+- transformer
+- low-resource
 sign_languages:
 - indian
+datasets:
+- isltranslate
 links:
   paper: https://aclanthology.org/2023.findings-acl.665/
   project: https://github.com/Exploration-Lab/ISLTranslate
@@ -17,5 +24,7 @@ sources:
 - vipl
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2023.findings-acl.665/
+  tags: page

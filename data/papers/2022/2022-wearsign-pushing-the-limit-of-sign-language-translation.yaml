@@ -1,5 +1,6 @@
 id: 2022-wearsign-pushing-the-limit-of-sign-language-translation
 title: 'WearSign: Pushing the Limit of Sign Language Translation Using Inertial and EMG Wearables'
+summary: Translates ASL sentences from smartwatch and EMG armband signals, with back-translated extra training data and a version that runs live on a phone.
 authors:
 - Qian Zhang
 - JiaZhen Jing
@@ -10,11 +11,19 @@ venue: ACM Interact. Mob. Wearable Ubiquitous Technol.
 category: translation
 tags:
 - wearable-sensor
+- gloss-based
+- data-augmentation
+- real-time
+- signer-independence
+sign_languages:
+- american
 links:
   doi: 10.1145/3517257
 added: '2026-12-22'
 sources:
 - hsing
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3517257
+  tags: page

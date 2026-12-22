@@ -1,5 +1,6 @@
 id: 2024-towards-online-continuous-sign-language-recognition-and
 title: Towards Online Continuous Sign Language Recognition and Translation
+summary: Trains an isolated-sign model on a self-built dictionary and slides it over live signing, giving online recognition that a gloss-to-text network can translate.
 authors:
 - Ronglai Zuo
 - Fangyun Wei
@@ -8,6 +9,8 @@ year: 2024
 venue: EMNLP
 category: continuous-recognition
 tags:
+- slt
+- gloss-based
 - real-time
 links:
   paper: https://aclanthology.org/2024.emnlp-main.619/
@@ -20,5 +23,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2401.05336
+  tags: page

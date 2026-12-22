@@ -1,18 +1,30 @@
 id: 2025-ustm-unified-spatial-and-temporal-modeling-for-continuous
 title: 'USTM: Unified Spatial and Temporal Modeling for Continuous Sign Language Recognition'
+summary: Puts a light temporal adapter on a Swin backbone so plain RGB video matches multi-stream recognizers on two PHOENIX sets and CSL-Daily.
 authors:
 - Ahmed Abul Hasanaath
 - Hamzah Luqman
 year: 2025
 venue: arXiv
 category: continuous-recognition
+tags:
+- rgb-video
+- transformer
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014
+- phoenix-2014t
 links:
   arxiv: '2512.13415'
+  code: https://github.com/gufranSabri/USTM
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2512.13415
-  tags: auto
+  tags: page

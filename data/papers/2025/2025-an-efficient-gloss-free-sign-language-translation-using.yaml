@@ -1,5 +1,6 @@
 id: 2025-an-efficient-gloss-free-sign-language-translation-using
 title: An Efficient Gloss-Free Sign Language Translation Using Spatial Configurations and Motion Dynamics with LLMs
+summary: Feeds spatial and motion features from untouched general vision encoders to a language model after a short alignment warm-up, tested on three datasets.
 authors:
 - Eui Jun Hwang
 - Sukmin Cho
@@ -11,6 +12,14 @@ category: translation
 tags:
 - gloss-free
 - llm
+sign_languages:
+- german
+- chinese
+- american
+datasets:
+- csl-daily
+- how2sign
+- phoenix-2014t
 links:
   paper: https://aclanthology.org/2025.naacl-long.197/
   code: https://github.com/eddie-euijun-hwang/SpaMo
@@ -20,6 +29,6 @@ sources:
 - zecheng
 verification:
   status: verified
-  checked: '2026-12-18'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2025.naacl-long.197/
-  tags: auto
+  tags: page

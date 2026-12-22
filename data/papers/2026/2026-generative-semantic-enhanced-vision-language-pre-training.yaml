@@ -1,8 +1,8 @@
 id: 2026-generative-semantic-enhanced-vision-language-pre-training
 title: Generative semantic-enhanced vision-language pre-training for sign language translation
 authors:
-- Wang
-- Fang
+- Lixin Wang
+- Yuchun Fang
 year: 2026
 venue: IPM
 category: translation
@@ -12,5 +12,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.ipm.2026.105234
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

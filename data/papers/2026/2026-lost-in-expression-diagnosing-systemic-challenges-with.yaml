@@ -1,0 +1,27 @@
+id: 2026-lost-in-expression-diagnosing-systemic-challenges-with
+title: 'Lost in Expression: Diagnosing Systemic Challenges with Non-Manual Generalization in Sign Language Understanding Tasks'
+summary: Runs Uni-Sign on Saudi signing under controlled splits and feature attribution to explain why it fails on facial and other non-hand signals.
+authors:
+- Dmitriy Sazonov
+- Sevgi Z. Gurbuz
+- Evie A. Malaia
+year: 2026
+venue: sign-lang@LREC
+category: continuous-recognition
+tags:
+- slt
+- non-manuals
+- evaluation
+sign_languages:
+- saudi
+datasets:
+- isharah
+links:
+  doi: 10.63317/3ofdq6bwkwik
+  paper: https://aclanthology.org/2026.signlang-1.45/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.45/
+  tags: page

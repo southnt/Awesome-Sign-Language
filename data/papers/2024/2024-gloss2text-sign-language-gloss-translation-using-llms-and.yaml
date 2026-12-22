@@ -1,15 +1,21 @@
 id: 2024-gloss2text-sign-language-gloss-translation-using-llms-and
 title: 'Gloss2Text: Sign Language Gloss translation using LLMs and Semantically Aware Label Smoothing'
+summary: Uses pre-trained language models to turn glosses into spoken sentences, with augmentation and a meaning-aware label smoothing loss, improving on PHOENIX-2014T.
 authors:
 - Pooya Fayyazsanavi
 - Antonios Anastasopoulos
-- Jana Kosecka
+- Jana Košecká
 year: 2024
 venue: EMNLP Findings
 category: translation
 tags:
 - gloss-based
 - llm
+- data-augmentation
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   paper: https://aclanthology.org/2024.findings-emnlp.947/
   code: https://github.com/pooyafayyaz/Gloss2Text
@@ -19,5 +25,7 @@ sources:
 - seshadri
 - vipl
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2407.01394
+  tags: page

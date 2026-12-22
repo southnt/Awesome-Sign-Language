@@ -1,5 +1,6 @@
 id: 2024-corrnet-sign-language-recognition-and-translation-via
 title: 'CorrNet+: Sign Language Recognition and Translation via Spatial-Temporal Correlation'
+summary: Follows hand and face movement across neighbouring frames for recognition and translation, at about half the computing cost of the earlier CorrNet.
 authors:
 - Lianyu Hu
 - Wei Feng
@@ -9,6 +10,8 @@ authors:
 year: 2024
 venue: arXiv
 category: continuous-recognition
+tags:
+- slt
 links:
   arxiv: '2404.11111'
   code: https://github.com/hulianyuyy/CorrNet_Plus
@@ -17,6 +20,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2404.11111
-  tags: auto
+  tags: page

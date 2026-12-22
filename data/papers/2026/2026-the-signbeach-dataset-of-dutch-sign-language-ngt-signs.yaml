@@ -1,0 +1,29 @@
+id: 2026-the-signbeach-dataset-of-dutch-sign-language-ngt-signs
+title: The SignBeach Dataset of Dutch Sign Language (NGT) signs
+summary: Films 1,401 everyday Dutch signs from four deaf signers with five cameras, adding body, hand and keypoint estimates and links to NGT Signbank.
+authors:
+- Annika Schiefner
+- Gomèr Otterspeer
+- Beyza Sümer
+- Floris Roelofsen
+year: 2026
+venue: sign-lang@LREC
+category: dataset-benchmark
+tags:
+- rgb-video
+- multi-view
+- pose
+- education
+sign_languages:
+- dutch
+datasets:
+- signbeach
+links:
+  doi: 10.63317/2whuhuqvwuix
+  paper: https://aclanthology.org/2026.signlang-1.46/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.46/
+  tags: page

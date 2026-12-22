@@ -1,0 +1,53 @@
+id: 2025-the-signeval-2025-challenge-at-the-iccv-multimodal
+title: 'The SignEval 2025 Challenge at the ICCV Multimodal Sign Language Recognition Workshop: Results and Discussion'
+summary: Reports a challenge with two tracks, continuous Saudi signing with unseen signers or sentences and isolated Italian signs from radar and video.
+authors:
+- Hamzah Luqman
+- Raffaele Mineo
+- Murtadha Aljubran
+- Ahmed Abul Hasanaath
+- Amelia Sorrenti
+- Sarah Alyami
+- Sadam Al-Azani
+- Maad Alowaifeer
+- Jihwan Moon
+- Václav Javorek
+- Tomáš Železný
+- Marek Hrúz
+- Gaia Caligiore
+- Silvio Giancola
+- Senya Polikovsky
+- Motaz Alfarraj
+- Sabina Fontana
+- Mufti Mahmud
+- Muhammad Haris Khan
+- Kamrul Islam
+- Sevgi Gurbuz
+- Egidio Ragonese
+- Giovanni Bellitto
+- Federica Proietto Salanitri
+- Concetto Spampinato
+- Simone Palazzo
+year: 2025
+venue: ICCVW
+category: survey
+tags:
+- cslr
+- islr
+- radar
+- rgb-video
+- shared-task
+- signer-independence
+sign_languages:
+- saudi
+- italian
+datasets:
+- isharah
+links:
+  paper: https://openaccess.thecvf.com/content/ICCV2025W/MSLR/html/Luqman_The_SignEval_2025_Challenge_at_the_ICCV_Multimodal_Sign_Language_ICCVW_2025_paper.html
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content/ICCV2025W/MSLR/html/Luqman_The_SignEval_2025_Challenge_at_the_ICCV_Multimodal_Sign_Language_ICCVW_2025_paper.html
+  tags: page

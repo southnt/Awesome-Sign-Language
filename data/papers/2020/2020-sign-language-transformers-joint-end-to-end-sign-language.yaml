@@ -1,7 +1,8 @@
 id: 2020-sign-language-transformers-joint-end-to-end-sign-language
 title: 'Sign Language Transformers: Joint End-to-End Sign Language Recognition and Translation'
+summary: Trains one transformer for continuous recognition and translation with a CTC loss, lifting BLEU-4 on PHOENIX-2014T from 9.58 to 21.80.
 authors:
-- Necati Cihan Camgöz
+- Necati Cihan Camgoz
 - Oscar Koller
 - Simon Hadfield
 - Richard Bowden
@@ -9,7 +10,14 @@ year: 2020
 venue: CVPR
 category: translation
 tags:
+- cslr
+- rgb-video
 - transformer
+- gloss-based
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   paper: https://openaccess.thecvf.com/content_CVPR_2020/html/Camgoz_Sign_Language_Transformers_Joint_End-to-End_Sign_Language_Recognition_and_Translation_CVPR_2020_paper.html
   code: https://github.com/neccam/slt
@@ -20,5 +28,7 @@ sources:
 - vipl
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content_CVPR_2020/html/Camgoz_Sign_Language_Transformers_Joint_End-to-End_Sign_Language_Recognition_and_Translation_CVPR_2020_paper.html
+  tags: page

@@ -1,14 +1,28 @@
 id: 2018-deep-sign-enabling-robust-statistical-continuous-sign
 title: 'Deep Sign: Enabling Robust Statistical Continuous Sign Language Recognition via Hybrid CNN-HMMs'
-authors: []
+summary: Trains a CNN inside an HMM on hand crops to read continuous signing, cutting word error rates on PHOENIX 2012, PHOENIX 2014 and SIGNUM.
+authors:
+- Oscar Koller
+- Sepehr Zargaran
+- Hermann Ney
+- Richard Bowden
 year: 2018
 venue: IJCV
 category: continuous-recognition
+tags:
+- rgb-video
+- handshape
+sign_languages:
+- german
+datasets:
+- phoenix-2014
 links:
   doi: 10.1007/s11263-018-1121-3
 added: '2026-12-22'
 sources:
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1007/s11263-018-1121-3
+  tags: page

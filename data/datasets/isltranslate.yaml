@@ -1,21 +1,21 @@
 id: isltranslate
 name: ISLTranslate
+year: 2023
 category: continuous
 tags:
 - rgb-video
 sign_languages:
 - indian
-year: 2023
 size: 31,222 clips
 vocabulary: 11,655 English words
+access: open
 links:
   doi: 10.18653/v1/2023.findings-acl.665
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: partial
-  checked: '2026-12-16'
-  url: https://aclanthology.org/2023.findings-acl.665/
-  tags: auto
-  note: The linked page was read, but it does not state all the figures given here, which come from another list.
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2023.findings-acl.665.pdf
+  tags: page

@@ -1,5 +1,6 @@
 id: 2023-sign-language-translation-with-iterative-prototype
 title: Sign Language Translation with Iterative Prototype
+summary: Refines a semantic summary of the signing video over several passes and distils the last pass into earlier ones, improving translation at modest extra cost.
 authors:
 - Huijie Yao
 - Wengang Zhou
@@ -10,6 +11,8 @@ authors:
 year: 2023
 venue: ICCV
 category: translation
+tags:
+- knowledge-distillation
 links:
   paper: https://openaccess.thecvf.com/content/ICCV2023/html/Yao_Sign_Language_Translation_with_Iterative_Prototype_ICCV_2023_paper.html
   arxiv: '2308.12191'
@@ -20,5 +23,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2308.12191
+  tags: page

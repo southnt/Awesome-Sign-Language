@@ -1,0 +1,31 @@
+id: 2026-a-diffusion-based-kinematics-and-dynamics-model-for-3d
+title: A Diffusion-Based Kinematics and Dynamics Model for 3D Sign Language Production
+summary: Adds a skeleton with fixed bone structure and body dynamics to a diffusion generator, cutting back-translation errors by about five points.
+authors:
+- Emanuele Colonna
+- Moises Diaz
+- Gennaro Vessio
+- Miguel Angel Ferrer
+- Giovanna Castellano
+year: 2026
+venue: arXiv
+category: production
+tags:
+- diffusion
+- pose
+- avatar-3d
+- evaluation
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014t
+links:
+  arxiv: '2607.14836'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2607.14836
+  tags: page

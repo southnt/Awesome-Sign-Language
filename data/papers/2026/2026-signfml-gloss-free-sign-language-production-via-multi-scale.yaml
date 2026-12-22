@@ -1,5 +1,6 @@
 id: 2026-signfml-gloss-free-sign-language-production-via-multi-scale
 title: 'SignFML: Gloss-Free Sign Language Production via Multi-Scale Latent Flow Matching'
+summary: Generates sign poses from text without glosses by flow matching in a small latent space, scoring 12.58 BLEU-4 with far fewer steps than diffusion.
 authors:
 - Kieu T. T. Vo
 - Tho T. Quan
@@ -7,8 +8,13 @@ year: 2026
 venue: BMVC
 category: production
 tags:
+- pose
 - gloss-free
-- diffusion
+- low-resource
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   arxiv: '2612.11238'
   code: https://github.com/ThanhKieuVT/SignFML-BMVC2026
@@ -18,6 +24,6 @@ sources:
 - vipl
 verification:
   status: verified
-  checked: '2026-12-15'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2612.11238
-  tags: auto
+  tags: page

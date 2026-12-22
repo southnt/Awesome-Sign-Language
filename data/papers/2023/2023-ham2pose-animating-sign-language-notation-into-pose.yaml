@@ -1,15 +1,21 @@
 id: 2023-ham2pose-animating-sign-language-notation-into-pose
 title: 'Ham2Pose: Animating Sign Language Notation into Pose Sequences'
+summary: Generates signing poses from HamNoSys text with a weakly supervised transformer and proposes a normalised DTW distance, checked on AUTSL, to compare poses.
 authors:
-- Rotem Shalev Arkushin
+- Rotem Shalev-Arkushin
 - Amit Moryossef
 - Ohad Fried
 year: 2023
 venue: CVPR
 category: production
 tags:
-- notation
 - pose
+- transformer
+- notation
+sign_languages:
+- turkish
+datasets:
+- autsl
 links:
   paper: https://openaccess.thecvf.com/content/CVPR2023/html/Arkushin_Ham2Pose_Animating_Sign_Language_Notation_Into_Pose_Sequences_CVPR_2023_paper.html
   code: https://github.com/rotem-shalev/Ham2Pose
@@ -20,5 +26,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2211.13613
+  tags: page

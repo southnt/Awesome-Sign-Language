@@ -1,5 +1,6 @@
 id: 2022-multi-view-spatial-temporal-network-for-continuous-sign
 title: Multi-View Spatial-Temporal Network for Continuous Sign Language Recognition
+summary: Fuses RGB and skeleton features and decodes them with a transformer encoder and CTC, reaching 22.8% WER on PHOENIX-2014T and 1.9% on SLR-100.
 authors:
 - Ronghui Li
 - Lu Meng
@@ -7,7 +8,13 @@ year: 2022
 venue: arXiv
 category: continuous-recognition
 tags:
-- multi-view
+- rgb-video
+- pose
+- transformer
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   arxiv: '2204.08747'
 added: '2026-12-22'
@@ -15,6 +22,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2204.08747
-  tags: auto
+  tags: page

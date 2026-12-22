@@ -1,8 +1,9 @@
 id: 2021-frozen-pretrained-transformers-for-neural-sign-language
 title: Frozen Pretrained Transformers for Neural Sign Language Translation
+summary: Starts a sign video translator from mostly frozen BERT weights to limit overfitting, gaining 1 to 2 BLEU-4 over training from scratch.
 authors:
 - Mathieu De Coster
-- Karel D’Oosterlinck
+- Karel D'Oosterlinck
 - Marija Pizurica
 - Paloma Rabaey
 - Severine Verlinden
@@ -12,7 +13,13 @@ year: 2021
 venue: AT4SSL
 category: translation
 tags:
+- rgb-video
 - transformer
+- low-resource
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   code: https://github.com/m-decoster/fpt4slt
   paper: https://aclanthology.org/2021.mtsummit-at4ssl.10.pdf
@@ -20,5 +27,7 @@ added: '2026-12-22'
 sources:
 - hsing
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2021.mtsummit-at4ssl.10
+  tags: page

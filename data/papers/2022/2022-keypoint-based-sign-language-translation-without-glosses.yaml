@@ -1,5 +1,6 @@
 id: 2022-keypoint-based-sign-language-translation-without-glosses
 title: Keypoint based Sign Language Translation without Glosses
+summary: Translates signing into text from skeleton keypoints alone, scaling each body part separately and picking frames at random to vary the training data.
 authors:
 - Youngmin Kim
 - Minji Kwak
@@ -10,8 +11,9 @@ year: 2022
 venue: IEEE Sensors Journals
 category: translation
 tags:
-- gloss-free
 - pose
+- gloss-free
+- data-augmentation
 links:
   arxiv: '2204.10511'
   code: https://github.com/winston1214/Sign-Language-project
@@ -20,6 +22,6 @@ sources:
 - biaofuxmu
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2204.10511
-  tags: auto
+  tags: page

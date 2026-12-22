@@ -1,13 +1,26 @@
 id: 2024-asl-stem-wiki-dataset-and-benchmark-for-interpreting-stem
 title: 'ASL STEM Wiki: Dataset and Benchmark for Interpreting STEM Articles'
+summary: Offers 254 English Wikipedia articles on STEM interpreted into over 300 hours of ASL, plus models that pick out fingerspelled words.
 authors:
-- Yin
-- et al.
+- Kayo Yin
+- Chinmay Singh
+- Fyodor O Minakov
+- Vanessa Milan
+- Hal Daumé III
+- Cyril Zhang
+- Alex Xijie Lu
+- Danielle Bragg
 year: 2024
 venue: EMNLP
 category: dataset-benchmark
+tags:
+- fingerspelling
+- education
+- accessibility
 sign_languages:
 - american
+datasets:
+- asl-stem-wiki
 links:
   paper: https://aclanthology.org/2024.emnlp-main.801/
   code: https://github.com/microsoft/ASL-STEM-Wiki
@@ -15,5 +28,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.emnlp-main.801/
+  tags: page

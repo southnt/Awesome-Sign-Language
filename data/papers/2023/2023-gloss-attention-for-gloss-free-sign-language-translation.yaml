@@ -1,5 +1,6 @@
 id: 2023-gloss-attention-for-gloss-free-sign-language-translation
 title: Gloss Attention for Gloss-free Sign Language Translation
+summary: Studies what gloss labels give a translation model, then mimics it with locally focused attention and sentence similarity taken from a language model.
 authors:
 - Aoxiong Yin
 - Tianyun Zhong
@@ -11,7 +12,9 @@ year: 2023
 venue: CVPR
 category: translation
 tags:
+- rgb-video
 - gloss-free
+- knowledge-distillation
 links:
   paper: https://openaccess.thecvf.com/content/CVPR2023/html/Yin_Gloss_Attention_for_Gloss-Free_Sign_Language_Translation_CVPR_2023_paper.html
   arxiv: '2307.07361'
@@ -22,5 +25,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2307.07361
+  tags: page

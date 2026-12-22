@@ -1,27 +1,28 @@
 id: 2023-gloss-free-sign-language-translation-improving-from-visual
 title: 'Gloss-free Sign Language Translation: Improving from Visual-Language Pretraining'
+summary: Pretrains video and text encoders together with CLIP-style matching and masked sentences, then translates without glosses, gaining over 5 BLEU-4 on PHOENIX14T.
 authors:
-- Zhou
-- Benjia
-- Chen
-- Zhigang
-- Clapés
-- Albert
-- Wan
-- Jun
-- Liang
-- Yanyan
-- Escalera
-- Sergio
-- Lei
-- Zhen
-- Zhang
-- Du
+- Benjia Zhou
+- Zhigang Chen
+- Albert Clapés
+- Jun Wan
+- Yanyan Liang
+- Sergio Escalera
+- Zhen Lei
+- Du Zhang
 year: 2023
 venue: ICCV
 category: translation
 tags:
 - gloss-free
+- self-supervised
+- contrastive
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014t
 links:
   paper: https://openaccess.thecvf.com/content/ICCV2023/html/Zhou_Gloss-Free_Sign_Language_Translation_Improving_from_Visual-Language_Pretraining_ICCV_2023_paper.html
   arxiv: '2307.14768'
@@ -33,5 +34,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2307.14768
+  tags: page

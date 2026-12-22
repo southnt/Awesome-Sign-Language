@@ -1,5 +1,6 @@
 id: 2025-graph-network-for-sign-language-tasks
 title: Graph Network for Sign Language Tasks
+summary: Models signing video as local, temporal and hierarchical graphs of image regions, and pre-trains with pseudo glosses taken from the text labels.
 authors:
 - Shiwei Gan
 - Yafeng Yin
@@ -12,6 +13,7 @@ venue: arXiv
 category: representation-learning
 tags:
 - graph-network
+- gloss-free
 links:
   arxiv: '2504.12020'
 added: '2026-12-22'
@@ -19,6 +21,6 @@ sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-10-15'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2504.12020
-  tags: auto
+  tags: page

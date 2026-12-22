@@ -1,8 +1,12 @@
 id: 2025-cross-modal-adaptive-prototype-learning-for-continuous-sign
 title: Cross-Modal Adaptive Prototype Learning for Continuous Sign Language Recognition
 authors:
-- Wei
-- et al.
+- Dong Wei
+- Xu-Hua Yang
+- Yiyang Weng
+- Xuanyu Lin
+- Hongxiang Hu
+- Sheng Liu
 year: 2025
 venue: TCSVT
 category: continuous-recognition
@@ -12,5 +16,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/tcsvt.2025.3544212
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

@@ -1,5 +1,6 @@
 id: 2020-continuous-sign-language-recognition-from-wearable-imus
 title: Continuous sign language recognition from wearable IMUs using deep capsule networks and game theory
+summary: A one-dimensional capsule network reads signed sentences from motion sensors at about 94% accuracy, against roughly 88% for a CNN.
 authors:
 - Karush Suri
 - Rinki Gupta
@@ -8,6 +9,8 @@ venue: arXiv
 category: continuous-recognition
 tags:
 - wearable-sensor
+sign_languages:
+- indian
 links:
   arxiv: '2005.00409'
 added: '2026-12-22'
@@ -15,6 +18,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2005.00409
-  tags: auto
+  tags: page

@@ -1,0 +1,21 @@
+id: chicagofswild
+name: ChicagoFSWild
+year: 2018
+category: fingerspelling
+tags:
+- rgb-video
+- fingerspelling
+sign_languages:
+- american
+size: 7,304 fingerspelling sequences
+signers: '160'
+access: open
+links:
+  arxiv: '1810.11438'
+  project: https://home.ttic.edu/~klivescu/ChicagoFSWild.htm
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://home.ttic.edu/~klivescu/ChicagoFSWild.htm
+  tags: page

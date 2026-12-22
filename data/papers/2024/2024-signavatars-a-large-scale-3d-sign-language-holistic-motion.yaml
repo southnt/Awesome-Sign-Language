@@ -1,15 +1,21 @@
 id: 2024-signavatars-a-large-scale-3d-sign-language-holistic-motion
 title: 'SignAvatars: A Large-scale 3D Sign Language Holistic Motion Dataset and Benchmark'
+summary: Labels 70,000 signing videos from 153 signers with 3D body, hand and face meshes, and sets a benchmark for producing 3D signing.
 authors:
 - Zhengdi Yu
 - Shaoli Huang
-- yongkang cheng
+- Yongkang Cheng
 - Tolga Birdal
 year: 2024
 venue: ECCV
 category: dataset-benchmark
 tags:
+- slp
 - avatar-3d
+- pose
+- notation
+datasets:
+- signavatars
 links:
   paper: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/00653.pdf
   code: https://github.com/ZhengdiYu/SignAvatars
@@ -21,5 +27,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2310.20436
+  tags: page

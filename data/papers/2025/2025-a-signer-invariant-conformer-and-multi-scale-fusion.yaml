@@ -1,5 +1,6 @@
 id: 2025-a-signer-invariant-conformer-and-multi-scale-fusion
 title: A Signer-Invariant Conformer and Multi-Scale Fusion Transformer for Continuous Sign Language Recognition
+summary: Two pose-based models handle new signers (13.07% WER) and new sentences (47.78% WER) on Isharah-1000, placing 4th and 2nd at SignEval 2025.
 authors:
 - Md Rezwanul Haque
 - Md. Milon Islam
@@ -9,8 +10,12 @@ year: 2025
 venue: ICCVW
 category: continuous-recognition
 tags:
+- pose
 - transformer
 - signer-independence
+- shared-task
+datasets:
+- isharah
 links:
   arxiv: '2508.09372'
   code: https://github.com/rezwanh001/MSLR-Pose86K-CSLR-Isharah
@@ -21,6 +26,6 @@ sources:
 - zecheng
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2508.09372
-  tags: auto
+  tags: page

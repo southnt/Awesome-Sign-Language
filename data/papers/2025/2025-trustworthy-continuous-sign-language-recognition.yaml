@@ -1,8 +1,14 @@
 id: 2025-trustworthy-continuous-sign-language-recognition
 title: Trustworthy Continuous Sign Language Recognition
 authors:
-- Zhang
-- et al.
+- Yan Zhang
+- Wanli Xue
+- Leming Guo
+- Yuxi Zhou
+- Chao Wei
+- Yangcan Wu
+- Tiantian Yuan
+- Shengyong Chen
 year: 2025
 venue: TMM
 category: continuous-recognition
@@ -12,5 +18,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/tmm.2025.3640024
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

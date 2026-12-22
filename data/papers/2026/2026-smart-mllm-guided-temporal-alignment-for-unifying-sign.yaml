@@ -1,5 +1,6 @@
 id: 2026-smart-mllm-guided-temporal-alignment-for-unifying-sign
 title: 'SMART: MLLM-guided Temporal Alignment for Unifying Sign Language Recognition and Spotting'
+summary: Trains recognition and spotting together so each supports the other, with motion descriptions from a multimodal language model as extra cues.
 authors:
 - Eunjee Choi
 - JungHoon Sung
@@ -10,7 +11,17 @@ year: 2026
 venue: BMVC
 category: retrieval-segmentation
 tags:
+- cslr
+- spotting
 - llm
+- transformer
+sign_languages:
+- german
+- chinese
+- korean
+datasets:
+- csl-daily
+- phoenix-2014t
 links:
   arxiv: '2608.25493'
 added: '2026-12-22'
@@ -19,6 +30,6 @@ sources:
 - vipl
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2608.25493
-  tags: auto
+  tags: page

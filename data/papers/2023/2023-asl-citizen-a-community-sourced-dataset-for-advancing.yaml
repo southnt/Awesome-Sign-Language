@@ -1,18 +1,37 @@
 id: 2023-asl-citizen-a-community-sourced-dataset-for-advancing
 title: 'ASL Citizen: A Community-Sourced Dataset for Advancing Isolated Sign Language Recognition'
+summary: Collects about 83,000 volunteer webcam videos of 2,731 signs from 52 people; models trained on it reach 63% accuracy on unseen signers.
 authors:
-- Desai
-- et al.
+- Aashaka Desai
+- Lauren Berger
+- Fyodor O. Minakov
+- Vanessa Milan
+- Chinmay Singh
+- Kriston Pumphrey
+- Richard E. Ladner
+- Hal Daumé
+- Alex X. Lu
+- Naomi Caselli
+- Danielle Bragg
 year: 2023
 venue: NeurIPS
 category: dataset-benchmark
+tags:
+- islr
+- slret
+- rgb-video
+- signer-independence
 sign_languages:
 - american
+datasets:
+- asl-citizen
 links:
   arxiv: '2304.05934'
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2304.05934
+  tags: page

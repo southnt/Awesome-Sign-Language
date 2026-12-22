@@ -1,5 +1,6 @@
 id: 2021-skeleton-aware-neural-sign-language-translation
 title: Skeleton-Aware Neural Sign Language Translation
+summary: Learns the signer's skeleton from video inside the translation network and uses it to weigh clips; reaches 24.8 BLEU-4 on PHOENIX-2014T.
 authors:
 - Shiwei Gan
 - Yafeng Yin
@@ -10,7 +11,15 @@ year: 2021
 venue: ACM MM
 category: translation
 tags:
+- rgb-video
 - pose
+- graph-network
+sign_languages:
+- chinese
+- german
+datasets:
+- csl-continuous
+- phoenix-2014t
 links:
   doi: 10.1145/3474085.3475577
   code: https://github.com/SignLanguageCode/SANet
@@ -22,5 +31,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://yafengnju.github.io/YinPaper/MM2021Gan.pdf
+  tags: page

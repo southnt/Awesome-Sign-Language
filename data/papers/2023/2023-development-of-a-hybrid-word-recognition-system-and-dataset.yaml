@@ -1,16 +1,27 @@
 id: 2023-development-of-a-hybrid-word-recognition-system-and-dataset
 title: Development of a hybrid word recognition system and dataset for the Azerbaijani Sign Language dactyl alphabet
 authors:
-- Hasanov
-- et al.
+- Jamaladdin Hasanov
+- Nigar Alishzade
+- Aykhan Nazimzade
+- Samir Dadashzade
+- Toghrul Tahirov
 year: 2023
 venue: SPECOM
 category: recognition-other
+tags:
+- fsr
+- fingerspelling
+sign_languages:
+- azerbaijani
 links:
   doi: 10.1016/j.specom.2023.102960
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.specom.2023.102960
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

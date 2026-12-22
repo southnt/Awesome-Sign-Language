@@ -2,14 +2,17 @@
 
 # Pre-training and unified models
 
-Representations or single models meant for several sign language tasks. 24 papers. ✓ means the entry was compared with its official page; a venue in **bold** is on this project's short list of [major venues](../data/taxonomy.yaml). [Back to the README](../README.md)
+Representations or single models meant for several sign language tasks. 27 papers. ✓ means the entry was compared with its official page; a venue in **bold** is on this project's short list of [major venues](../data/taxonomy.yaml). [Back to the README](../README.md)
 
 ## 2026
 
 - [OneSign: Unifying Sign Language Understanding Tasks with One Model](https://arxiv.org/abs/2609.33090) ✓. Shiwei Gan, Yafeng Yin, Xiao Liu, et al. *arXiv* · [Page](https://github.com/gswycf/OneSign)
+- [DINO Eats Geometry: Self-Supervised Sign Representations that Absorb Articulated Hand Geometry](https://arxiv.org/abs/2609.06296) ✓. Junyi Hu, Zhewen He, Haomian Huang, et al. *arXiv*
 - [SignMAE: Segmentation-Driven Self-Supervised Learning for Sign Language Recognition](https://arxiv.org/abs/2605.02094) ✓. Kunyuan Xie, Zhixi Cai, Kalin Stefanov. *ICPR*
+- [Grounding Sign Language Representation Learning in Phonology](https://aclanthology.org/2026.signlang-1.48/) ✓. Toon Vandendriessche, Mathieu De Coster, Joni Dambre. *sign-lang@LREC*
 - [Learning View-Invariant Sign Language Representations via Dual-Stream Contrastive Learning](https://doi.org/10.1109/icra57385.2026.11696855). Peng, et al. *ICRA*
-- [LexSign: Learning Sign Language from Lexical Descriptions](https://doi.org/10.1007/s11263-026-03075-9). Min, et al. **IJCV**
+- [Leveraging Unannotated Sign Language Data via a Robust Data Augmentation Method for Contrastive Representation Learning](https://aclanthology.org/2026.signlang-1.2/) ✓. Ariel Basso Madjoukeng, Pierre Poitier, Belise Edith Kenmogne, et al. *sign-lang@LREC*
+- [LexSign: Learning Sign Language from Lexical Descriptions](https://doi.org/10.1007/s11263-026-03075-9) ✓. Yuecong Min, Honggang Zou, Peiqi Jiao, Xilin Chen. **IJCV**
 
 ## 2025
 
@@ -26,22 +29,22 @@ Representations or single models meant for several sign language tasks. 24 paper
 
 ## 2024
 
-- [SignCLIP: Connecting Text and Sign Language by Contrastive Learning](https://aclanthology.org/2024.emnlp-main.518/). Zifan Jiang, Gerard Sant, Amit Moryossef, et al. **EMNLP** · [Code](https://github.com/J22Melody/fairseq/tree/main/examples/MMPT)
-- [Self-Supervised Representation Learning with Spatial-Temporal Consistency for Sign Language Recognition](https://arxiv.org/abs/2406.10501). Zhao, et al. **TIP** · [Code](https://github.com/sakura2233565548/Self-Supervised-Representation-Learning-with-Spatial-Temporal-Consistency-for-SLR)
-- [CSLNSpeech: Solving the extended speech separation problem with the help of Chinese sign language](https://doi.org/10.1016/j.specom.2024.103131). Wu, et al. *SPECOM*
-- [Unsupervised Discrete Representations of American Sign Language](https://aclanthology.org/2024.emnlp-main.1104/). Artem Abzaliev, Rada Mihalcea. **EMNLP** · [Code](https://github.com/MichiganNLP/discrete_asl)
+- [SignCLIP: Connecting Text and Sign Language by Contrastive Learning](https://aclanthology.org/2024.emnlp-main.518/) ✓. Zifan Jiang, Gerard Sant, Amit Moryossef, et al. **EMNLP** · [Code](https://github.com/J22Melody/fairseq/tree/main/examples/MMPT)
+- [Self-Supervised Representation Learning with Spatial-Temporal Consistency for Sign Language Recognition](https://arxiv.org/abs/2406.10501) ✓. Weichao Zhao, Wengang Zhou, Hezhen Hu, et al. **TIP** · [Code](https://github.com/sakura2233565548/Self-Supervised-Representation-Learning-with-Spatial-Temporal-Consistency-for-SLR)
+- [CSLNSpeech: solving extended speech separation problem with the help of Chinese sign language](https://doi.org/10.1016/j.specom.2024.103131) ✓. Jiasong Wu, Xuan Li, Taotao Li, et al. *SPECOM*
+- [Unsupervised Discrete Representations of American Sign Language](https://aclanthology.org/2024.emnlp-main.1104/) ✓. Artem Abzaliev, Rada Mihalcea. **EMNLP** · [Code](https://github.com/MichiganNLP/discrete_asl)
 
 ## 2023
 
-- [SignBERT+: Hand-model-aware Self-supervised Pre-training for Sign Language Understanding](https://ieeexplore.ieee.org/document/10109128). Hu, et al. **TPAMI** · [Page](https://signbert-zoo.github.io/)
-- [SLTUNET: A Simple Unified Model for Sign Language Translation](https://openreview.net/forum?id=EBS4C77p_5S). Biao Zhang, Mathias Müller, Rico Sennrich. **ICLR** · [Code](https://github.com/bzhangGo/sltunet)
-- [BEST: BERT Pre-Training for Sign Language Recognition with Coupling Tokenization](https://ojs.aaai.org/index.php/AAAI/article/view/25470). Zhao, et al. **AAAI**
+- [SignBERT+: Hand-model-aware Self-supervised Pre-training for Sign Language Understanding](https://ieeexplore.ieee.org/document/10109128) ✓. Hezhen Hu, Weichao Zhao, Wengang Zhou, Houqiang Li. **TPAMI** · [Page](https://signbert-zoo.github.io/)
+- [SLTUNET: A Simple Unified Model for Sign Language Translation](https://openreview.net/forum?id=EBS4C77p_5S) ✓. Biao Zhang, Mathias Müller, Rico Sennrich. **ICLR** · [Code](https://github.com/bzhangGo/sltunet)
+- [BEST: BERT Pre-Training for Sign Language Recognition with Coupling Tokenization](https://ojs.aaai.org/index.php/AAAI/article/view/25470) ✓. Weichao Zhao, Hezhen Hu, Wengang Zhou, et al. **AAAI**
 
 ## 2022
 
-- [Addressing Resource Scarcity across Sign Languages with Multilingual Pretraining and Unified-Vocabulary Datasets](https://proceedings.neurips.cc/paper_files/paper/2022/hash/eb011fd258c763c44d8c6a0e9ce04f17-Abstract-Datasets_and_Benchmarks.html). Gokul NC, Manideep Ladi, Sumit Negi, et al. **NeurIPS**
-- [OpenHands: Making Sign Language Recognition Accessible with Pose-based Pretrained Models across Languages](https://aclanthology.org/2022.acl-long.150/). Selvaraj, et al. **ACL** · [Code](https://github.com/AI4Bharat/OpenHands)
+- [Addressing Resource Scarcity across Sign Languages with Multilingual Pretraining and Unified-Vocabulary Datasets](https://proceedings.neurips.cc/paper_files/paper/2022/hash/eb011fd258c763c44d8c6a0e9ce04f17-Abstract-Datasets_and_Benchmarks.html) ✓. Gokul NC, Manideep Ladi, Sumit Negi, et al. **NeurIPS**
+- [OpenHands: Making Sign Language Recognition Accessible with Pose-based Pretrained Models across Languages](https://aclanthology.org/2022.acl-long.150/) ✓. Prem Selvaraj, Gokul Nc, Pratyush Kumar, Mitesh Khapra. **ACL** · [Code](https://github.com/AI4Bharat/OpenHands)
 
 ## 2021
 
-- [SignBERT: Pre-Training of Hand-Model-Aware Representation for Sign Language Recognition](https://openaccess.thecvf.com/content/ICCV2021/html/Hu_SignBERT_Pre-Training_of_Hand-Model-Aware_Representation_for_Sign_Language_Recognition_ICCV_2021_paper.html). Hezhen Hu, Weichao Zhao, Wengang Zhou, et al. **ICCV**
+- [SignBERT: Pre-Training of Hand-Model-Aware Representation for Sign Language Recognition](https://openaccess.thecvf.com/content/ICCV2021/html/Hu_SignBERT_Pre-Training_of_Hand-Model-Aware_Representation_for_Sign_Language_Recognition_ICCV_2021_paper.html) ✓. Hezhen Hu, Weichao Zhao, Wengang Zhou, et al. **ICCV**

@@ -1,8 +1,12 @@
 id: 2025-improving-continuous-sign-language-recognition-via-cross
 title: Improving Continuous Sign Language Recognition via Cross-Frame Interactions in Expanded Contextual Spaces
 authors:
-- Yu
-- et al.
+- Yiheng Yu
+- Sheng Liu
+- Yuan Feng
+- Min Xu
+- Zhelun Jin
+- Xuhua Yang
 year: 2025
 venue: ICASSP
 category: continuous-recognition
@@ -12,5 +16,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icassp49660.2025.10890162
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

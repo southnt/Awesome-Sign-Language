@@ -1,5 +1,6 @@
 id: 2023-sltunet-a-simple-unified-model-for-sign-language-translation
 title: 'SLTUNET: A Simple Unified Model for Sign Language Translation'
+summary: Trains one model on sign-to-gloss, gloss-to-text and sign-to-text plus ordinary translation data, and gives first end-to-end results on the DGS Corpus.
 authors:
 - Biao Zhang
 - Mathias Müller
@@ -7,6 +8,16 @@ authors:
 year: 2023
 venue: ICLR
 category: representation-learning
+tags:
+- slt
+- cslr
+- gloss-based
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014t
 links:
   paper: https://openreview.net/forum?id=EBS4C77p_5S
   code: https://github.com/bzhangGo/sltunet
@@ -19,5 +30,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2305.01778
+  tags: page

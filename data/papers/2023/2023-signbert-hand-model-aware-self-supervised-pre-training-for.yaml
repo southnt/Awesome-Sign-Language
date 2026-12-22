@@ -1,14 +1,20 @@
 id: 2023-signbert-hand-model-aware-self-supervised-pre-training-for
 title: 'SignBERT+: Hand-model-aware Self-supervised Pre-training for Sign Language Understanding'
+summary: Pretrains on hand poses by masking joints, frames and clips under a hand-shape prior, then improves recognition and translation after fine-tuning.
 authors:
-- Hu
-- et al.
+- Hezhen Hu
+- Weichao Zhao
+- Wengang Zhou
+- Houqiang Li
 year: 2023
 venue: TPAMI
 category: representation-learning
 tags:
+- islr
+- cslr
+- slt
+- pose
 - self-supervised
-- handshape
 links:
   arxiv: '2305.04868'
   paper: https://ieeexplore.ieee.org/document/10109128
@@ -19,5 +25,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2305.04868
+  tags: page

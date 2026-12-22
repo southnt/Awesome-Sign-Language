@@ -1,0 +1,20 @@
+id: tiktok-sl-8
+name: TikTok-SL-8
+year: 2025
+category: continuous
+tags:
+- rgb-video
+- multilingual
+sign_languages:
+- german
+- american
+size: Eight sign languages
+links:
+  arxiv: '2510.25413'
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2510.25413
+  tags: page
+  note: The page names its languages only in part or not at all.

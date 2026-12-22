@@ -1,0 +1,28 @@
+id: 2026-how-much-data-is-enough-data-a-new-motion-capture
+title: How Much Data Is Enough Data? A New Motion Capture Corpus for Probabilistic Sign Language Generation
+summary: Releases 4.1 hours of Swedish Sign Language motion capture and shows a flow-matching generator trained on it clearly beats one given 30 minutes.
+authors:
+- Anna Klezovich
+- Johanna Mesch
+- Gustav Eje Henter
+- Jonas Beskow
+year: 2026
+venue: LREC
+category: dataset-benchmark
+tags:
+- slp
+- pose
+- avatar-3d
+sign_languages:
+- swedish
+datasets:
+- sts-mocap-v1
+links:
+  doi: 10.63317/5pmyrs7f9o33
+  paper: https://aclanthology.org/2026.lrec-1.750/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.lrec-1.750/
+  tags: page

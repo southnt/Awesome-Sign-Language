@@ -1,11 +1,18 @@
 id: 2026-can-small-visionlanguage-models-perform-sign-language
 title: Can Small Vision–Language Models Perform Sign Language Translation?
+summary: Fine-tunes vision-language models of up to 3B parameters on four German, American and Indian translation datasets and finds that they still struggle.
 authors:
 - Anal Roy Chowdhury
 - Debarshi Kumar Sanyal
 year: 2026
 venue: ACL Findings
 category: translation
+tags:
+- llm
+sign_languages:
+- german
+- american
+- indian
 links:
   paper: https://aclanthology.org/2026.findings-acl.1609/
   code: https://github.com/Analroy/vlm4slt
@@ -14,6 +21,6 @@ sources:
 - vipl
 verification:
   status: verified
-  checked: '2026-12-15'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2026.findings-acl.1609/
-  tags: auto
+  tags: page

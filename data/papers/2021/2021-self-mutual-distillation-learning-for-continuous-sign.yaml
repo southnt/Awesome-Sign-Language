@@ -1,5 +1,6 @@
 id: 2021-self-mutual-distillation-learning-for-continuous-sign
 title: Self-Mutual Distillation Learning for Continuous Sign Language Recognition
+summary: Shares classifier weights between the visual and contextual modules so they teach each other, and adds gloss segmentation to soften CTC spikes.
 authors:
 - Aiming Hao
 - Yuecong Min
@@ -9,6 +10,11 @@ venue: ICCV
 category: continuous-recognition
 tags:
 - knowledge-distillation
+sign_languages:
+- german
+datasets:
+- phoenix-2014
+- phoenix-2014t
 links:
   paper: https://openaccess.thecvf.com/content/ICCV2021/html/Hao_Self-Mutual_Distillation_Learning_for_Continuous_Sign_Language_Recognition_ICCV_2021_paper.html
 added: '2026-12-22'
@@ -17,5 +23,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content/ICCV2021/html/Hao_Self-Mutual_Distillation_Learning_for_Continuous_Sign_Language_Recognition_ICCV_2021_paper.html
+  tags: page

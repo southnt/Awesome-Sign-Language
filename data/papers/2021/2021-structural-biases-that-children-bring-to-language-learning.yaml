@@ -1,7 +1,10 @@
 id: 2021-structural-biases-that-children-bring-to-language-learning
 title: 'Structural biases that children bring to language learning: A cross-cultural look at gestural input to homesign'
+summary: Compares deaf homesigners in Nicaragua and the USA with their hearing families; the children signed more complex sentences than the gestures they saw.
 authors:
-- Flaherty
+- Molly Flaherty
+- Dea Hunsicker
+- Susan Goldin-Meadow
 year: 2021
 venue: Cognition
 category: linguistics
@@ -11,5 +14,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.cognition.2021.104608
+  tags: page

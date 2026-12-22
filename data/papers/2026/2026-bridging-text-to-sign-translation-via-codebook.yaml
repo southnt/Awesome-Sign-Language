@@ -1,0 +1,22 @@
+id: 2026-bridging-text-to-sign-translation-via-codebook
+title: Bridging Text-to-Sign Translation via Codebook-Oriented Pretraining
+summary: Pretrains a codebook of signing motion with masking tasks, then reuses its weights in a text-to-sign transformer that beats earlier baselines.
+authors:
+- Ninlawat Phuangchoke
+- Chantri Polprasert
+year: 2026
+venue: LREC
+category: production
+tags:
+- transformer
+- self-supervised
+- discrete-tokens
+links:
+  doi: 10.63317/2s9976y7ibcu
+  paper: https://aclanthology.org/2026.lrec-1.746/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.lrec-1.746/
+  tags: page

@@ -1,0 +1,30 @@
+id: 2026-long-term-sign-language-data-crowdsourcing-through
+title: Long-Term Sign Language Data Crowdsourcing Through Collaborative Lexicons
+summary: Runs an app, built with deaf users, where people look up or film French Belgian signs; it has gathered over 3,000 different signs since release.
+authors:
+- Pierre Poitier
+- Jérôme Fink
+- Ariel Basso Madjoukeng
+- Adelaide Couplet
+- Margaux Leleu
+- Benoît Frénay
+year: 2026
+venue: sign-lang@LREC
+category: dataset-benchmark
+tags:
+- slret
+- rgb-video
+- low-resource
+sign_languages:
+- french-belgian
+datasets:
+- mosi
+links:
+  doi: 10.63317/3t8tpmhi2om8
+  paper: https://aclanthology.org/2026.signlang-1.43/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.43/
+  tags: page

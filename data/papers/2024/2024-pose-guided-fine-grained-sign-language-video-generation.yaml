@@ -1,18 +1,30 @@
 id: 2024-pose-guided-fine-grained-sign-language-video-generation
-title: Pose Guided Fine-Grained Sign Language Video Generation
+title: Pose-Guided Fine-Grained Sign Language Video Generation
+summary: Splits video generation into coarse motion warping and pose-led detail repair, and adds a frame stability metric; cuts WER on PHOENIX-2014T.
 authors:
 - Tongkai Shi
 - Lianyu Hu
 - Fanhua Shang
 - Jichao Feng
-- liu peidong
+- Peidong Liu
 - Wei Feng
 year: 2024
 venue: ECCV
 category: production
 tags:
-- photorealistic-video
+- rgb-video
 - pose
+- photorealistic-video
+sign_languages:
+- argentine
+- american
+- german
+- chinese
+datasets:
+- csl-daily
+- lsa64
+- phoenix-2014t
+- wlasl
 links:
   paper: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/09947.pdf
 added: '2026-12-22'
@@ -20,5 +32,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/09947.pdf
+  tags: page

@@ -1,5 +1,6 @@
 id: 2023-state-of-the-art-of-automation-in-sign-language-a
-title: 'State of the art of automation in Sign Language: a systematic review'
+title: 'State of the Art of Automation in Sign Language: A Systematic Review'
+summary: Classifies 162 studies from 1998 to 2020 on generating 30 sign languages and finds that most skip grammar rules and produce only hand movements.
 authors:
 - Rakesh Kumar Attar
 - Vishal Goyal
@@ -7,11 +8,15 @@ authors:
 year: 2023
 venue: TALLIP
 category: survey
+tags:
+- slp
 links:
   doi: 10.1145/3564769
 added: '2026-12-22'
 sources:
 - yxyxyyx
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3564769
+  tags: page

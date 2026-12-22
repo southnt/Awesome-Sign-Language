@@ -1,18 +1,27 @@
 id: 2022-signnet-ii-a-transformer-based-two-way-sign-language
 title: 'SignNet II: A Transformer-Based Two-Way Sign Language Translation Model'
+summary: Trains sign-to-text and text-to-sign transformers together so each helps the other, which gives higher BLEU on a German benchmark than training them apart.
 authors:
-- Chaudhary
-- et al.
+- Lipisha Chaudhary
+- Tejaswini Ananthanarayana
+- Enjamamul Hoq
+- Ifeoma Nwogu
 year: 2022
 venue: TPAMI
 category: translation
 tags:
+- slp
+- pose
 - transformer
+sign_languages:
+- german
 links:
   doi: 10.1109/tpami.2022.3232389
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/tpami.2022.3232389
+  tags: page

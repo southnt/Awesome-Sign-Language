@@ -1,14 +1,27 @@
 id: 2022-openhands-making-sign-language-recognition-accessible-with
 title: 'OpenHands: Making Sign Language Recognition Accessible with Pose-based Pretrained Models across Languages'
+summary: Open library with pose data and checkpoints for word recognition in six sign languages; pretraining on unlabelled Indian signing helps most when labels are few.
 authors:
-- Selvaraj
-- et al.
+- Prem Selvaraj
+- Gokul Nc
+- Pratyush Kumar
+- Mitesh Khapra
 year: 2022
 venue: ACL
 category: representation-learning
 tags:
-- accessibility
+- islr
 - pose
+- self-supervised
+- low-resource
+- multilingual
+sign_languages:
+- american
+- argentine
+- chinese
+- greek
+- indian
+- turkish
 links:
   paper: https://aclanthology.org/2022.acl-long.150/
   code: https://github.com/AI4Bharat/OpenHands
@@ -16,5 +29,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2022.acl-long.150/
+  tags: page

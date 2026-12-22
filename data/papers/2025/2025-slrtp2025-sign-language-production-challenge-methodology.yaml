@@ -1,5 +1,6 @@
 id: 2025-slrtp2025-sign-language-production-challenge-methodology
 title: 'SLRTP2025 Sign Language Production Challenge: Methodology, Results, and Future Work'
+summary: Reports on a text-to-pose challenge with 33 participants and 231 entries; the winner paired retrieval with a language model and reached 31.40 BLEU-1.
 authors:
 - Harry Walsh
 - Ed Fish
@@ -27,7 +28,13 @@ year: 2025
 venue: CVPRW
 category: production
 tags:
+- pose
 - shared-task
+- evaluation
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   arxiv: '2508.06951'
 added: '2026-12-22'
@@ -38,4 +45,4 @@ verification:
   status: verified
   checked: '2026-12-22'
   url: https://arxiv.org/abs/2508.06951
-  tags: auto
+  tags: page

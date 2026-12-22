@@ -1,0 +1,21 @@
+id: fsl-105
+name: FSL-105
+year: 2023
+category: isolated
+tags:
+- rgb-video
+sign_languages:
+- filipino
+size: 2,130 clips
+vocabulary: 105 signs
+license: CC BY 4.0
+access: open
+links:
+  doi: 10.17632/48y2y99mb9.2
+  download: https://data.mendeley.com/datasets/48y2y99mb9/2
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://data.mendeley.com/datasets/48y2y99mb9/2
+  tags: page

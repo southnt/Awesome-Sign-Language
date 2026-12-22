@@ -1,0 +1,23 @@
+id: asl-stem-wiki
+name: ASL STEM Wiki
+year: 2024
+category: continuous
+tags:
+- rgb-video
+- accessibility
+sign_languages:
+- american
+size: 254 Wikipedia articles, 300 h
+access: open
+links:
+  arxiv: '2411.05783'
+  code: https://github.com/microsoft/ASL-STEM-Wiki
+  project: https://www.microsoft.com/en-us/research/project/asl-stem-wiki/
+  paper: https://aclanthology.org/2024.emnlp-main.801
+  download: https://www.microsoft.com/en-us/download/details.aspx?id=106253
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.microsoft.com/en-us/research/project/asl-stem-wiki/
+  tags: page

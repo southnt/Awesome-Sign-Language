@@ -1,12 +1,17 @@
 id: 2024-signbleu-automatic-evaluation-of-multi-channel-sign
 title: 'SignBLEU: Automatic Evaluation of Multi-channel Sign Language Translation'
+summary: Proposes a translation metric that counts facial, body and simultaneous hand signals, not just manual glosses, and agrees better with human judges.
 authors:
-- Kim
-- et al.
+- Jung-Ho Kim
+- Mathew Huerta-Enochian
+- Changyong Ko
+- Du Hui Lee
 year: 2024
 venue: LREC-COLING
 category: dataset-benchmark
 tags:
+- slt
+- non-manuals
 - evaluation
 links:
   paper: https://aclanthology.org/2024.lrec-main.1289/
@@ -15,5 +20,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.lrec-main.1289/
+  tags: page

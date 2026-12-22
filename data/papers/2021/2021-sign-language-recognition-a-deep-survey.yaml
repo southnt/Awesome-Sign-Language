@@ -1,5 +1,6 @@
 id: 2021-sign-language-recognition-a-deep-survey
-title: 'Sign language recognition: A deep survey'
+title: 'Sign Language Recognition: A Deep Survey'
+summary: Surveys vision-based deep models for isolated and continuous sign recognition under one taxonomy and points out problems still unsolved.
 authors:
 - Razieh Rastgoo
 - Kourosh Kiani
@@ -7,11 +8,16 @@ authors:
 year: 2021
 venue: ESA
 category: survey
+tags:
+- islr
+- cslr
 links:
   paper: https://www.sciencedirect.com/science/article/abs/pii/S095741742030614X
 added: '2026-12-22'
 sources:
 - yxyxyyx
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.sciencedirect.com/science/article/abs/pii/S095741742030614X
+  tags: page

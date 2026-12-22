@@ -1,5 +1,6 @@
 id: 2020-word-level-deep-sign-language-recognition-from-video-a-new
 title: 'Word-level Deep Sign Language Recognition from Video: A New Large-scale Dataset and Methods Comparison'
+summary: Releases an ASL video set of 2,000 words by over 100 signers and tests appearance and pose models on it; the best gets 62.63% top-10 accuracy.
 authors:
 - Dongxu Li
 - Cristian Rodriguez
@@ -8,6 +9,15 @@ authors:
 year: 2020
 venue: WACV
 category: dataset-benchmark
+tags:
+- islr
+- rgb-video
+- pose
+- graph-network
+sign_languages:
+- american
+datasets:
+- wlasl
 links:
   paper: https://openaccess.thecvf.com/content_WACV_2020/html/Li_Word-level_Deep_Sign_Language_Recognition_from_Video_A_New_Large-scale_WACV_2020_paper.html
   code: https://github.com/dxli94/WLASL
@@ -16,5 +26,7 @@ sources:
 - vipl
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content_WACV_2020/html/Li_Word-level_Deep_Sign_Language_Recognition_from_Video_A_New_Large-scale_WACV_2020_paper.html
+  tags: page

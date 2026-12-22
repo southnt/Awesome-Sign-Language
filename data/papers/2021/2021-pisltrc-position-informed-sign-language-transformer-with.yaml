@@ -1,13 +1,24 @@
 id: 2021-pisltrc-position-informed-sign-language-transformer-with
-title: 'PiSLTRc: Position-Informed Sign Language Transformer With Content-Aware Convolution'
+title: 'PiSLTRc: Position-informed Sign Language Transformer with Content-aware Convolution'
+summary: Adds content-aware convolution and relative positions to a transformer; translation improves by 1.6 BLEU and recognition is tested on three benchmarks.
 authors:
-- Xie
-- et al.
+- Pan Xie
+- Mengyi Zhao
+- Xiaohui Hu
 year: 2021
 venue: TMM
 category: translation
 tags:
+- cslr
+- rgb-video
 - transformer
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-continuous
+- phoenix-2014
+- phoenix-2014t
 links:
   doi: 10.1109/tmm.2021.3109665
   arxiv: '2107.12600'
@@ -17,5 +28,7 @@ sources:
 - biaofuxmu
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2107.12600
+  tags: page

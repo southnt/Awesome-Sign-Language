@@ -1,5 +1,6 @@
 id: 2025-a-spatio-temporal-representation-learning-as-an-alternative
 title: A Spatio-Temporal Representation Learning as an Alternative to Traditional Glosses in Sign Language Translation and Production
+summary: UniGloR learns dense features from sign keypoints without labels and uses them in place of glosses, matching or beating earlier translation and production methods.
 authors:
 - Eui Jun Hwang
 - Sukmin Cho
@@ -9,6 +10,17 @@ authors:
 year: 2025
 venue: WACV
 category: production
+tags:
+- slt
+- pose
+- gloss-free
+- self-supervised
+sign_languages:
+- american
+- german
+datasets:
+- how2sign
+- phoenix-2014t
 links:
   arxiv: '2407.02854'
 added: '2026-12-22'
@@ -16,6 +28,6 @@ sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2407.02854
-  tags: auto
+  tags: page

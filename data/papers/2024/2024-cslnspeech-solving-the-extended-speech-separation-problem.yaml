@@ -1,11 +1,20 @@
 id: 2024-cslnspeech-solving-the-extended-speech-separation-problem
-title: 'CSLNSpeech: Solving the extended speech separation problem with the help of Chinese sign language'
+title: 'CSLNSpeech: solving extended speech separation problem with the help of Chinese sign language'
+summary: Adds signing video to face and audio for separating mixed speech, with a new Chinese news dataset; signing alone is enough to guide the separation.
 authors:
-- Wu
-- et al.
+- Jiasong Wu
+- Xuan Li
+- Taotao Li
+- Fanman Meng
+- Youyong Kong
+- Guanyu Yang
+- Lotfi Senhadji
+- Huazhong Shu
 year: 2024
 venue: SPECOM
 category: representation-learning
+tags:
+- rgb-video
 sign_languages:
 - chinese
 links:
@@ -14,5 +23,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2007.10629v2
+  tags: page

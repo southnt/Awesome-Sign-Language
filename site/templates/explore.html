@@ -25,12 +25,13 @@
       <button type="button" class="widen" data-wide="mid" aria-pressed="false" aria-label="Show only the middle column"></button>
     </div>
     <form class="finder" role="search">
-      <div class="controls"><input type="search" name="q" aria-label="Search" placeholder="Title, author, venue" autocomplete="off">
+      <div class="controls"><input type="search" name="q" aria-label="Search" placeholder="Search" autocomplete="off">
       <select name="cat" aria-label="Category" hidden></select>
       <select name="lang" aria-label="Sign language"></select>
-      <button type="button" class="drop" data-open="venue" aria-expanded="false" aria-controls="opt-venue">Venue<span data-count></span></button><button type="button" class="drop" data-open="year" aria-expanded="false" aria-controls="opt-year">Year<span data-count></span></button><button type="button" class="drop" data-open="tag" aria-expanded="false" aria-controls="opt-tag">Tags<span data-count></span></button></div>
+      <button type="button" class="drop" data-open="tag" aria-expanded="false" aria-controls="opt-tag">Tags<span data-count></span></button><button type="button" class="drop" data-open="data" aria-expanded="false" aria-controls="opt-data">Dataset<span data-count></span></button><button type="button" class="drop" data-open="venue" aria-expanded="false" aria-controls="opt-venue">Venue<span data-count></span></button><button type="button" class="drop" data-open="year" aria-expanded="false" aria-controls="opt-year">Year<span data-count></span></button></div>
       <div class="tags" id="opt-venue" data-options="venue" hidden></div>
       <div class="tags" id="opt-year" data-options="year" hidden></div>
+      <div class="tags" id="opt-data" data-options="data" hidden></div>
       <div class="tags" id="opt-tag" data-options="tag" hidden></div>
       <div class="toggles"><output data-result aria-live="polite">Loading</output><label class="pill" title="This project's own short list, in data/taxonomy.yaml. Not a ranking."><input type="checkbox" name="major" value="1"><span>Major venues</span></label><label class="pill" title="Papers with a link to their code"><input type="checkbox" name="code" value="1"><span>Has code</span></label><label class="pill" title="Entries whose details were compared with the official page"><input type="checkbox" name="ok" value="1"><span>Checked</span></label><button type="reset" class="text" hidden>Clear all</button></div>
       <div class="result" data-chosen hidden><span class="active" data-active></span></div>

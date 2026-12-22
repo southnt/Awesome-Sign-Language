@@ -1,9 +1,10 @@
 id: 2026-boostslt-boosting-sign-language-translation-via-a-plug-and
 title: 'BoostSLT: Boosting Sign Language Translation via a Plug-and-Play Diffusion-Based Semantic Enhancer'
+summary: Splits long signing videos into meaningful chunks, then stitches the partial translations with a diffusion model; BLEU and ROUGE-L rise on three datasets.
 authors:
 - Changzhou Han
 - Wanlun Ma
-- XI TANG
+- Xi Tang
 - Kun Hu
 - Sheng Wen
 - Yang Xiang
@@ -11,7 +12,16 @@ year: 2026
 venue: CVPR
 category: translation
 tags:
+- rgb-video
 - diffusion
+sign_languages:
+- german
+- chinese
+- australian
+datasets:
+- auslan-daily
+- csl-daily
+- phoenix-2014t
 links:
   paper: https://cvpr.thecvf.com/virtual/2026/oral/40375
   code: https://github.com/K1sna/BoostSLT
@@ -20,5 +30,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://cvpr.thecvf.com/virtual/2026/oral/40375
+  tags: page

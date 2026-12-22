@@ -1,11 +1,21 @@
 id: 2026-popsignai-towards-using-sign-language-recognition-games-to
 title: 'PopSignAI: Towards Using Sign Language Recognition Games to Improve American Sign Language Learning in Novice Signers'
 authors:
-- Martin
-- et al.
+- David Martin
+- Khushi Bhardwaj
+- Rajandeep Singh
+- Gururaj Deshpande
+- Matthew So
+- Priyanka V Mosur
+- William C Neubauer IV
+- Sean Forbes
+- Sam S. Sepah
+- Thad Starner
 year: 2026
 venue: IUI
 category: community-ethics
+tags:
+- education
 sign_languages:
 - american
 links:
@@ -14,5 +24,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3742413.3789164
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

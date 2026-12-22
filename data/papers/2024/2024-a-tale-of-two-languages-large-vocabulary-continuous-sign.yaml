@@ -1,5 +1,6 @@
 id: 2024-a-tale-of-two-languages-large-vocabulary-continuous-sign
 title: 'A Tale of Two Languages: Large-Vocabulary Continuous Sign Language Recognition from Spoken Language Supervision'
+summary: Trains one Transformer for continuous recognition and sentence retrieval on BOBSL; each task helps the other, and six hours of test video get sign labels.
 authors:
 - Charles Raude
 - K R Prajwal
@@ -11,6 +12,13 @@ authors:
 year: 2024
 venue: arXiv
 category: continuous-recognition
+tags:
+- slret
+- transformer
+sign_languages:
+- british
+datasets:
+- bobsl
 links:
   arxiv: '2405.10266'
 added: '2026-12-22'
@@ -18,6 +26,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2405.10266
-  tags: auto
+  tags: page

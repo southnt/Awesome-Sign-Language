@@ -1,11 +1,16 @@
 id: 2020-neural-sign-language-synthesis-words-are-our-glosses
 title: 'Neural Sign Language Synthesis: Words Are Our Glosses'
+summary: Turns Czech text into skeleton sequences with a feed-forward model trained on TV weather forecasts, needing no gloss labels or manual segmentation.
 authors:
 - Jan Zelinka
 - Jakub Kanis
 year: 2020
 venue: WACV
 category: production
+tags:
+- pose
+sign_languages:
+- czech
 links:
   paper: https://openaccess.thecvf.com/content_WACV_2020/papers/Zelinka_Neural_Sign_Language_Synthesis_Words_Are_Our_Glosses_WACV_2020_paper.pdf
 added: '2026-12-22'
@@ -14,5 +19,7 @@ sources:
 - vipl
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content_WACV_2020/papers/Zelinka_Neural_Sign_Language_Synthesis_Words_Are_Our_Glosses_WACV_2020_paper.pdf
+  tags: page

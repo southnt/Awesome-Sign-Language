@@ -1,0 +1,23 @@
+id: 2026-grounding-sign-language-representation-learning-in
+title: Grounding Sign Language Representation Learning in Phonology
+summary: Trains Flemish sign embeddings with separate handshape and location parts; they follow phonology over wider neighbourhoods than gloss-trained ones.
+authors:
+- Toon Vandendriessche
+- Mathieu De Coster
+- Joni Dambre
+year: 2026
+venue: sign-lang@LREC
+category: representation-learning
+tags:
+- handshape
+sign_languages:
+- flemish
+links:
+  doi: 10.63317/2kyvv756bfmz
+  paper: https://aclanthology.org/2026.signlang-1.48/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.48/
+  tags: page

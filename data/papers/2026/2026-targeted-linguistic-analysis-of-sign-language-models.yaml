@@ -1,0 +1,29 @@
+id: 2026-targeted-linguistic-analysis-of-sign-language-models
+title: Targeted Linguistic Analysis of Sign Language Models with Minimal Translation Pairs
+summary: Tests an ASL translator with paired sentences for each grammar phenomenon; it leans on the hands and often misses face and body cues.
+authors:
+- Serpil Karabüklü
+- Kanishka Misra
+- Shester Gueuwou
+- Diane Brentari
+- Greg Shakhnarovich
+- Karen Livescu
+year: 2026
+venue: arXiv
+category: dataset-benchmark
+tags:
+- slt
+- non-manuals
+- evaluation
+sign_languages:
+- american
+datasets:
+- asl-mtp
+links:
+  arxiv: '2604.27232'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2604.27232
+  tags: page

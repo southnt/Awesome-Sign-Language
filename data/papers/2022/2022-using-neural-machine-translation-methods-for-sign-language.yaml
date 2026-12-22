@@ -1,5 +1,6 @@
 id: 2022-using-neural-machine-translation-methods-for-sign-language
 title: Using Neural Machine Translation Methods for Sign Language Translation
+summary: Tunes standard text translation models for turning German glosses into text; recurrent nets beat Transformers and BLEU rises on two corpora.
 authors:
 - Galina Angelova
 - Eleftherios Avramidis
@@ -7,6 +8,15 @@ authors:
 year: 2022
 venue: ACL SRW
 category: translation
+tags:
+- gloss-based
+- transformer
+- data-augmentation
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
+- public-dgs-corpus
 links:
   code: https://github.com/DFKI-SignLanguage/gloss-to-text-sign-language-translation
   paper: https://aclanthology.org/2022.acl-srw.21
@@ -14,5 +24,7 @@ added: '2026-12-22'
 sources:
 - hsing
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2022.acl-srw.21
+  tags: page

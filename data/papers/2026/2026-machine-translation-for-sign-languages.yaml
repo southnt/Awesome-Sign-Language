@@ -1,0 +1,26 @@
+id: 2026-machine-translation-for-sign-languages
+title: Machine Translation for Sign Languages
+summary: Reviews sign language translation from isolated recognition to end-to-end systems and production, with linguistics, data governance and deaf involvement.
+authors:
+- Ozge Mercanoglu Sincan
+- Anton Pelykh
+- Edward Fish
+- Harry Walsh
+- JianHe Low
+- Karahan Sahin
+- Oline Ranum
+- Sobhan Asasi
+- Steven Emery
+- Richard Bowden
+year: 2026
+venue: arXiv
+category: survey
+links:
+  arxiv: '2610.00881'
+  doi: 10.1146/annurevlinguistics-040125-043013
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2610.00881
+  tags: page

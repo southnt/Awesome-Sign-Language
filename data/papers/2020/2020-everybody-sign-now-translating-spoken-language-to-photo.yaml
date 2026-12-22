@@ -1,12 +1,17 @@
 id: 2020-everybody-sign-now-translating-spoken-language-to-photo
 title: 'Everybody Sign Now: Translating Spoken Language to Photo Realistic Sign Language Video'
+summary: SignGAN maps spoken language text to skeleton poses and then renders them as realistic signer video, beating baselines on eight broadcast interpreters.
 authors:
-- Saunders
-- Camgoz
-- Bowden
+- Ben Saunders
+- Necati Cihan Camgoz
+- Richard Bowden
 year: 2020
 venue: arXiv
 category: production
+tags:
+- pose
+- transformer
+- photorealistic-video
 links:
   arxiv: '2011.09846'
 added: '2026-12-22'
@@ -14,5 +19,7 @@ sources:
 - saunders
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2011.09846
+  tags: page

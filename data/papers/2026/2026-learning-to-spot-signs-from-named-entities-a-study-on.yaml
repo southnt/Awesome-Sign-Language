@@ -1,0 +1,26 @@
+id: 2026-learning-to-spot-signs-from-named-entities-a-study-on
+title: Learning to Spot Signs from Named Entities. A study on French Sign Language.
+summary: Uses names of places, companies and people when spotting signs in the Matignon-LSF corpus, finding 30 to 100 percent more signs per class.
+authors:
+- Julie Halbout
+- Annelies Braffort
+- Michèle Gouiffès
+- Diandra Fabre
+- Julie Lascar
+year: 2026
+venue: sign-lang@LREC
+category: retrieval-segmentation
+tags:
+- spotting
+- low-resource
+sign_languages:
+- french
+links:
+  doi: 10.63317/26i8n4zuyzyx
+  paper: https://aclanthology.org/2026.signlang-1.22/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.22/
+  tags: page

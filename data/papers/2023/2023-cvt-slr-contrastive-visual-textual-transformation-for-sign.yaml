@@ -1,5 +1,6 @@
 id: 2023-cvt-slr-contrastive-visual-textual-transformation-for-sign
 title: 'CVT-SLR: Contrastive Visual-Textual Transformation for Sign Language Recognition with Variational Alignment'
+summary: Links pre-trained visual and gloss-language modules through a variational autoencoder and contrastive loss, matching or beating multi-cue recognisers on PHOENIX.
 authors:
 - Jiangbin Zheng
 - Yile Wang
@@ -8,12 +9,18 @@ authors:
 - Ge Wang
 - Jun Xia
 - Yidong Chen
-- Stan Li
+- Stan Z. Li
 year: 2023
 venue: CVPR
-category: isolated-recognition
+category: continuous-recognition
 tags:
+- rgb-video
 - contrastive
+sign_languages:
+- german
+datasets:
+- phoenix-2014
+- phoenix-2014t
 links:
   paper: https://openaccess.thecvf.com/content/CVPR2023/html/Zheng_CVT-SLR_Contrastive_Visual-Textual_Transformation_for_Sign_Language_Recognition_With_Variational_CVPR_2023_paper.html
   arxiv: '2303.05725'
@@ -24,5 +31,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/pdf/2303.05725
+  tags: page

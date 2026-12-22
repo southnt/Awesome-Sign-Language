@@ -1,11 +1,23 @@
 id: 2024-improving-continuous-sign-language-recognition-with-adapted
 title: Improving Continuous Sign Language Recognition with Adapted Image Models
+summary: Keeps CLIP frozen and trains only small spatial and temporal add-ons, for 3.2% more computation, and beats earlier methods on four benchmarks.
 authors:
 - Lianyu Hu
-- et al.
+- Tongkai Shi
+- Liqing Gao
+- Zekang Liu
+- Wei Feng
 year: 2024
 venue: arXiv
 category: continuous-recognition
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-continuous
+- csl-daily
+- phoenix-2014
+- phoenix-2014t
 links:
   arxiv: '2404.08226'
   code: https://github.com/hulianyuyy/AdaptSign
@@ -14,5 +26,7 @@ sources:
 - guozihang
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2404.08226
+  tags: page

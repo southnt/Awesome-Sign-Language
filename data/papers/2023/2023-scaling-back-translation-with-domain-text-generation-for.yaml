@@ -1,5 +1,6 @@
 id: 2023-scaling-back-translation-with-domain-text-generation-for
 title: Scaling Back-Translation with Domain Text Generation for Sign Language Gloss Translation
+summary: Prompts GPT-2 to write more in-domain sentences, back-translates them into glosses, and shows gloss-to-text quality keeps rising as this data grows.
 authors:
 - Jinhui Ye
 - Wenxiang Jiao
@@ -11,6 +12,7 @@ category: translation
 tags:
 - gloss-based
 - data-augmentation
+- low-resource
 links:
   code: https://github.com/Atrewin/PGen
   paper: https://aclanthology.org/2023.eacl-main.34/
@@ -18,5 +20,7 @@ added: '2026-12-22'
 sources:
 - hsing
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2023.eacl-main.34/
+  tags: page

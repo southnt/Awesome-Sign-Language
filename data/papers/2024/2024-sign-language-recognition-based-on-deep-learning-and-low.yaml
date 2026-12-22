@@ -1,5 +1,6 @@
 id: 2024-sign-language-recognition-based-on-deep-learning-and-low
 title: Sign language recognition based on deep learning and low-cost handcrafted descriptors
+summary: Adds simple features from detected face and hand box positions to a sign classifier, raising AUTSL accuracy by 7.96% for under 10 ms of extra time.
 authors:
 - Alvaro Leandro Cavalcante Carneiro
 - Denis Henrique Pinheiro Salvadeo
@@ -7,6 +8,13 @@ authors:
 year: 2024
 venue: arXiv
 category: continuous-recognition
+tags:
+- islr
+- real-time
+sign_languages:
+- turkish
+datasets:
+- autsl
 links:
   arxiv: '2408.07244'
 added: '2026-12-22'
@@ -14,6 +22,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2408.07244
-  tags: auto
+  tags: page

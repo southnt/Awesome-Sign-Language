@@ -1,0 +1,23 @@
+id: 2026-beyond-bleu-linguistic-invisibility-and-interactional
+title: 'Beyond BLEU: Linguistic Invisibility and Interactional Repair Sequence in End-to-End Sign Language Translation'
+summary: Studies a Japanese Sign Language repair exchange settled by mouthing while the hands barely change, and asks for metrics that notice such contrasts.
+authors:
+- Zirui Wang
+- Mayumi Bono
+year: 2026
+venue: sign-lang@LREC
+category: translation
+tags:
+- non-manuals
+- evaluation
+sign_languages:
+- japanese
+links:
+  doi: 10.63317/3drmbqqsx7a8
+  paper: https://aclanthology.org/2026.signlang-1.51/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.51/
+  tags: page

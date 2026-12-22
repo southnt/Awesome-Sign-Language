@@ -1,0 +1,27 @@
+id: 2026-leveraging-text-side-augmentation-for-sign-language
+title: Leveraging Text-side Augmentation For Sign Language Translation
+summary: Paraphrases the written side of German and French training data with a generative model, which clearly raises scores of two translation systems.
+authors:
+- Diandra Fabre
+- Julie Lascar
+- Julie Halbout
+- Markarit Vartampetian
+year: 2026
+venue: sign-lang@LREC
+category: translation
+tags:
+- data-augmentation
+sign_languages:
+- german
+- french
+datasets:
+- phoenix-2014t
+links:
+  doi: 10.63317/53aordwh6sf8
+  paper: https://aclanthology.org/2026.signlang-1.14/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.14/
+  tags: page

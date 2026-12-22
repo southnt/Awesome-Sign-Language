@@ -1,8 +1,12 @@
 id: 2023-community-driven-information-accessibility-online-sign
 title: 'Community-Driven Information Accessibility: Online Sign Language Content Creation within d/Deaf Communities'
 authors:
-- Tang
-- et al.
+- Xinru Tang
+- Xiang Chang
+- Nuoran Chen
+- Yingjie (MaoMao) Ni
+- RAY LC
+- Xin Tong
 year: 2023
 venue: CHI
 category: community-ethics
@@ -15,5 +19,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3544548.3581286
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

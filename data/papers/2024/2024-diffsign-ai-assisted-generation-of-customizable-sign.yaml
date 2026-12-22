@@ -1,11 +1,22 @@
 id: 2024-diffsign-ai-assisted-generation-of-customizable-sign
 title: 'DiffSign: AI-Assisted Generation of Customizable Sign Language Videos With Enhanced Realism'
+summary: Moves a signer's pose onto a 3D avatar, then renders a synthetic person from one reference image; frames are smoother than with text prompts alone.
 authors:
 - Sudha Krishnamurthy
-- et al.
+- Vimal Bhat
+- Abhinav Jain
 year: 2024
 venue: ECCV
 category: production
+tags:
+- pose
+- diffusion
+- avatar-3d
+- photorealistic-video
+- privacy
+- accessibility
+sign_languages:
+- american
 links:
   arxiv: '2412.03878'
   code: https://github.com/athenas-lab/DiffSign
@@ -13,5 +24,7 @@ added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2412.03878
+  tags: page

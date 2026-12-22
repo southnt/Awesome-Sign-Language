@@ -1,8 +1,14 @@
 id: 2025-a-large-scale-combinatorial-benchmark-for-sign-language
 title: A large-scale combinatorial benchmark for sign language recognition
 authors:
-- Gao
-- et al.
+- Liqing Gao
+- Liang Wan
+- Lianyu Hu
+- Ruize Han
+- Zekang Liu
+- Peng Shi
+- Fanhua Shang
+- Wei Feng
 year: 2025
 venue: PR
 category: dataset-benchmark
@@ -12,5 +18,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.patcog.2024.111246
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

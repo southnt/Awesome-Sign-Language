@@ -1,22 +1,22 @@
 id: cislr
 name: CISLR
+year: 2022
 category: lexicon-corpus
 tags:
 - rgb-video
 sign_languages:
 - indian
-year: 2022
 size: 7,050 videos
 vocabulary: 4,765 words
 signers: '71'
+access: open
 links:
   doi: 10.18653/v1/2022.emnlp-main.707
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: partial
-  checked: '2026-12-10'
-  url: https://aclanthology.org/2022.emnlp-main.707/
-  tags: auto
-  note: The linked page was read, but it does not state all the figures given here, which come from another list.
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2022.emnlp-main.707.pdf
+  tags: page

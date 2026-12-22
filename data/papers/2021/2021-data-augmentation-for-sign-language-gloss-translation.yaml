@@ -1,5 +1,6 @@
 id: 2021-data-augmentation-for-sign-language-gloss-translation
 title: Data Augmentation for Sign Language Gloss Translation
+summary: Builds artificial gloss-text pairs from plain text with two sets of rules and pretrains on them, adding up to 3.14 BLEU for ASL and 2.20 for DGS.
 authors:
 - Amit Moryossef
 - Kayo Yin
@@ -11,11 +12,17 @@ category: translation
 tags:
 - gloss-based
 - data-augmentation
+- low-resource
+sign_languages:
+- american
+- german
 links:
   paper: https://aclanthology.org/2021.mtsummit-at4ssl.1.pdf
 added: '2026-12-22'
 sources:
 - hsing
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2021.mtsummit-at4ssl.1
+  tags: page

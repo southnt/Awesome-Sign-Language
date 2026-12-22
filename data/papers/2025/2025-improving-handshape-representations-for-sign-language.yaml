@@ -1,5 +1,6 @@
 id: 2025-improving-handshape-representations-for-sign-language
 title: 'Improving Handshape Representations for Sign Language Processing: A Graph Neural Network Approach'
+summary: Separates hand configuration from its motion with graph networks and recognises 37 ASL handshapes at 46% accuracy, against 25% for baselines.
 authors:
 - Alessa Carbo
 - Eric Nalisnick
@@ -8,7 +9,10 @@ venue: EMNLP
 category: representation-learning
 tags:
 - graph-network
+- contrastive
 - handshape
+sign_languages:
+- american
 links:
   paper: https://aclanthology.org/2025.emnlp-main.1483/
   code: https://github.com/AlessaC14/Handshape-GNN
@@ -18,6 +22,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-21'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2025.emnlp-main.1483/
-  tags: auto
+  tags: page

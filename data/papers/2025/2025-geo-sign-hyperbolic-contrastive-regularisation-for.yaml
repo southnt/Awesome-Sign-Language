@@ -1,5 +1,6 @@
 id: 2025-geo-sign-hyperbolic-contrastive-regularisation-for
 title: 'Geo-Sign: Hyperbolic Contrastive Regularisation for Geometrically Aware Sign Language Translation'
+summary: Projects skeleton features into hyperbolic space and aligns them with a language model contrastively, gaining 1.81 BLEU-4 over pose-only Uni-Sign on CSL-Daily.
 authors:
 - Edward Fish
 - Richard Bowden
@@ -7,8 +8,16 @@ year: 2025
 venue: NeurIPS
 category: translation
 tags:
+- pose
+- gloss-free
 - contrastive
-- evaluation
+- graph-network
+- transformer
+sign_languages:
+- chinese
+datasets:
+- csl-daily
+- csl-news
 links:
   paper: https://openreview.net/forum?id=WkUzrUsqR9
   code: https://github.com/ed-fish/Geo-Sign
@@ -22,4 +31,4 @@ verification:
   status: verified
   checked: '2026-12-22'
   url: https://arxiv.org/abs/2506.00129
-  tags: auto
+  tags: page

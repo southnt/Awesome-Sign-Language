@@ -1,8 +1,12 @@
 id: 2021-including-signed-languages-in-natural-language-processing
 title: Including Signed Languages in Natural Language Processing
+summary: Position piece asking NLP researchers to work on signed languages, covering their linguistics, gaps in current models and the need to be led by Deaf communities.
 authors:
-- Yin
-- et al.
+- Kayo Yin
+- Amit Moryossef
+- Julie Hochgesang
+- Yoav Goldberg
+- Malihe Alikhani
 year: 2021
 venue: ACL
 category: translation
@@ -13,5 +17,7 @@ sources:
 - biaofuxmu
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2021.acl-long.570/
+  tags: page

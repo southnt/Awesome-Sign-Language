@@ -1,5 +1,6 @@
 id: 2023-linguistically-motivated-sign-language-segmentation
 title: Linguistically Motivated Sign Language Segmentation
+summary: Segments signing into signs and phrases jointly with begin-inside-outside tags and optical flow, and transfers to another signed language without retraining.
 authors:
 - Amit Moryossef
 - Zifan Jiang
@@ -9,11 +10,15 @@ authors:
 year: 2023
 venue: EMNLP Findings
 category: retrieval-segmentation
+tags:
+- slseg
 links:
   paper: https://aclanthology.org/2023.findings-emnlp.846/
 added: '2026-12-22'
 sources:
 - vipl
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2023.findings-emnlp.846/
+  tags: page

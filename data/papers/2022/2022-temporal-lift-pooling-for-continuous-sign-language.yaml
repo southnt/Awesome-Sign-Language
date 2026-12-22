@@ -1,5 +1,6 @@
 id: 2022-temporal-lift-pooling-for-continuous-sign-language
 title: Temporal Lift Pooling for Continuous Sign Language Recognition
+summary: Replaces fixed temporal pooling with one that splits features into sub-bands, weights and merges them, gaining about 1.5% at similar cost.
 authors:
 - Lianyu Hu
 - Liqing Gao
@@ -17,5 +18,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/160_ECCV_2022_paper.php
+  tags: page

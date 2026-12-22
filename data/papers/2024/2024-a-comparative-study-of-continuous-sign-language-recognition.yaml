@@ -1,11 +1,19 @@
 id: 2024-a-comparative-study-of-continuous-sign-language-recognition
 title: A Comparative Study of Continuous Sign Language Recognition Techniques
+summary: Tests recent deep models for continuous recognition on three sign language datasets, including signers and sentences not seen in training.
 authors:
 - Sarah Alyami
 - Hamzah Luqman
 year: 2024
 venue: arXiv
 category: continuous-recognition
+tags:
+- signer-independence
+sign_languages:
+- german
+datasets:
+- arabsign
+- phoenix-2014
 links:
   arxiv: '2406.12369'
 added: '2026-12-22'
@@ -13,6 +21,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2406.12369
-  tags: auto
+  tags: page

@@ -1,5 +1,6 @@
 id: 2021-enhancing-neural-sign-language-translation-by-highlighting
-title: Enhancing Neural Sign Language Translation by highlighting the facial expression information
+title: Enhancing Neural Sign Language Translation by Highlighting the Facial Expression Information
+summary: Gives the face more weight in sign translation through an extra facial stream or a pretrained face and body detector, raising BLEU-4 by about 1.6 points.
 authors:
 - Jiangbin Zheng
 - Yidong Chen
@@ -10,7 +11,12 @@ year: 2021
 venue: Neurocomputing
 category: translation
 tags:
+- rgb-video
 - non-manuals
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   paper: https://www.sciencedirect.com/science/article/abs/pii/S0925231221012698
 added: '2026-12-22'
@@ -18,5 +24,7 @@ sources:
 - biaofuxmu
 - hsing
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://scholars.cityu.edu.hk/en/publications/enhancing-neural-sign-language-translation-by-highlighting-the-fa/
+  tags: page

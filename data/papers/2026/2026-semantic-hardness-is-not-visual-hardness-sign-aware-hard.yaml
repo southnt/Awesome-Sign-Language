@@ -1,5 +1,6 @@
 id: 2026-semantic-hardness-is-not-visual-hardness-sign-aware-hard
 title: 'Semantic Hardness Is Not Visual Hardness: Sign-Aware Hard Negative Mining for Sign Language Retrieval'
+summary: Picks training negatives by how alike signs look instead of how close their meanings are, which improves fine-grained retrieval on PHOENIX-2014T.
 authors:
 - Junmyeong Lee
 - Chan Hur
@@ -12,6 +13,12 @@ authors:
 year: 2026
 venue: ACL
 category: retrieval-segmentation
+tags:
+- slret
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   paper: https://aclanthology.org/2026.acl-long.1302/
   code: https://github.com/joonmy/SAN
@@ -21,6 +28,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-12-16'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2026.acl-long.1302/
-  tags: auto
+  tags: page

@@ -1,0 +1,27 @@
+id: 2026-emotion-recognition-in-german-sign-language-with
+title: Emotion Recognition in German Sign Language with Facial Action Units
+summary: Records acted emotions in German Sign Language and classifies four emotion scenarios from facial muscle activity with 69% accuracy.
+authors:
+- Cristina Luna Jimenez
+- Lennart Eing
+- Sergio Esteban Romero
+- Tanja Schneeberger
+- Patrick Gebhard
+- Fabrizio Nunnari
+- Elisabeth Andre
+year: 2026
+venue: sign-lang@LREC
+category: recognition-other
+tags:
+- non-manuals
+sign_languages:
+- german
+links:
+  doi: 10.63317/37cwjrcccu7p
+  paper: https://aclanthology.org/2026.signlang-1.31/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.31/
+  tags: page

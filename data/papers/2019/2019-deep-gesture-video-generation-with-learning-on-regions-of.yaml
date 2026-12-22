@@ -1,11 +1,11 @@
 id: 2019-deep-gesture-video-generation-with-learning-on-regions-of
 title: Deep Gesture Video Generation With Learning on Regions of Interest
 authors:
-- Cui
-- Cao
-- Pan
-- Zhang
-- Wang
+- Runpeng Cui
+- Zhong Cao
+- Weishen Pan
+- Changshui Zhang
+- Jianqiang Wang
 year: 2019
 venue: TMM
 category: production
@@ -17,5 +17,8 @@ added: '2026-12-22'
 sources:
 - saunders
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/tmm.2019.2960700
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

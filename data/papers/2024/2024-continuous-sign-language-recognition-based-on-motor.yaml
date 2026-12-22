@@ -1,5 +1,6 @@
 id: 2024-continuous-sign-language-recognition-based-on-motor
 title: Continuous Sign Language Recognition Based on Motor attention mechanism and frame-level Self-distillation
+summary: Adds an attention module for local motion changes and lets deeper features teach shallower ones frame by frame; accuracy rises on three datasets.
 authors:
 - Qidan Zhu
 - Jing Li
@@ -9,6 +10,7 @@ year: 2024
 venue: arXiv
 category: continuous-recognition
 tags:
+- rgb-video
 - knowledge-distillation
 links:
   arxiv: '2402.19118'
@@ -17,6 +19,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-11-02'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2402.19118
-  tags: auto
+  tags: page

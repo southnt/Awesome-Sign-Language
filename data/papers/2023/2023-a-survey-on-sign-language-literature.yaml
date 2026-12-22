@@ -1,5 +1,6 @@
 id: 2023-a-survey-on-sign-language-literature
 title: A survey on sign language literature
+summary: Reviews sign language recognition, translation and datasets, and concludes that shared benchmarks, multimodal recognition and usable software are still lacking.
 authors:
 - Marie Alaghband
 - Hamid Reza Maghroor
@@ -13,5 +14,7 @@ added: '2026-12-22'
 sources:
 - yxyxyyx
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.sciencedirect.com/science/article/pii/S2666827023000579
+  tags: page

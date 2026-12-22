@@ -1,5 +1,6 @@
 id: 2025-isolated-sign-language-recognition-with-segmentation-and
 title: Isolated Sign Language Recognition with Segmentation and Pose Estimation
+summary: Classifies single ASL signs from hand and face joints with a segmentation step and a ResNet-Transformer, aiming for low compute across varied signers.
 authors:
 - Daniel Perkins
 - Davis Hunter
@@ -10,6 +11,10 @@ venue: arXiv
 category: isolated-recognition
 tags:
 - pose
+- transformer
+- signer-independence
+sign_languages:
+- american
 links:
   arxiv: '2512.14876'
 added: '2026-12-22'
@@ -17,6 +22,6 @@ sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2512.14876
-  tags: auto
+  tags: page

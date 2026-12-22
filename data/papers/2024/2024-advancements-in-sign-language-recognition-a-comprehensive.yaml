@@ -1,17 +1,22 @@
 id: 2024-advancements-in-sign-language-recognition-a-comprehensive
-title: 'Advancements in sign language recognition: A comprehensive review and future prospects'
+title: 'Advancements in Sign Language Recognition: A Comprehensive Review and Future Prospects'
+summary: Reviews 58 studies up to 2023 and reports that CNN and RNN models keep improving and that adding facial and other non-manual cues helps accuracy.
 authors:
-- Bashaer Al Abdullah
-- Ghada Amoudi
-- Hanan Alghamdi
+- Bashaer A. Al Abdullah
+- Ghada A. Amoudi
+- Hanan S. Alghamdi
 year: 2024
 venue: Access
 category: survey
+tags:
+- non-manuals
 links:
   paper: https://ieeexplore.ieee.org/abstract/document/10670380
 added: '2026-12-22'
 sources:
 - yxyxyyx
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doaj.org/article/79bb909fa55a4dc2b6bce5e41a2c8fbc
+  tags: page

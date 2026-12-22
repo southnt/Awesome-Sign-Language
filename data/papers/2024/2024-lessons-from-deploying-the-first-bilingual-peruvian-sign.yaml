@@ -1,16 +1,30 @@
 id: 2024-lessons-from-deploying-the-first-bilingual-peruvian-sign
 title: Lessons from Deploying the First Bilingual Peruvian Sign Language - Spanish Online Dictionary
+summary: Describes putting an LSP-Spanish web dictionary into service, searchable by typed word or by signing to a camera, and the design and hosting problems met.
 authors:
-- Huamani-Malca
-- et al.
+- Joe Huamani-Malca
+- Carlos Vasquez
+- Sabina Oporto
+- Francisco Cerna
+- César Ramos
+- Miguel Rodriguez-Mondoñedo
+- Gissella Bejarano
 year: 2024
 venue: LREC-COLING
 category: community-ethics
+tags:
+- islr
+- slret
+- rgb-video
+sign_languages:
+- peruvian
 links:
   paper: https://aclanthology.org/2024.lrec-main.901/
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.lrec-main.901/
+  tags: page

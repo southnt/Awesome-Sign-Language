@@ -1,11 +1,21 @@
 id: 2024-tcnet-continuous-sign-language-recognition-from
 title: 'TCNet: Continuous Sign Language Recognition from Trajectories and Correlated Regions'
+summary: Follows moving regions across frames and attends only to related areas, which saves compute; word error rate drops 1.5 points on PHOENIX-2014.
 authors:
-- Lu
-- et al.
+- Hui Lu
+- Albert Ali Salah
+- Ronald Poppe
 year: 2024
 venue: AAAI
 category: continuous-recognition
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-continuous
+- csl-daily
+- phoenix-2014
+- phoenix-2014t
 links:
   doi: 10.1609/aaai.v38i4.28181
   code: https://github.com/hotfinda/TCNet
@@ -13,5 +23,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1609/aaai.v38i4.28181
+  tags: page

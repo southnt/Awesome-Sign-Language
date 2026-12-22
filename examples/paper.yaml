@@ -5,8 +5,10 @@ authors: [Zecheng Li, Wengang Zhou, Weichao Zhao, Kepeng Wu, Hezhen Hu, Houqiang
 year: 2025
 venue: ICLR
 category: representation-learning   # exactly one
-tags: [pose, rgb-video]             # any number
+tags: [islr, cslr, slt, pose, rgb-video]   # any number; the category may already give a task
 sign_languages: [chinese]
+datasets: [csl-news, csl-daily]     # files in data/datasets, without .yaml
+summary: Pre-trains on a large corpus of signed news, then treats recognition and translation as one text task.
 links:
   arxiv: "2501.15187"
   code: https://github.com/ZechengLi19/Uni-Sign

@@ -1,5 +1,6 @@
 id: 2022-temporal-superimposed-crossover-module-for-effective
 title: Temporal superimposed crossover module for effective continuous sign language
+summary: Adds a parameter-free temporal module to plain 2D convolutions so a ResNet can read signing video, cutting training memory and word error rate.
 authors:
 - Qidan Zhu
 - Jing Li
@@ -8,6 +9,8 @@ authors:
 year: 2022
 venue: arXiv
 category: continuous-recognition
+tags:
+- real-time
 links:
   arxiv: '2211.03387'
 added: '2026-12-22'
@@ -15,6 +18,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2211.03387
-  tags: auto
+  tags: page

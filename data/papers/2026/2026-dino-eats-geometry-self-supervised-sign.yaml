@@ -1,0 +1,36 @@
+id: 2026-dino-eats-geometry-self-supervised-sign
+title: 'DINO Eats Geometry: Self-Supervised Sign Representations that Absorb Articulated Hand Geometry'
+summary: Uses 3D hand shape only as a training signal for a video encoder; it then passes SHuBERT on How2Sign and OpenASL without a hand model.
+authors:
+- Junyi Hu
+- Zhewen He
+- Haomian Huang
+- Zhenhua Li
+- Zhifei Li
+- Shuaihang Yuan
+- Yi Fang
+year: 2026
+venue: arXiv
+category: representation-learning
+tags:
+- slt
+- islr
+- rgb-video
+- self-supervised
+- transformer
+- knowledge-distillation
+sign_languages:
+- american
+datasets:
+- asl-citizen
+- how2sign
+- openasl
+- sem-lex
+links:
+  arxiv: '2609.06296'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2609.06296
+  tags: page

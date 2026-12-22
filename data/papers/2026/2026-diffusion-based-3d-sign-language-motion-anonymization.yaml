@@ -1,0 +1,26 @@
+id: 2026-diffusion-based-3d-sign-language-motion-anonymization
+title: 'Diffusion-Based 3D Sign Language Motion Anonymization: A Feasibility Study on Balancing Identity Confusion and Semantic Preservation'
+summary: Tests a diffusion model that changes 3D signing motion so the signer is harder to identify while the sign stays readable, on 22 WLASL signers.
+authors:
+- Zixuan Dai
+- Shinji Sako
+year: 2026
+venue: sign-lang@LREC
+category: production
+tags:
+- diffusion
+- privacy
+- pose
+sign_languages:
+- american
+datasets:
+- wlasl
+links:
+  doi: 10.63317/4nrz6i8vbmt2
+  paper: https://aclanthology.org/2026.signlang-1.10/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.10/
+  tags: page

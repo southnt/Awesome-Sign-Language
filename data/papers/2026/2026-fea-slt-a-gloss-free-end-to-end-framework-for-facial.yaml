@@ -1,5 +1,6 @@
 id: 2026-fea-slt-a-gloss-free-end-to-end-framework-for-facial
 title: 'FEA-SLT: A Gloss-Free End-to-End Framework for Facial-Expression-Aware Sign Language Translation'
+summary: Lets facial and hand features adjust each other during translation, which helps separate signs that look alike on the hands and differ on the face.
 authors:
 - Guobin Tu
 - Di Weng
@@ -9,6 +10,12 @@ category: translation
 tags:
 - gloss-free
 - non-manuals
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014t
 links:
   paper: https://aclanthology.org/2026.emnlp-main.1999/
   code: https://github.com/TuGuobin/FEA-SLT
@@ -17,6 +24,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-31'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2026.emnlp-main.1999/
-  tags: auto
+  tags: page

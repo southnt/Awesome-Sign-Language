@@ -1,18 +1,26 @@
 id: 2023-neural-sign-reenactor-deep-photorealistic-sign-language
 title: 'Neural Sign Reenactor: Deep Photorealistic Sign Language Retargeting'
+summary: Transfers the face, head pose and body motion of one signer onto video of another person, which can serve to anonymise signers or synthesise signing.
 authors:
 - Christina O. Tze
-- et al.
+- Panagiotis P. Filntisis
+- Athanasia-Lida Dimou
+- Anastasios Roussos
+- Petros Maragos
 year: 2023
 venue: CVPR
 category: production
 tags:
 - photorealistic-video
+- non-manuals
+- privacy
 links:
   arxiv: '2209.01470'
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2209.01470
+  tags: page

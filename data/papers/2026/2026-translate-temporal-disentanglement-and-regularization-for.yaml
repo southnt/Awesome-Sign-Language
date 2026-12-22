@@ -1,8 +1,8 @@
 id: 2026-translate-temporal-disentanglement-and-regularization-for
 title: 'TRANSLATE: Temporal Disentanglement and Regularization for Test-Time Adaptation in Sign Language Translation'
 authors:
-- Wang
-- et al.
+- Mingyue Wang
+- Ruili Wang
 year: 2026
 venue: TMM
 category: translation
@@ -12,5 +12,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/tmm.2026.3730967
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

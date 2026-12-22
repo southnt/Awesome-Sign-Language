@@ -1,8 +1,20 @@
 id: 2026-cntext2sign-and-cnsign-unified-chinese-sign-language
 title: 'CNText2Sign and CNSign: Unified Chinese Sign Language Datasets for Bidirectional Accessibility'
 authors:
-- Li
-- et al.
+- Yulong Li
+- Yuxuan Zhang
+- Feilong Tang
+- Ming Hu
+- Zhixiang Lu
+- Haochen Xue
+- Jianghao Wu
+- Rui Chen
+- Mian Zhou
+- Kang Dang
+- Chong Li
+- Yifang Wang
+- Imran Razzak
+- Jionglong Su
 year: 2026
 venue: KDD
 category: dataset-benchmark
@@ -16,5 +28,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3770854.3785676
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

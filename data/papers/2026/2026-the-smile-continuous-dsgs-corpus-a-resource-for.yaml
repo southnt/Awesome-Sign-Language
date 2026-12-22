@@ -1,0 +1,28 @@
+id: 2026-the-smile-continuous-dsgs-corpus-a-resource-for
+title: 'The SMILE Continuous DSGS Corpus: A Resource for Longitudinal Exploration of Continuous Swiss German Sign Language'
+summary: Films hearing adult learners of Swiss German Sign Language and native signers four times over 18 months, with error and acceptability annotation.
+authors:
+- Alessia Battisti
+- Katja Tissi
+- Sandra Sidler-Miserez
+- Sarah Ebling
+year: 2026
+venue: sign-lang@LREC
+category: dataset-benchmark
+tags:
+- rgb-video
+- non-manuals
+- education
+sign_languages:
+- swiss-german
+datasets:
+- smile-continuous-dsgs-corpus
+links:
+  doi: 10.63317/3x4j9f32vbb9
+  paper: https://aclanthology.org/2026.signlang-1.3/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.3/
+  tags: page

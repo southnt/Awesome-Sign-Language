@@ -1,12 +1,18 @@
 id: 2024-masa-motion-aware-masked-autoencoder-with-semantic
-title: 'MASA: Motion-Aware Masked Autoencoder With Semantic Alignment for Sign Language Recognition'
+title: 'MASA: Motion-aware Masked Autoencoder with Semantic Alignment for Sign Language Recognition'
+summary: Pretrains on pose sequences by rebuilding the motion of hidden frames and aligning augmented views, then reports gains on four recognition benchmarks.
 authors:
-- Zhao
-- et al.
+- Weichao Zhao
+- Hezhen Hu
+- Wengang Zhou
+- Yunyao Mao
+- Min Wang
+- Houqiang Li
 year: 2024
 venue: TCSVT
 category: isolated-recognition
 tags:
+- pose
 - self-supervised
 links:
   doi: 10.1109/tcsvt.2024.3409728
@@ -18,5 +24,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2405.20666
+  tags: page

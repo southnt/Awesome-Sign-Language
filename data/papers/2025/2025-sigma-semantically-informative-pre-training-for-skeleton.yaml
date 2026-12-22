@@ -1,5 +1,6 @@
 id: 2025-sigma-semantically-informative-pre-training-for-skeleton
 title: 'Sigma: Semantically Informative Pre-training for Skeleton-based Sign Language Understanding'
+summary: Pre-trains a skeleton encoder jointly with text through early fusion and layered alignment, then applies it to isolated and continuous recognition and translation.
 authors:
 - Muxin Pu
 - Mei Kuan Lim
@@ -9,7 +10,12 @@ year: 2025
 venue: arXiv
 category: representation-learning
 tags:
+- islr
+- cslr
+- slt
 - pose
+- gloss-free
+- contrastive
 links:
   arxiv: '2509.21223'
 added: '2026-12-22'
@@ -17,6 +23,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2509.21223
-  tags: auto
+  tags: page

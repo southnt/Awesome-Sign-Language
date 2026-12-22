@@ -1,9 +1,12 @@
 id: prompt2sign
 name: Prompt2Sign
+year: 2024
 category: motion-production
 tags:
 - pose
 - multilingual
+- multi-view
+- depth
 sign_languages:
 - american
 - german
@@ -11,7 +14,6 @@ sign_languages:
 - argentine
 - korean
 - turkish
-year: 2024
 links:
   arxiv: '2405.10718'
   code: https://github.com/SignLLM/Prompt2Sign
@@ -20,7 +22,7 @@ sources:
 - seshadri
 verification:
   status: partial
-  checked: '2026-10-07'
-  url: https://arxiv.org/abs/2405.10718
-  tags: auto
-  note: The linked page was read, but it does not state all the figures given here, which come from another list.
+  checked: '2026-12-22'
+  url: https://github.com/SignLLM/Prompt2Sign
+  tags: page
+  note: The page we read gives no clip count or hours.

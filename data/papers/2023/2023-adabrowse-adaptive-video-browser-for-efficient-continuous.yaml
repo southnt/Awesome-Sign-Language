@@ -1,11 +1,22 @@
 id: 2023-adabrowse-adaptive-video-browser-for-efficient-continuous
 title: 'AdaBrowse: Adaptive Video Browser for Efficient Continuous Sign Language Recognition'
+summary: A small policy network picks which frames, and in a second version which resolution, to process; 2.12 times less computation at similar error rates.
 authors:
 - Hu
 - et al.
 year: 2023
 venue: ACM MM
 category: continuous-recognition
+tags:
+- rgb-video
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-continuous
+- csl-daily
+- phoenix-2014
+- phoenix-2014t
 links:
   arxiv: '2308.08327'
   code: https://github.com/hulianyuyy/AdaBrowse
@@ -17,4 +28,4 @@ sources:
 - zecheng
 verification:
   status: imported
-  tags: auto
+  tags: page

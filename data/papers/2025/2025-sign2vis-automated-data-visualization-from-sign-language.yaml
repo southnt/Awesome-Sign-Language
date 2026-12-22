@@ -1,5 +1,6 @@
 id: 2025-sign2vis-automated-data-visualization-from-sign-language
 title: 'Sign2Vis: Automated Data Visualization from Sign Language'
+summary: Lets signers ask for charts by turning sign pose videos into visualization queries, with a new paired dataset, two model designs and a 15-person study.
 authors:
 - Yao Wan
 - Yang Wu
@@ -12,6 +13,10 @@ authors:
 year: 2025
 venue: ACL Findings
 category: community-ethics
+tags:
+- slt
+- pose
+- accessibility
 links:
   paper: https://aclanthology.org/2025.findings-acl.918/
 added: '2026-12-22'
@@ -19,6 +24,6 @@ sources:
 - vipl
 verification:
   status: verified
-  checked: '2026-11-25'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2025.findings-acl.918/
-  tags: auto
+  tags: page

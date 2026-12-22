@@ -1,5 +1,6 @@
 id: 2021-sign-language-recognition-via-skeleton-aware-multi-model
 title: Sign Language Recognition via Skeleton-Aware Multi-Model Ensemble
+summary: Combines a skeleton graph network with RGB and depth models by late fusion, giving top accuracy on three word-level recognition datasets.
 authors:
 - Songyao Jiang
 - Bin Sun
@@ -11,7 +12,10 @@ year: 2021
 venue: arXiv
 category: isolated-recognition
 tags:
+- rgb-video
 - pose
+- depth
+- graph-network
 links:
   arxiv: '2110.06161'
   code: https://github.com/jackyjsy/SAM-SLR-v2
@@ -20,6 +24,6 @@ sources:
 - zecheng
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2110.06161
-  tags: auto
+  tags: page

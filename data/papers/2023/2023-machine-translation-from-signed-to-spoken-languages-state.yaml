@@ -1,5 +1,6 @@
 id: 2023-machine-translation-from-signed-to-spoken-languages-state
-title: 'Machine translation from signed to spoken languages: state of the art and challenges'
+title: 'Machine Translation from Signed to Spoken Languages: State of the Art and Challenges'
+summary: Surveys systems that translate signing into spoken language and concludes that most lack linguistic grounding and should involve deaf users throughout.
 authors:
 - Mathieu De Coster
 - Dimitar Shterionov
@@ -8,6 +9,8 @@ authors:
 year: 2023
 venue: Universal Access in the Information Society
 category: survey
+tags:
+- slt
 links:
   arxiv: '2202.03086'
 added: '2026-12-22'
@@ -15,5 +18,7 @@ sources:
 - biaofuxmu
 - hsing
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2202.03086
+  tags: page

@@ -1,5 +1,6 @@
 id: 2021-improving-sign-language-translation-with-monolingual-data
-title: Improving Sign Language Translation With Monolingual Data by Sign Back-Translation
+title: Improving Sign Language Translation with Monolingual Data by Sign Back-Translation
+summary: Builds synthetic training pairs by turning plain text into glosses and splicing matching sign features, and releases CSL-Daily, a corpus on everyday topics.
 authors:
 - Hao Zhou
 - Wengang Zhou
@@ -10,7 +11,12 @@ year: 2021
 venue: CVPR
 category: translation
 tags:
+- gloss-based
 - data-augmentation
+sign_languages:
+- chinese
+datasets:
+- csl-daily
 links:
   arxiv: '2105.12397'
   paper: https://openaccess.thecvf.com/content/CVPR2021/papers/Zhou_Improving_Sign_Language_Translation_With_Monolingual_Data_by_Sign_Back-Translation_CVPR_2021_paper.pdf
@@ -22,5 +28,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2105.12397
+  tags: page

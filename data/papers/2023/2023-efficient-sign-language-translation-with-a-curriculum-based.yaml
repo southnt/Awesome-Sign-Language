@@ -1,16 +1,28 @@
 id: 2023-efficient-sign-language-translation-with-a-curriculum-based
 title: Efficient Sign Language Translation with a Curriculum-based Non-autoregressive Decoder
+summary: Outputs all words at once, with easy tokens in lower layers and hard ones above, and learns alongside a sequential decoder; decoding runs about 8 times faster.
 authors:
-- Yu
-- et al.
+- Pei Yu
+- Liang Zhang
+- Biao Fu
+- Yidong Chen
 year: 2023
 venue: IJCAI
 category: translation
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014t
 links:
   paper: https://www.ijcai.org/proceedings/2023/584
+  code: https://github.com/yp20000921/CND
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.ijcai.org/proceedings/2023/584
+  tags: page

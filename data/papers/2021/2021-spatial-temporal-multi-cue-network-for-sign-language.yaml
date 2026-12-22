@@ -1,5 +1,6 @@
 id: 2021-spatial-temporal-multi-cue-network-for-sign-language
 title: Spatial-Temporal Multi-Cue Network for Sign Language Recognition and Translation
+summary: Splits video features into separate visual cues with a built-in pose branch, then models each cue and their links over time for recognition and translation.
 authors:
 - Hao Zhou
 - Wengang Zhou
@@ -8,9 +9,18 @@ authors:
 year: 2021
 venue: TMM
 category: translation
+tags:
+- cslr
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-continuous
+- phoenix-2014
+- phoenix-2014t
 links:
-  arxiv: '2002.03187'
   paper: https://ieeexplore.ieee.org/document/9354538
+  doi: 10.1109/TMM.2021.3059098
 added: '2026-12-22'
 sources:
 - biaofuxmu
@@ -19,4 +29,4 @@ sources:
 - zecheng
 verification:
   status: imported
-  tags: auto
+  tags: page

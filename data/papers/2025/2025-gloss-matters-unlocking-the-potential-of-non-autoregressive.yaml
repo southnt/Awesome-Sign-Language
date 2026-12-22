@@ -11,6 +11,8 @@ authors:
 year: 2025
 venue: ACM MM
 category: translation
+tags:
+- gloss-based
 links:
   doi: 10.1145/3746027.3755319
   code: https://github.com/XMUDeepLIT/GLevT
@@ -19,5 +21,8 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3746027.3755319
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

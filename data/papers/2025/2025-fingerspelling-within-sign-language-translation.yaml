@@ -1,5 +1,6 @@
 id: 2025-fingerspelling-within-sign-language-translation
 title: Fingerspelling within Sign Language Translation
+summary: Labels fingerspelling in FLEURS-ASL to test how translation models cope with it; character-level ByT5 helped clearly, extra fingerspelling data only partly.
 authors:
 - Garrett Tanzer
 year: 2025
@@ -7,6 +8,11 @@ venue: NAACL
 category: translation
 tags:
 - fingerspelling
+- evaluation
+sign_languages:
+- american
+datasets:
+- fleurs-asl
 links:
   paper: https://aclanthology.org/2025.naacl-long.19/
 added: '2026-12-22'
@@ -14,6 +20,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-29'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2025.naacl-long.19/
-  tags: auto
+  tags: page

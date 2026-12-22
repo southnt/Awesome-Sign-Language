@@ -1,8 +1,15 @@
 id: 2024-factorized-learning-assisted-with-large-language-model-for
 title: Factorized Learning Assisted with Large Language Model for Gloss-free Sign Language Translation
+summary: Trains the visual encoder with a small translator first, then freezes it and tunes an LLM on top, improving results on three datasets.
 authors:
-- Chen
-- et al.
+- Zhigang Chen
+- Benjia Zhou
+- Jun Li
+- Jun Wan
+- Zhen Lei
+- Ning Jiang
+- Quan Lu
+- Guoqing Zhao
 year: 2024
 venue: LREC-COLING
 category: translation
@@ -17,5 +24,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2403.12556
+  tags: page

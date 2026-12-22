@@ -1,10 +1,17 @@
 id: 2020-quantitative-survey-of-the-state-of-the-art-in-sign
 title: Quantitative Survey of the State of the Art in Sign Language Recognition
+summary: Codes about 300 recognition papers from 1983 to 2020 by hand, compares over 400 reported results, and takes a closer look at PHOENIX 2014 studies.
 authors:
 - Oscar Koller
 year: 2020
 venue: arXiv
 category: survey
+tags:
+- cslr
+sign_languages:
+- german
+datasets:
+- phoenix-2014
 links:
   arxiv: '2008.09918'
 added: '2026-12-22'
@@ -12,6 +19,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2008.09918
-  tags: auto
+  tags: page

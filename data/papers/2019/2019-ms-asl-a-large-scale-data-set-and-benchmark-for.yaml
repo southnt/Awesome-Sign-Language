@@ -1,18 +1,28 @@
 id: 2019-ms-asl-a-large-scale-data-set-and-benchmark-for
 title: 'MS-ASL: A Large-Scale Data Set and Benchmark for Understanding American Sign Language'
+summary: Releases about 25,500 web videos of 1,000 ASL signs from 222 people and compares recognition models on unseen signers, where I3D does best.
 authors:
-- HAMID VAEZI JOZE
+- Hamid Reza Vaezi Joze
 - Oscar Koller
 year: 2019
 venue: BMVC
 category: dataset-benchmark
+tags:
+- islr
+- rgb-video
+- pose
+- signer-independence
 sign_languages:
 - american
+datasets:
+- ms-asl
 links:
   paper: https://bmvc2019.org/wp-content/uploads/papers/0254-paper.pdf
 added: '2026-12-22'
 sources:
 - vipl
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/pdf/1812.01053
+  tags: page

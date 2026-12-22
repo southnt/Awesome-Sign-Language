@@ -1,5 +1,6 @@
 id: 2023-a-survey-of-advancements-in-real-time-sign-language
-title: 'A survey of advancements in real-time sign language translators: integration with IoT technology'
+title: 'A Survey of Advancements in Real-Time Sign Language Translators: Integration with IoT Technology'
+summary: Reviews about five years of real-time sign translators, weighing sensor gloves against cameras and arguing for tighter links with IoT devices.
 authors:
 - Maria Papatsimouli
 - Panos Sarigiannidis
@@ -9,11 +10,15 @@ venue: Technologies
 category: survey
 tags:
 - real-time
+- wearable-sensor
+- accessibility
 links:
   paper: https://www.mdpi.com/2227-7080/11/4/83
 added: '2026-12-22'
 sources:
 - yxyxyyx
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.mdpi.com/2227-7080/11/4/83
+  tags: page

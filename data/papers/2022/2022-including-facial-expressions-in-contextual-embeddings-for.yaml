@@ -1,20 +1,25 @@
 id: 2022-including-facial-expressions-in-contextual-embeddings-for
 title: Including Facial Expressions in Contextual Embeddings for Sign Language Generation
+summary: Feeds both text and gloss to a dual-encoder transformer that outputs manual signs together with facial action units, improving the generated signing.
 authors:
-- Viegas
-- Inan
-- Quandt
-- Alikhani
+- Carla Viegas
+- Mert İnan
+- Lorna Quandt
+- Malihe Alikhani
 year: 2022
 venue: arXiv
 category: production
 tags:
+- transformer
 - non-manuals
+- gloss-based
 links:
   arxiv: '2202.05383'
 added: '2026-12-22'
 sources:
 - saunders
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2202.05383
+  tags: page

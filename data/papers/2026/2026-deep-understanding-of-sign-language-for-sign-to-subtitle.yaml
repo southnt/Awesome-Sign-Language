@@ -1,5 +1,6 @@
 id: 2026-deep-understanding-of-sign-language-for-sign-to-subtitle
 title: Deep Understanding of Sign Language for Sign to Subtitle Alignment
+summary: Aligns subtitles to BSL video by rewriting them with grammar rules, training only on signs that occur, and self-training on refined labels.
 authors:
 - Youngjoon Jang
 - Jeongsoo Choi
@@ -8,6 +9,8 @@ authors:
 year: 2026
 venue: TMM
 category: retrieval-segmentation
+sign_languages:
+- british
 links:
   doi: 10.1109/tmm.2026.3673520
   arxiv: '2503.03287'
@@ -18,6 +21,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-12-15'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2503.03287
-  tags: auto
+  tags: page

@@ -1,11 +1,15 @@
 id: 2025-australian-sign-language-lexicons-in-a-bilingualbicultural
 title: Australian Sign Language Lexicons in a Bilingual–Bicultural Program
+summary: 'Records the signs of 44 children aged 3 to 6 in one bilingual early-years program: 3,003 Auslan tokens of 806 types, a little over half of them nouns.'
 authors:
-- West
-- et al.
+- Erin West
+- Shani Dettman
+- Colleen Holt
 year: 2025
 venue: JSLHR
 category: linguistics
+tags:
+- education
 sign_languages:
 - australian
 links:
@@ -14,5 +18,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1044/2025_jslhr-24-00651
+  tags: page

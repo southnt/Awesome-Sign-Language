@@ -1,5 +1,6 @@
 id: 2021-signbert-pre-training-of-hand-model-aware-representation
 title: 'SignBERT: Pre-Training of Hand-Model-Aware Representation for Sign Language Recognition'
+summary: Pretrains on hand poses by restoring masked tokens with a hand prior, then fine-tunes for recognition and leads on four benchmarks.
 authors:
 - Hezhen Hu
 - Weichao Zhao
@@ -10,15 +11,28 @@ year: 2021
 venue: ICCV
 category: representation-learning
 tags:
-- handshape
+- islr
+- pose
+- self-supervised
+- transformer
+sign_languages:
+- american
+- chinese
+datasets:
+- csl-500
+- ms-asl
+- nmfs-csl
+- wlasl
 links:
   paper: https://openaccess.thecvf.com/content/ICCV2021/html/Hu_SignBERT_Pre-Training_of_Hand-Model-Aware_Representation_for_Sign_Language_Recognition_ICCV_2021_paper.html
-  arxiv: '2109.05304'
+  arxiv: '2110.05382'
 added: '2026-12-22'
 sources:
 - vipl
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2110.05382
+  tags: page

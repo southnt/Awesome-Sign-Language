@@ -1,5 +1,6 @@
 id: 2021-approaching-sign-language-gloss-translation-as-a-low
 title: Approaching Sign Language Gloss Translation as a Low-Resource Machine Translation Task
+summary: Tests how far hyperparameter search and backtranslation help gloss-to-text translation on PHOENIX-2014T, and weighs the pros and cons of each.
 authors:
 - Xuan Zhang
 - Kevin Duh
@@ -9,11 +10,18 @@ category: translation
 tags:
 - gloss-based
 - low-resource
+- data-augmentation
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   paper: https://aclanthology.org/2021.mtsummit-at4ssl.7.pdf
 added: '2026-12-22'
 sources:
 - hsing
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2021.mtsummit-at4ssl.7
+  tags: page

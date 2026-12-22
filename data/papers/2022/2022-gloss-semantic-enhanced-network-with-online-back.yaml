@@ -1,18 +1,29 @@
 id: 2022-gloss-semantic-enhanced-network-with-online-back
 title: Gloss Semantic-Enhanced Network with Online Back-Translation for Sign Language Production
+summary: Generates poses from glosses and translates them back during training so meaning is kept; leads earlier systems on PHOENIX-2014T back-translation scores.
 authors:
-- Tang
-- et al.
+- Shengeng Tang
+- Richang Hong
+- Dan Guo
+- Meng Wang
 year: 2022
 venue: ACM MM
 category: production
 tags:
-- data-augmentation
+- gloss-based
+- pose
+- transformer
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   doi: 10.1145/3503161.3547830
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3503161.3547830
+  tags: page

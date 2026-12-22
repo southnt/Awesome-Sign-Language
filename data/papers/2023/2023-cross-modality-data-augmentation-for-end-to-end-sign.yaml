@@ -1,5 +1,6 @@
 id: 2023-cross-modality-data-augmentation-for-end-to-end-sign
 title: Cross-modality Data Augmentation for End-to-End Sign Language Translation
+summary: Mixes video features with gloss embeddings and distils from gloss-to-text teachers, improving translation of rare words and long sentences.
 authors:
 - Jinhui Ye
 - Wenxiang Jiao
@@ -10,7 +11,15 @@ year: 2023
 venue: EMNLP Findings
 category: translation
 tags:
+- gloss-based
 - data-augmentation
+- knowledge-distillation
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014t
 links:
   paper: https://aclanthology.org/2023.findings-emnlp.904/
   arxiv: '2305.11096'
@@ -21,5 +30,7 @@ sources:
 - vipl
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2305.11096
+  tags: page

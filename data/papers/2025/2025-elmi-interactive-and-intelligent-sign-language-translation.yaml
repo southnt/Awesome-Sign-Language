@@ -1,8 +1,9 @@
 id: 2025-elmi-interactive-and-intelligent-sign-language-translation
 title: 'ELMI: Interactive and Intelligent Sign Language Translation of Lyrics for Song Signing'
 authors:
-- Yoo
-- et al.
+- Suhyeon Yoo
+- Khai N. Truong
+- Young-Ho Kim
 year: 2025
 venue: CHI
 category: community-ethics
@@ -12,5 +13,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3706598.3713973
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

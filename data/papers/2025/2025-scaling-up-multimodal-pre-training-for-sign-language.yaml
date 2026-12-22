@@ -1,5 +1,6 @@
 id: 2025-scaling-up-multimodal-pre-training-for-sign-language
 title: Scaling up Multimodal Pre-training for Sign Language Understanding
+summary: Pretrains one multimodal model meant to serve isolated and continuous recognition, gloss-free translation and retrieval of signing.
 authors:
 - Wengang Zhou
 - Weichao Zhao
@@ -9,6 +10,12 @@ authors:
 year: 2025
 venue: TPAMI
 category: representation-learning
+tags:
+- islr
+- cslr
+- slt
+- slret
+- gloss-free
 links:
   doi: 10.1109/TPAMI.2025.3599313
   arxiv: '2408.08544'
@@ -19,6 +26,6 @@ sources:
 - zecheng
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2408.08544
-  tags: auto
+  tags: page

@@ -1,5 +1,6 @@
 id: 2024-reconsidering-sentence-level-sign-language-translation
 title: Reconsidering Sentence-Level Sign Language Translation
+summary: Has fluent Deaf signers translate single How2Sign clips and finds that in 33% of sentences key parts are only clear with wider context.
 authors:
 - Garrett Tanzer
 - Maximus Shengelia
@@ -8,6 +9,10 @@ authors:
 year: 2024
 venue: EMNLP
 category: translation
+sign_languages:
+- american
+datasets:
+- how2sign
 links:
   paper: https://aclanthology.org/2024.emnlp-main.360/
 added: '2026-12-22'
@@ -15,5 +20,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.emnlp-main.360/
+  tags: page

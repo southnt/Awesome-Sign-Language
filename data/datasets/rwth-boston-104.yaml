@@ -1,12 +1,12 @@
 id: rwth-boston-104
 name: RWTH-BOSTON-104
+year: 2007
 category: continuous
 tags:
 - rgb-video
 - multi-view
 sign_languages:
 - american
-year: 2007
 size: 201 sentences
 vocabulary: 104 signs
 signers: '3'
@@ -16,8 +16,7 @@ added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: partial
+  status: verified
   checked: '2026-12-22'
-  url: https://www.isca-archive.org/interspeech_2007/dreuw07_interspeech.html
-  tags: auto
-  note: The linked page was read, but it does not name the dataset or state all of its figures.
+  url: https://www.isca-archive.org/interspeech_2007/dreuw07_interspeech.pdf
+  tags: page

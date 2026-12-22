@@ -1,6 +1,9 @@
 id: 2021-sign-language-recognition-systems-a-decade-systematic
-title: 'Sign language recognition systems: A decade systematic literature review'
-authors: []
+title: 'Sign Language Recognition Systems: A Decade Systematic Literature Review'
+summary: Sorts 117 recognition papers from 2007 to 2017 along six dimensions and finds that most work covers static, isolated, one-handed signs filmed with a camera.
+authors:
+- Ankita Wadhawan
+- Parteek Kumar
 year: 2021
 venue: ACME
 category: survey
@@ -10,5 +13,7 @@ added: '2026-12-22'
 sources:
 - yxyxyyx
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1007/s11831-019-09384-2
+  tags: page

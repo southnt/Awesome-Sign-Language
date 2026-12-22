@@ -1,5 +1,6 @@
 id: 2026-a-reverse-sign-language-dictionary-open-vocabulary-sign
 title: 'A Reverse Sign Language Dictionary: Open-Vocabulary Sign Recognition from Continuous Signing via Video Captioning and Description Retrieval'
+summary: Describes each sign clip in words with a vision-language model and looks up the closest entry, reaching 21% top-10 retrieval on signs never seen in training.
 authors:
 - Santiago Poveda-Gutiérrez
 - Hideki Nakayama
@@ -7,6 +8,13 @@ authors:
 year: 2026
 venue: arXiv
 category: retrieval-segmentation
+tags:
+- islr
+- slret
+- gloss-free
+- llm
+sign_languages:
+- japanese
 links:
   arxiv: '2609.03788'
 added: '2026-12-22'
@@ -14,6 +22,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2609.03788
-  tags: auto
+  tags: page

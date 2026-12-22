@@ -1,0 +1,25 @@
+id: 2025-a-multimodal-video-and-radar-fusion-framework-for-high
+title: A Multimodal Video and Radar Fusion Framework for High-Accuracy Isolated Sign Language Recognition
+summary: Joins video, skeleton and radar branches to recognise isolated Italian signs, reaching 99.7% test accuracy in the ICCV 2025 challenge.
+authors:
+- Sultan Mohammad Manjur
+- Sabyasachi Biswas
+- Ali C. Gurbuz
+year: 2025
+venue: ICCVW
+category: isolated-recognition
+tags:
+- rgb-video
+- pose
+- radar
+- graph-network
+sign_languages:
+- italian
+links:
+  paper: https://openaccess.thecvf.com/content/ICCV2025W/MSLR/html/Manjur_A_Multimodal_Video_and_Radar_Fusion_Framework_for_High-Accuracy_Isolated_ICCVW_2025_paper.html
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content/ICCV2025W/MSLR/html/Manjur_A_Multimodal_Video_and_Radar_Fusion_Framework_for_High-Accuracy_Isolated_ICCVW_2025_paper.html
+  tags: page

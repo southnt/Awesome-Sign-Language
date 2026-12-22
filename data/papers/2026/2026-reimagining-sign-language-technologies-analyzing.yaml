@@ -1,8 +1,8 @@
 id: 2026-reimagining-sign-language-technologies-analyzing
 title: 'Reimagining Sign Language Technologies: Analyzing Translation Work of Chinese Deaf Online Content Creators'
 authors:
-- Tang
-- et al.
+- Xinru Tang
+- Anne Marie Piper
 year: 2026
 venue: CHI
 category: community-ethics
@@ -14,5 +14,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3772318.3790624
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

@@ -1,13 +1,20 @@
 id: 2024-ww-csl-a-new-dataset-for-word-based-wearable-chinese-sign
 title: 'WW-CSL: A New Dataset for Word-Based Wearable Chinese Sign Language Detection'
+summary: Records 3,000 glove-sensor and video samples of 100 Chinese signs, with transformer baselines that fuse sensor signals and body skeletons.
 authors:
-- Xu
-- et al.
+- Fan Xu
+- Kai Liu
+- Yifeng Yang
+- Keyu Yan
 year: 2024
 venue: LREC-COLING
 category: dataset-benchmark
 tags:
+- islr
 - wearable-sensor
+- rgb-video
+- pose
+- transformer
 sign_languages:
 - chinese
 links:
@@ -16,5 +23,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.lrec-main.1541/
+  tags: page

@@ -1,18 +1,27 @@
 id: 2025-deaf-signers-adapt-their-eye-gaze-behaviour-when-processing
 title: Deaf Signers Adapt Their Eye Gaze Behaviour When Processing an Unknown Sign Language
+summary: Tracks the gaze of 15 deaf signers and 15 non-signers; only the signers moved their attention towards the hands when shown a sign language they did not know.
 authors:
-- Sander
-- et al.
+- Jennifer Sander
+- Nina-Kristin Meister
+- Thomas A. Finkbeiner
+- Caroline F. Rowland
+- Markus Steinbach
+- Angela D. Friederici
+- Emiliano Zaccarella
+- Patrick C. Trettenbrein
 year: 2025
 venue: CogSci
 category: linguistics
-tags:
-- non-manuals
+sign_languages:
+- german
 links:
   paper: https://escholarship.org/uc/item/018384xx
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://journalpub.escholarship.org/cognitivesciencesociety/article/49418/galley/37380/download
+  tags: page

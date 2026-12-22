@@ -1,5 +1,6 @@
 id: 2020-progressive-transformers-for-end-to-end-sign-language
 title: Progressive Transformers for End-to-End Sign Language Production
+summary: Turns written sentences into 3D skeleton signing with a counter that controls sequence length, and sets first benchmark scores on PHOENIX14T.
 authors:
 - Ben Saunders
 - Necati Cihan Camgoz
@@ -9,6 +10,12 @@ venue: ECCV
 category: production
 tags:
 - transformer
+- pose
+- data-augmentation
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   arxiv: '2004.14874'
   code: https://github.com/BenSaunders27/ProgressiveTransformersSLP
@@ -20,5 +27,7 @@ sources:
 - vipl
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2004.14874
+  tags: page

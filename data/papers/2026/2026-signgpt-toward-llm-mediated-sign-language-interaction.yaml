@@ -1,0 +1,37 @@
+id: 2026-signgpt-toward-llm-mediated-sign-language-interaction
+title: 'SignGPT: Toward LLM-Mediated Sign Language Interaction through Gloss-Free Translation and Generation'
+summary: One language model over body, hand and face poses both translates and generates signing; 12 Deaf ASL signers tried it in an exploratory study.
+authors:
+- Ronghui Li
+- Jun Dong
+- Zhongyuan Hu
+- Zunnan Xu
+- Jun Zhou
+- Liyuan Chen
+- Shuoling Liu
+- Jiangpeng Yan
+- Jie Guo
+- Xiu Li
+- Linchao Bao
+year: 2026
+venue: arXiv
+category: translation
+tags:
+- slp
+- pose
+- gloss-free
+- llm
+sign_languages:
+- american
+- german
+datasets:
+- how2sign
+- phoenix-2014t
+links:
+  arxiv: '2609.21709'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2609.21709
+  tags: page

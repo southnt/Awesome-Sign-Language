@@ -1,8 +1,14 @@
 id: 2024-improving-end-to-end-sign-language-translation-with
 title: Improving End-to-End Sign Language Translation With Adaptive Video Representation Enhanced Transformer
 authors:
-- Liu
-- et al.
+- Zidong Liu
+- Jiasong Wu
+- Zeyu Shen
+- Xin Chen
+- Qianyu Wu
+- Zhiguo Gui
+- Lotfi Senhadji
+- Huazhong Shu
 year: 2024
 venue: TCSVT
 category: translation
@@ -14,5 +20,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/tcsvt.2024.3376404
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

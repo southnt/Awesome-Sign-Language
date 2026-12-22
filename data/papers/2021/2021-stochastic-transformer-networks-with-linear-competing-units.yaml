@@ -1,11 +1,22 @@
 id: 2021-stochastic-transformer-networks-with-linear-competing-units
-title: 'Stochastic Transformer Networks With Linear Competing Units: Application To End-to-End SL Translation'
-authors: []
+title: 'Stochastic Transformer Networks with Linear Competing Units: Application to end-to-end SL Translation'
+summary: Swaps ReLU for stochastic winner-takes-all units in a translation Transformer trained without glosses; 23.65 BLEU-4 on PHOENIX-2014T with about 70% less memory.
+authors:
+- Andreas Voskou
+- Konstantinos P. Panousis
+- Dimitrios Kosmopoulos
+- Dimitris N. Metaxas
+- Sotirios Chatzis
 year: 2021
 venue: CVPR
 category: translation
 tags:
+- gloss-free
 - transformer
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   paper: http://openaccess.thecvf.com/content/ICCV2021/papers/Voskou_Stochastic_Transformer_Networks_With_Linear_Competing_Units_Application_To_End-to-End_ICCV_2021_paper.pdf
   code: https://github.com/avoskou/Stochastic-Transformer-Networks-with-Linear-Competing-Units-Application-to-end-to-end-SL-Translatio
@@ -13,5 +24,7 @@ added: '2026-12-22'
 sources:
 - biaofuxmu
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: http://openaccess.thecvf.com/content/ICCV2021/papers/Voskou_Stochastic_Transformer_Networks_With_Linear_Competing_Units_Application_To_End-to-End_ICCV_2021_paper.pdf
+  tags: page

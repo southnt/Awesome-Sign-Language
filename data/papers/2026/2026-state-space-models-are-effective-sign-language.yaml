@@ -1,0 +1,27 @@
+id: 2026-state-space-models-are-effective-sign-language
+title: 'State Space Models are Effective Sign Language Learners: Exploiting Phonological Compositionality for Vocabulary-Scale Recognition'
+summary: Splits skeleton input into handshape, location, movement and orientation parts, reaching 72.1% on the 2,000-sign WLASL test.
+authors:
+- Bryan Cheng
+- Austin Jin
+- Jasper Zhang
+year: 2026
+venue: arXiv
+category: isolated-recognition
+tags:
+- pose
+- graph-network
+- handshape
+sign_languages:
+- american
+datasets:
+- asl-citizen
+- wlasl
+links:
+  arxiv: '2604.08761'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2604.08761
+  tags: page

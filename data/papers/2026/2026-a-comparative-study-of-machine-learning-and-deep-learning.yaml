@@ -1,16 +1,22 @@
 id: 2026-a-comparative-study-of-machine-learning-and-deep-learning
 title: A Comparative Study of Machine Learning and Deep Learning Approaches for Arabic Sign Language Recognition
 authors:
-- Hamouda
-- et al.
+- Souha Ben Hamouda
+- Wafa Gabsi
+- Bechir Zalila
 year: 2026
 venue: IST
 category: isolated-recognition
+sign_languages:
+- arabic
 links:
   doi: 10.1016/j.infsof.2026.108300
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.infsof.2026.108300
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

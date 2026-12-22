@@ -1,8 +1,11 @@
 id: 2021-application-of-machine-learning-to-signal-entrainment
 title: Application of machine learning to signal entrainment identifies predictive processing in sign language
+summary: Links fluent signers' EEG to optical flow in video and shows a classifier can tell when they are understanding signing, mostly from 1 and 4 Hz activity.
 authors:
-- Borneman
-- et al.
+- Sean Borneman
+- Julia Krebs
+- Ronnie Wilbur
+- Evie Malaia
 year: 2021
 venue: CogSci
 category: linguistics
@@ -12,5 +15,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://escholarship.org/uc/item/4gr9g2p7
+  tags: page

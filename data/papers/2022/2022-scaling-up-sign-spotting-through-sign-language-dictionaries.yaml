@@ -1,16 +1,30 @@
 id: 2022-scaling-up-sign-spotting-through-sign-language-dictionaries
 title: Scaling Up Sign Spotting Through Sign Language Dictionaries
+summary: Locates dictionary signs inside continuous BSL footage by training jointly on mouthing cues, subtitles and dictionary clips, tested on low-shot spotting.
 authors:
-- Varol
-- et al.
+- Gül Varol
+- Liliane Momeni
+- Samuel Albanie
+- Triantafyllos Afouras
+- Andrew Zisserman
 year: 2022
 venue: IJCV
 category: retrieval-segmentation
+tags:
+- spotting
+- rgb-video
+- contrastive
+sign_languages:
+- british
+datasets:
+- bsldict
 links:
   doi: 10.1007/s11263-022-01589-6
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1007/s11263-022-01589-6
+  tags: page

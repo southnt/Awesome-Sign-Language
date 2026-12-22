@@ -271,3 +271,10 @@ thead{position:absolute;left:-999px}tr{display:block;padding:1.1rem 0;border-bot
 }
 @media (prefers-reduced-motion:no-preference){.seg:hover i{height:.95rem;margin-bottom:.1rem}}
 @media print{.filters,nav,.switch,.rail{display:none}.mast{color:inherit;background:none}}
+
+/* Task tags carry a short name first and the full name behind it. */
+.tags .tasks{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr))}.tags .tasks legend{grid-column:1/-1}
+.mid .controls>input{flex-basis:9rem}.mid .controls>select{flex-basis:9rem}
+.tags em{font-style:normal;font-weight:400;opacity:.85}
+.chips .task{color:var(--ink);font-weight:640}
+.sum{color:var(--ink);max-width:75ch}span.sum{display:block;margin-top:.2rem}.view p.sum{margin:.8rem 0}

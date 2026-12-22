@@ -1,18 +1,33 @@
 id: 2022-cislr-corpus-for-indian-sign-language-recognition
 title: 'CISLR: Corpus for Indian Sign Language Recognition'
+summary: Releases word-level videos for about 4,700 Indian Sign Language words and a one-shot baseline that borrows features learned on American signs.
 authors:
-- Joshi
-- et al.
+- Abhinav Joshi
+- Ashwani Bhat
+- Pradeep S
+- Priya Gole
+- Shashwat Gupta
+- Shreyansh Agarwal
+- Ashutosh Modi
 year: 2022
 venue: EMNLP
 category: dataset-benchmark
+tags:
+- islr
+- rgb-video
+- low-resource
 sign_languages:
 - indian
+- american
+datasets:
+- cislr
 links:
   paper: https://aclanthology.org/2022.emnlp-main.707/
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2022.emnlp-main.707/
+  tags: page

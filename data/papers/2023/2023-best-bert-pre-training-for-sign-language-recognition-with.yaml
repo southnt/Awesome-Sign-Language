@@ -1,13 +1,29 @@
 id: 2023-best-bert-pre-training-for-sign-language-recognition-with
 title: 'BEST: BERT Pre-Training for Sign Language Recognition with Coupling Tokenization'
+summary: Groups hand and body poses into units, turns them into discrete codes and pretrains by predicting masked ones, lifting isolated recognition on four sets.
 authors:
-- Zhao
-- et al.
+- Weichao Zhao
+- Hezhen Hu
+- Wengang Zhou
+- Jiaxin Shi
+- Houqiang Li
 year: 2023
 venue: AAAI
 category: representation-learning
 tags:
+- islr
+- pose
+- self-supervised
+- transformer
 - discrete-tokens
+sign_languages:
+- chinese
+- american
+datasets:
+- csl-500
+- ms-asl
+- nmfs-csl
+- wlasl
 links:
   arxiv: '2302.05075'
   paper: https://ojs.aaai.org/index.php/AAAI/article/view/25470
@@ -16,5 +32,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2302.05075
+  tags: page

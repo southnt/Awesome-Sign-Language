@@ -1,0 +1,28 @@
+id: 2025-cross-linguistic-phonological-similarity-analysis-in
+title: Cross-Linguistic Phonological Similarity Analysis in Sign Languages Using HamNoSys
+summary: Compares 1,000 signs each from British, German, French and Greek signing by edit distance over HamNoSys, showing shared and local patterns.
+authors:
+- Abhishek Bharadwaj Varanasi
+- Manjira Sinha
+- Tirthankar Dasgupta
+year: 2025
+venue: WSLP
+category: linguistics
+tags:
+- notation
+- handshape
+- non-manuals
+sign_languages:
+- british
+- german
+- french
+- greek
+links:
+  doi: 10.18653/v1/2025.wslp-main.9
+  paper: https://aclanthology.org/2025.wslp-main.9/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2025.wslp-main.9/
+  tags: page

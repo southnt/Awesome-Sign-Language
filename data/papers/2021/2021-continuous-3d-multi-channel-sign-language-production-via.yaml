@@ -1,15 +1,21 @@
 id: 2021-continuous-3d-multi-channel-sign-language-production-via
 title: Continuous 3D Multi-Channel Sign Language Production via Progressive Transformers and Mixture Density Networks
+summary: Generates continuous 3D pose sequences from spoken sentences with a counter-decoding transformer, and checks the output through back-translation and a Deaf user study.
 authors:
-- Saunders
-- Camgoz
-- Bowden
+- Ben Saunders
+- Necati Cihan Camgoz
+- Richard Bowden
 year: 2021
 venue: IJCV
 category: production
 tags:
+- pose
 - transformer
-- avatar-3d
+- data-augmentation
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   arxiv: '2103.06982'
   doi: 10.1007/s11263-021-01457-9
@@ -22,5 +28,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2103.06982
+  tags: page

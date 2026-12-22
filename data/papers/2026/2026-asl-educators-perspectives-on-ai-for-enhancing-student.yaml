@@ -1,8 +1,15 @@
 id: 2026-asl-educators-perspectives-on-ai-for-enhancing-student
 title: ASL Educators' Perspectives on AI for Enhancing Student Learning in American Sign Language Education
 authors:
-- Hassan
-- et al.
+- Saad Hassan
+- Laleh Nourian
+- Calunã de Lacerda Pataca
+- Michelle M Olson
+- Toni D'aurio
+- Kanupriya Agarwal
+- Syeda Mah Noor Asad
+- Garreth W. Tigwell
+- Matt Huenerfauth
 year: 2026
 venue: CHI
 category: community-ethics
@@ -16,5 +23,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3772318.3791928
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

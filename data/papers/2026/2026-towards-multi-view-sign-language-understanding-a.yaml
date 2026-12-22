@@ -1,0 +1,25 @@
+id: 2026-towards-multi-view-sign-language-understanding-a
+title: 'Towards Multi-View Sign Language Understanding: A Benchmark Dataset and Baseline'
+summary: Builds MVSign, seven viewpoints over three sign languages with synthesised side views, and a baseline that passes frontal-view knowledge to the others.
+authors:
+- Xu Wang
+- Shengeng Tang
+- Wan Jiang
+- Yaxiong Wang
+- Lechao Cheng
+- Richang Hong
+year: 2026
+venue: arXiv
+category: dataset-benchmark
+tags:
+- multi-view
+datasets:
+- mvsign
+links:
+  arxiv: '2604.18184'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2604.18184
+  tags: page

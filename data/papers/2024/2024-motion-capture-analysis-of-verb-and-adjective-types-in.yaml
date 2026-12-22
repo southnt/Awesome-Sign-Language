@@ -1,16 +1,26 @@
 id: 2024-motion-capture-analysis-of-verb-and-adjective-types-in
 title: Motion Capture Analysis of Verb and Adjective Types in Austrian Sign Language (ÖGS)
+summary: 'Tracks the movement of four Deaf signers: verbs with an endpoint are faster and shorter, while intensified adjectives take longer to sign.'
 authors:
-- Krebs
-- et al.
+- Julia Krebs
+- Evguenia A. Malaia
+- Isabella Fessl
+- Hans-Peter Wiesinger
+- Dietmar Roehm
+- Ronnie Wilbur
+- Hermann Schwameder
 year: 2024
 venue: LREC-COLING
 category: linguistics
+sign_languages:
+- austrian
 links:
   paper: https://aclanthology.org/2024.lrec-main.1015/
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.lrec-main.1015/
+  tags: page

@@ -17,7 +17,7 @@ from collections import Counter
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 from markupsafe import Markup
 
-from common import COLLECTIONS, ROOT, load, main_url, read_yaml, today, urls_of, venue_ids
+from common import COLLECTIONS, ROOT, add_tasks, load, main_url, read_yaml, today, urls_of, venue_ids
 
 LABEL = {"paper": "Paper", "doi": "DOI", "arxiv": "arXiv", "code": "Code", "project": "Page", "download": "Download", "website": "Website"}
 # Six hues: neighbours on the category bar stay apart for colour-blind readers. A new category falls back to "people".
@@ -170,6 +170,7 @@ def main() -> None:
     cfg, db, now = read_yaml(ROOT / "site.yaml"), load(), today()
     tax = db["taxonomy"]
     venue_ids(db)
+    add_tasks(db)
     for d in (d for e in db["events"] for d in e["deadlines"] if d.get("tentative")):
         d["label"] += " (expected)"
     owner, name = cfg["repo"].split("/")
@@ -184,6 +185,7 @@ def main() -> None:
         db[c].sort(key=lambda x: x["name"].lower())
 
     by_id = {e["id"]: e for e in db["events"]}
+    used = Counter(d for p in db["papers"] for d in p.get("datasets", []))
     hue = lambda c: HUE.get(c, "people")  # noqa: E731
     ahead = upcoming_deadlines(db["events"], now)
     first_due = {d["event"]["id"]: d for d in reversed(ahead)}
@@ -197,13 +199,14 @@ def main() -> None:
         "tag_count": {c: Counter(t for e in db[c] for t in e.get("tags", [])) for c in COLLECTIONS},
         "lang_count": {c: Counter(s for e in db[c] for s in e.get("sign_languages", [])) for c in COLLECTIONS},
         "verified": {c: sum(e["verification"]["status"] == "verified" for e in db[c]) for c in COLLECTIONS},
+        "used": used, "dataset": {d["id"]: d for d in db["datasets"]},
         "hue": hue, "due": first_due, "deadlines": ahead, "timeline": timeline(db["events"], now),
         "upcoming": [e for e in db["events"] if last_day(e, by_id) >= now],
         "past": [e for e in db["events"] if last_day(e, by_id) < now][::-1],
         "latest": db["papers"][: cfg["latest_papers"]],
         "explore": {
-            "tax": {c: [{**{k: x[k] for k in ("id", "name", "short")}, "hue": hue(x["id"])} for x in tax["categories"][c]] for c in ("papers", "datasets", "events")},
-            "facets": [{"name": f["name"], "values": [{"id": v["id"], "name": v["name"]} for v in f["values"]]} for f in tax["tags"]],
+            "tax": {c: [{**{k: x[k] for k in ("id", "name", "short")}, "hue": hue(x["id"]), "task": x.get("task")} for x in tax["categories"][c]] for c in ("papers", "datasets", "events")},
+            "facets": [{"name": f["name"], "values": [{k: v[k] for k in ("id", "name", "full") if k in v} for v in f["values"]]} for f in tax["tags"]],
             "venues": [{"name": f["name"], "values": [{"id": v["id"], "name": v["name"], "major": bool(v.get("major"))} for v in tax["venues"] if v["field"] == f["id"]]} for f in tax["venue_fields"]] + [{"name": "Everything else", "values": [{"id": "other", "name": "Other venues", "major": False}]}],
             "langs": {s["id"]: [s["abbr"], s["name"]] for s in tax["sign_languages"]},
             "sources": {s["id"]: [s["name"], s["url"]] for s in db["sources"]},

@@ -1,8 +1,15 @@
 id: 2025-radar-based-imaging-for-sign-language-recognition-in
 title: Radar-Based Imaging for Sign Language Recognition in Medical Communication
 authors:
-- Mineo
-- et al.
+- Raffaele Mineo
+- Gaia Caligiore
+- Federica Proietto Salanitri
+- Isaak Kavasidis
+- Senya Polikovsky
+- Sabina Fontana
+- Egidio Ragonese
+- Concetto Spampinato
+- Simone Palazzo
 year: 2025
 venue: MICCAI
 category: isolated-recognition
@@ -14,5 +21,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1007/978-3-032-04978-0_51
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

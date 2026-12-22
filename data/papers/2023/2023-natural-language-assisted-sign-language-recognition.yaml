@@ -1,5 +1,6 @@
 id: 2023-natural-language-assisted-sign-language-recognition
 title: Natural Language-Assisted Sign Language Recognition
+summary: Uses the meaning of glosses to separate signs that look alike, through softened labels and vision-gloss mixing, and leads on three word-level benchmarks.
 authors:
 - Ronglai Zuo
 - Fangyun Wei
@@ -7,6 +8,16 @@ authors:
 year: 2023
 venue: CVPR
 category: isolated-recognition
+tags:
+- rgb-video
+- pose
+sign_languages:
+- american
+- chinese
+datasets:
+- ms-asl
+- nmfs-csl
+- wlasl
 links:
   paper: https://openaccess.thecvf.com/content/CVPR2023/html/Zuo_Natural_Language-Assisted_Sign_Language_Recognition_CVPR_2023_paper.html
   code: https://github.com/FangyunWei/SLRT/tree/main/NLA-SLR
@@ -17,5 +28,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2303.12080
+  tags: page

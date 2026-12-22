@@ -1,5 +1,6 @@
 id: 2022-explore-more-guidance-a-task-aware-instruction-network-for
 title: 'Explore More Guidance: A Task-aware Instruction Network for Sign Language Translation Enhanced with Data Augmentation'
+summary: Guides a pretrained language model with an instruction module and layered data augmentation, gaining about 1.5 BLEU-4 on two gloss-to-text benchmarks.
 authors:
 - Yong Cao
 - Wei Li
@@ -13,7 +14,13 @@ year: 2022
 venue: NAACL Findings
 category: translation
 tags:
+- gloss-based
+- transformer
 - data-augmentation
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   arxiv: '2204.05953'
   code: https://github.com/yongcaoplus/TIN-SLT
@@ -22,6 +29,6 @@ sources:
 - biaofuxmu
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2204.05953
-  tags: auto
+  tags: page

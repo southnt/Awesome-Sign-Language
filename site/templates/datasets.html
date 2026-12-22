@@ -13,7 +13,7 @@
 <tbody>
 {% for d in db.datasets %}
 <tr id="{{ d.id }}" {{ m.data(d, d.name ~ ' ' ~ d.sign_languages|map('string')|join(' ') ~ ' ' ~ d.year) }}>
-  <th scope="row"><a href="{{ main_url(d) }}">{{ d.name }}</a> <span class="yr">{{ d.year }}</span>{{ m.chips({'category': d.category, 'tags': d.tags|default([])}, cat.datasets, tag, lang) }}<p class="links">{{ m.links(d, label) }}{{ m.status(d) }}</p></th>
+  <th scope="row"><a href="{{ main_url(d) }}">{{ d.name }}</a> <span class="yr">{{ d.year }}</span>{{ m.chips({'category': d.category, 'tags': d.tags|default([])}, cat.datasets, tag, lang) }}<p class="links">{{ m.links(d, label) }}{% if used[d.id] %}<a href="explore.html?data={{ d.id }}">{{ used[d.id] }} paper{{ 's' if used[d.id] > 1 }}</a>{% endif %}{{ m.status(d) }}</p></th>
   <td data-h="Sign language">{% for s in d.sign_languages %}{{ lang[s].name }}{{ ', ' if not loop.last }}{% else %}<span aria-label="not stated">–</span>{% endfor %}</td>
   {{ cell('Size', d.size|default('')) }}
   {{ cell('Vocabulary', d.vocabulary|default('')) }}

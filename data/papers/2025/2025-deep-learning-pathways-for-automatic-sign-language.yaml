@@ -16,5 +16,8 @@ sources:
 - yclinhh
 - yxyxyyx
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.patcog.2025.111475
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

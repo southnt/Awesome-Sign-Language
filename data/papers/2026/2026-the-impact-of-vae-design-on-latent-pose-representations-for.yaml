@@ -1,5 +1,6 @@
 id: 2026-the-impact-of-vae-design-on-latent-pose-representations-for
 title: The Impact of VAE Design on Latent Pose Representations for Diffusion-based Sign Language Production
+summary: Compares pose autoencoder designs for text-to-sign diffusion and finds that latent space structure can predict output quality better than reconstruction.
 authors:
 - Guilhem Fauré
 - Mostafa Sadeghi
@@ -9,8 +10,12 @@ year: 2026
 venue: CVPR
 category: production
 tags:
-- diffusion
 - pose
+- diffusion
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   arxiv: '2606.22959'
   code: https://github.com/GFaure9/SignPoseVAE
@@ -19,6 +24,6 @@ sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2606.22959
-  tags: auto
+  tags: page

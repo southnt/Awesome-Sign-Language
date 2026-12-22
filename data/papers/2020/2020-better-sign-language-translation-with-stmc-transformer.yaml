@@ -1,5 +1,6 @@
 id: 2020-better-sign-language-translation-with-stmc-transformer
 title: Better Sign Language Translation with STMC-Transformer
+summary: Pairs a sign recogniser with a Transformer translator, gaining 5 to 16 BLEU, and finds video input can beat translation from true glosses.
 authors:
 - Kayo Yin
 - Jesse Read
@@ -7,14 +8,21 @@ year: 2020
 venue: COLING
 category: translation
 tags:
+- gloss-based
 - transformer
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
-  paper: https://aclanthology.org/2022.loresmt-1.pdf
+  paper: https://aclanthology.org/2020.coling-main.525/
   code: https://github.com/kayoyin/transformer-slt
 added: '2026-12-22'
 sources:
 - biaofuxmu
 - hsing
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2020.coling-main.525
+  tags: page

@@ -1,5 +1,6 @@
 id: bosphorussign22k
 name: BosphorusSign22k
+year: 2020
 category: isolated
 tags:
 - rgb-video
@@ -7,18 +8,18 @@ tags:
 - pose
 sign_languages:
 - turkish
-year: 2020
 size: 22,542 videos, 19 h
 vocabulary: 744 glosses
 signers: '6'
+license: Research use under an EULA
+access: on-request
 links:
   arxiv: '2004.01283'
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: partial
-  checked: '2026-10-07'
-  url: https://arxiv.org/abs/2004.01283
-  tags: auto
-  note: The linked page was read, but it does not state all the figures given here, which come from another list.
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/pdf/2004.01283
+  tags: page

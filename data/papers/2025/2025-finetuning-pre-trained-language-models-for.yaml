@@ -1,0 +1,27 @@
+id: 2025-finetuning-pre-trained-language-models-for
+title: Finetuning Pre-trained Language Models for Bidirectional Sign Language Gloss to Text Translation
+summary: Tunes T5, mBART and Llama to go from glosses to text and back; they beat models trained from zero, and producing glosses is the harder way.
+authors:
+- Arshia Kermani
+- Habib Irani
+- Vangelis Metsis
+year: 2025
+venue: WSLP
+category: translation
+tags:
+- slp
+- gloss-based
+- llm
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
+links:
+  doi: 10.18653/v1/2025.wslp-main.11
+  paper: https://aclanthology.org/2025.wslp-main.11/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2025.wslp-main.11/
+  tags: page

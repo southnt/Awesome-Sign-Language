@@ -1,0 +1,30 @@
+id: 2025-seeing-signing-and-saying-a-vision-language-model
+title: 'Seeing, Signing, and Saying: A Vision-Language Model-Assisted Pipeline for Sign Language Data Acquisition and Curation from Social Media'
+summary: Lets a vision-language model filter TikTok clips and check their captions, yielding TikTok-SL-8 in eight sign languages plus translation baselines.
+authors:
+- Shakib Yazdani
+- Yasser Hamidullah
+- Cristina España-Bonet
+- Josef van Genabith
+year: 2025
+venue: arXiv
+category: dataset-benchmark
+tags:
+- slt
+- rgb-video
+- llm
+- multilingual
+sign_languages:
+- german
+- american
+datasets:
+- tiktok-sl-8
+- youtube-sl-25
+links:
+  arxiv: '2510.25413'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2510.25413
+  tags: page

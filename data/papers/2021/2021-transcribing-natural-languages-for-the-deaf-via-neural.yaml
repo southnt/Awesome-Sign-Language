@@ -1,5 +1,6 @@
 id: 2021-transcribing-natural-languages-for-the-deaf-via-neural
 title: Transcribing Natural Languages for The Deaf via Neural Editing Programs
+summary: Turns spoken language sentences into sign glosses by learning add, delete and copy edits, refined with policy gradients, and beats earlier glossing models.
 authors:
 - Dongxu Li
 - Chenchen Xu
@@ -11,6 +12,9 @@ authors:
 year: 2021
 venue: arXiv
 category: translation
+tags:
+- gloss-based
+- reinforcement-learning
 links:
   arxiv: '2112.09600'
 added: '2026-12-22'
@@ -18,6 +22,6 @@ sources:
 - biaofuxmu
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2112.09600
-  tags: auto
+  tags: page

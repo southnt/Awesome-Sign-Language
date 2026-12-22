@@ -1,5 +1,6 @@
 id: 2024-signgen-end-to-end-sign-language-video-generation-with
 title: 'SignGen: End-to-End Sign Language Video Generation with Latent Diffusion'
+summary: Generates full-body signing video, face and mouth included, straight from text with latent diffusion, and compares well on five benchmarks.
 authors:
 - Fan Qi
 - Yu Duan
@@ -10,7 +11,18 @@ venue: ECCV
 category: production
 tags:
 - diffusion
-- photorealistic-video
+- non-manuals
+sign_languages:
+- german
+- american
+- chinese
+- turkish
+datasets:
+- autsl
+- csl-daily
+- phoenix-2014
+- phoenix-2014t
+- wlasl
 links:
   paper: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/06988.pdf
   code: https://github.com/mingtiannihao/SignGen
@@ -21,5 +33,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6988_ECCV_2024_paper.php
+  tags: page

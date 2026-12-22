@@ -1,18 +1,31 @@
 id: 2023-auslan-daily-australian-sign-language-translation-for-daily
 title: 'Auslan-Daily: Australian Sign Language Translation for Daily Communication and News'
+summary: Collects over 45 hours of Auslan TV footage with fingerspelling, gloss and sentence labels, and tests existing models on translation and related tasks.
 authors:
-- Shen
-- et al.
+- Xin Shen
+- Shaozu Yuan
+- Hongwei Sheng
+- Heming Du
+- Xin Yu
 year: 2023
 venue: NeurIPS
 category: translation
+tags:
+- islr
+- spotting
+- rgb-video
+- fingerspelling
 sign_languages:
 - australian
+datasets:
+- auslan-daily
 links:
   paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/feb34ce77fc8b94c85d12e608b23ce67-Abstract.html
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://proceedings.neurips.cc/paper_files/paper/2023/hash/feb34ce77fc8b94c85d12e608b23ce67-Abstract.html
+  tags: page

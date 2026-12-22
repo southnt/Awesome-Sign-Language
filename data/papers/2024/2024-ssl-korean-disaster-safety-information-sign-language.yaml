@@ -1,11 +1,24 @@
 id: 2024-ssl-korean-disaster-safety-information-sign-language
 title: 'SSL: Korean Disaster Safety Information Sign Language Translation Benchmark Dataset'
+summary: Cleans and re-releases Korean disaster-notice translation data, and finds that splitting glosses by the rules of signing works best.
 authors:
-- Kim
-- et al.
+- Wooyoung Kim
+- Taeyong Kim
+- Byeongjin Kim
+- Myeongjin Lee
+- Gitaek Lee
+- Kirok Kim
+- Jisoo Cha
+- Wooju Kim
 year: 2024
 venue: LREC-COLING
 category: dataset-benchmark
+tags:
+- slt
+- gloss-based
+- transformer
+sign_languages:
+- korean
 links:
   paper: https://aclanthology.org/2024.lrec-main.869/
   code: https://github.com/SSL-Sign-Language/Korean-Disaster-Safety-Information-Sign-Language-Translation-Benchmark-Dataset
@@ -13,5 +26,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.lrec-main.869/
+  tags: page

@@ -1,0 +1,30 @@
+id: 2025-overview-of-the-first-workshop-on-sign-language
+title: Overview of the First Workshop on Sign Language Processing (WSLP 2025)
+summary: Sums up a workshop with ten papers and an Indian Sign Language shared task in three tracks that drew over sixty registered teams.
+authors:
+- Sanjeet Singh
+- Abhinav Joshi
+- Keren Artiaga
+- Mohammed Hasanuzzaman
+- Facundo Manuel Quiroga
+- Sabyasachi Kamila
+- Ashutosh Modi
+year: 2025
+venue: WSLP
+category: survey
+tags:
+- slt
+- islr
+- spotting
+- shared-task
+sign_languages:
+- indian
+links:
+  doi: 10.18653/v1/2025.wslp-main.1
+  paper: https://aclanthology.org/2025.wslp-main.1/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2025.wslp-main.1/
+  tags: page

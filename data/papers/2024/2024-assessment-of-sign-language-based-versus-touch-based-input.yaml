@@ -1,16 +1,27 @@
 id: 2024-assessment-of-sign-language-based-versus-touch-based-input
 title: Assessment of Sign Language-Based versus Touch-Based Input for Deaf Users Interacting with Intelligent Personal Assistants
+summary: In a Wizard-of-Oz study, 23 deaf people controlled a smart home assistant by ASL, touch or phone apps; signing was liked slightly more.
 authors:
-- Tran
-- et al.
+- Nina Tran
+- Paige DeVries
+- Matthew Seita
+- Raja Kushalnagar
+- Abraham Glasser
+- Christian Vogler
 year: 2024
 venue: CHI
 category: community-ethics
+tags:
+- accessibility
+sign_languages:
+- american
 links:
   doi: 10.1145/3613904.3642094
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2404.14605
+  tags: page

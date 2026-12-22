@@ -1,0 +1,23 @@
+id: signbeach
+name: SignBeach
+year: 2026
+category: isolated
+tags:
+- rgb-video
+- multi-view
+- pose
+- education
+sign_languages:
+- dutch
+size: 1,401 signs, each by 4 signers from 5 cameras
+vocabulary: 1,401 signs
+signers: '4'
+license: CC BY-NC 4.0
+links:
+  doi: 10.63317/2whuhuqvwuix
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.46/
+  tags: page

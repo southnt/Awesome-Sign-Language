@@ -1,0 +1,37 @@
+id: 2026-the-in-car-sign-language-corpus-icsl-a-multi-modal
+title: 'The In-Car Sign Language Corpus (ICSL): A Multi-Modal Resource for Constrained-Space Sign Language Recognition'
+summary: Collects over 1.5 million frames of Libras signed inside cars with camera and depth sensors, plus lab motion capture, for recognition in tight spaces.
+authors:
+- Raviteja Boddu
+- Guilherme Vieira Leite
+- Joed Lopes da Silva
+- Ângelo Benetti
+- Isabela Barbieri
+- Natália de Melo Afonso
+- Thyago Santos
+- Hélio Pedrini
+- Felipe Venâncio Barbosa
+- José Mario De Martino
+- Munir Georges
+- Alessandro Zimmer
+year: 2026
+venue: sign-lang@LREC
+category: dataset-benchmark
+tags:
+- rgb-video
+- depth
+- accessibility
+sign_languages:
+- brazilian
+datasets:
+- icsl-in-car-sign-language-corpus
+links:
+  arxiv: '2607.11341'
+  doi: 10.63317/58vz3o8c8yc7
+  paper: https://aclanthology.org/2026.signlang-1.4/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.4/
+  tags: page

@@ -1,5 +1,6 @@
 id: 2022-mlslt-towards-multilingual-sign-language-translation
 title: 'MLSLT: Towards Multilingual Sign Language Translation'
+summary: One model translates between many sign and spoken languages by routing through shared and language-specific parameters; adds the ten-language SP-10 dataset.
 authors:
 - Aoxiong Yin
 - Zhou Zhao
@@ -12,6 +13,9 @@ venue: CVPR
 category: translation
 tags:
 - multilingual
+sign_languages:
+- chinese
+- german
 links:
   paper: https://openaccess.thecvf.com/content/CVPR2022/html/Yin_MLSLT_Towards_Multilingual_Sign_Language_Translation_CVPR_2022_paper.html
   code: https://github.com/MLSLT/SP-10
@@ -23,5 +27,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content/CVPR2022/html/Yin_MLSLT_Towards_Multilingual_Sign_Language_Translation_CVPR_2022_paper.html
+  tags: page

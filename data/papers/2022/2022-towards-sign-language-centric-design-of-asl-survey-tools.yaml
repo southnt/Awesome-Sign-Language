@@ -1,11 +1,20 @@
 id: 2022-towards-sign-language-centric-design-of-asl-survey-tools
 title: Towards Sign Language-Centric Design of ASL Survey Tools
+summary: Interviews and prototypes with Deaf participants show why text-first survey tools handle ASL video badly and what a questionnaire built around signing needs.
 authors:
-- Mahajan
-- et al.
+- Shruti Mahajan
+- Zoey Walker
+- Rachel Boll
+- Michelle Santacreu
+- Ally Salvino
+- Michael Westfort
+- Jeanne Reis
+- Erin Solovey
 year: 2022
 venue: CHI
 category: community-ethics
+tags:
+- accessibility
 sign_languages:
 - american
 links:
@@ -14,5 +23,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3491102.3502047
+  tags: page

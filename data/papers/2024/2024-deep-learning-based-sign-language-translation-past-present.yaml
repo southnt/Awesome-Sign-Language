@@ -1,20 +1,25 @@
 id: 2024-deep-learning-based-sign-language-translation-past-present
 title: 'Deep Learning--Based Sign Language Translation: Past, Present, and Future'
+summary: Reviews deep learning work on sign language translation in four model families, compares their performance and lists open directions.
 authors:
-- Lei Zhang
-- Zhenyu Wang
-- Shuaishuai Lian
-- Bingqian Pu
-- Yutao Liu
-- Mingzhe Qin
+- Zhang Lei
+- Wang Zhenyu
+- Lian Shuaishuai
+- 蒲冰倩
+- 刘毓涛
+- 秦铭哲
 year: 2024
 venue: ARC
 category: survey
+tags:
+- slt
 links:
   paper: https://www.arocmag.cn/abs/2025.01.0001
 added: '2026-12-22'
 sources:
 - yxyxyyx
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.arocmag.cn/abs/2025.01.0001
+  tags: page

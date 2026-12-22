@@ -1,5 +1,6 @@
 id: 2022-addressing-resource-scarcity-across-sign-languages-with
 title: Addressing Resource Scarcity across Sign Languages with Multilingual Pretraining and Unified-Vocabulary Datasets
+summary: Pretrains a pose graph model on 4.6K hours from ten sign languages and unifies labelled sets across seven, lifting isolated recognition results.
 authors:
 - Gokul NC
 - Manideep Ladi
@@ -11,7 +12,15 @@ year: 2022
 venue: NeurIPS
 category: representation-learning
 tags:
+- islr
+- fsr
+- pose
+- self-supervised
+- graph-network
 - multilingual
+- low-resource
+- fingerspelling
+- privacy
 links:
   paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/eb011fd258c763c44d8c6a0e9ce04f17-Abstract-Datasets_and_Benchmarks.html
 added: '2026-12-22'
@@ -20,5 +29,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://proceedings.neurips.cc/paper_files/paper/2022/hash/eb011fd258c763c44d8c6a0e9ce04f17-Abstract-Datasets_and_Benchmarks.html
+  tags: page

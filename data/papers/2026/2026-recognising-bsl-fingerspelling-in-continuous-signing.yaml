@@ -1,5 +1,6 @@
 id: 2026-recognising-bsl-fingerspelling-in-continuous-signing
 title: Recognising BSL Fingerspelling in Continuous Signing Sequences
+summary: Builds the FS23K set of BSL fingerspelling by repeated annotation and models both hands plus mouthing, about halving the character error rate.
 authors:
 - Alyssa Chan
 - Taein Kwon
@@ -8,7 +9,10 @@ year: 2026
 venue: BMVC
 category: recognition-other
 tags:
+- fsr
 - fingerspelling
+- handshape
+- non-manuals
 sign_languages:
 - british
 links:
@@ -20,6 +24,6 @@ sources:
 - vipl
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2603.19523
-  tags: auto
+  tags: page

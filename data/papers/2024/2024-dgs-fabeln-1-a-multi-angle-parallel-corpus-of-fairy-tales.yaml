@@ -1,11 +1,18 @@
 id: 2024-dgs-fabeln-1-a-multi-angle-parallel-corpus-of-fairy-tales
 title: 'DGS-Fabeln-1: A Multi-Angle Parallel Corpus of Fairy Tales between German Sign Language and German Text'
+summary: Films German fairy tales signed in DGS by a native signer from seven angles, giving 573 segments (about 92 minutes) aligned with 1,428 written sentences.
 authors:
-- Nunnari
-- et al.
+- Fabrizio Nunnari
+- Eleftherios Avramidis
+- Cristina España-Bonet
+- Marco González
+- Anna Hennes
+- Patrick Gebhard
 year: 2024
 venue: LREC-COLING
 category: dataset-benchmark
+tags:
+- multi-view
 sign_languages:
 - german
 links:
@@ -14,5 +21,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.lrec-main.434/
+  tags: page

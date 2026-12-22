@@ -1,5 +1,6 @@
 id: 2025-continual-learning-in-multilingual-sign-language-translation
 title: Continual Learning in Multilingual Sign Language Translation
+summary: Compares three continual learning methods with four simpler setups for translating several sign languages in turn; incremental fine-tuning came out best.
 authors:
 - Shakib Yazdani
 - Josef van Genabith
@@ -9,6 +10,11 @@ venue: NAACL
 category: translation
 tags:
 - multilingual
+sign_languages:
+- american
+- british
+- chinese
+- german
 links:
   paper: https://aclanthology.org/2025.naacl-long.546/
   code: https://github.com/shakibyzn/Multilingual-SLT-CL
@@ -19,4 +25,4 @@ verification:
   status: verified
   checked: '2026-12-22'
   url: https://aclanthology.org/2025.naacl-long.546/
-  tags: auto
+  tags: page

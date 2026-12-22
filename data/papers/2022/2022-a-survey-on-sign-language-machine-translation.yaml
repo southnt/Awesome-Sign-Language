@@ -1,5 +1,6 @@
 id: 2022-a-survey-on-sign-language-machine-translation
 title: A survey on Sign Language machine translation
+summary: Reviews work on translating between signed and spoken languages, comparing available datasets and PHOENIX-2014T results and listing obstacles to real use.
 authors:
 - Adrián Núñez-Marcos
 - Olatz Perez-de-Viñaspre
@@ -7,8 +8,9 @@ authors:
 year: 2022
 venue: Expert Systems with Applications
 category: survey
+tags:
+- slt
 links:
-  arxiv: '2301.07069'
   paper: https://www.sciencedirect.com/science/article/pii/S0957417422020115
 added: '2026-12-22'
 sources:
@@ -16,4 +18,4 @@ sources:
 - yxyxyyx
 verification:
   status: imported
-  tags: auto
+  tags: page

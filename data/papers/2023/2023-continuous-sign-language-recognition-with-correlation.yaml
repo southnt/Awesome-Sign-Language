@@ -1,5 +1,6 @@
 id: 2023-continuous-sign-language-recognition-with-correlation
 title: Continuous Sign Language Recognition with Correlation Network
+summary: CorrNet links image patches across neighbouring frames to follow hand and face motion, reaching leading accuracy on four benchmarks.
 authors:
 - Lianyu Hu
 - Liqing Gao
@@ -8,6 +9,16 @@ authors:
 year: 2023
 venue: CVPR
 category: continuous-recognition
+tags:
+- rgb-video
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-continuous
+- csl-daily
+- phoenix-2014
+- phoenix-2014t
 links:
   paper: https://openaccess.thecvf.com/content/CVPR2023/html/Hu_Continuous_Sign_Language_Recognition_With_Correlation_Network_CVPR_2023_paper.html
   arxiv: '2303.03202'
@@ -19,5 +30,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2303.03202
+  tags: page

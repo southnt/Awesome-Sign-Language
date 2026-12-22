@@ -1,0 +1,18 @@
+id: sts-mocap-v1
+name: STS Mocap v1
+year: 2026
+category: motion-production
+tags:
+- pose
+- avatar-3d
+sign_languages:
+- swedish
+size: 4.1 h of motion capture
+links:
+  doi: 10.63317/5pmyrs7f9o33
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.lrec-1.750/
+  tags: page

@@ -1,5 +1,6 @@
 id: 2024-american-sign-language-handshapes-reflect-pressures-for
 title: American Sign Language Handshapes Reflect Pressures for Communicative Efficiency
+summary: Measures how hard ASL handshapes are to make and to see; common ones turn out easier to make, driven by native use more than English loans.
 authors:
 - Kayo Yin
 - Terry Regier
@@ -19,5 +20,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.acl-long.839/
+  tags: page

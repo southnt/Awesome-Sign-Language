@@ -1,8 +1,11 @@
 id: 2024-cross-modality-consistency-mining-for-continuous-sign
 title: Cross-Modality Consistency Mining For Continuous Sign Language Recognition with Text-Domain Equivalents
 authors:
-- Ke
-- et al.
+- Zhenghao Ke
+- Sheng Liu
+- Chengyuan Ke
+- Yuan Feng
+- Shengyong Chen
 year: 2024
 venue: ICME
 category: continuous-recognition
@@ -12,5 +15,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icme57554.2024.10687620
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

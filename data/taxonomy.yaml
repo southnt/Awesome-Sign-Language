@@ -1,14 +1,15 @@
 # The one place where categories and tags are defined.
 # Each entry has exactly ONE category and any number of tags.
+# `task` on a category: every entry in it gets that task tag by itself, so the two cannot disagree.
 # Need a tag that is missing? Add it here in the same pull request.
 
 categories:
   papers:
-    - {id: isolated-recognition, name: Isolated sign recognition, short: ISLR, about: "One sign per clip: word-level or gloss-level classification."}
-    - {id: continuous-recognition, name: Continuous sign recognition, short: CSLR, about: "Sentence-level video to gloss sequence."}
+    - {id: isolated-recognition, name: Isolated sign recognition, short: ISLR, task: islr, about: "One sign per clip: word-level or gloss-level classification."}
+    - {id: continuous-recognition, name: Continuous sign recognition, short: CSLR, task: cslr, about: "Sentence-level video to gloss sequence."}
     - {id: recognition-other, name: Recognition (general and fingerspelling), short: SLR, about: "Fingerspelling, handshape, and recognition work that is not clearly isolated or continuous."}
-    - {id: translation, name: Sign language translation, short: SLT, about: "Signing to spoken-language text, with or without glosses."}
-    - {id: production, name: Sign language production, short: SLP, about: "Text, speech or gloss to pose, avatar or video."}
+    - {id: translation, name: Sign language translation, short: SLT, task: slt, about: "Signing to spoken-language text, with or without glosses."}
+    - {id: production, name: Sign language production, short: SLP, task: slp, about: "Text, speech or gloss to pose, avatar or video."}
     - {id: retrieval-segmentation, name: "Retrieval, spotting and segmentation", short: Retrieval, about: "Finding, aligning or segmenting signs in longer video."}
     - {id: representation-learning, name: Pre-training and unified models, short: Pre-training, about: "Representations or single models meant for several sign language tasks."}
     - {id: dataset-benchmark, name: Dataset and benchmark papers, short: Data, about: "Papers whose main contribution is data, a benchmark or an evaluation method."}
@@ -16,9 +17,9 @@ categories:
     - {id: community-ethics, name: "Deaf community, ethics and accessibility", short: Community, about: "User studies, position papers, interaction design, education, privacy."}
     - {id: survey, name: Surveys and overviews, short: Survey, about: "Reviews, position overviews and shared-task reports."}
   datasets:
-    - {id: isolated, name: Isolated signs, short: Isolated, about: "One sign per clip."}
+    - {id: isolated, name: Isolated signs, short: Isolated, task: islr, about: "One sign per clip."}
     - {id: continuous, name: Continuous signing and translation, short: Continuous, about: "Sentences or longer, with gloss and/or text."}
-    - {id: fingerspelling, name: Fingerspelling and alphabet, short: Fingerspelling, about: "Letters, digits, spelled words."}
+    - {id: fingerspelling, name: Fingerspelling and alphabet, short: Fingerspelling, task: fsr, about: "Letters, digits, spelled words."}
     - {id: lexicon-corpus, name: Lexicons and linguistic corpora, short: Corpus, about: "Dictionaries, lexical databases, documented corpora."}
     - {id: motion-production, name: 3D motion and production, short: 3D / motion, about: "Motion capture, 3D body annotation, production data."}
   events:
@@ -38,6 +39,20 @@ categories:
     - {id: list, name: Other lists, short: List, about: "Curated lists this project learned from."}
 
 tags:
+  - facet: task
+    name: Task
+    about: "Which sign language tasks the work takes on, by their usual short names. The category gives the first one by itself: list only the others."
+    values:
+      - {id: islr, name: ISLR, full: Isolated sign language recognition}
+      - {id: cslr, name: CSLR, full: Continuous sign language recognition}
+      - {id: slt, name: SLT, full: Sign language translation}
+      - {id: slp, name: SLP, full: Sign language production}
+      - {id: fsr, name: FSR, full: Fingerspelling recognition}
+      - {id: slret, name: SLRet, full: Sign language retrieval}
+      - {id: spotting, name: Spotting, full: Finding signs in long video}
+      - {id: slseg, name: Segmentation, full: Splitting into signs or phrases}
+      - {id: assessment, name: Assessment, full: Judging the quality of signing}
+      - {id: detection, name: Detection, full: Which sign language is used}
   - facet: input
     name: Input
     about: What the model or dataset sees.
@@ -90,15 +105,20 @@ tags:
 # iso: ISO 639-3 code, left out where we are not sure of one.
 sign_languages:
   - {id: american, name: American Sign Language, abbr: ASL, iso: ase}
+  - {id: arabic, name: Arabic Sign Language, abbr: ArSL}
   - {id: argentine, name: Argentine Sign Language, abbr: LSA, iso: aed}
   - {id: australian, name: Australian Sign Language, abbr: Auslan, iso: asf}
+  - {id: austrian, name: Austrian Sign Language, abbr: ÖGS, iso: asq}
+  - {id: azerbaijani, name: Azerbaijani Sign Language, abbr: AzSL}
   - {id: bangla, name: Bangla Sign Language, abbr: BdSL}
   - {id: brazilian, name: Brazilian Sign Language, abbr: Libras, iso: bzs}
   - {id: british, name: British Sign Language, abbr: BSL, iso: bfi}
   - {id: catalan, name: Catalan Sign Language, abbr: LSC, iso: csc}
   - {id: central-african, name: Central African Sign Language, abbr: CASL}
   - {id: chinese, name: Chinese Sign Language, abbr: CSL, iso: csl}
+  - {id: czech, name: Czech Sign Language, abbr: ČZJ, iso: cse}
   - {id: dutch, name: Sign Language of the Netherlands, abbr: NGT, iso: dse}
+  - {id: filipino, name: Filipino Sign Language, abbr: FSL, iso: psp}
   - {id: finnish, name: Finnish Sign Language, abbr: FinSL, iso: fse}
   - {id: flemish, name: Flemish Sign Language, abbr: VGT, iso: vgt}
   - {id: french, name: French Sign Language, abbr: LSF, iso: fsl}
@@ -107,24 +127,31 @@ sign_languages:
   - {id: ghanaian, name: Ghanaian Sign Language, abbr: GhSL, iso: gse}
   - {id: greek, name: Greek Sign Language, abbr: GSL, iso: gss}
   - {id: hong-kong, name: Hong Kong Sign Language, abbr: HKSL, iso: hks}
+  - {id: icelandic, name: Icelandic Sign Language, abbr: ÍTM, iso: icl}
   - {id: indian, name: Indian Sign Language, abbr: ISL (India), iso: ins}
   - {id: international, name: International Sign, abbr: IS, iso: ils}
   - {id: irish, name: Irish Sign Language, abbr: ISL (Ireland), iso: isg}
   - {id: israeli, name: Israeli Sign Language, abbr: ISL (Israel), iso: isr}
   - {id: italian, name: Italian Sign Language, abbr: LIS, iso: ise}
   - {id: japanese, name: Japanese Sign Language, abbr: JSL, iso: jsl}
+  - {id: kazakh-russian, name: Kazakh-Russian Sign Language, abbr: K-RSL}
   - {id: korean, name: Korean Sign Language, abbr: KSL, iso: kvk}
   - {id: malaysian, name: Malaysian Sign Language, abbr: BIM, iso: xml}
   - {id: mexican, name: Mexican Sign Language, abbr: LSM, iso: mfs}
   - {id: new-zealand, name: New Zealand Sign Language, abbr: NZSL, iso: nzs}
+  - {id: norwegian, name: Norwegian Sign Language, abbr: NTS, iso: nsl}
   - {id: persian, name: Persian Sign Language, abbr: PSL (Iran), iso: psc}
+  - {id: peruvian, name: Peruvian Sign Language, abbr: LSP, iso: prl}
   - {id: polish, name: Polish Sign Language, abbr: PJM, iso: pso}
+  - {id: portuguese, name: Portuguese Sign Language, abbr: LGP, iso: psr}
   - {id: romanian, name: Romanian Sign Language, abbr: LSR, iso: rms}
   - {id: russian, name: Russian Sign Language, abbr: RSL, iso: rsl}
   - {id: saudi, name: Saudi Sign Language, abbr: SSL (Saudi), iso: sdl}
   - {id: spanish, name: Spanish Sign Language, abbr: LSE, iso: ssp}
   - {id: swedish, name: Swedish Sign Language, abbr: STS, iso: swl}
+  - {id: swiss-french, name: Swiss French Sign Language, abbr: LSF-CH}
   - {id: swiss-german, name: Swiss German Sign Language, abbr: DSGS, iso: sgg}
+  - {id: swiss-italian, name: Swiss Italian Sign Language, abbr: LIS-CH}
   - {id: thai, name: Thai Sign Language, abbr: ThSL, iso: tsq}
   - {id: turkish, name: Turkish Sign Language, abbr: TİD, iso: tsm}
   - {id: uruguayan, name: Uruguayan Sign Language, abbr: LSU, iso: ugy}

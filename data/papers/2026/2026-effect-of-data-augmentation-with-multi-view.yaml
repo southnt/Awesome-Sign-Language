@@ -1,0 +1,25 @@
+id: 2026-effect-of-data-augmentation-with-multi-view
+title: Effect of Data Augmentation with Multi-View Perspectives of Signers on the DGS-Fabeln-1 Dataset
+summary: Trains Uni-Sign on extra camera angles of signed German fables; more views help, though the best BLEU-4 is still only 4.2.
+authors:
+- Fabian Renner
+- Daksitha Withanage Don
+- Elisabeth Andre
+- Cristina Luna Jimenez
+year: 2026
+venue: sign-lang@LREC
+category: translation
+tags:
+- multi-view
+- data-augmentation
+sign_languages:
+- german
+links:
+  doi: 10.63317/2zrdptjrx3pa
+  paper: https://aclanthology.org/2026.signlang-1.44/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.44/
+  tags: page

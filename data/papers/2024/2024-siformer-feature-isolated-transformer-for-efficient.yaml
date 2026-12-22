@@ -1,14 +1,22 @@
 id: 2024-siformer-feature-isolated-transformer-for-efficient
 title: 'Siformer: Feature-isolated Transformer for Efficient Skeleton-based Sign Language Recognition'
+summary: Recognises signs from skeletons with corrected hand poses, separate feature encoders and adaptive inference, scoring 86.50% on WLASL100 and 99.84% on LSA64.
 authors:
-- Pu
-- et al.
+- Muxin Pu
+- Mei Kuan Lim
+- Chun Yong Chong
 year: 2024
 venue: ACM MM
 category: isolated-recognition
 tags:
-- transformer
 - pose
+- transformer
+sign_languages:
+- american
+- argentine
+datasets:
+- lsa64
+- wlasl
 links:
   doi: 10.1145/3664647.3681578
   arxiv: '2503.20436'
@@ -18,5 +26,7 @@ sources:
 - seshadri
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2503.20436
+  tags: page

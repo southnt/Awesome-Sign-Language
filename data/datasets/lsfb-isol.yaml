@@ -1,0 +1,23 @@
+id: lsfb-isol
+name: LSFB-ISOL
+year: 2021
+category: isolated
+tags:
+- rgb-video
+- pose
+sign_languages:
+- french-belgian
+vocabulary: Label sets of the 500, 750 or 2,000 most frequent signs, or all
+license: CC BY-NC-SA 4.0
+access: open
+links:
+  project: https://lsfb-team.github.io/lsfb-dataset
+  paper: https://humalearn.info.unamur.be/publication/fink_2021_ijcnn/
+  download: https://huggingface.co/datasets/ppoitier/lsfb-isol
+added: '2026-12-22'
+verification:
+  status: partial
+  checked: '2026-12-22'
+  url: https://huggingface.co/datasets/ppoitier/lsfb-isol
+  tags: page
+  note: The page gives no clip count or hours.

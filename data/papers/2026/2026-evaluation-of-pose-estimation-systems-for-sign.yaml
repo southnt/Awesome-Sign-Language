@@ -1,0 +1,27 @@
+id: 2026-evaluation-of-pose-estimation-systems-for-sign
+title: Evaluation of Pose Estimation Systems for Sign Language Translation
+summary: Swaps eight pose estimators in one translation pipeline; SDPose and Sapiens give the best scores, and missed hand keypoints go with weaker output.
+authors:
+- Catherine O'Brien
+- Gerard Sant
+- Mathias Müller
+- Sarah Ebling
+year: 2026
+venue: sign-lang@LREC
+category: translation
+tags:
+- pose
+- evaluation
+sign_languages:
+- german
+datasets:
+- phoenix-2014
+links:
+  doi: 10.63317/4shxzirxykmm
+  paper: https://aclanthology.org/2026.signlang-1.39/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.39/
+  tags: page

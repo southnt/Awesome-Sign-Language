@@ -1,11 +1,17 @@
 id: 2025-a-swedish-sign-language-database-of-video-recorded
 title: A Swedish Sign Language Database of Video-Recorded Sign–Pseudosign Pairs With Matching Neighborhood Density and Phonotactic Probability
+summary: Records 466 pairs of real and invented Swedish signs matched for form statistics, released as open material for psycholinguistic experiments.
 authors:
-- Witte
-- et al.
+- Erik Witte
+- Thomas Björkstrand
+- Krister Schönström
+- Henrik Danielsson
+- Emil Holmer
 year: 2025
 venue: JSLHR
 category: dataset-benchmark
+tags:
+- rgb-video
 sign_languages:
 - swedish
 links:
@@ -14,5 +20,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1044/2025_jslhr-24-00761
+  tags: page

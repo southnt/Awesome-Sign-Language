@@ -1,0 +1,30 @@
+id: 2026-zero-shot-cross-lingual-recognition-of-sign-language
+title: Zero-Shot Cross-Lingual Recognition of Sign Language Handshapes
+summary: Learns five handshape features from ASL video and applies them to Catalan signing without Catalan labels, reaching 80% feature accuracy.
+authors:
+- Marcel Granero-Moya
+- Carolina del Corral Farrarós
+- Gloria Haro
+- Coloma Ballester
+- Ricardo Marques
+year: 2026
+venue: arXiv
+category: recognition-other
+tags:
+- handshape
+- low-resource
+- graph-network
+sign_languages:
+- american
+- catalan
+datasets:
+- popsign-asl-v1-0
+- sem-lex
+links:
+  arxiv: '2609.18772'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2609.18772
+  tags: page

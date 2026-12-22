@@ -1,17 +1,22 @@
 id: 2022-automatic-dense-annotation-of-large-vocabulary-sign
 title: Automatic dense annotation of large-vocabulary sign language videos
+summary: Labels individual signs in interpreted TV footage using synonyms, subtitle alignment and pseudo-labels, growing BOBSL's confident annotations from 670K to 5M.
 authors:
 - Liliane Momeni
 - Hannah Bull
-- Prajwal K R
+- K R Prajwal
 - Samuel Albanie
-- Gul Varol
+- Gül Varol
 - Andrew Zisserman
 year: 2022
 venue: ECCV
 category: retrieval-segmentation
 tags:
-- notation
+- spotting
+sign_languages:
+- british
+datasets:
+- bobsl
 links:
   paper: https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1028_ECCV_2022_paper.php
   arxiv: '2208.02802'
@@ -21,5 +26,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2208.02802
+  tags: page

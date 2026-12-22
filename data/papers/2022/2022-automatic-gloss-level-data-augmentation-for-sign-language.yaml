@@ -1,5 +1,6 @@
 id: 2022-automatic-gloss-level-data-augmentation-for-sign-language
 title: Automatic Gloss-level Data Augmentation for Sign Language Translation
+summary: Expands 3,052 Korean gloss-sentence pairs by filling blanks, paraphrasing and swapping synonyms; BLEU rises by about 0.2 in each translation direction.
 authors:
 - Jin Yea Jang
 - Han-Mu Park
@@ -11,7 +12,11 @@ year: 2022
 venue: LREC
 category: translation
 tags:
+- gloss-based
 - data-augmentation
+- low-resource
+sign_languages:
+- korean
 links:
   paper: https://aclanthology.org/2022.lrec-1.734.pdf
 added: '2026-12-22'
@@ -20,5 +25,5 @@ sources:
 verification:
   status: verified
   checked: '2026-12-22'
-  url: https://aclanthology.org/2022.lrec-1.734/
-  tags: auto
+  url: https://aclanthology.org/2022.lrec-1.734
+  tags: page

@@ -1,13 +1,17 @@
 id: 2022-user-interface-evaluation-of-design-alternatives-of-the
 title: User Interface Evaluation of Design Alternatives of the Emotion-Libras—An Emotional Self-Report Instrument for Sign Language Users
+summary: Five Libras users compared three designs of a tool for reporting feelings after using technology, picked one and asked for better video, labels and control.
 authors:
-- Prietch
-- et al.
+- Soraia Silva Prietch
+- Polianna dos Santos Paim
+- Flabiéli Miranda
+- Camila Soncini Nogueira
+- Vanuza Leite
 year: 2022
 venue: IWC
 category: community-ethics
 tags:
-- evaluation
+- accessibility
 sign_languages:
 - brazilian
 links:
@@ -16,5 +20,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1093/iwc/iwac018
+  tags: page

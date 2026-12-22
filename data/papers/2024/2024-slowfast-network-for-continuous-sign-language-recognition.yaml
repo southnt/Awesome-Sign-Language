@@ -1,11 +1,20 @@
 id: 2024-slowfast-network-for-continuous-sign-language-recognition
-title: Slowfast Network for Continuous Sign Language Recognition
+title: SlowFast Network for Continuous Sign Language Recognition
+summary: Uses one slow pathway for hand and face shape and one fast pathway for movement, exchanging features between them; tops three continuous benchmarks.
 authors:
-- Ahn
-- et al.
+- Junseok Ahn
+- Youngjoon Jang
+- Joon Son Chung
 year: 2024
 venue: ICASSP
 category: continuous-recognition
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014
+- phoenix-2014t
 links:
   doi: 10.1109/icassp48485.2024.10445841
   arxiv: '2309.12304'
@@ -15,5 +24,7 @@ sources:
 - guozihang
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2309.12304
+  tags: page

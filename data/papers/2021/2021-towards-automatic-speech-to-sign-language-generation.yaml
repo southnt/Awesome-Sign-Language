@@ -1,16 +1,27 @@
 id: 2021-towards-automatic-speech-to-sign-language-generation
 title: Towards Automatic Speech to Sign Language Generation
+summary: Generates signer poses straight from spoken audio with a multi-task model, and releases Indian signing videos paired with speech and transcripts.
 authors:
-- Kapoor
-- et al.
+- Parul Kapoor
+- Rudrabha Mukhopadhyay
+- Sindhu B. Hegde
+- Vinay Namboodiri
+- C.V. Jawahar
 year: 2021
 venue: Interspeech
 category: production
+tags:
+- transformer
+- pose
+sign_languages:
+- indian
 links:
   paper: https://www.isca-archive.org/interspeech_2021/kapoor21_interspeech.html
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.isca-archive.org/interspeech_2021/kapoor21_interspeech.html
+  tags: page

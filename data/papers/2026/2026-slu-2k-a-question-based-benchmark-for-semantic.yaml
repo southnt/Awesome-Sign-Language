@@ -1,0 +1,31 @@
+id: 2026-slu-2k-a-question-based-benchmark-for-semantic
+title: 'SLU-2K: A Question-Based Benchmark for Semantic Evaluation of Sign Language Translation'
+summary: Asks 2,350 closed questions about signed videos to test what systems understood; multimodal LLMs score near chance, tuned translators 57 to 75 percent.
+authors:
+- Zeno Testa
+- Antonino Furnari
+- Lorenzo Baraldi
+- Natalia Díaz-Rodríguez
+year: 2026
+venue: arXiv
+category: dataset-benchmark
+tags:
+- slt
+- evaluation
+- llm
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014t
+- slu-2k
+links:
+  arxiv: '2606.03788'
+  code: https://github.com/ZenoTsT/SLU-2K
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2606.03788
+  tags: page

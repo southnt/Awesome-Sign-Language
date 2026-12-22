@@ -1,12 +1,16 @@
 id: 2022-non-autoregressive-sign-language-production-via-knowledge
 title: Non-Autoregressive Sign Language Production via Knowledge Distillation
+summary: Generates whole sign pose sequences at once, adding a length predictor and a distilled pose encoder; scores better than earlier systems on two metrics.
 authors:
 - Eui Jun Hwang
-- et al.
+- Jung Ho Kim
+- Suk Min Cho
+- Jong C. Park
 year: 2022
 venue: arXiv
 category: production
 tags:
+- pose
 - knowledge-distillation
 links:
   arxiv: '2208.06183'
@@ -14,5 +18,7 @@ added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2208.06183
+  tags: page

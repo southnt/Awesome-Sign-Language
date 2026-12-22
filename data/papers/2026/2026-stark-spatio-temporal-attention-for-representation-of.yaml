@@ -1,0 +1,24 @@
+id: 2026-stark-spatio-temporal-attention-for-representation-of
+title: 'STARK: Spatio-Temporal Attention for Representation of Keypoints for Continuous Sign Language Recognition'
+summary: Encodes keypoints with one attention block over joints and short time windows, using 70 to 80 percent fewer parameters for similar accuracy.
+authors:
+- Suvajit Patra
+- Soumitra Samanta
+year: 2026
+venue: arXiv
+category: continuous-recognition
+tags:
+- pose
+- transformer
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
+links:
+  arxiv: '2603.16163'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2603.16163
+  tags: page

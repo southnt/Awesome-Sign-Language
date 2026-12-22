@@ -1,13 +1,21 @@
 id: 2023-youtube-asl-a-large-scale-open-domain-american-sign
 title: 'YouTube-ASL: A Large-Scale, Open-Domain American Sign Language-English Parallel Corpus'
+summary: Gathers about 1,000 hours of captioned ASL videos from over 2,500 signers; models trained on it and then tuned on How2Sign reach 12.39 BLEU.
 authors:
-- Uthus
-- et al.
+- David Uthus
+- Garrett Tanzer
+- Manfred Georg
 year: 2023
 venue: NeurIPS
 category: dataset-benchmark
+tags:
+- slt
+- rgb-video
 sign_languages:
 - american
+datasets:
+- how2sign
+- youtube-asl
 links:
   arxiv: '2306.15162'
   paper: https://proceedings.neurips.cc/paper_files/paper/2023/file/5c61452daca5f0c260e683b317d13a3f-Paper-Datasets_and_Benchmarks.pdf
@@ -16,5 +24,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2306.15162
+  tags: page

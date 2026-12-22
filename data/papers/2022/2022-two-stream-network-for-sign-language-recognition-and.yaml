@@ -1,5 +1,6 @@
 id: 2022-two-stream-network-for-sign-language-recognition-and
 title: Two-Stream Network for Sign Language Recognition and Translation
+summary: Runs video and body keypoints through two linked encoders, then adds a translation network; leads on three recognition and translation benchmarks.
 authors:
 - Yutong Chen
 - Ronglai Zuo
@@ -10,6 +11,18 @@ authors:
 year: 2022
 venue: NeurIPS
 category: translation
+tags:
+- cslr
+- rgb-video
+- pose
+- knowledge-distillation
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014
+- phoenix-2014t
 links:
   paper: https://openreview.net/forum?id=hSxK-4KGLbI
   code: https://github.com/FangyunWei/SLRT/tree/main/TwoStreamNetwork
@@ -22,5 +35,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2211.01367
+  tags: page

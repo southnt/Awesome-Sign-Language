@@ -1,13 +1,16 @@
 id: 2021-anonysign-novel-human-appearance-synthesis-for-sign
-title: 'ANONYSIGN: Novel Human Appearance Synthesis for Sign Language Video Anonymisation'
+title: 'AnonySIGN: Novel Human Appearance Synthesis for Sign Language Video Anonymisation'
+summary: Hides a signer's identity by extracting pose and rendering it with a newly generated appearance; viewers in a study could still follow the signing.
 authors:
-- Saunders
-- Camgoz
-- Bowden
+- Ben Saunders
+- Necati Cihan Camgoz
+- Richard Bowden
 year: 2021
 venue: FG
 category: community-ethics
 tags:
+- rgb-video
+- pose
 - photorealistic-video
 - privacy
 links:
@@ -16,5 +19,7 @@ added: '2026-12-22'
 sources:
 - saunders
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2107.10685
+  tags: page

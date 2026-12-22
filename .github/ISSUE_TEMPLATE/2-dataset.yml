@@ -33,6 +33,24 @@ body:
     placeholder: german
   validations:
     required: false
+- type: dropdown
+  attributes:
+    label: Tasks
+    description: Pick every task the dataset is made for.
+    multiple: true
+    options:
+    - islr (Isolated sign language recognition)
+    - cslr (Continuous sign language recognition)
+    - slt (Sign language translation)
+    - slp (Sign language production)
+    - fsr (Fingerspelling recognition)
+    - slret (Sign language retrieval)
+    - spotting (Finding signs in long video)
+    - slseg (Splitting into signs or phrases)
+    - assessment (Judging the quality of signing)
+    - detection (Which sign language is used)
+  validations:
+    required: false
 - type: input
   attributes:
     label: Tags

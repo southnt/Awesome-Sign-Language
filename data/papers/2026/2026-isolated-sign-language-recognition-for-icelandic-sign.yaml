@@ -1,0 +1,26 @@
+id: 2026-isolated-sign-language-recognition-for-icelandic-sign
+title: 'Isolated Sign Language Recognition for Icelandic Sign Language: Experiments in a Low-resource Setting'
+summary: Trains word-level recognisers on an Icelandic sign dictionary with mostly two videos per sign; pretraining on ASL adds 14 to 24 points of accuracy.
+authors:
+- Finnur Ágúst Ingimundarson
+- Guðný Björk Þorvaldsdóttir
+- Mathias Müller
+- Sarah Ebling
+year: 2026
+venue: arXiv
+category: isolated-recognition
+tags:
+- pose
+- low-resource
+- multilingual
+sign_languages:
+- american
+- icelandic
+links:
+  arxiv: '2609.25862'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2609.25862v2
+  tags: page

@@ -1,5 +1,6 @@
 id: 2024-continuous-sign-language-recognition-with-adapted-conformer
 title: Continuous Sign Language Recognition with Adapted Conformer via Unsupervised Pretraining
+summary: Brings the Conformer from speech to signing, with cross-modal relative attention and label-free pretraining, and tests it on two PHOENIX sets.
 authors:
 - Neena Aloysius
 - Geetha M
@@ -7,6 +8,14 @@ authors:
 year: 2024
 venue: arXiv
 category: continuous-recognition
+tags:
+- self-supervised
+- transformer
+sign_languages:
+- german
+datasets:
+- phoenix-2014
+- phoenix-2014t
 links:
   arxiv: '2405.12018'
 added: '2026-12-22'
@@ -14,6 +23,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2405.12018
-  tags: auto
+  tags: page

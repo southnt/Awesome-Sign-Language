@@ -1,5 +1,6 @@
 id: 2024-unsupervised-discrete-representations-of-american-sign
 title: Unsupervised Discrete Representations of American Sign Language
+summary: Borrows audio compression methods to cut ASL fingerspelling into discrete, more readable tokens, which helps on later tasks.
 authors:
 - Artem Abzaliev
 - Rada Mihalcea
@@ -7,6 +8,7 @@ year: 2024
 venue: EMNLP
 category: representation-learning
 tags:
+- fingerspelling
 - discrete-tokens
 sign_languages:
 - american
@@ -19,5 +21,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.emnlp-main.1104/
+  tags: page

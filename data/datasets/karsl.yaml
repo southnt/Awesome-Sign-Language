@@ -1,0 +1,23 @@
+id: karsl
+name: KArSL
+year: 2021
+category: isolated
+tags:
+- rgb-video
+- depth
+- pose
+sign_languages:
+- arabic
+size: 75,300 samples
+vocabulary: 502 signs
+signers: '3'
+access: open
+links:
+  doi: 10.1145/3423420
+  project: https://hamzah-luqman.github.io/KArSL
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://hamzah-luqman.github.io/KArSL
+  tags: page
