@@ -97,8 +97,10 @@
     $("[data-options=venue]").prepend(el("p", { className: "hint" }, "Bold: this project's own short list of major venues, not a ranking. An event counts under the conference that hosts it."));
     options("year", [{ name: "Published or held in", values: Object.keys(years).sort().reverse().map((y) => ({ id: y, name: y })) }], years);
     options("tag", meta.facets, tags);
-    form.major.closest("label").hidden = !Object.keys(venues).length;
-    form.code.closest("label").hidden = !all.some((e) => e.links?.code);
+    // A toggle that does not apply to this kind is disabled as well as hidden, so it cannot filter out of sight.
+    const toggle = (box, on) => { box.closest("label").hidden = !on; box.disabled = !on; };
+    toggle(form.major, Object.keys(venues).length > 0);
+    toggle(form.code, all.some((e) => e.links?.code));
     for (const b of $$("[data-kind]")) b.setAttribute("aria-pressed", String(b.dataset.kind === state.kind));
   }
   const by = (e) => e.kind === "papers" ? [el("span", { className: isMajor(e) ? "where major" : "where", title: isMajor(e) ? "On this project's list of major venues" : null }, `${e.venue} ${e.year}`), (e.authors || []).slice(0, 3).join(", ") + ((e.authors || []).length > 3 ? ", et al." : "")]
