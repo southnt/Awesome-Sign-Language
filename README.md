@@ -11,9 +11,9 @@ Work on sign language is spread over computer vision, language processing, speec
 On the website you can:
 
 - filter papers by category, venue, year, sign language and tag
-- see upcoming deadlines for workshops and conferences, and subscribe to them in your calendar
+- see upcoming deadlines for workshops and conferences
 - compare datasets by size, vocabulary, signers and licence
-- download everything as JSON, or follow new papers in a feed reader
+- save entries to read later
 
 ## Browse on GitHub
 

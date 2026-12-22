@@ -8,7 +8,7 @@ a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--due);outline-offset:2px;border-radius:2px}
 .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem;z-index:9}
-.top,main,footer{max-width:76rem;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+.top,main{max-width:76rem;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
 .top{display:flex;flex-wrap:wrap;gap:.25rem 2rem;align-items:baseline;padding-top:1.25rem;padding-bottom:1rem}
 .brand{font-weight:750;font-size:1.2rem;color:var(--ink);text-decoration:none;margin-right:auto}
 nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
@@ -106,7 +106,7 @@ td.links a{display:inline-block}td{font-size:1rem}td:nth-child(3){max-width:18re
 .rows{list-style:none;padding:0;margin:0}.rows li{padding:0 0 1rem}.rows a{font-weight:600}
 .ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.5rem 3rem}.ways h2{margin-top:.5rem}
 .defs{margin:0}.defs div{display:grid;grid-template-columns:18rem minmax(0,1fr);gap:.2rem 2rem;padding:.7rem 0;border-top:1px solid var(--line)}.defs dt{font-weight:600}.defs dd{margin:0}
-footer{margin-top:4rem;padding-top:1.25rem;padding-bottom:2.5rem;color:var(--soft)}
+main{padding-bottom:4rem}
 
 @media (max-width:52rem){
 .split,.group,.events li[data-scope-item],.defs div{grid-template-columns:minmax(0,1fr)}
@@ -123,8 +123,8 @@ td:empty{display:none}td[data-h]:not(.links)::before{content:attr(data-h) ": ";c
 .panes{display:none}.phone{display:none}
 .bench .top{max-width:none}
 .bench main{max-width:none;padding:0}
-.bench footer{max-width:none;margin-top:0;border-top:1px solid var(--line);padding-top:.75rem;padding-bottom:.75rem;font-size:.95rem}.bench footer p{margin:0}
-.cols{--l:min(var(--wl,17.5rem),28vw);--r:min(var(--wr,24rem),48vw);display:grid;grid-template-columns:var(--l) 1.25rem minmax(0,1fr) 1.25rem var(--r);height:calc(100dvh - 7.4rem);min-height:30rem;border-top:1px solid var(--line)}
+@media (min-width:52.01rem){body.bench{height:100dvh;min-height:34rem}body.bench,.bench main{display:flex;flex-direction:column}.bench main{width:100%;flex:1;min-height:0}.bench .cols{flex:1;min-height:0}.bench .top{width:100%}}
+.cols{--l:min(var(--wl,17.5rem),28vw);--r:min(var(--wr,24rem),48vw);display:grid;grid-template-columns:var(--l) 1.25rem minmax(0,1fr) 1.25rem var(--r);border-top:1px solid var(--line)}
 .cols.no-left{--l:0rem}.cols.no-right{--r:0rem}
 .no-left .left,.no-right .right{visibility:hidden}
 .col{display:flex;flex-direction:column;min-height:0;min-width:0;overflow:hidden}
@@ -199,7 +199,7 @@ button.chip:hover{border-color:var(--link);color:var(--link)}
 }
 @media (max-width:62rem){
 .panes{display:flex;margin:0 clamp(1rem,4vw,2.5rem) .75rem}.panes button{flex:1}
-.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr);height:calc(100dvh - 10.5rem)}
+.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .gutter{display:none}.no-left .left,.no-right .right{visibility:visible}
 .cols[data-pane=mid] .left,.cols[data-pane=left] .mid{display:none}
 }
