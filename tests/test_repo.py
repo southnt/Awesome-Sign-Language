@@ -130,6 +130,18 @@ class Output(unittest.TestCase):
     def test_markdown_is_escaped(self):
         self.assertEqual(build.md("a|b [c](d) <i>"), "a\\|b \\[c\\](d) &lt;i&gt;")
 
+    def test_links_to_other_sites_open_in_a_new_tab(self):
+        page = '<a class="b" href="https://arxiv.org/abs/1">x</a> <a href="papers.html">y</a> <a href="#z">z</a>'
+        out = build.new_tab(page)
+        self.assertEqual(out.count('target="_blank" rel="noopener"'), 1)
+        self.assertIn('class="b" href="https://arxiv.org', out)
+        self.assertTrue(out.endswith(page.split("x</a> ")[1]))
+
+    def test_every_category_has_a_colour(self):
+        tax = load()["taxonomy"]["categories"]
+        for c in ("papers", "datasets", "events"):
+            self.assertEqual({x["id"] for x in tax[c]} - set(build.HUE), set(), "give the new category a colour in HUE, scripts/build.py")
+
     def test_deadlines_disappear_once_passed(self):
         ev = [{"id": "x", "name": "X", "deadlines": [{"label": "Paper submission", "date": "2030-01-01"}, {"label": "Notification", "date": "2030-02-01"}]}]
         self.assertEqual(len(build.upcoming_deadlines(ev, "2030-01-01")), 1)

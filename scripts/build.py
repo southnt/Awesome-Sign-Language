@@ -10,6 +10,7 @@ import argparse
 import datetime as dt
 import hashlib
 import json
+import re
 import shutil
 from collections import Counter
 
@@ -19,6 +20,14 @@ from markupsafe import Markup
 from common import COLLECTIONS, ROOT, load, main_url, read_yaml, today, urls_of, venue_ids
 
 LABEL = {"paper": "Paper", "doi": "DOI", "arxiv": "arXiv", "code": "Code", "project": "Page", "download": "Download", "website": "Website"}
+# Six hues: neighbours on the category bar stay apart for colour-blind readers. A new category falls back to "people".
+HUE = {
+    "isolated-recognition": "recognition", "continuous-recognition": "recognition", "recognition-other": "recognition",
+    "translation": "translation", "production": "production", "retrieval-segmentation": "learning", "representation-learning": "learning",
+    "dataset-benchmark": "data", "survey": "people", "linguistics": "people", "community-ethics": "people",
+    "isolated": "recognition", "continuous": "translation", "fingerspelling": "production", "lexicon-corpus": "learning", "motion-production": "data",
+    "conference": "recognition", "workshop": "translation", "shared-task": "production",
+}
 PAGES = [("explore", "Explore"), ("timeline", "Timeline"), ("papers", "Papers"), ("datasets", "Datasets"), ("events", "Events"), ("tools", "Tools and community"), ("contribute", "Contribute")]
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
@@ -52,6 +61,11 @@ def date_range(e: dict) -> str:
     if (a.year, a.month) == (b.year, b.month):
         return f"{a.day} to {nice_date(f)}"
     return f"{a.day} {MONTHS[a.month - 1]}{'' if a.year == b.year else ' ' + str(a.year)} to {nice_date(f)}"
+
+
+def new_tab(page: str) -> str:
+    """Links that leave the site open in a new tab; #newtab says so to screen readers."""
+    return re.sub(r'<a (?=[^>]*\bhref="https?://)', '<a target="_blank" rel="noopener" aria-describedby="newtab" ', page)
 
 
 def authors(e: dict, n: int = 4) -> str:
@@ -170,6 +184,9 @@ def main() -> None:
         db[c].sort(key=lambda x: x["name"].lower())
 
     by_id = {e["id"]: e for e in db["events"]}
+    hue = lambda c: HUE.get(c, "people")  # noqa: E731
+    ahead = upcoming_deadlines(db["events"], now)
+    first_due = {d["event"]["id"]: d for d in reversed(ahead)}
     ctx = {
         "cfg": cfg, "db": db, "tax": tax, "now": now, "base": base, "repo_url": repo_url, "pages": PAGES, "label": LABEL,
         "cat": {c: {x["id"]: x for x in tax["categories"][c]} for c in COLLECTIONS},
@@ -180,17 +197,17 @@ def main() -> None:
         "tag_count": {c: Counter(t for e in db[c] for t in e.get("tags", [])) for c in COLLECTIONS},
         "lang_count": {c: Counter(s for e in db[c] for s in e.get("sign_languages", [])) for c in COLLECTIONS},
         "verified": {c: sum(e["verification"]["status"] == "verified" for e in db[c]) for c in COLLECTIONS},
-        "deadlines": upcoming_deadlines(db["events"], now), "timeline": timeline(db["events"], now),
+        "hue": hue, "due": first_due, "deadlines": ahead, "timeline": timeline(db["events"], now),
         "upcoming": [e for e in db["events"] if last_day(e, by_id) >= now],
         "past": [e for e in db["events"] if last_day(e, by_id) < now][::-1],
         "latest": db["papers"][: cfg["latest_papers"]],
         "explore": {
-            "tax": {c: [{k: x[k] for k in ("id", "name", "short")} for x in tax["categories"][c]] for c in ("papers", "datasets", "events")},
+            "tax": {c: [{**{k: x[k] for k in ("id", "name", "short")}, "hue": hue(x["id"])} for x in tax["categories"][c]] for c in ("papers", "datasets", "events")},
             "facets": [{"name": f["name"], "values": [{"id": v["id"], "name": v["name"]} for v in f["values"]]} for f in tax["tags"]],
             "venues": [{"name": f["name"], "values": [{"id": v["id"], "name": v["name"], "major": bool(v.get("major"))} for v in tax["venues"] if v["field"] == f["id"]]} for f in tax["venue_fields"]] + [{"name": "Everything else", "values": [{"id": "other", "name": "Other venues", "major": False}]}],
             "langs": {s["id"]: [s["abbr"], s["name"]] for s in tax["sign_languages"]},
             "sources": {s["id"]: [s["name"], s["url"]] for s in db["sources"]},
-            "deadlines": [{**{k: v for k, v in d.items() if k != "event"}, "id": d["event"]["id"]} for d in upcoming_deadlines(db["events"], now)],
+            "deadlines": [{**{k: v for k, v in d.items() if k != "event"}, "id": d["event"]["id"]} for d in ahead],
             "undated": [e["id"] for e in db["events"] if last_day(e, by_id) >= now and not any(is_submission(d) for d in e["deadlines"])],
             "edit": f"{repo_url}/edit/{cfg['branch']}/data/",
         },
@@ -200,7 +217,7 @@ def main() -> None:
     def env(folder, html):
         e = Environment(loader=FileSystemLoader(ROOT / folder), undefined=StrictUndefined, trim_blocks=True, lstrip_blocks=True, autoescape=select_autoescape(default=html, default_for_string=html))
         e.filters.update(md=md, md_url=md_url, nice_date=nice_date, authors=authors)
-        e.globals.update(urls_of=urls_of, main_url=main_url, date_range=date_range, raw=Markup)
+        e.globals.update(days_to=lambda iso: (dt.date.fromisoformat(iso) - dt.date.fromisoformat(now)).days, urls_of=urls_of, main_url=main_url, date_range=date_range, raw=Markup)
         return e
 
     docs = env("templates", False)
@@ -223,7 +240,7 @@ def main() -> None:
     html = env("site/templates", True)
     html.globals["v"] = hashlib.sha256(b"".join(f.read_bytes() for f in stamped)).hexdigest()[:10]
     for page, title in PAGES:
-        (out / f"{page}.html").write_text(html.get_template(f"{page}.html").render(ctx, page=page, page_title=title), encoding="utf-8")
+        (out / f"{page}.html").write_text(new_tab(html.get_template(f"{page}.html").render(ctx, page=page, page_title=title)), encoding="utf-8")
     home = cfg["home"]
     if home not in ("explore", "timeline"):
         raise SystemExit("site.yaml: home must be explore or timeline")

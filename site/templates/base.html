@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ cfg.title if page == cfg.home else page_title ~ ' | ' ~ cfg.title }}</title>
 <meta name="description" content="{{ cfg.tagline }}">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#151938" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#1a1f50">
 <link rel="icon" href="static/icons/favicon.ico" sizes="32x32">
 <link rel="icon" href="static/icons/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="static/icons/apple-touch-icon.png">
@@ -17,16 +16,20 @@
 </head>
 <body{% block body %}{% endblock %}>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top">
-  <a class="brand" href="index.html"><img src="static/icons/favicon.svg" alt="" width="28" height="28">{{ cfg.title }}</a>
-  <nav aria-label="Main">
-  {% for p, t in pages %}
-    <a href="{{ p }}.html"{{ raw(' aria-current="page"') if p == page }}>{{ t }}</a>
-  {% endfor %}
-  </nav>
+<header class="mast">
+  <div class="top">
+    <a class="brand" href="index.html"><img src="static/icons/favicon.svg" alt="" width="32" height="32">{{ cfg.title }}</a>
+    <nav aria-label="Main">
+    {% for p, t in pages %}
+      <a href="{{ p }}.html"{{ raw(' aria-current="page"') if p == page }}>{{ t if p != "tools" else raw("Tools<span> and community</span>") }}</a>
+    {% endfor %}
+    </nav>
+  </div>
+  {% block mast %}{% endblock %}
 </header>
 <main id="main">
 {% block main %}{% endblock %}
 </main>
+<span id="newtab" hidden>opens in a new tab</span>
 </body>
 </html>

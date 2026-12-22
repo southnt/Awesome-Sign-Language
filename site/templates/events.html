@@ -1,30 +1,50 @@
 {% extends "base.html" %}
 {% import "_macros.html" as m with context %}
-{% block main %}
-<h1>Events</h1>
-<p class="lede">Dates come from each event’s official site, with the day they were read. Sites change, so confirm there before you plan.</p>
-<div class="switch" data-scope role="group" aria-label="Which events"><button type="button" aria-pressed="true" value="">All</button><button type="button" aria-pressed="false" value="sign-language">Sign language only</button></div>
-<h2>Upcoming</h2>
-<ol class="events">
-{% for e in upcoming %}
-<li id="{{ e.id }}" data-scope-item="{{ e.scope }}">
-  <div class="when">{{ date_range(e) }}{% if e.location is defined %}<br><span>{{ e.location }}</span>{% endif %}</div>
+{% macro event(e, open) %}
+{% set d = due[e.id] if open else none %}
+{% set gone = e.deadlines|selectattr('date', 'lt', now)|list %}
+{% set ahead = e.deadlines|rejectattr('date', 'lt', now)|list %}
+<li class="ev" id="{{ e.id }}" data-scope-item="{{ e.scope }}">
+  {% if d %}{% set n = days_to(d.date) %}<p class="count{{ ' soon' if n <= 30 and not d.tentative|default(false) }}{{ ' maybe' if d.tentative|default(false) }}" data-count="{{ d.date }}"{% if d.time is defined and d.timezone|default("") in ("AoE", "UTC") %} data-time="{{ d.time }}" data-zone="{{ d.timezone }}"{% endif %}><b>{{ n }}</b><span>{{ 'day' if n == 1 else 'days' }}</span></p>
+  {% else %}<p class="count date"><b>{{ e.start[8:]|int if e.start is defined else 'TBA' }}</b>{% if e.start is defined %}<span>{{ (e.start|nice_date).split(' ')[1:]|join(' ') }}</span>{% endif %}</p>{% endif %}
   <div>
     <h3><a href="{{ e.website }}">{{ e.name }}</a></h3>
     <p class="by">{{ e.full_name }}</p>
-    <ul class="chips"><li class="cat">{{ cat.events[e.category].short }}</li>{% if e.scope == 'sign-language' %}<li class="lang">Sign language</li>{% endif %}</ul>
-    {% if e.deadlines %}
-    <dl class="dls">{% for d in e.deadlines %}<div data-date="{{ d.date }}"{{ raw(' class="gone"') if d.date < now }}><dt>{{ d.label }}</dt><dd>{{ d.date|nice_date }}{{ ' ' ~ d.time if d.time is defined }}{{ ' ' ~ d.timezone if d.timezone is defined }} <span data-left></span></dd></div>{% endfor %}</dl>
-    {% else %}<p class="none">No deadlines published when we looked.</p>{% endif %}
+    <p class="place">{{ date_range(e) }}{% if e.location is defined %}, {{ e.location }}{% endif %}</p>
+    <ul class="chips"><li class="cat h-{{ hue(e.category) }}">{{ cat.events[e.category].short }}</li>{% if e.scope == 'sign-language' %}<li class="lang">Sign language</li>{% endif %}</ul>
+  </div>
+  <div class="when">
+    {% if ahead %}<dl class="dls">{% for x in ahead %}<div data-date="{{ x.date }}"><dt>{{ x.label }}</dt><dd>{{ x.date|nice_date }}{{ ' ' ~ x.time if x.time is defined }}{{ ' ' ~ x.timezone if x.timezone is defined }}</dd></div>{% endfor %}</dl>
+    {% elif not gone %}<p class="none">No deadlines published when we looked.</p>{% endif %}
+    {% if gone %}<details class="gone"><summary>{{ gone|length }} earlier {{ 'date' if gone|length == 1 else 'dates' }}</summary><dl class="dls">{% for x in gone %}<div><dt>{{ x.label }}</dt><dd>{{ x.date|nice_date }}</dd></div>{% endfor %}</dl></details>{% endif %}
     <p class="note">Read on {{ e.verification.checked|nice_date }}.{{ ' ' ~ e.verification.note if e.verification.note is defined }}</p>
   </div>
 </li>
+{% endmacro %}
+{% block mast %}
+<div class="intro"><h1>Events</h1>
+<p class="lede">Dates come from each event’s official site, with the day they were read. Sites change, so confirm there before you plan.</p>
+<div class="switch" data-scope role="group" aria-label="Which events"><button type="button" aria-pressed="true" value="">All events</button><button type="button" aria-pressed="false" value="sign-language">Sign language only</button></div></div>
+{% endblock %}
+{% block main %}
+{% set by_id = {} %}
+{% for e in upcoming %}{% set _ = by_id.update({e.id: e}) %}{% endfor %}
+<h2>Open for submission</h2>
+<ol class="events">
+{% for d in deadlines if due[d.event.id] is sameas d and d.event.id in by_id %}
+{{ event(d.event, true) }}
+{% endfor %}
+</ol>
+<h2>Coming up</h2>
+<ol class="events">
+{% for e in upcoming if e.id not in due %}
+{{ event(e, false) }}
 {% endfor %}
 </ol>
 <h2>Past</h2>
 <ol class="events past">
 {% for e in past %}
-<li id="{{ e.id }}" data-scope-item="{{ e.scope }}"><div class="when">{{ date_range(e) if e.start is defined or e.dates_text is defined else e.year }}</div><div><h3><a href="{{ e.website }}">{{ e.name }}</a></h3><p class="by">{{ e.full_name }}</p></div></li>
+<li class="ev" id="{{ e.id }}" data-scope-item="{{ e.scope }}"><p class="when">{{ date_range(e) if e.start is defined or e.dates_text is defined else e.year }}</p><div><h3><a href="{{ e.website }}">{{ e.name }}</a></h3><p class="by">{{ e.full_name }}</p></div></li>
 {% endfor %}
 </ol>
 {% endblock %}

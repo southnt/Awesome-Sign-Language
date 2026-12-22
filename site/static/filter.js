@@ -7,6 +7,12 @@
       year: +el.dataset.year, ok: el.dataset.ok === "1", major: el.dataset.major === "1", code: el.dataset.code === "1", text: fold(el.dataset.text + " " + el.dataset.lang),
     }));
     const out = form.querySelector("[data-result]"), reset = form.querySelector("[type=reset]");
+    const panel = form.querySelector("[data-tagpanel]"), opener = form.querySelector("[data-tagbutton]");
+    const tags = (open) => { panel.hidden = !open; opener.setAttribute("aria-expanded", String(open)); };
+    opener.onclick = () => tags(panel.hidden);
+    // The category bar and the select are the same choice.
+    const segs = [...document.querySelectorAll("[data-rail] [data-cat]")];
+    for (const s of segs) s.addEventListener("click", (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); const c = form.elements.cat; c.value = c.value === s.dataset.cat ? "" : s.dataset.cat; apply(true); });
     const empty = document.querySelector("[data-empty]"), tagCount = form.querySelector("[data-tagcount]");
 
     function fold(s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
@@ -18,17 +24,17 @@
         else if (params.has(el.name)) el.value = params.get(el.name);
         if (el.tagName === "SELECT" && el.selectedIndex < 0) el.selectedIndex = 0;
       }
-      if (params.has("tag")) form.querySelector("details").open = true;
+      if (params.has("tag")) tags(true);
     }
 
     function apply(updateUrl) {
       const f = new FormData(form);
       const words = fold(f.get("q") || "").split(/\s+/).filter(Boolean);
-      const cat = f.get("cat"), lang = f.get("lang"), year = +f.get("year"), ok = f.has("ok"), major = f.has("major"), code = f.has("code"), tags = f.getAll("tag");
+      const cat = f.get("cat"), lang = f.get("lang"), year = +f.get("year"), ok = f.has("ok"), major = f.has("major"), code = f.has("code"), picked = f.getAll("tag");
       let n = 0;
       for (const i of items) {
         const show = (!cat || i.cat === cat) && (!lang || i.lang.includes(lang)) && (!year || i.year >= year) &&
-          (!ok || i.ok) && (!major || i.major) && (!code || i.code) && tags.every((t) => i.tags.includes(t)) && words.every((w) => i.text.includes(w));
+          (!ok || i.ok) && (!major || i.major) && (!code || i.code) && picked.every((t) => i.tags.includes(t)) && words.every((w) => i.text.includes(w));
         i.el.hidden = !show;
         n += show;
       }
@@ -36,7 +42,8 @@
       out.textContent = active.length ? `${n} of ${items.length} ${form.dataset.noun}` : `${items.length} ${form.dataset.noun}`;
       reset.hidden = !active.length;
       empty.hidden = n > 0;
-      tagCount.textContent = tags.length ? `(${tags.length} chosen, entries must have all)` : "";
+      tagCount.textContent = picked.length || "";
+      for (const s of segs) s.setAttribute("aria-current", String(s.dataset.cat === cat));
       if (updateUrl) {
         const q = new URLSearchParams(active).toString();
         try { history.replaceState(null, "", q ? "?" + q : location.pathname); } catch { /* embedded page */ }
@@ -52,10 +59,11 @@
 
   // Days left. A deadline without a stated time zone is counted by its calendar date.
   const now = new Date(), today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
-  for (const el of document.querySelectorAll("[data-date]")) {
-    const days = Math.round((Date.parse(el.dataset.date) - today) / 864e5);
-    el.classList.toggle("gone", days < 0);
-    if (days >= 0 && days <= 60) el.querySelector("[data-left]").textContent = days === 0 ? "today" : days === 1 ? "1 day left" : `${days} days left`;
+  for (const el of document.querySelectorAll("[data-count]")) {
+    const { count, time, zone } = el.dataset;
+    const days = time ? Math.floor((Date.parse(`${count}T${time}:00Z`) + (zone === "AoE" ? 432e5 : 0) - now) / 864e5) : Math.round((Date.parse(count) - today) / 864e5);
+    el.querySelector("b").textContent = days < 0 ? "Past" : days || "Today";
+    el.querySelector("span").textContent = days <= 0 ? "" : days === 1 ? "day" : "days";
   }
 
   const scope = document.querySelector("[data-scope]");

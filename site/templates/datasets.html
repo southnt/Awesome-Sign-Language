@@ -1,20 +1,24 @@
 {% extends "base.html" %}
 {% import "_macros.html" as m with context %}
+{% macro cell(name, value) %}<td data-h="{{ name }}"{{ raw(' class="none"') if not value }}>{{ value or raw('<span aria-label="not stated">–</span>') }}</td>{% endmacro %}
+{% block mast %}
+<div class="intro"><h1>Datasets</h1>
+<p class="lede">Sizes are as the dataset’s own page or paper gives them where checked. Read the licence there before you download or train.</p></div>
+{{ m.rail('datasets', tax, count, db.datasets|length) }}
+{% endblock %}
 {% block main %}
-<h1>Datasets</h1>
-<p class="lede">Sizes are as the dataset’s own page or paper gives them where checked. Read the licence on the dataset page before you download or train.</p>
-{{ m.filters('datasets', 'datasets', db.datasets|length, tax, count, tag_count, lang_count, db.datasets|map(attribute='year')|unique|list, 'Name or sign language') }}
+{{ m.filters('datasets', 'datasets', db.datasets|length, tax, count, tag_count, lang_count, db.datasets|map(attribute='year')|unique|list, 'Search name, sign language') }}
 <div class="table"><table>
-<thead><tr><th scope="col">Dataset</th><th scope="col">Sign language</th><th scope="col">Size</th><th scope="col">Vocabulary</th><th scope="col">Signers</th><th scope="col">Links</th></tr></thead>
+<thead><tr><th scope="col">Dataset</th><th scope="col">Sign language</th><th scope="col">Size</th><th scope="col">Vocabulary</th><th scope="col">Signers</th><th scope="col">Licence</th></tr></thead>
 <tbody>
 {% for d in db.datasets %}
 <tr id="{{ d.id }}" {{ m.data(d, d.name ~ ' ' ~ d.sign_languages|map('string')|join(' ') ~ ' ' ~ d.year) }}>
-  <th scope="row">{{ d.name }} <span class="yr">{{ d.year }}</span>{{ m.chips({'category': d.category, 'tags': d.tags|default([])}, cat.datasets, tag, lang) }}</th>
-  <td data-h="Sign language">{% for s in d.sign_languages %}{{ lang[s].name }}{{ ', ' if not loop.last }}{% endfor %}</td>
-  <td data-h="Size">{{ d.size|default('') }}</td>
-  <td data-h="Vocabulary">{{ d.vocabulary|default('') }}</td>
-  <td data-h="Signers">{{ d.signers|default('') }}</td>
-  <td data-h="Links" class="links">{{ m.links(d, label) }}{{ m.status(d) }}{% if d.license is defined %}<span class="lic">{{ d.license }}</span>{% endif %}</td>
+  <th scope="row"><a href="{{ main_url(d) }}">{{ d.name }}</a> <span class="yr">{{ d.year }}</span>{{ m.chips({'category': d.category, 'tags': d.tags|default([])}, cat.datasets, tag, lang) }}<p class="links">{{ m.links(d, label) }}{{ m.status(d) }}</p></th>
+  <td data-h="Sign language">{% for s in d.sign_languages %}{{ lang[s].name }}{{ ', ' if not loop.last }}{% else %}<span aria-label="not stated">–</span>{% endfor %}</td>
+  {{ cell('Size', d.size|default('')) }}
+  {{ cell('Vocabulary', d.vocabulary|default('')) }}
+  {{ cell('Signers', d.signers|default('')) }}
+  {{ cell('Licence', d.license|default('')) }}
 </tr>
 {% endfor %}
 </tbody></table></div>

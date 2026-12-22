@@ -1,6 +1,6 @@
 {% macro chips(e, cats, tag, lang) %}
 <ul class="chips">
-  <li class="cat">{{ cats[e.category].short }}</li>
+  <li class="cat h-{{ hue(e.category) }}" title="{{ cats[e.category].name }}">{{ cats[e.category].short }}</li>
   {% for s in e.sign_languages|default([]) %}<li class="lang" title="{{ lang[s].name }}">{{ lang[s].abbr }}</li>{% endfor %}
   {% for t in e.tags|default([]) %}<li>{{ tag[t].name }}</li>{% endfor %}
 </ul>
@@ -8,9 +8,9 @@
 
 {% macro status(e) %}
 {% set v = e.verification %}
-{% if v.status == 'verified' %}<span class="ok" title="Compared with the official page on {{ v.checked|nice_date }}">✓ checked</span>
-{% elif v.status == 'partial' %}<span class="part" title="{{ v.note|default('Some fields could not be confirmed') }}">partly checked</span>
-{% else %}<span class="todo" title="Imported from another list, not checked yet">not checked yet</span>{% endif %}
+{% if v.status == 'verified' %}<span class="ok" title="Compared with the official page on {{ v.checked|nice_date }}">Checked</span>
+{% elif v.status == 'partial' %}<span class="part" title="{{ v.note|default('Some fields could not be confirmed') }}">Partly checked</span>
+{% else %}<span class="todo" title="Imported from another list, not checked yet">Not checked yet</span>{% endif %}
 {% endmacro %}
 
 {% macro links(e, label, skip='') %}
@@ -19,24 +19,43 @@
 
 {% macro data(e, title) %}data-item data-cat="{{ e.category }}" data-tags="{{ e.tags|default([])|join(' ') }}" data-lang="{{ e.sign_languages|default([])|join(' ') }}" data-year="{{ e.year|default('') }}" data-major="{{ '1' if e.venue_id|default('') in major else '0' }}" data-code="{{ '1' if e.links|default({}) and e.links.code|default('') else '0' }}" data-ok="{{ '1' if e.verification.status == 'verified' else '0' }}" data-text="{{ title|lower }}"{% endmacro %}
 
+{# Every category as wide as its share of the entries: a filter and a picture of the field at once. #}
+{% macro rail(col, tax, count, total) %}
+<div class="rail" role="group" aria-label="Category" data-rail>
+  <a class="seg all" href="{{ col }}.html" data-cat="" aria-current="true"><i></i><b>All</b><small>{{ total }}</small></a>
+  {% for c in tax.categories[col] if count[col].category[c.id] %}<a class="seg h-{{ hue(c.id) }}" style="--n:{{ count[col].category[c.id] }}" href="{{ col }}.html?cat={{ c.id }}" data-cat="{{ c.id }}" title="{{ c.name }}"><i></i><b>{{ c.short }}</b><small>{{ count[col].category[c.id] }}</small></a>
+  {% endfor %}
+</div>
+{% endmacro %}
+
+{% macro paper(p, attrs, h, cat, tag, lang, label=none, n=5) %}
+<li class="row"{{ attrs }}>
+  <p class="where{{ ' major' if p.venue_id|default('') in major }}"><b>{{ p.venue }}</b> <span>{{ p.year }}</span></p>
+  <{{ h }}><a href="{{ main_url(p) }}">{{ p.title }}</a></{{ h }}>
+  <p class="by">{{ p|authors(n) }}</p>
+  {{ chips(p, cat.papers, tag, lang) }}
+  {% if label %}<p class="links">{{ links(p, label) }}{{ status(p) }}</p>{% endif %}
+</li>
+{% endmacro %}
+
 {% macro filters(col, noun, total, tax, count, tag_count, lang_count, years=[], placeholder='') %}
 <form class="filters" data-filters data-noun="{{ noun }}" role="search" aria-label="Filter {{ noun }}">
-  <label class="wide">Search <input type="search" name="q" placeholder="{{ placeholder }}" autocomplete="off"></label>
-  <label>Category <select name="cat"><option value="">All categories</option>
+  <div class="controls">
+  <input type="search" name="q" aria-label="Search" placeholder="{{ placeholder }}" autocomplete="off">
+  <select name="cat" aria-label="Category"><option value="">All categories</option>
     {% for c in tax.categories[col] if count[col].category[c.id] %}<option value="{{ c.id }}">{{ c.name }} ({{ count[col].category[c.id] }})</option>{% endfor %}
-  </select></label>
+  </select>
   {% if lang_count[col] %}
-  <label>Sign language <select name="lang"><option value="">All sign languages</option>
+  <select name="lang" aria-label="Sign language"><option value="">All sign languages</option>
     {% for s in tax.sign_languages if lang_count[col][s.id] %}<option value="{{ s.id }}">{{ s.name }} ({{ lang_count[col][s.id] }})</option>{% endfor %}
-  </select></label>
+  </select>
   {% endif %}
   {% if years %}
-  <label>From year <select name="year"><option value="">Any year</option>{% for y in years %}<option>{{ y }}</option>{% endfor %}</select></label>
+  <select name="year" aria-label="From year"><option value="">Any year</option>{% for y in years %}<option value="{{ y }}">From {{ y }}</option>{% endfor %}</select>
   {% endif %}
-  {% if col == 'papers' %}<label class="check"><input type="checkbox" name="major" value="1"> Major venues</label><label class="check"><input type="checkbox" name="code" value="1"> Has code</label>{% endif %}
-
-  <label class="check"><input type="checkbox" name="ok" value="1"> Checked</label>
-  <details class="tags"><summary>Tags <span data-tagcount></span></summary>
+  <button type="button" class="drop" data-tagbutton aria-expanded="false" aria-controls="tagpanel">Tags <span data-tagcount></span></button>
+  </div>
+  <div class="tags" id="tagpanel" data-tagpanel hidden>
     {% for f in tax.tags %}
     {% if f['values']|selectattr('id', 'in', tag_count[col])|list %}
     <fieldset><legend>{{ f.name }}</legend>
@@ -44,8 +63,13 @@
     </fieldset>
     {% endif %}
     {% endfor %}
-  </details>
-  <p class="result"><output data-result>{{ total }} {{ noun }}</output> <button type="reset" hidden>Clear filters</button></p>
+  </div>
+  <div class="toggles">
+    <output data-result aria-live="polite">{{ total }} {{ noun }}</output>
+    {% if col == 'papers' %}<label class="pill" title="This project's own short list, in data/taxonomy.yaml. Not a ranking."><input type="checkbox" name="major" value="1"><span>Major venues</span></label><label class="pill"><input type="checkbox" name="code" value="1"><span>Has code</span></label>{% endif %}
+    <label class="pill" title="Entries whose details were compared with the official page"><input type="checkbox" name="ok" value="1"><span>Checked</span></label>
+    <button type="reset" class="text" hidden>Clear all</button>
+  </div>
 </form>
-<p class="empty" data-empty hidden>Nothing matches these filters. Remove one, or <a href="contribute.html">suggest what is missing</a>.</p>
+<p class="empty" data-empty hidden><strong>Nothing matches all of these filters.</strong> Remove one, or <a href="contribute.html">suggest what is missing</a>.</p>
 {% endmacro %}

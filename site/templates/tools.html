@@ -1,18 +1,24 @@
 {% extends "base.html" %}
 {% import "_macros.html" as m with context %}
+{% block mast %}
+<div class="intro"><h1>Tools and community</h1>
+<p class="lede">Software for working with signing, and the people and organisations around it.</p></div>
+<div class="jump" role="navigation" aria-label="On this page">
+{% for col in ('resources', 'tools') %}{% for c in tax.categories[col] if count[col].category[c.id] and c.id != 'list' %}<a href="#{{ col }}-{{ c.id }}">{{ c.name }} <small>{{ count[col].category[c.id] }}</small></a>
+{% endfor %}{% endfor %}<a href="#lists">Lists we learned from <small>{{ db.sources|length }}</small></a>
+</div>
+{% endblock %}
 {% block main %}
-<h1>Tools and community</h1>
-<p class="lede">Software for working with signing, and the people and organisations around it.</p>
 {% for col in ('resources', 'tools') %}
 {% for c in tax.categories[col] if count[col].category[c.id] and c.id != 'list' %}
-<section class="group"><div><h2>{{ c.name }}</h2><p>{{ c.about }}</p></div>
-<ul class="rows">
+<section class="group" id="{{ col }}-{{ c.id }}"><div><h2>{{ c.name }}</h2><p>{{ c.about }}</p></div>
+<ul class="things">
 {% for t in db[col] if t.category == c.id %}
-<li id="{{ t.id }}"><a href="{{ main_url(t) }}">{{ t.name }}</a>{% if t.license is defined %} <span class="lic">{{ t.license }}</span>{% endif %}<p>{{ t.about }}{% if t.verification.status != 'verified' %} <span class="todo">(not checked yet)</span>{% endif %}</p></li>
+<li id="{{ t.id }}"><h3><a href="{{ main_url(t) }}">{{ t.name }}</a></h3><p>{{ t.about }}</p>{% if t.license is defined or t.verification.status != 'verified' %}<p class="lic">{% if t.license is defined %}<span>{{ t.license }}</span>{% endif %}{% if t.verification.status != 'verified' %}<span>Not checked yet</span>{% endif %}</p>{% endif %}</li>
 {% endfor %}
 </ul></section>
 {% endfor %}
 {% endfor %}
-<section class="group"><div><h2>Lists we learned from</h2><p>The first data came from these. Thank you to their maintainers.</p></div>
-<ul class="rows">{% for s in db.sources %}<li><a href="{{ s.url }}">{{ s.name }}</a> <span class="lic">Licence: {{ s.license }}</span><p>{{ s.used }}.</p></li>{% endfor %}</ul></section>
+<section class="group" id="lists"><div><h2>Lists we learned from</h2><p>The first data came from these. Thank you to their maintainers.</p></div>
+<ul class="things">{% for s in db.sources %}<li><h3><a href="{{ s.url }}">{{ s.name }}</a></h3><p>{{ s.used }}.</p><p class="lic"><span>Licence: {{ s.license }}</span></p></li>{% endfor %}</ul></section>
 {% endblock %}

@@ -15,6 +15,8 @@
   const el = (tag, props = {}, ...kids) => {
     const n = document.createElement(tag);
     for (const [k, v] of Object.entries(props)) if (v != null && v !== false) k in n && k !== "list" ? (n[k] = v) : n.setAttribute(k, v === true ? "" : v);
+    // Links that leave the site open in a new tab; #newtab says so to screen readers.
+    if (tag === "a" && /^https?:/.test(props.href || "")) { n.target = "_blank"; n.rel = "noopener"; n.setAttribute("aria-describedby", "newtab"); }
     n.append(...kids.flat().filter((x) => x != null && x !== ""));
     return n;
   };
@@ -32,7 +34,7 @@
     db = await r.json();
   } catch {
     $("[data-result]").textContent = "";
-    list.replaceChildren(el("li", { className: "none" }, "The entries did not load. Check your connection, then ", el("button", { type: "button", className: "more", onclick: () => location.reload() }, "Try again")));
+    list.replaceChildren(el("li", { className: "none" }, "The entries did not load. Check your connection, then ", el("button", { type: "button", className: "button second", onclick: () => location.reload() }, "Try again")));
     return;
   }
   const byId = {};
@@ -51,27 +53,33 @@
   const isPast = (d) => { const t = instant(d); return t == null ? daysLeft(d) < 0 : t < Date.now(); };
   const left = (n) => (n <= 0 ? "Today" : n === 1 ? "1 day" : `${n} days`);
   const local = (d) => { const t = instant(d); return t == null ? null : new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }).format(t); };
-  const range = (e) => (!e.start ? e.dates_text || "Dates not announced" : !e.end || e.end === e.start ? nice(e.start) : `${nice(e.start).replace(e.start.slice(0, 4) === e.end.slice(0, 4) ? / \d{4}$/ : /$^/, "")} to ${nice(e.end)}`);
+  const range = (e) => (!e.start ? e.dates_text || "Dates not announced" : !e.end || e.end === e.start ? nice(e.start) : `${e.start.slice(0, 7) === e.end.slice(0, 7) ? +e.start.slice(8) : nice(e.start).replace(e.start.slice(0, 4) === e.end.slice(0, 4) ? / \d{4}$/ : /$^/, "")} to ${nice(e.end)}`);
   const upcoming = () => meta.deadlines.filter((d) => !isPast(d));
   const nextDue = (e) => meta.deadlines.find((d) => d.id === e.id && !isPast(d));
+
+  const count = (d) => { const n = daysLeft(d); return el("b", { className: "count" + (d.tentative ? " maybe" : n <= 30 ? " soon" : "") }, n <= 0 ? "Today" : String(n), n > 0 ? el("small", {}, n === 1 ? "day" : "days") : null); };
 
   // ---- left column
   function drawDue() {
     const only = $("[data-slonly]").checked, box = $("[data-duelist]");
     const rows = upcoming().filter((d) => !only || byId[d.id].scope === "sign-language");
-    const group = (title, some) => some.length ? [el("h2", {}, title), el("ol", { className: "due" }, some.map((d) => {
-      const n = daysLeft(d);
-      return el("li", {}, el("a", { href: "#" + d.id }, el("b", { className: d.tentative ? "tba" : n <= 14 ? "soon" : "" }, left(n)), el("span", {}, el("strong", {}, byId[d.id].name), el("br"), `${d.label}, ${nice(d.date)}`)));
-    }))] : [];
+    const line = (d, cls) => el("li", { className: cls || "" }, el("a", { href: "#" + d.id }, count(d), el("span", {}, el("strong", {}, byId[d.id].name), el("small", {}, d.label), el("small", {}, nice(d.date)))));
+    const group = (title, some, cls) => some.length ? [el("h2", {}, title), el("ol", { className: "due" }, some.map((d) => line(d, cls)))] : [];
     const waiting = meta.undated.map((id) => byId[id]).filter((e) => !only || e.scope === "sign-language");
-    const later = waiting.length ? [el("h2", {}, "Deadline not announced"), el("ol", { className: "due" }, waiting.map((e) => el("li", {}, el("a", { href: "#" + e.id }, el("b", { className: "tba" }, "TBA"), el("span", {}, el("strong", {}, e.name), el("br"), e.start ? range(e) : "Dates to be announced")))))] : [];
-    box.replaceChildren(...group("Next 30 days", rows.filter((d) => daysLeft(d) <= 30)), ...group("Later", rows.filter((d) => daysLeft(d) > 30)), ...(rows.length ? [] : [el("p", {}, "No open deadlines in the list right now.")]), ...later);
+    const later = waiting.length ? [el("h2", {}, "Deadline not announced"), el("ol", { className: "due" }, waiting.map((e) => el("li", {}, el("a", { href: "#" + e.id }, el("b", { className: "count date" }, "TBA"), el("span", {}, el("strong", {}, e.name), el("small", {}, e.start ? range(e) : "Dates to be announced"))))))] : [];
+    const [first, ...rest] = rows;
+    box.replaceChildren(...group("Next deadline", first ? [first] : [], "first"), ...group("In 30 days", rest.filter((d) => daysLeft(d) <= 30)), ...group("Later", rest.filter((d) => daysLeft(d) > 30)), ...(rows.length ? [] : [el("p", {}, "No open deadlines in the list right now.")]), ...later);
   }
   function drawCats() {
     const count = {};
     for (const e of db[state.kind]) count[e.category] = (count[e.category] || 0) + 1;
-    const row = (id, name, n) => el("li", {}, el("button", { type: "button", "aria-pressed": String(form.cat.value === id), onclick: () => { form.cat.value = id; changed(); showPane("mid"); } }, el("span", {}, name), el("small", {}, String(n))));
-    $("[data-cats]").replaceChildren(el("ul", { className: "catlist" }, row("", "All " + state.kind, db[state.kind].length), meta.tax[state.kind].filter((c) => count[c.id]).map((c) => row(c.id, c.name, count[c.id]))));
+    const max = Math.max(...Object.values(count));
+    const row = (id, name, n, hue) => el("li", { className: hue ? "h-" + hue : "" }, el("button", { type: "button", "aria-pressed": String(form.cat.value === id), onclick: () => { form.cat.value = id; changed(); showPane("mid"); } }, el("span", {}, name), el("small", {}, String(n)), hue ? el("i", { style: `width:${(n / max) * 100}%` }) : null));
+    $("[data-cats]").replaceChildren(el("ul", { className: "catlist" }, row("", "All " + state.kind, db[state.kind].length), meta.tax[state.kind].filter((c) => count[c.id]).map((c) => row(c.id, c.name, count[c.id], c.hue))));
+    const seg = (id, short, name, n, hue) => el("button", { type: "button", className: "seg " + (hue ? "h-" + hue : "all"), style: `--n:${n}`, title: hue ? name : null, "aria-label": `${name}, ${n}`, "aria-pressed": String(form.cat.value === id), "data-cat": id, onclick: () => { form.cat.value = form.cat.value === id ? "" : id; changed(); showPane("mid"); $(`[data-rail] [data-cat="${id}"]`).focus(); } }, el("i"), el("b", {}, short), el("small", {}, String(n)));
+    const rail = $("[data-rail]"), at = rail.scrollLeft;
+    rail.replaceChildren(seg("", "All", "All " + state.kind, db[state.kind].length), ...meta.tax[state.kind].filter((c) => count[c.id]).map((c) => seg(c.id, c.short, c.name, count[c.id], c.hue)));
+    rail.scrollLeft = at;
   }
 
   // ---- middle column
@@ -104,15 +112,22 @@
     toggle(form.code, all.some((e) => e.links?.code));
     for (const b of $$("[data-kind]")) b.setAttribute("aria-pressed", String(b.dataset.kind === state.kind));
   }
-  const by = (e) => e.kind === "papers" ? [el("span", { className: isMajor(e) ? "where major" : "where", title: isMajor(e) ? "On this project's list of major venues" : null }, `${e.venue} ${e.year}`), (e.authors || []).slice(0, 3).join(", ") + ((e.authors || []).length > 3 ? ", et al." : "")]
-    : e.kind === "datasets" ? [(e.sign_languages || []).map((s) => meta.langs[s][1]).join(", "), e.size, e.year].filter(Boolean).join(" / ")
-    : [range(e), e.location].filter(Boolean).join(" / ");
+  const by = (e) => e.kind === "papers" ? [(e.authors || []).slice(0, 3).join(", ") + ((e.authors || []).length > 3 ? ", et al." : "")]
+    : e.kind === "datasets" ? [(e.sign_languages || []).map((s) => meta.langs[s][1]).join(", "), e.size, /^\d+$/.test(e.signers || "") ? e.signers + " signers" : e.signers].filter(Boolean).join(", ")
+    : [range(e), e.location].filter(Boolean).join(", ");
+  // The first cell of a row: what people scan for before the title.
+  const where = (e) => {
+    if (e.kind === "papers") return el("p", { className: isMajor(e) ? "where major" : "where", title: isMajor(e) ? "On this project's list of major venues" : null }, el("b", {}, e.venue), " ", el("span", {}, String(e.year)));
+    if (e.kind === "datasets") return el("p", { className: "where" }, el("b", {}, (e.sign_languages || []).length === 1 ? meta.langs[e.sign_languages[0]][0] : e.sign_languages?.length ? `${e.sign_languages.length} languages` : ""), " ", el("span", {}, String(e.year)));
+    const d = nextDue(e);
+    return el("p", { className: "where" }, d ? count(d) : e.start ? el("b", { className: "count date" }, String(+e.start.slice(8)), el("small", {}, nice(e.start).split(" ").slice(1).join(" "))) : el("b", { className: "count date" }, "TBA"));
+  };
   const codeLink = (e) => (e.links?.code ? el("a", { className: "codelink", href: e.links.code, "aria-label": "Code for " + e.label }, "Code") : null);
   const isMajor = (e) => !!venue[e.venue_id]?.major;
   function item(e) {
     const due = e.kind === "events" && nextDue(e);
-    return el("li", { "data-id": e.id }, el("a", { href: "#" + e.id }, e.label), el("div", { className: "acts" }, codeLink(e), saveButton(e)), el("p", { className: "by" }, by(e)),
-      el("ul", { className: "chips" }, el("li", { className: "cat" }, cat[e.kind][e.category].short), due ? el("li", { className: "duechip" }, `${due.label}: ${left(daysLeft(due))}`) : null, e.kind === "papers" ? (e.sign_languages || []).map((s) => el("li", { className: "lang", title: meta.langs[s][1] }, meta.langs[s][0])) : null, (e.tags || []).filter((t) => t !== e.category).map((t) => el("li", {}, tagName[t]))));
+    return el("li", { className: "row", "data-id": e.id }, where(e), el("a", { href: "#" + e.id }, e.label), el("div", { className: "acts" }, codeLink(e), saveButton(e)), el("p", { className: "by" }, by(e)),
+      el("ul", { className: "chips" }, el("li", { className: "cat h-" + cat[e.kind][e.category].hue, title: cat[e.kind][e.category].name }, cat[e.kind][e.category].short), due ? el("li", { className: "duechip" }, `${due.label}, ${nice(due.date)}`) : null, e.kind === "papers" ? (e.sign_languages || []).map((s) => el("li", { className: "lang", title: meta.langs[s][1] }, meta.langs[s][0])) : null, (e.tags || []).filter((t) => t !== e.category).map((t) => el("li", {}, tagName[t]))));
   }
   const today = new Date().toISOString().slice(0, 10);
   const group = (e) => (state.kind !== "events" ? String(e.year) : nextDue(e) ? "Deadline ahead" : e.end >= today || meta.undated.includes(e.id) || (!e.end && e.year > +today.slice(0, 4)) ? "Coming up" : "Past");
@@ -126,14 +141,15 @@
     }
     const active = [...f].filter(([, v]) => v);
     $("[data-result]").textContent = active.length ? `${found.length} of ${db[state.kind].length} ${state.kind}` : `${found.length} ${state.kind}`;
-    $("[type=reset]", form).hidden = $("[data-chosen]").hidden = !active.length;
+    $("[type=reset]", form).hidden = !active.length;
+    $("[data-chosen]").hidden = !(venues.length + years.length + tags.length);
     // What is chosen in the three panels, each with its own way out.
     const chosen = [["venue", venues, (v) => venue[v].name], ["year", years, String], ["tag", tags, (t) => tagName[t]]];
     for (const [name, ids] of chosen) $(`[data-open=${name}] [data-count]`).textContent = ids.length ? ` ${ids.length}` : "";
     $("[data-active]").replaceChildren(...chosen.flatMap(([name, ids, text]) => ids.map((id) => el("button", { type: "button", "aria-label": "Remove filter " + text(id), onclick: () => { $(`[name=${name}][value="${id}"]`).checked = false; changed(); } }, text(id)))));
     let last;
     list.replaceChildren(...found.slice(0, state.shown).flatMap((e) => { const g = group(e), head = g !== last; last = g; return head ? [el("li", { className: "head" }, el("h2", {}, g)), item(e)] : [item(e)]; }));
-    if (!found.length) list.append(el("li", { className: "none" }, el("strong", {}, `No ${state.kind} match all of these filters.`), el("p", {}, el("button", { type: "button", className: "more", onclick: () => form.reset() }, "Clear all filters"), " or ", el("a", { href: "contribute.html" }, "suggest what is missing"), ".")));
+    if (!found.length) list.append(el("li", { className: "none" }, el("strong", {}, `No ${state.kind} match all of these filters.`), el("p", {}, el("button", { type: "button", className: "button second", onclick: () => form.reset() }, "Clear all filters"), " or ", el("a", { href: "contribute.html" }, "suggest what is missing"), ".")));
     more.hidden = found.length <= state.shown;
     mark();
     const q = new URLSearchParams([...(state.kind === "papers" ? [] : [["show", state.kind]]), ...active]).toString();
@@ -208,7 +224,7 @@
       el("button", { type: "button", className: "back", onclick: close }, "Close"),
       el("h2", { tabIndex: -1 }, e.label),
       e.kind === "papers" ? el("p", { className: "by" }, (e.authors || []).join(", ")) : e.full_name ? el("p", { className: "by" }, e.full_name) : null,
-      el("p", { className: "go" }, urls(e).map(([t, u], i) => el("a", { href: u, className: i ? (t === "Code" ? "button second" : "") : "button" }, i ? t : "Open " + (t === "DOI" || t === "arXiv" ? t : t.toLowerCase()))), saveButton(e)),
+      el("p", { className: "go" }, urls(e).map(([t, u], i) => el("a", { href: u, className: i ? "button second" : "button" }, i ? t : "Open " + (t === "DOI" || t === "arXiv" ? t : t.toLowerCase()))), saveButton(e)),
       chips,
       e.kind === "papers" ? facts([["Venue", `${e.venue} ${e.year}`], ["Sign language", (e.sign_languages || []).map((s) => meta.langs[s][1]).join(", ")]])
         : e.kind === "datasets" ? facts([["Sign language", (e.sign_languages || []).map((s) => meta.langs[s][1]).join(", ")], ["Size", e.size], ["Vocabulary", e.vocabulary], ["Signers", e.signers], ["Licence", e.license], ["Year", String(e.year)]])
@@ -226,12 +242,12 @@
   }
   function filterableChips(e) {
     const same = e.kind === state.kind;
-    const mk = (n, v, t) => (same ? filterButton(n, v, t) : el("span", { className: "chip" }, t));
-    return [mk("cat", e.category, cat[e.kind][e.category].name), e.venue_id && e.venue_id !== "other" ? mk("venue", e.venue_id, venue[e.venue_id].name) : null, mk("year", e.year, String(e.year)), ...(e.tags || []).map((t) => mk("tag", t, tagName[t]))];
+    const mk = (n, v, t, c) => { const x = same ? filterButton(n, v, t) : el("span", { className: "chip" }, t); if (c) x.classList.add("cat", "h-" + c); return x; };
+    return [mk("cat", e.category, cat[e.kind][e.category].name, cat[e.kind][e.category].hue), e.venue_id && e.venue_id !== "other" ? mk("venue", e.venue_id, venue[e.venue_id].name) : null, mk("year", e.year, String(e.year)), ...(e.tags || []).map((t) => mk("tag", t, tagName[t]))];
   }
   function cite(e) {
     const text = bibtex(e), pre = el("pre", {}, el("code", {}, text)), note = el("span", { role: "status" });
-    return el("details", { className: "cite" }, el("summary", {}, "BibTeX"), pre, el("button", { type: "button", className: "more", onclick: async () => { try { await navigator.clipboard.writeText(text); note.textContent = " Copied"; } catch { getSelection().selectAllChildren(pre); note.textContent = " Selected, copy it with your keyboard"; } } }, "Copy"), note);
+    return el("details", { className: "cite" }, el("summary", {}, "BibTeX"), pre, el("button", { type: "button", className: "button second", onclick: async () => { try { await navigator.clipboard.writeText(text); note.textContent = " Copied"; } catch { getSelection().selectAllChildren(pre); note.textContent = " Selected, copy it with your keyboard"; } } }, "Copy"), note);
   }
   let opener = null;
   function close() {
