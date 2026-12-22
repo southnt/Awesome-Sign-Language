@@ -13,7 +13,6 @@ tags:
 - multilingual
 links:
   paper: https://aclanthology.org/2025.wmt-1.18/
-  code: https://github.com/DFKI-SignLanguage/sonar-slt
   arxiv: '2510.19398'
 added: '2026-12-22'
 sources:

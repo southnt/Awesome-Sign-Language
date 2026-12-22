@@ -6,7 +6,7 @@ Representations or single models meant for several sign language tasks. 24 paper
 
 ## 2026
 
-- [OneSign: Unifying Sign Language Understanding Tasks with One Model](https://arxiv.org/abs/2609.33090) ✓. Shiwei Gan, Yafeng Yin, Xiao Liu, et al. *arXiv* · [Code](https://github.com/gswycf/OneSign)
+- [OneSign: Unifying Sign Language Understanding Tasks with One Model](https://arxiv.org/abs/2609.33090) ✓. Shiwei Gan, Yafeng Yin, Xiao Liu, et al. *arXiv* · [Page](https://github.com/gswycf/OneSign)
 - [SignMAE: Segmentation-Driven Self-Supervised Learning for Sign Language Recognition](https://arxiv.org/abs/2605.02094) ✓. Kunyuan Xie, Zhixi Cai, Kalin Stefanov. *ICPR*
 - [Learning View-Invariant Sign Language Representations via Dual-Stream Contrastive Learning](https://doi.org/10.1109/icra57385.2026.11696855). Peng, et al. *ICRA*
 - [LexSign: Learning Sign Language from Lexical Descriptions](https://doi.org/10.1007/s11263-026-03075-9). Min, et al. **IJCV**

@@ -18,7 +18,7 @@ Signing to spoken-language text, with or without glosses. 145 papers. ✓ means 
 - [Sign Language Recognition in the Age of LLMs](https://arxiv.org/abs/2604.11225) ✓. Vaclav Javorek, Jakub Honzik, Ivan Gruber, et al. *CVPRW*
 - [Lost in Translation, Found in Embeddings: Sign Language Translation and Alignment](https://openreview.net/forum?id=aELeAvEd3r) ✓. Youngjoon Jang, Liliane Momeni, Zifan Jiang, et al. **NeurIPS**
 - [SignBind-LLM: Multi-Stage Modality Fusion for Sign Language Translation](https://eccv.ecva.net/virtual/2026/poster/5003) ✓. Marshall Thomas, Edward Fish, Richard Bowden. **ECCV** · [Code](https://github.com/MarshallT-99/SignBind)
-- [Diverse Sign Language Translation](https://doi.org/10.1007/s11263-026-02900-5) ✓. Xin Shen, Lei Shen, Shaozu Yuan, et al. **IJCV** · [Code](https://github.com/XinS0909/Diverse_Sign_Language_Translation)
+- [Diverse Sign Language Translation](https://doi.org/10.1007/s11263-026-02900-5) ✓. Xin Shen, Lei Shen, Shaozu Yuan, et al. **IJCV** · [Page](https://github.com/XinS0909/Diverse_Sign_Language_Translation)
 - [Attention-Steered Vision-Language Models for Sign Language Translation](https://aclanthology.org/2026.findings-emnlp.1435/) ✓. Meibo Hu, Guohao Sun, Annemarie D. Ross, et al. *EMNLP Findings*
 - [BADAF: A Bimodal-Aware Decoupled Aggregation Framework for Gloss-Free Sign Language Translation](https://doi.org/10.1109/TMM.2026.3753172). Huang, et al. **TMM**
 - [BoostSLT: Boosting Sign Language Translation via a Plug-and-Play Diffusion-Based Semantic Enhancer](https://cvpr.thecvf.com/virtual/2026/oral/40375). Changzhou Han, Wanlun Ma, XI TANG, et al. **CVPR** · [Code](https://github.com/K1sna/BoostSLT)
@@ -27,7 +27,7 @@ Signing to spoken-language text, with or without glosses. 145 papers. ✓ means 
 - [Conditional Variational Autoencoder for Gloss-Free Sign Language Translation](https://doi.org/10.1109/icassp55912.2026.11461813). Mao, et al. **ICASSP**
 - [DiscoSign: Discourse-Aware Text to Sign Language Gloss Translation](https://aclanthology.org/2026.emnlp-main.183/) ✓. Vasileios Baltatzis, Mert Inan, Connor Gillis, et al. **EMNLP**
 - [FEA-SLT: A Gloss-Free End-to-End Framework for Facial-Expression-Aware Sign Language Translation](https://aclanthology.org/2026.emnlp-main.1999/) ✓. Guobin Tu, Di Weng. **EMNLP** · [Code](https://github.com/TuGuobin/FEA-SLT)
-- [FiMA: Redundancy-Aware Description Enhancement for Gloss-Free Sign Language Translation](https://aclanthology.org/2026.emnlp-main.2253/) ✓. Peidong Liu, Lianyu Hu, Wei Feng. **EMNLP** · [Code](https://github.com/Ryeliu/FiMA)
+- [FiMA: Redundancy-Aware Description Enhancement for Gloss-Free Sign Language Translation](https://aclanthology.org/2026.emnlp-main.2253/) ✓. Peidong Liu, Lianyu Hu, Wei Feng. **EMNLP**
 - [Generative semantic-enhanced vision-language pre-training for sign language translation](https://doi.org/10.1016/j.ipm.2026.105234). Wang, Fang. *IPM*
 - [Grounding or Guessing? Visual Signals for Detecting Hallucinations in Sign Language Translation](https://openreview.net/forum?id=bLFW2T3UHq). Hamidullah, et al. **ICLR** · [Code](https://github.com/yhamidullah/hallucination-slt)
 - [Handscribe: A gloss-free framework for sign language translation and gloss sequence generation](https://doi.org/10.1016/j.cviu.2026.104674). Colonna. *CVIU* · [Code](https://github.com/colonnaemanuele/Handscribe)
@@ -54,7 +54,7 @@ Signing to spoken-language text, with or without glosses. 145 papers. ✓ means 
 ## 2025
 
 - [PoseStitch-SLT: Linguistically Inspired Pose-Stitching for End-to-End Sign Language Translation](https://aclanthology.org/2025.emnlp-main.698/) ✓. Abhinav Joshi, Vaibhav Sharma, Sanjeet Singh, Ashutosh Modi. **EMNLP** · [Code](https://github.com/Exploration-Lab/PoseStich-SLT)
-- [SONAR-SLT: Multilingual Sign Language Translation via Language-Agnostic Sentence Embedding Supervision](https://aclanthology.org/2025.wmt-1.18/) ✓. Yasser Hamidullah, Shakib Yazdani, Cennet Oguz, et al. *WMT* · [Code](https://github.com/DFKI-SignLanguage/sonar-slt)
+- [SONAR-SLT: Multilingual Sign Language Translation via Language-Agnostic Sentence Embedding Supervision](https://aclanthology.org/2025.wmt-1.18/) ✓. Yasser Hamidullah, Shakib Yazdani, Cennet Oguz, et al. *WMT*
 - [Saudi Sign Language Translation Using T5](https://arxiv.org/abs/2510.11183) ✓. Ali Alhejab, Tomas Zelezny, Lamya Alkanhal, et al. *SPECOM*
 - [Beyond Gloss: A Hand-Centric Framework for Gloss-Free Sign Language Translation](https://bmvc2025.bmva.org/proceedings/626/) ✓. Sobhan Asasi, Mohamed Ilyas Lakhal, Ozge Mercanoglu Sincan, Richard Bowden. *BMVC* · [Code](https://github.com/elsobhano/BeyondGloss)
 - [Contrastive Pretraining with Dual Visual Encoders for Gloss-Free Sign Language Translation](https://arxiv.org/abs/2507.10306). Ozge Mercanoglu Sincan, et al. *SLTAT*
@@ -62,8 +62,8 @@ Signing to spoken-language text, with or without glosses. 145 papers. ✓ means 
 - [Hierarchical Feature Alignment for Gloss-Free Sign Language Translation](https://arxiv.org/abs/2507.06732). Sobhan Asasi, et al. *SLTAT*
 - [Geo-Sign: Hyperbolic Contrastive Regularisation for Geometrically Aware Sign Language Translation](https://openreview.net/forum?id=WkUzrUsqR9) ✓. Edward Fish, Richard Bowden. **NeurIPS** · [Code](https://github.com/ed-fish/Geo-Sign)
 - [Lost in Translation, Found in Context: Sign Language Translation with Contextual Cues](https://openaccess.thecvf.com/content/CVPR2025/html/Jang_Lost_in_Translation_Found_in_Context_Sign_Language_Translation_with_CVPR_2025_paper.html) ✓. Youngjoon Jang, Haran Raajesh, Liliane Momeni, et al. **CVPR** · [Code](https://github.com/art-jang/LiTFiC) · [Page](https://www.robots.ox.ac.uk/~vgg/research/litfic/)
-- [Improvement in Sign Language Translation Using Text CTC Alignment](https://aclanthology.org/2025.coling-main.219/) ✓. Sihan Tan, Taro Miyazaki, Nabeela Khan, Kazuhiro Nakadai. **COLING** · [Code](https://github.com/Claire874/TextCTC-SLT)
-- [SCOPE: Sign Language Contextual Processing with Embedding from LLMs](https://doi.org/10.1609/aaai.v39i6.32612). Liu, et al. **AAAI** · [Code](https://github.com/Godheritage/SCOPE)
+- [Improvement in Sign Language Translation Using Text CTC Alignment](https://aclanthology.org/2025.coling-main.219/) ✓. Sihan Tan, Taro Miyazaki, Nabeela Khan, Kazuhiro Nakadai. **COLING** · [Page](https://github.com/Claire874/TextCTC-SLT)
+- [SCOPE: Sign Language Contextual Processing with Embedding from LLMs](https://doi.org/10.1609/aaai.v39i6.32612). Liu, et al. **AAAI** · [Page](https://github.com/Godheritage/SCOPE)
 - [A sign language to SQL query translation system for enhancing database accessibility](https://doi.org/10.1007/s10515-025-00558-w). Yang, et al. *ASE*
 - [An Efficient Gloss-Free Sign Language Translation Using Spatial Configurations and Motion Dynamics with LLMs](https://aclanthology.org/2025.naacl-long.197/) ✓. Eui Jun Hwang, Sukmin Cho, Junmyeong Lee, Jong C. Park. **NAACL** · [Code](https://github.com/eddie-euijun-hwang/SpaMo)
 - [Augmenting Sign Language Translation Datasets with Large Language Models](https://aclanthology.org/2025.wslp-main.4/) ✓. Pedro Alejandro Dal Bianco, Jean Paul Nunes Reinhold, Facundo Manuel Quiroga, Franco Ronchetti. *WSLP*
@@ -84,7 +84,7 @@ Signing to spoken-language text, with or without glosses. 145 papers. ✓ means 
 ## 2024
 
 - [Sign Language Translation with Sentence Embedding Supervision](https://aclanthology.org/2024.acl-short.40/). HAMIDULLAH Yasser, Josef van Genabith, Cristina España-Bonet. **ACL**
-- [EvSign: Sign Language Recognition and Translation with Streaming Events](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/00799.pdf). Pengyu Zhang, Hao Yin, Zeren Wang, et al. **ECCV** · [Code](https://github.com/zhang-pengyu/EVSign) · [Page](https://zhang-pengyu.github.io/EVSign/)
+- [EvSign: Sign Language Recognition and Translation with Streaming Events](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/00799.pdf). Pengyu Zhang, Hao Yin, Zeren Wang, et al. **ECCV** · [Page](https://zhang-pengyu.github.io/EVSign/)
 - [Scaling Sign Language Translation](https://openreview.net/forum?id=M80WgiO2Lb). Biao Zhang, Garrett Tanzer, Orhan Firat. **NeurIPS**
 - [Gloss2Text: Sign Language Gloss translation using LLMs and Semantically Aware Label Smoothing](https://aclanthology.org/2024.findings-emnlp.947/). Pooya Fayyazsanavi, Antonios Anastasopoulos, Jana Kosecka. *EMNLP Findings* · [Code](https://github.com/pooyafayyaz/Gloss2Text)
 - [Improving Gloss-free Sign Language Translation by Reducing Representation Density](https://openreview.net/forum?id=FtzLbGoHW2). Jinhui Ye, Xing Wang, Wenxiang Jiao, et al. **NeurIPS** · [Code](https://github.com/JinhuiYE/SignCL)

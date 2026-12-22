@@ -15,7 +15,7 @@ sign_languages:
 links:
   doi: 10.1109/tmm.2026.3664959
   arxiv: '2506.03615'
-  code: https://github.com/snalyami/Isharah_CSLR
+  project: https://github.com/snalyami/Isharah_CSLR
 added: '2026-12-22'
 sources:
 - guozihang

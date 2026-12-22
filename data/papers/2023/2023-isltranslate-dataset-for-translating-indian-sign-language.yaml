@@ -11,7 +11,7 @@ sign_languages:
 - indian
 links:
   paper: https://aclanthology.org/2023.findings-acl.665/
-  code: https://github.com/Exploration-Lab/ISLTranslate
+  project: https://github.com/Exploration-Lab/ISLTranslate
 added: '2026-12-22'
 sources:
 - vipl

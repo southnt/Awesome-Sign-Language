@@ -11,7 +11,7 @@ category: translation
 links:
   paper: https://aclanthology.org/2025.coling-main.219/
   arxiv: '2412.09014'
-  code: https://github.com/Claire874/TextCTC-SLT
+  project: https://github.com/Claire874/TextCTC-SLT
 added: '2026-12-22'
 sources:
 - yclinhh
