@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block body %} class="bench"{% endblock %}
-{% block script %}<script src="static/explore.js" defer></script>{% endblock %}
+{% block script %}<script src="static/explore.js?v={{ v }}" defer></script>{% endblock %}
 {% block main %}
 <h1 class="sr">Explore sign language research</h1>
 <div class="switch panes" role="group" aria-label="Show"><button type="button" data-pane="left" aria-pressed="false">Deadlines</button><button type="button" data-pane="mid" aria-pressed="true">List</button><button type="button" class="phone" data-pane="right" aria-pressed="false">New and saved</button></div>

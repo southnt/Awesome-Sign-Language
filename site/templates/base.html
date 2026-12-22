@@ -11,9 +11,9 @@
 <link rel="icon" href="static/icons/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="static/icons/apple-touch-icon.png">
 <link rel="manifest" href="static/icons/site.webmanifest">
-<link rel="stylesheet" href="static/style.css">
+<link rel="stylesheet" href="static/style.css?v={{ v }}">
 <link rel="alternate" type="application/atom+xml" title="New papers" href="feed.xml">
-{% block script %}<script src="static/filter.js" defer></script>{% endblock %}
+{% block script %}<script src="static/filter.js?v={{ v }}" defer></script>{% endblock %}
 </head>
 <body{% block body %}{% endblock %}>
 <a class="skip" href="#main">Skip to content</a>

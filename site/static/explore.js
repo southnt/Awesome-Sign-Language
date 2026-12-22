@@ -1,6 +1,7 @@
 // Three columns: deadlines or categories | list | details of the chosen entry.
 // The chosen entry is in the address after #, the filters after ?, so both can be shared.
 (async () => {
+  const STAMP = new URL(document.currentScript.src).search;
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const meta = JSON.parse($("#meta").textContent);
   const cols = $(".cols"), form = $(".finder"), list = $("[data-list]"), detail = $("[data-detail]"), more = $("[data-more]");
@@ -26,7 +27,7 @@
 
   let db;
   try {
-    const r = await fetch("data.json");
+    const r = await fetch("data.json" + STAMP);
     if (!r.ok) throw new Error(r.status);
     db = await r.json();
   } catch {

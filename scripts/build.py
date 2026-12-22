@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import hashlib
 import json
 import shutil
 from collections import Counter
@@ -216,14 +217,17 @@ def main() -> None:
 
     out = ROOT / "_site"
     shutil.copytree(ROOT / "site" / "static", out / "static", dirs_exist_ok=True)
+    (out / "data.json").write_text(json.dumps({c: db[c] for c in COLLECTIONS}, ensure_ascii=False), encoding="utf-8")
+    # GitHub Pages lets browsers keep files for ten minutes; the stamp makes a new page ask for its own files.
+    stamped = [out / "data.json", *sorted((out / "static").glob("*.css")), *sorted((out / "static").glob("*.js"))]
     html = env("site/templates", True)
+    html.globals["v"] = hashlib.sha256(b"".join(f.read_bytes() for f in stamped)).hexdigest()[:10]
     for page, title in PAGES:
         (out / f"{page}.html").write_text(html.get_template(f"{page}.html").render(ctx, page=page, page_title=title), encoding="utf-8")
     home = cfg["home"]
     if home not in ("explore", "timeline"):
         raise SystemExit("site.yaml: home must be explore or timeline")
     shutil.copy(out / f"{home}.html", out / "index.html")
-    (out / "data.json").write_text(json.dumps({c: db[c] for c in COLLECTIONS}, ensure_ascii=False), encoding="utf-8")
     (out / "events.ics").write_text(ics(ctx["upcoming"], now), encoding="utf-8", newline="")
     (out / "feed.xml").write_text(atom(ctx["latest"], base, now), encoding="utf-8")
     (out / ".nojekyll").touch()
