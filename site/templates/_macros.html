@@ -14,10 +14,10 @@
 {% endmacro %}
 
 {% macro links(e, label, skip='') %}
-{% for k, u in urls_of(e).items() if k != skip %}<a href="{{ u }}">{{ label[k] }}</a>{% endfor %}
+{% for k, u in urls_of(e).items() if k != skip %}<a href="{{ u }}"{{ raw(' class="codelink"') if k == 'code' }}>{{ label[k] }}</a>{% endfor %}
 {% endmacro %}
 
-{% macro data(e, title) %}data-item data-cat="{{ e.category }}" data-tags="{{ e.tags|default([])|join(' ') }}" data-lang="{{ e.sign_languages|default([])|join(' ') }}" data-year="{{ e.year|default('') }}" data-major="{{ '1' if e.venue_id|default('') in major else '0' }}" data-ok="{{ '1' if e.verification.status == 'verified' else '0' }}" data-text="{{ title|lower }}"{% endmacro %}
+{% macro data(e, title) %}data-item data-cat="{{ e.category }}" data-tags="{{ e.tags|default([])|join(' ') }}" data-lang="{{ e.sign_languages|default([])|join(' ') }}" data-year="{{ e.year|default('') }}" data-major="{{ '1' if e.venue_id|default('') in major else '0' }}" data-code="{{ '1' if e.links|default({}) and e.links.code|default('') else '0' }}" data-ok="{{ '1' if e.verification.status == 'verified' else '0' }}" data-text="{{ title|lower }}"{% endmacro %}
 
 {% macro filters(col, noun, total, tax, count, tag_count, lang_count, years=[], placeholder='') %}
 <form class="filters" data-filters data-noun="{{ noun }}" role="search" aria-label="Filter {{ noun }}">
@@ -33,9 +33,9 @@
   {% if years %}
   <label>From year <select name="year"><option value="">Any year</option>{% for y in years %}<option>{{ y }}</option>{% endfor %}</select></label>
   {% endif %}
-  {% if col == 'papers' %}<label class="check"><input type="checkbox" name="major" value="1"> Major venues only</label>{% endif %}
+  {% if col == 'papers' %}<label class="check"><input type="checkbox" name="major" value="1"> Major venues</label><label class="check"><input type="checkbox" name="code" value="1"> Has code</label>{% endif %}
 
-  <label class="check"><input type="checkbox" name="ok" value="1"> Checked only</label>
+  <label class="check"><input type="checkbox" name="ok" value="1"> Checked</label>
   <details class="tags"><summary>Tags <span data-tagcount></span></summary>
     {% for f in tax.tags %}
     {% if f['values']|selectattr('id', 'in', tag_count[col])|list %}

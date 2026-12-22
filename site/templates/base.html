@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ cfg.title if page == cfg.home else page_title ~ ' | ' ~ cfg.title }}</title>
 <meta name="description" content="{{ cfg.tagline }}">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151938" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="static/icons/favicon.ico" sizes="32x32">
+<link rel="icon" href="static/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="static/icons/apple-touch-icon.png">
+<link rel="manifest" href="static/icons/site.webmanifest">
 <link rel="stylesheet" href="static/style.css">
 <link rel="alternate" type="application/atom+xml" title="New papers" href="feed.xml">
 {% block script %}<script src="static/filter.js" defer></script>{% endblock %}
@@ -12,7 +18,7 @@
 <body{% block body %}{% endblock %}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <a class="brand" href="index.html">{{ cfg.title }}</a>
+  <a class="brand" href="index.html"><img src="static/icons/favicon.svg" alt="" width="28" height="28">{{ cfg.title }}</a>
   <nav aria-label="Main">
   {% for p, t in pages %}
     <a href="{{ p }}.html"{{ raw(' aria-current="page"') if p == page }}>{{ t }}</a>

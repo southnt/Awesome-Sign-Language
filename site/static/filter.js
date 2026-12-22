@@ -4,7 +4,7 @@
   if (form) {
     const items = [...document.querySelectorAll("[data-item]")].map((el) => ({
       el, cat: el.dataset.cat, tags: el.dataset.tags.split(" "), lang: el.dataset.lang.split(" "),
-      year: +el.dataset.year, ok: el.dataset.ok === "1", major: el.dataset.major === "1", text: fold(el.dataset.text + " " + el.dataset.lang),
+      year: +el.dataset.year, ok: el.dataset.ok === "1", major: el.dataset.major === "1", code: el.dataset.code === "1", text: fold(el.dataset.text + " " + el.dataset.lang),
     }));
     const out = form.querySelector("[data-result]"), reset = form.querySelector("[type=reset]");
     const empty = document.querySelector("[data-empty]"), tagCount = form.querySelector("[data-tagcount]");
@@ -24,11 +24,11 @@
     function apply(updateUrl) {
       const f = new FormData(form);
       const words = fold(f.get("q") || "").split(/\s+/).filter(Boolean);
-      const cat = f.get("cat"), lang = f.get("lang"), year = +f.get("year"), ok = f.has("ok"), major = f.has("major"), tags = f.getAll("tag");
+      const cat = f.get("cat"), lang = f.get("lang"), year = +f.get("year"), ok = f.has("ok"), major = f.has("major"), code = f.has("code"), tags = f.getAll("tag");
       let n = 0;
       for (const i of items) {
         const show = (!cat || i.cat === cat) && (!lang || i.lang.includes(lang)) && (!year || i.year >= year) &&
-          (!ok || i.ok) && (!major || i.major) && tags.every((t) => i.tags.includes(t)) && words.every((w) => i.text.includes(w));
+          (!ok || i.ok) && (!major || i.major) && (!code || i.code) && tags.every((t) => i.tags.includes(t)) && words.every((w) => i.text.includes(w));
         i.el.hidden = !show;
         n += show;
       }

@@ -155,6 +155,8 @@ def main() -> None:
     cfg, db, now = read_yaml(ROOT / "site.yaml"), load(), today()
     tax = db["taxonomy"]
     venue_ids(db)
+    for d in (d for e in db["events"] for d in e["deadlines"] if d.get("tentative")):
+        d["label"] += " (expected)"
     owner, name = cfg["repo"].split("/")
     base = f"https://{owner.lower()}.github.io/{name}/"
     repo_url = f"https://github.com/{cfg['repo']}"
@@ -188,6 +190,7 @@ def main() -> None:
             "langs": {s["id"]: [s["abbr"], s["name"]] for s in tax["sign_languages"]},
             "sources": {s["id"]: [s["name"], s["url"]] for s in db["sources"]},
             "deadlines": [{**{k: v for k, v in d.items() if k != "event"}, "id": d["event"]["id"]} for d in upcoming_deadlines(db["events"], now)],
+            "undated": [e["id"] for e in db["events"] if last_day(e, by_id) >= now and not any(is_submission(d) for d in e["deadlines"])],
             "edit": f"{repo_url}/edit/{cfg['branch']}/data/",
         },
         "example": (ROOT / "examples" / "paper.yaml").read_text(encoding="utf-8"),

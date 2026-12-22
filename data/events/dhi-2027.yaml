@@ -1,0 +1,19 @@
+id: dhi-2027
+name: DHI 2027
+full_name: 13th Deaf History International Conference
+category: conference
+scope: sign-language
+year: 2027
+location: Kisarazu, Chiba, Japan
+start: '2027-07-15'
+end: '2027-07-19'
+website: https://jiiga.com/dhi2027/
+deadlines:
+- label: Proposal submission
+  date: '2026-12-15'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://jiiga.com/dhi2027/
+  note: Submission closed. Notification is given as the end of May 2027. Deadline read on the call page of the same site.

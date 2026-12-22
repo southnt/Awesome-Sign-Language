@@ -1,0 +1,21 @@
+id: wfd-congress-2027
+name: WFD Congress 2027
+full_name: World Congress of the World Federation of the Deaf 2027
+category: conference
+scope: sign-language
+year: 2027
+location: Abu Dhabi, United Arab Emirates
+start: '2027-09-19'
+end: '2027-09-23'
+website: https://wfd2027uae.ae/
+deadlines:
+- label: Abstract submission
+  date: '2027-01-31'
+- label: Notification
+  date: '2027-03-15'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://wfd2027uae.ae/abstract/
+  note: Held the week after WASLI 2027 in the same city. No timezone stated.

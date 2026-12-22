@@ -28,6 +28,8 @@ Do not edit anything in `lists/`. Those files are rebuilt from the data after th
 - **Category:** exactly one, for the main contribution. A translation paper that also releases data is `translation`; a paper whose point is the data is `dataset-benchmark`.
 - **Tags:** as many as apply, in three groups: input, method and topic.
 - **Venue:** write the usual short name, such as `CVPR` or `EMNLP Findings`. `venues` in the taxonomy file groups spellings and marks the major ones; that list is this project's own choice, so propose a change if one is missing.
+- **Code:** put the authors' own repository in `links.code`. The site shows it next to the title and the *Has code* filter reads it, so there is no separate tag to keep in step. Leave out reimplementations by others.
+- **Expected deadlines:** if an event has not announced a date but its host conference has published one for its workshops, add `tentative: true` to that deadline and name the source in the `note`. The site marks it as expected.
 - **Sign languages:** full-name ids such as `german` or `indian`, because abbreviations collide.
 
 All of them are in [`data/taxonomy.yaml`](data/taxonomy.yaml). If a tag is missing, add it there in the same pull request and say why in one line.

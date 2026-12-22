@@ -180,6 +180,10 @@
             "minLength": 1,
             "maxLength": 40,
             "pattern": "^[^<>\\n]+$"
+          },
+          "tentative": {
+            "type": "boolean",
+            "description": "true when the date is the host conference's plan, not yet announced by the event itself"
           }
         }
       }
