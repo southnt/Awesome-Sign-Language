@@ -10,6 +10,7 @@ tags:
 - real-time
 links:
   paper: https://aclanthology.org/2024.lrec-main.34/
+  code: https://github.com/tongsun99/CTL
 added: '2026-12-22'
 sources:
 - yclinhh

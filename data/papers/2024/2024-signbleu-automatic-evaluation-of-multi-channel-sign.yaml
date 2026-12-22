@@ -10,6 +10,7 @@ tags:
 - evaluation
 links:
   paper: https://aclanthology.org/2024.lrec-main.1289/
+  code: https://github.com/eq4all-projects/SignBLEU
 added: '2026-12-22'
 sources:
 - yclinhh

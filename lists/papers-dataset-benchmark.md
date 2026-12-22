@@ -7,17 +7,17 @@ Papers whose main contribution is data, a benchmark or an evaluation method. 60 
 ## 2026
 
 - [Beyond Temporal Overlap: Consumer-Aware Evaluation of Sign-Language Segmentation across Three Corpora](https://arxiv.org/abs/2611.00823) ✓. Guohou Zhang, Kalin Stefanov. *arXiv*
-- [Isharah-Selfie: Continuous Sign Language Recognition Dataset for One-handed Signing](https://openreview.net/forum?id=l3pvG8AHwe) ✓. Ahmed Abul Hasanaath, Murtadha Aljubran, Sarah Alyami, et al. **NeurIPS (D&B)**
+- [Isharah-Selfie: Continuous Sign Language Recognition Dataset for One-handed Signing](https://openreview.net/forum?id=l3pvG8AHwe) ✓. Ahmed Abul Hasanaath, Murtadha Aljubran, Sarah Alyami, et al. **NeurIPS (D&B)** · [Page](https://isharah-selfie.github.io/)
 - [BackTranslation2.0 -- A Linguistically Motivated Metric to Assess Sign Language Production](https://eccv.ecva.net/virtual/2026/poster/4935) ✓. Oliver Cory, Maksym Ivashechkin, Karahan Sahin, et al. **ECCV**
 - [SignNet-1M: Large-Scale Multilingual Sign Language Video Dataset with Downstream Benchmarks](https://eccv.ecva.net/virtual/2026/poster/3533) ✓. Zhewen He, Junyi Hu, Haomian Huang, et al. **ECCV** · [Code](https://github.com/openhe-hub/SignNet-1M)
-- [CNSL-bench: Benchmarking the Sign Language Understanding Capabilities of MLLMs on Chinese National Sign Language](https://aclanthology.org/2026.acl-long.1896/) ✓. Rui Zhao, Xuewen Zhong, Xiaoyun Zheng, et al. **ACL**
-- [Isharah: A Large-Scale Multi-Scene Dataset for Continuous Sign Language Recognition](https://doi.org/10.1109/tmm.2026.3664959) ✓. Sarah Alyami, Hamzah Luqman, Sadam Al-Azani, et al. **TMM**
+- [CNSL-bench: Benchmarking the Sign Language Understanding Capabilities of MLLMs on Chinese National Sign Language](https://aclanthology.org/2026.acl-long.1896/) ✓. Rui Zhao, Xuewen Zhong, Xiaoyun Zheng, et al. **ACL** · [Code](https://github.com/rzhao-zhsq/CNSL-bench)
+- [Isharah: A Large-Scale Multi-Scene Dataset for Continuous Sign Language Recognition](https://doi.org/10.1109/tmm.2026.3664959) ✓. Sarah Alyami, Hamzah Luqman, Sadam Al-Azani, et al. **TMM** · [Code](https://github.com/snalyami/Isharah_CSLR)
 - [Event Stream-based Sign Language Translation: A High-Definition Benchmark Dataset and A Novel Baseline](https://eccv.ecva.net/virtual/2026/poster/4859) ✓. Shiao Wang, Xiao Wang, Duoqing Yang, et al. **ECCV** · [Code](https://github.com/Event-AHU/OpenESL/tree/main/EvSLT)
 - [BANZ-FS: BANZSL FINGERSPELLING DATASET](https://openreview.net/forum?id=GMR9BUsPbq). Xin Shen, Yan Ke, Xinyu Wang, Xin Yu. **ICLR**
 - [BlinkFusionNet: Gated multimodal fusion for robust blink event detection in sign language corpora](https://doi.org/10.1016/j.cviu.2026.104978). Sargano, et al. *CVIU*
 - [CNText2Sign and CNSign: Unified Chinese Sign Language Datasets for Bidirectional Accessibility](https://doi.org/10.1145/3770854.3785676). Li, et al. *KDD*
 - [J-Shuwa: A Large-Scale Web-Collected Japanese Sign Language-Japanese Parallel Corpus](https://aclanthology.org/2026.findings-acl.1821/) ✓. Junwen Mo, MinhDuc Vo, Noriki Nishida, et al. *ACL Findings* · [Code](https://github.com/SpaJune/J-Shuwa)
-- [LSC-Parlament: An Automatically Aligned Catalan Sign Language Dataset from Parliament Videos](https://openreview.net/forum?id=pPt0iqECnh). Escolano, et al. **NeurIPS (D&B)**
+- [LSC-Parlament: An Automatically Aligned Catalan Sign Language Dataset from Parliament Videos](https://openreview.net/forum?id=pPt0iqECnh). Escolano, et al. **NeurIPS (D&B)** · [Code](https://github.com/carlosep93/LSC-Parlament-Pipeline)
 - [MySign: A High-Fidelity Motion-Capture Dataset for 3D Sign Generation in Bahasa Isyarat Malaysia](https://openreview.net/forum?id=FMCB6LFtcc). Shen, et al. **NeurIPS (D&B)**
 - [The Visual Iconicity Challenge: Evaluating Vision-Language Models on Sign Language Form–Meaning Mapping](https://aclanthology.org/2026.acl-long.1907/) ✓. Onur Keleş, Asli Ozyurek, Gerardo Ortega, et al. **ACL** · [Code](https://github.com/kelesonur/Visual_Iconicity_Challenge)
 
@@ -44,12 +44,12 @@ Papers whose main contribution is data, a benchmark or an evaluation method. 60 
 - [A Hong Kong Sign Language Corpus Collected from Sign-interpreted TV News](https://aclanthology.org/2024.lrec-main.55/). Niu, et al. **LREC-COLING**
 - [SignAvatars: A Large-scale 3D Sign Language Holistic Motion Dataset and Benchmark](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/00653.pdf). Zhengdi Yu, Shaoli Huang, yongkang cheng, Tolga Birdal. **ECCV** · [Code](https://github.com/ZhengdiYu/SignAvatars) · [Page](https://signavatars.github.io)
 - [A large corpus for the recognition of Greek Sign Language gestures](https://doi.org/10.1016/j.cviu.2024.104212). Papadimitriou, et al. *CVIU*
-- [ASL STEM Wiki: Dataset and Benchmark for Interpreting STEM Articles](https://aclanthology.org/2024.emnlp-main.801/). Yin, et al. **EMNLP**
+- [ASL STEM Wiki: Dataset and Benchmark for Interpreting STEM Articles](https://aclanthology.org/2024.emnlp-main.801/). Yin, et al. **EMNLP** · [Code](https://github.com/microsoft/ASL-STEM-Wiki)
 - [Content-Based Objective Evaluation of Artificially Generated Sign Language Videos](https://doi.org/10.1109/icassp48485.2024.10448192). Tarigopula, et al. **ICASSP**
 - [DGS-Fabeln-1: A Multi-Angle Parallel Corpus of Fairy Tales between German Sign Language and German Text](https://aclanthology.org/2024.lrec-main.434/). Nunnari, et al. **LREC-COLING**
 - [iSign: A Benchmark for Indian Sign Language Processing](https://aclanthology.org/2024.findings-acl.643/). Abhinav Joshi, Romit Mohanty, Mounika Kanakanti, et al. *ACL Findings*
-- [SignBLEU: Automatic Evaluation of Multi-channel Sign Language Translation](https://aclanthology.org/2024.lrec-main.1289/). Kim, et al. **LREC-COLING**
-- [SSL: Korean Disaster Safety Information Sign Language Translation Benchmark Dataset](https://aclanthology.org/2024.lrec-main.869/). Kim, et al. **LREC-COLING**
+- [SignBLEU: Automatic Evaluation of Multi-channel Sign Language Translation](https://aclanthology.org/2024.lrec-main.1289/). Kim, et al. **LREC-COLING** · [Code](https://github.com/eq4all-projects/SignBLEU)
+- [SSL: Korean Disaster Safety Information Sign Language Translation Benchmark Dataset](https://aclanthology.org/2024.lrec-main.869/). Kim, et al. **LREC-COLING** · [Code](https://github.com/SSL-Sign-Language/Korean-Disaster-Safety-Information-Sign-Language-Translation-Benchmark-Dataset)
 - [SwissSLi: The Multi-parallel Sign Language Corpus for Switzerland](https://aclanthology.org/2024.lrec-main.1342/). Jiang, et al. **LREC-COLING**
 - [WW-CSL: A New Dataset for Word-Based Wearable Chinese Sign Language Detection](https://aclanthology.org/2024.lrec-main.1541/). Xu, et al. **LREC-COLING**
 

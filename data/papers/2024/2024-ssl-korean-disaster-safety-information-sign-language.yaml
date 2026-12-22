@@ -8,6 +8,7 @@ venue: LREC-COLING
 category: dataset-benchmark
 links:
   paper: https://aclanthology.org/2024.lrec-main.869/
+  code: https://github.com/SSL-Sign-Language/Korean-Disaster-Safety-Information-Sign-Language-Translation-Benchmark-Dataset
 added: '2026-12-22'
 sources:
 - yclinhh

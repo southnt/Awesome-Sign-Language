@@ -9,6 +9,7 @@ category: continuous-recognition
 links:
   doi: 10.1109/icassp48485.2024.10445841
   arxiv: '2309.12304'
+  code: https://github.com/kaistmm/SlowFastSign
 added: '2026-12-22'
 sources:
 - guozihang

@@ -9,6 +9,7 @@ venue: BMVC
 category: continuous-recognition
 links:
   arxiv: '2609.06843'
+  code: https://github.com/verlab/RAIDAL
 added: '2026-12-22'
 sources:
 - guozihang

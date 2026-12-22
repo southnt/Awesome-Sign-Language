@@ -10,6 +10,7 @@ tags:
 - self-supervised
 links:
   paper: https://openaccess.thecvf.com/content/ICCV2025/html/Wong_SignRep_Enhancing_Self-Supervised_Sign_Representations_ICCV2025_paper.html
+  code: https://github.com/ryanwongsa/SignRep
 added: '2026-12-22'
 sources:
 - yclinhh

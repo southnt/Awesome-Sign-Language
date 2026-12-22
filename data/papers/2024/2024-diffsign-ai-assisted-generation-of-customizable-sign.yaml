@@ -8,6 +8,7 @@ venue: ECCV
 category: production
 links:
   arxiv: '2412.03878'
+  code: https://github.com/athenas-lab/DiffSign
 added: '2026-12-22'
 sources:
 - seshadri

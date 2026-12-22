@@ -13,6 +13,7 @@ tags:
 - multi-view
 links:
   paper: https://openaccess.thecvf.com/content/ICCV2025/html/Shen_Cross-View_Isolated_Sign_Language_Recognition_via_View_Synthesis_and_Feature_ICCV_2025_paper.html
+  code: https://github.com/XinS0909/CV_ISLR_MTV
 added: '2026-12-22'
 sources:
 - vipl

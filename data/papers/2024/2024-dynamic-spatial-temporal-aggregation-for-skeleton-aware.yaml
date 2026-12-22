@@ -10,6 +10,7 @@ tags:
 - pose
 links:
   paper: https://aclanthology.org/2024.lrec-main.484/
+  code: https://github.com/hulianyuyy/DSTA-SLR
 added: '2026-12-22'
 sources:
 - yclinhh

@@ -10,12 +10,12 @@ Text, speech or gloss to pose, avatar or video. 111 papers. ✓ means the entry 
 
 ## 2026
 
-- [SignFML: Gloss-Free Sign Language Production via Multi-Scale Latent Flow Matching](https://arxiv.org/abs/2612.11238) ✓. Kieu T. T. Vo, Tho T. Quan. *BMVC*
+- [SignFML: Gloss-Free Sign Language Production via Multi-Scale Latent Flow Matching](https://arxiv.org/abs/2612.11238) ✓. Kieu T. T. Vo, Tho T. Quan. *BMVC* · [Code](https://github.com/ThanhKieuVT/SignFML-BMVC2026)
 - [SEEL: Towards End-to-End 3D Sign Generation with Language Models](https://arxiv.org/abs/2611.33588) ✓. Ronglai Zuo, Fei Ni, Junpeng Jing, et al. *arXiv*
-- [BLANC: Adaptive Temporal Scheduling for Sign Language Production](https://arxiv.org/abs/2610.24109) ✓. Youngmin Kim, Seoyeong Hwang, Sujung Hong, Seong Jae Hwang. *arXiv*
+- [BLANC: Adaptive Temporal Scheduling for Sign Language Production](https://arxiv.org/abs/2610.24109) ✓. Youngmin Kim, Seoyeong Hwang, Sujung Hong, Seong Jae Hwang. *arXiv* · [Page](https://winston1214.github.io/BLANC/)
 - [SignRR: Retrieve and Refine Real Motion for Sign Language Production](https://arxiv.org/abs/2608.28568) ✓. Fidel Omar Tito Cruz, Angie Sanchez Marquina, Summy Farfan, Gissella Bejarano. *BMVC*
 - [Bridging the Gap Between Semantics and Reconstruction: Unifying Sign Language Translation and Production](https://doi.org/10.1145/3767308.3835086) ✓. Xiao Liu, Shiwei Gan, Yafeng Yin, et al. **ACM MM**
-- [The Impact of VAE Design on Latent Pose Representations for Diffusion-based Sign Language Production](https://arxiv.org/abs/2606.22959) ✓. Guilhem Fauré, Mostafa Sadeghi, Sam Bigeard, Slim Ouni. **CVPR**
+- [The Impact of VAE Design on Latent Pose Representations for Diffusion-based Sign Language Production](https://arxiv.org/abs/2606.22959) ✓. Guilhem Fauré, Mostafa Sadeghi, Sam Bigeard, Slim Ouni. **CVPR** · [Code](https://github.com/GFaure9/SignPoseVAE)
 - [Conditional Collapse in Sign Language Production: A Diagnostic and a Coverage Argument](https://arxiv.org/abs/2606.01643) ✓. Rui Hong, Jana Košecká. *arXiv*
 - [Tamaththul3D: High-Fidelity 3D Saudi Sign Language Avatars from Monocular Video](https://arxiv.org/abs/2605.05367) ✓. Eyad Alghamdi, Sattam Altuuaim, Obay Ghulam, et al. *arXiv*
 - [SignVerse-2M: A Two-Million-Clip Pose-Native Universe of 55+ Sign Languages](https://arxiv.org/abs/2605.01720) ✓. Sen Fang, Hongbin Zhong, Yanxin Zhang, et al. *arXiv*
@@ -25,7 +25,7 @@ Text, speech or gloss to pose, avatar or video. 111 papers. ✓ means the entry 
 - [Stable Signer: Hierarchical Sign Language Generative Model](https://aclanthology.org/2026.acl-long.659/) ✓. Sen Fang, Yalin Feng, Hongbin Zhong, et al. **ACL** · [Page](https://stablesigner.github.io)
 - [Text-Driven 3D Hand Motion Generation from Sign Language Data](https://openaccess.thecvf.com/content/CVPR2026/html/Bensabath_Text-Driven_3D_Hand_Motion_Generation_from_Sign_Language_Data_CVPR_2026_paper.html) ✓. Léore Bensabath, Mathis Petrovich, Gül Varol. **CVPR** · [Code](https://github.com/leorebensabath/HandMDM)
 - [Hybrid Autoregressive-Diffusion Model for Real-Time Sign Language Production](https://aclanthology.org/2026.acl-long.31/) ✓. Maoxiao Ye, Xinfeng Ye, Sathiamoorthy Manoharan. **ACL**
-- [SIGNER: Temporally Grounded Sign Language Generation via Time-Resolved Conditioning](https://eccv.ecva.net/virtual/2026/poster/4313) ✓. Taeryung Lee, Hyeongjin Nam, Gyeongsik Moon, Kyoung Mu Lee. **ECCV**
+- [SIGNER: Temporally Grounded Sign Language Generation via Time-Resolved Conditioning](https://eccv.ecva.net/virtual/2026/poster/4313) ✓. Taeryung Lee, Hyeongjin Nam, Gyeongsik Moon, Kyoung Mu Lee. **ECCV** · [Page](https://taeryunglee.github.io/projects/signer)
 - [Disentangle and Regularize: Sign Language Production with Articulator-Based Disentanglement and Channel-Aware Regularization](https://arxiv.org/abs/2504.06610). Sumeyye Meryem Tasyurek, Tugce Kiziltepe, Hacer Yalim Keles. *WACV*
 - [A Gloss-driven Indian Sign Language Production System Using Learned Pose Representations](https://www.ijcai.org/proceedings/2026/823). Patra, et al. **IJCAI (AI and Social Good)**
 - [DexAvatar: 3D Sign Language Reconstruction with Hand and Body Pose Priors](https://openaccess.thecvf.com/content/WACV2026/papers/Kundu_DexAvatar_3D_Sign_Language_Reconstruction_with_Hand_and_Body_Pose_WACV_2026_paper.pdf). Kaustubh Kundu, Hrishav Bakul Barua, Lucy Robertson-Bell, et al. *WACV* · [Code](https://github.com/kaustesseract/DexAvatar)
@@ -68,7 +68,7 @@ Text, speech or gloss to pose, avatar or video. 111 papers. ✓ means the entry 
 
 ## 2024
 
-- [DiffSign: AI-Assisted Generation of Customizable Sign Language Videos With Enhanced Realism](https://arxiv.org/abs/2412.03878). Sudha Krishnamurthy, et al. **ECCV**
+- [DiffSign: AI-Assisted Generation of Customizable Sign Language Videos With Enhanced Realism](https://arxiv.org/abs/2412.03878). Sudha Krishnamurthy, et al. **ECCV** · [Code](https://github.com/athenas-lab/DiffSign)
 - [MS2SL: Multimodal Spoken Data-Driven Continuous Sign Language Production](https://aclanthology.org/2024.findings-acl.432/). Jian Ma, Wenguan Wang, Yi Yang, Feng Zheng. *ACL Findings* · [Page](https://hechang25.github.io/MS2SL)
 - [T2S-GPT: Dynamic Vector Quantization for Autoregressive Sign Language Production from Text](https://aclanthology.org/2024.acl-long.183/). Aoxiong Yin, Haoyuan Li, Kai Shen, et al. **ACL** · [Page](https://t2sgpt-demo.yinaoxiong.cn/)
 - [SignLLM: Sign Language Production Large Language Models](https://arxiv.org/abs/2405.10718). Sen Fang, et al. *arXiv* · [Page](https://signllm.github.io)

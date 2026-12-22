@@ -7,11 +7,11 @@ Sentence-level video to gloss sequence. 105 papers. ✓ means the entry was comp
 ## 2026
 
 - [Learning Sign Language Recognition under Label Noise: A Study of Noise-Robust Losses for Isolated and Continuous Settings](https://arxiv.org/abs/2609.12885) ✓. Akihisa Shitara, Yoichi Ochiai. *arXiv*
-- [RAIDAL: Redundancy-Aware Information Density Active Learning for CTC-Based Continuous Sign Language Recognition](https://arxiv.org/abs/2609.06843) ✓. Rafael A. Diniz Augusto, Gabriel L. Oliveira, Erickson R. Nascimento. *BMVC*
+- [RAIDAL: Redundancy-Aware Information Density Active Learning for CTC-Based Continuous Sign Language Recognition](https://arxiv.org/abs/2609.06843) ✓. Rafael A. Diniz Augusto, Gabriel L. Oliveira, Erickson R. Nascimento. *BMVC* · [Code](https://github.com/verlab/RAIDAL)
 - [Do Transformer Temporal Heads and Post-Pooling Motion Gates Help CorrNet-based CSLR? An Empirical Study](https://arxiv.org/abs/2607.09890) ✓. Lisi Wang, Zhidong Xiao, Jianjun Peng. *arXiv*
 - [SignVLA: A Gloss-Free Vision-Language-Action Framework for Real-Time Sign Language-Guided Robotic Manipulation](https://arxiv.org/abs/2602.22514) ✓. Xinyu Tan, Ningwei Bai, Harry Gardener, et al. *arXiv*
 - [DESign: Dynamic Context-Aware Convolution and Efficient Subnet Regularization for Continuous Sign Language Recognition](https://doi.org/10.1109/tcsvt.2026.3738721) ✓. Sheng Liu, Yiheng Yu, Yuan Feng, et al. *TCSVT*
-- [Beyond CTC Spikes: LLM-Driven Gloss-Temporal Supervision for Continuous Sign Language Recognition](https://aclanthology.org/2026.emnlp-main.578/) ✓. Junfeng Zhu, Cheng Jin, Yuchun Fang. **EMNLP**
+- [Beyond CTC Spikes: LLM-Driven Gloss-Temporal Supervision for Continuous Sign Language Recognition](https://aclanthology.org/2026.emnlp-main.578/) ✓. Junfeng Zhu, Cheng Jin, Yuchun Fang. **EMNLP** · [Code](https://github.com/ycfang-lab/GTM-Rethinking-CTC-Alignment)
 - [Dynamic Kalman Fusion for Robust Continuous Sign Language Recognition](https://doi.org/10.1109/icassp55912.2026.11463468). Liu, et al. **ICASSP**
 - [Hierarchically guided adaptive spatio-temporal receptive-field coordination for continuous sign language recognition](https://doi.org/10.1016/j.ins.2026.123983). Zhang, et al. *Information Sciences*
 - [HyperSign: Hierarchical Hypergraph-based Co-occurrence Modeling for Sign Language Recognition and Translation](https://doi.org/10.1609/aaai.v40i6.42440). Guo, et al. **AAAI**
@@ -60,19 +60,19 @@ Sentence-level video to gloss sequence. 105 papers. ✓ means the entry was comp
 - [A Transformer Model for Boundary Detection in Continuous Sign Language](https://arxiv.org/abs/2402.14720) ✓. Razieh Rastgoo, Kourosh Kiani, Sergio Escalera. *arXiv*
 - [SignVTCL: Multi-Modal Continuous Sign Language Recognition Enhanced by Visual-Textual Contrastive Learning](https://arxiv.org/abs/2401.11847). Hao Chen, et al. *arXiv*
 - [Towards Online Continuous Sign Language Recognition and Translation](https://aclanthology.org/2024.emnlp-main.619/). Ronglai Zuo, Fangyun Wei, Brian Mak. **EMNLP** · [Code](https://github.com/FangyunWei/SLRT/tree/main/Online)
-- [Slowfast Network for Continuous Sign Language Recognition](https://doi.org/10.1109/icassp48485.2024.10445841). Ahn, et al. **ICASSP**
+- [Slowfast Network for Continuous Sign Language Recognition](https://doi.org/10.1109/icassp48485.2024.10445841). Ahn, et al. **ICASSP** · [Code](https://github.com/kaistmm/SlowFastSign)
 - [Improving Continuous Sign Language Recognition with Consistency Constraints and Signer Removal](https://doi.org/10.1145/3640815). Zuo, Mak. *TOMM*
 - [Cross-modal knowledge distillation for continuous sign language recognition](https://doi.org/10.1016/j.neunet.2024.106587). Gao, et al. *Neural Networks*
 - [Cross-Modality Consistency Mining For Continuous Sign Language Recognition with Text-Domain Equivalents](https://doi.org/10.1109/icme57554.2024.10687620). Ke, et al. *ICME*
 - [Cross-Sentence Gloss Consistency for Continuous Sign Language Recognition](https://doi.org/10.1609/aaai.v38i5.28265). Rao, et al. **AAAI**
-- [EvCSLR: Event-Guided Continuous Sign Language Recognition and Benchmark](https://doi.org/10.1109/tmm.2024.3521750). Jiang, et al. **TMM**
+- [EvCSLR: Event-Guided Continuous Sign Language Recognition and Benchmark](https://doi.org/10.1109/tmm.2024.3521750). Jiang, et al. **TMM** · [Code](https://github.com/diamondxx/EvCSLR)
 - [Gloss Prior Guided Visual Feature Learning for Continuous Sign Language Recognition](https://doi.org/10.1109/tip.2024.3404869). Guo, et al. **TIP**
 - [Multimodal Continuous Fingerspelling Recognition via Visual Alignment Learning](https://www.isca-archive.org/interspeech_2024/papadimitriou24_interspeech.html). Papadimitriou, Potamianos. **Interspeech**
 - [Reviewing 25 years of continuous sign language recognition research: Advances, challenges, and prospects](https://doi.org/10.1016/j.ipm.2024.103774). Alyami, et al. *IPM*
 - [Scalable frame resolution for efficient continuous sign language recognition](https://doi.org/10.1016/j.patcog.2023.109903). Hu, et al. *PR*
 - [SignGraph: A Sign Sequence is Worth Graphs of Nodes](https://openaccess.thecvf.com/content/CVPR2024/html/Gan_SignGraph_A_Sign_Sequence_is_Worth_Graphs_of_Nodes_CVPR_2024_paper.html). Shiwei Gan, Yafeng Yin, Zhiwei Jiang, et al. **CVPR** · [Code](https://github.com/gswycf/SignGraph/tree/main)
 - [Spatial–Temporal Enhanced Network for Continuous Sign Language Recognition](https://doi.org/10.1109/tcsvt.2023.3296668). Yin, et al. *TCSVT*
-- [TCNet: Continuous Sign Language Recognition from Trajectories and Correlated Regions](https://doi.org/10.1609/aaai.v38i4.28181). Lu, et al. **AAAI**
+- [TCNet: Continuous Sign Language Recognition from Trajectories and Correlated Regions](https://doi.org/10.1609/aaai.v38i4.28181). Lu, et al. **AAAI** · [Code](https://github.com/hotfinda/TCNet)
 
 ## 2023
 

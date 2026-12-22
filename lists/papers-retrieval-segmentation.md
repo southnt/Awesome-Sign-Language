@@ -14,7 +14,7 @@ Finding, aligning or segmenting signs in longer video. 30 papers. ✓ means the 
 - [SMART: MLLM-guided Temporal Alignment for Unifying Sign Language Recognition and Spotting](https://arxiv.org/abs/2608.25493) ✓. Eunjee Choi, JungHoon Sung, Seongwhan Cho, et al. *BMVC*
 - [Bootstrapping Sign Language Annotations with Sign Language Models](https://arxiv.org/abs/2604.07606) ✓. Colin Lea, Vasileios Baltatzis, Connor Gillis, et al. *CVPR Findings*
 - [Segment, Embed, and Align: A Universal Recipe for Aligning Subtitles to Signing](https://aclanthology.org/2026.acl-long.1401/) ✓. Zifan Jiang, Youngjoon Jang, Liliane Momeni, et al. **ACL** · [Code](https://github.com/J22Melody/SEA)
-- [Deep Understanding of Sign Language for Sign to Subtitle Alignment](https://doi.org/10.1109/tmm.2026.3673520) ✓. Youngjoon Jang, Jeongsoo Choi, Junseok Ahn, Joon Son Chung. **TMM**
+- [Deep Understanding of Sign Language for Sign to Subtitle Alignment](https://doi.org/10.1109/tmm.2026.3673520) ✓. Youngjoon Jang, Jeongsoo Choi, Junseok Ahn, Joon Son Chung. **TMM** · [Code](https://github.com/art-jang/sign-to-subtitle)
 - [A Video-Based Reverse Dictionary for Sign Language Using Gesture Similarity](https://aclanthology.org/2026.signlang-1.41/) ✓. Batyrbek Orazumbekov, Daniyal Bayanov, Aruzhan Kaltay, Anara Sandygulova. *LREC*
 - [Causality-inspired multi-grained cross-modal sign language retrieval](https://doi.org/10.1016/j.cviu.2025.104631). Yang, et al. *CVIU*
 - [Kinematics-Centric Continuous Sign Language Retrieval with Gloss-Guided Boundary-Aware Alignment](https://doi.org/10.1145/3767308.3835973). Liu, et al. **ACM MM**

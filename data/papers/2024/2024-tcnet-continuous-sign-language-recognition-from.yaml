@@ -8,6 +8,7 @@ venue: AAAI
 category: continuous-recognition
 links:
   doi: 10.1609/aaai.v38i4.28181
+  code: https://github.com/hotfinda/TCNet
 added: '2026-12-22'
 sources:
 - yclinhh

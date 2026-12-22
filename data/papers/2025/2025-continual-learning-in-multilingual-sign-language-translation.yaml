@@ -11,6 +11,7 @@ tags:
 - multilingual
 links:
   paper: https://aclanthology.org/2025.naacl-long.546/
+  code: https://github.com/shakibyzn/Multilingual-SLT-CL
 added: '2026-12-22'
 sources:
 - yclinhh

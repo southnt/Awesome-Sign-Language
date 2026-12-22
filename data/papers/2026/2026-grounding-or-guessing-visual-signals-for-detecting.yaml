@@ -8,6 +8,7 @@ venue: ICLR
 category: translation
 links:
   paper: https://openreview.net/forum?id=bLFW2T3UHq
+  code: https://github.com/yhamidullah/hallucination-slt
 added: '2026-12-22'
 sources:
 - yclinhh

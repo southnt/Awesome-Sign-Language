@@ -6,7 +6,7 @@ Representations or single models meant for several sign language tasks. 24 paper
 
 ## 2026
 
-- [OneSign: Unifying Sign Language Understanding Tasks with One Model](https://arxiv.org/abs/2609.33090) ✓. Shiwei Gan, Yafeng Yin, Xiao Liu, et al. *arXiv*
+- [OneSign: Unifying Sign Language Understanding Tasks with One Model](https://arxiv.org/abs/2609.33090) ✓. Shiwei Gan, Yafeng Yin, Xiao Liu, et al. *arXiv* · [Code](https://github.com/gswycf/OneSign)
 - [SignMAE: Segmentation-Driven Self-Supervised Learning for Sign Language Recognition](https://arxiv.org/abs/2605.02094) ✓. Kunyuan Xie, Zhixi Cai, Kalin Stefanov. *ICPR*
 - [Learning View-Invariant Sign Language Representations via Dual-Stream Contrastive Learning](https://doi.org/10.1109/icra57385.2026.11696855). Peng, et al. *ICRA*
 - [LexSign: Learning Sign Language from Lexical Descriptions](https://doi.org/10.1007/s11263-026-03075-9). Min, et al. **IJCV**
@@ -19,9 +19,9 @@ Representations or single models meant for several sign language tasks. 24 paper
 - [Uni-Sign: Toward Unified Sign Language Understanding at Scale](https://openreview.net/forum?id=0Xt7uT04cQ) ✓. Zecheng Li, Wengang Zhou, Weichao Zhao, et al. **ICLR** · [Code](https://github.com/ZechengLi19/Uni-Sign)
 - [SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction](https://aclanthology.org/2025.acl-long.1397/) ✓. Shester Gueuwou, Xiaodan Du, Greg Shakhnarovich, et al. **ACL** · [Code](https://github.com/ShesterG/SHuBERT)
 - [Scaling up Multimodal Pre-training for Sign Language Understanding](https://doi.org/10.1109/TPAMI.2025.3599313) ✓. Wengang Zhou, Weichao Zhao, Hezhen Hu, et al. **TPAMI**
-- [Improving Handshape Representations for Sign Language Processing: A Graph Neural Network Approach](https://aclanthology.org/2025.emnlp-main.1483/) ✓. Alessa Carbo, Eric Nalisnick. **EMNLP**
+- [Improving Handshape Representations for Sign Language Processing: A Graph Neural Network Approach](https://aclanthology.org/2025.emnlp-main.1483/) ✓. Alessa Carbo, Eric Nalisnick. **EMNLP** · [Code](https://github.com/AlessaC14/Handshape-GNN)
 - [Logos as a Well-Tempered Pre-train for Sign Language Recognition](https://aclanthology.org/2025.emnlp-main.1238/) ✓. Ilya Ovodov, Petr Surovtsev, Karina Kvanchiani, et al. **EMNLP** · [Code](https://github.com/ai-forever/Logos)
-- [SignRep: Enhancing Self-Supervised Sign Representations](https://openaccess.thecvf.com/content/ICCV2025/html/Wong_SignRep_Enhancing_Self-Supervised_Sign_Representations_ICCV2025_paper.html). Wong, et al. **ICCV**
+- [SignRep: Enhancing Self-Supervised Sign Representations](https://openaccess.thecvf.com/content/ICCV2025/html/Wong_SignRep_Enhancing_Self-Supervised_Sign_Representations_ICCV2025_paper.html). Wong, et al. **ICCV** · [Code](https://github.com/ryanwongsa/SignRep)
 - [Towards Dynamic Skeleton-based Handshape Subunits for Sign Language Assessment](https://doi.org/10.1109/icassp49660.2025.10888697). Tornay, Magimai-Doss. **ICASSP**
 
 ## 2024

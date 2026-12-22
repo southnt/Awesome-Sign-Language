@@ -13,6 +13,7 @@ links:
   paper: https://openaccess.thecvf.com/content/CVPR2025/html/Jang_Lost_in_Translation_Found_in_Context_Sign_Language_Translation_with_CVPR_2025_paper.html
   arxiv: '2501.09754'
   project: https://www.robots.ox.ac.uk/~vgg/research/litfic/
+  code: https://github.com/art-jang/LiTFiC
 added: '2026-12-22'
 sources:
 - vipl

@@ -8,6 +8,7 @@ venue: TMM
 category: continuous-recognition
 links:
   doi: 10.1109/tmm.2024.3521750
+  code: https://github.com/diamondxx/EvCSLR
 added: '2026-12-22'
 sources:
 - yclinhh

@@ -17,6 +17,7 @@ tags:
 links:
   arxiv: '2607.11215'
   paper: https://eccv.ecva.net/virtual/2026/poster/5559
+  code: https://github.com/FengLiQ/Q-BridgeNet
 added: '2026-12-22'
 sources:
 - seshadri

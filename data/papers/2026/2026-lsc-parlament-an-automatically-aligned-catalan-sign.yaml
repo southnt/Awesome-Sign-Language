@@ -10,6 +10,7 @@ sign_languages:
 - catalan
 links:
   paper: https://openreview.net/forum?id=pPt0iqECnh
+  code: https://github.com/carlosep93/LSC-Parlament-Pipeline
 added: '2026-12-22'
 sources:
 - yclinhh

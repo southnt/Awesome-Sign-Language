@@ -13,6 +13,7 @@ tags:
 - pose
 links:
   arxiv: '2606.22959'
+  code: https://github.com/GFaure9/SignPoseVAE
 added: '2026-12-22'
 sources:
 - seshadri

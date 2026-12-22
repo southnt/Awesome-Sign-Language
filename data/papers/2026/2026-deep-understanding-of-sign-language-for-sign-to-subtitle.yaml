@@ -11,6 +11,7 @@ category: retrieval-segmentation
 links:
   doi: 10.1109/tmm.2026.3673520
   arxiv: '2503.03287'
+  code: https://github.com/art-jang/sign-to-subtitle
 added: '2026-12-22'
 sources:
 - seshadri

@@ -16,6 +16,7 @@ sign_languages:
 links:
   paper: https://aclanthology.org/2026.acl-long.1896/
   arxiv: '2604.22367'
+  code: https://github.com/rzhao-zhsq/CNSL-bench
 added: '2026-12-22'
 sources:
 - seshadri
