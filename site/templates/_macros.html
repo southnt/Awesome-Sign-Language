@@ -38,8 +38,8 @@
 </li>
 {% endmacro %}
 
-{% macro filters(col, noun, total, tax, count, tag_count, lang_count, years=[], placeholder='') %}
-<form class="filters" data-filters data-noun="{{ noun }}" role="search" aria-label="Filter {{ noun }}">
+{% macro filters(col, noun, total, tax, count, tag_count, lang_count, years=[], placeholder='', sorts=[]) %}
+<form class="filters" id="finder" data-filters data-noun="{{ noun }}" role="search" aria-label="Filter {{ noun }}">
   <div class="controls">
   <input type="search" name="q" aria-label="Search" placeholder="{{ placeholder }}" autocomplete="off">
   <select name="cat" aria-label="Category"><option value="">All categories</option>
@@ -52,6 +52,9 @@
   {% endif %}
   {% if years %}
   <select name="year" aria-label="From year"><option value="">Any year</option>{% for y in years %}<option value="{{ y }}">From {{ y }}</option>{% endfor %}</select>
+  {% endif %}
+  {% if sorts %}
+  <select name="sort" aria-label="Sort by">{% for v, t in sorts %}<option value="{{ v }}">{{ t }}</option>{% endfor %}</select><input type="checkbox" name="up" value="1" hidden>
   {% endif %}
   <button type="button" class="drop" data-tagbutton aria-expanded="false" aria-controls="tagpanel">Tags <span data-tagcount></span></button>
   </div>
@@ -68,6 +71,7 @@
     <output data-result aria-live="polite">{{ total }} {{ noun }}</output>
     {% if col == 'papers' %}<label class="pill" title="This project's own short list, in data/taxonomy.yaml. Not a ranking."><input type="checkbox" name="major" value="1"><span>Major venues</span></label><label class="pill"><input type="checkbox" name="code" value="1"><span>Has code</span></label>{% endif %}
     <label class="pill" title="Entries whose details were compared with the official page"><input type="checkbox" name="ok" value="1"><span>Checked</span></label>
+    {% if sorts %}<label class="pill" data-only hidden><input type="checkbox" name="only" value="1"><span>Only the <b data-picks></b> ticked</span></label>{% endif %}
     <button type="reset" class="text" hidden>Clear all</button>
   </div>
 </form>

@@ -1,13 +1,13 @@
 id: bsldict
 name: BSLDict
-year: 2020
 category: lexicon-corpus
 tags:
 - spotting
 - rgb-video
 sign_languages:
 - british
-size: 14,210 clips
+year: 2020
+samples: 14,210 clips
 vocabulary: 9,283 signs
 signers: '148'
 links:

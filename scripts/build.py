@@ -17,7 +17,7 @@ from collections import Counter
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 from markupsafe import Markup
 
-from common import COLLECTIONS, ROOT, add_tasks, load, main_url, read_yaml, today, urls_of, venue_ids
+from common import COLLECTIONS, ROOT, add_tasks, figure, figures, load, main_url, read_yaml, today, urls_of, venue_ids
 
 LABEL = {"paper": "Paper", "doi": "DOI", "arxiv": "arXiv", "code": "Code", "project": "Page", "download": "Download", "website": "Website"}
 # Six hues: neighbours on the category bar stay apart for colour-blind readers. A new category falls back to "people".
@@ -179,13 +179,15 @@ def main() -> None:
 
     db["papers"].sort(key=lambda p: p["title"].lower())
     db["papers"].sort(key=lambda p: (p["year"], p["links"].get("arxiv", "") if p["year"] >= 2020 else ""), reverse=True)
-    db["datasets"].sort(key=lambda d: (-d["year"], d["name"].lower()))
     db["events"].sort(key=lambda e: (e.get("start") or f"{e['year']}-12-31", e["name"]))
     for c in ("tools", "resources"):
         db[c].sort(key=lambda x: x["name"].lower())
 
     by_id = {e["id"]: e for e in db["events"]}
     used = Counter(d for p in db["papers"] for d in p.get("datasets", []))
+    newest = lambda d: (-d["year"], d["name"].lower())  # noqa: E731
+    db["datasets"].sort(key=newest)
+    most_used = sorted(db["datasets"], key=lambda d: (-used[d["id"]], *newest(d)))
     hue = lambda c: HUE.get(c, "people")  # noqa: E731
     ahead = upcoming_deadlines(db["events"], now)
     first_due = {d["event"]["id"]: d for d in reversed(ahead)}
@@ -199,7 +201,7 @@ def main() -> None:
         "tag_count": {c: Counter(t for e in db[c] for t in e.get("tags", [])) for c in COLLECTIONS},
         "lang_count": {c: Counter(s for e in db[c] for s in e.get("sign_languages", [])) for c in COLLECTIONS},
         "verified": {c: sum(e["verification"]["status"] == "verified" for e in db[c]) for c in COLLECTIONS},
-        "used": used, "dataset": {d["id"]: d for d in db["datasets"]},
+        "fig": {d["id"]: figures(d, tax["units"]) for d in db["datasets"]}, "used": used, "most_used": most_used, "dataset": {d["id"]: d for d in db["datasets"]},
         "hue": hue, "due": first_due, "deadlines": ahead, "timeline": timeline(db["events"], now),
         "upcoming": [e for e in db["events"] if last_day(e, by_id) >= now],
         "past": [e for e in db["events"] if last_day(e, by_id) < now][::-1],
@@ -211,6 +213,7 @@ def main() -> None:
             "langs": {s["id"]: [s["abbr"], s["name"]] for s in tax["sign_languages"]},
             "sources": {s["id"]: [s["name"], s["url"]] for s in db["sources"]},
             "deadlines": [{**{k: v for k, v in d.items() if k != "event"}, "id": d["event"]["id"]} for d in ahead],
+            "sampleGroups": [[g["id"], g["name"]] for g in tax["units"]["samples"]],
             "undated": [e["id"] for e in db["events"] if last_day(e, by_id) >= now and not any(is_submission(d) for d in e["deadlines"])],
             "edit": f"{repo_url}/edit/{cfg['branch']}/data/",
         },
@@ -219,8 +222,8 @@ def main() -> None:
 
     def env(folder, html):
         e = Environment(loader=FileSystemLoader(ROOT / folder), undefined=StrictUndefined, trim_blocks=True, lstrip_blocks=True, autoescape=select_autoescape(default=html, default_for_string=html))
-        e.filters.update(md=md, md_url=md_url, nice_date=nice_date, authors=authors)
-        e.globals.update(days_to=lambda iso: (dt.date.fromisoformat(iso) - dt.date.fromisoformat(now)).days, urls_of=urls_of, main_url=main_url, date_range=date_range, raw=Markup)
+        e.filters.update(langs=lambda ids: [ctx["lang"][i] for i in ids], md=md, md_url=md_url, nice_date=nice_date, authors=authors)
+        e.globals.update(figure=figure, days_to=lambda iso: (dt.date.fromisoformat(iso) - dt.date.fromisoformat(now)).days, urls_of=urls_of, main_url=main_url, date_range=date_range, raw=Markup)
         return e
 
     docs = env("templates", False)

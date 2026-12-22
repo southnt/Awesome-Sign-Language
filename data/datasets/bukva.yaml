@@ -6,8 +6,9 @@ tags:
 sign_languages:
 - russian
 year: 2024
-size: 3,757 videos; more than 100 samples for each RSL alphabet sign
-signers: 155 deaf and hard-of-hearing experts
+samples: 3,757 videos
+signers: '155'
+about: Over 100 samples for each letter of the Russian sign alphabet. Signers are deaf and hard-of-hearing experts.
 links:
   paper: https://aclanthology.org/2026.wslp-1.15/
   arxiv: '2410.08675'

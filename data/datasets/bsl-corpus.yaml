@@ -1,14 +1,17 @@
 id: bsl-corpus
 name: BSL Corpus
-year: 2013
 category: lexicon-corpus
 tags:
 - rgb-video
 sign_languages:
 - british
-size: 125 h, 249 signers from 8 UK cities, 70,000 annotated tokens
+year: 2013
+hours: '125'
+samples: 70,000 tokens
 signers: '249'
-license: CC BY-SA 4.0 for narrative and lexical data; user licence for conversation and interview data
+about: Signers from 8 UK cities.
+license: CC BY-SA 4.0 in part
+terms: CC BY-SA 4.0 for narrative and lexical data; a user licence for conversation and interview data.
 access: open
 links:
   project: https://bslcorpusproject.org/

@@ -1,13 +1,13 @@
 id: s-pot
 name: S-pot
-year: 2014
 category: lexicon-corpus
 tags:
 - spotting
 - rgb-video
 sign_languages:
 - finnish
-size: 5,539 videos
+year: 2014
+samples: 5,539 videos
 vocabulary: 1,211 signs
 signers: '5'
 links:

@@ -1,11 +1,12 @@
 id: mvsign
 name: MVSign
-year: 2026
 category: continuous
 tags:
 - multi-view
 sign_languages: []
-size: Seven viewpoints over three sign languages
+language_count: '3'
+year: 2026
+about: Seven viewpoints.
 links:
   arxiv: '2604.18184'
 added: '2026-12-22'

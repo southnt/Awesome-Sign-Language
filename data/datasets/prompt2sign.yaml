@@ -1,6 +1,5 @@
 id: prompt2sign
 name: Prompt2Sign
-year: 2024
 category: motion-production
 tags:
 - pose
@@ -14,6 +13,7 @@ sign_languages:
 - argentine
 - korean
 - turkish
+year: 2024
 links:
   arxiv: '2405.10718'
   code: https://github.com/SignLLM/Prompt2Sign

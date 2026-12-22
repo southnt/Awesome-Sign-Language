@@ -4,9 +4,9 @@ category: isolated
 sign_languages:
 - bangla
 year: 2024
-size: 9307 video trials
+samples: 9,307 videos
 vocabulary: 60 sign words
-signers: 18 signers
+signers: '18'
 links:
   arxiv: '2402.08635'
   project: https://www.kaggle.com/datasets/hasaniut/bdslw60

@@ -1,14 +1,15 @@
 id: openasl
 name: OpenASL
-year: 2022
 category: continuous
 tags:
 - slt
 - rgb-video
 sign_languages:
 - american
-size: 98,417 clips, 288 h
-vocabulary: 33,549 English words
+year: 2022
+hours: '288'
+samples: 98,417 clips
+vocabulary: 33,549 words
 signers: '220'
 links:
   arxiv: '2205.12870'

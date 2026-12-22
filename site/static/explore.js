@@ -118,13 +118,17 @@
     toggle(form.code, all.some((e) => e.links?.code));
     for (const b of $$("[data-kind]")) b.setAttribute("aria-pressed", String(b.dataset.kind === state.kind));
   }
+  // Figures in the order people compare them, each with its own unit.
+  const languages = (e) => (e.language_count ? `${e.language_count} sign languages` : (e.sign_languages || []).map((s) => meta.langs[s][1]).join(", "));
+  const unit = (v, one) => (v == null ? "" : `${v} ${one}${String(v) === "1" ? "" : "s"}`);
+  const sizes = (e) => [unit(e.hours, "hour"), e.samples, ...(e.vocabulary || "").split("; "), unit(e.signers, "signer")].filter(Boolean);
   const by = (e) => e.kind === "papers" ? [(e.authors || []).slice(0, 3).join(", ") + ((e.authors || []).length > 3 ? ", et al." : "")]
-    : e.kind === "datasets" ? [(e.sign_languages || []).map((s) => meta.langs[s][1]).join(", "), e.size, /^\d+$/.test(e.signers || "") ? e.signers + (e.signers === "1" ? " signer" : " signers") : e.signers, usedBy[e.id] ? `used by ${usedBy[e.id].length} paper${usedBy[e.id].length > 1 ? "s" : ""}` : ""].filter(Boolean).join(", ")
+    : e.kind === "datasets" ? [languages(e), ...sizes(e), usedBy[e.id] ? `used by ${usedBy[e.id].length} paper${usedBy[e.id].length > 1 ? "s" : ""}` : ""].filter(Boolean).join(", ")
     : [range(e), e.location].filter(Boolean).join(", ");
   // The first cell of a row: what people scan for before the title.
   const where = (e) => {
     if (e.kind === "papers") return el("p", { className: isMajor(e) ? "where major" : "where", title: isMajor(e) ? "On this project's list of major venues" : null }, el("b", {}, e.venue), " ", el("span", {}, String(e.year)));
-    if (e.kind === "datasets") return el("p", { className: "where" }, el("b", {}, (e.sign_languages || []).length === 1 ? meta.langs[e.sign_languages[0]][0] : e.sign_languages?.length ? `${e.sign_languages.length} languages` : ""), " ", el("span", {}, String(e.year)));
+    if (e.kind === "datasets") return el("p", { className: "where" }, el("b", {}, e.language_count ? `${e.language_count} languages` : (e.sign_languages || []).length === 1 ? meta.langs[e.sign_languages[0]][0] : e.sign_languages?.length ? `${e.sign_languages.length} languages` : ""), " ", el("span", {}, String(e.year)));
     const d = nextDue(e);
     return el("p", { className: "where" }, d ? count(d) : e.start ? el("b", { className: "count date" }, String(+e.start.slice(8)), el("small", {}, nice(e.start).split(" ").slice(1).join(" "))) : el("b", { className: "count date" }, "TBA"));
   };
@@ -148,6 +152,7 @@
     const active = [...f].filter(([, v]) => v);
     $("[data-result]").textContent = active.length ? `${found.length} of ${db[state.kind].length} ${state.kind}` : `${found.length} ${state.kind}`;
     $("[type=reset]", form).hidden = !active.length;
+    $("[data-table]").hidden = state.kind !== "datasets";
     $("[data-chosen]").hidden = !(venues.length + years.length + tags.length + data.length);
     // What is chosen in the three panels, each with its own way out.
     const chosen = [["venue", venues, (v) => venue[v].name], ["year", years, String], ["data", data, (d) => byId[d].name], ["tag", tags, (t) => tagName[t]]];
@@ -234,14 +239,14 @@
       el("p", { className: "go" }, urls(e).map(([t, u], i) => el("a", { href: u, className: i ? "button second" : "button" }, i ? t : "Open " + (t === "DOI" || t === "arXiv" ? t : t.toLowerCase()))), saveButton(e)),
       chips,
       e.kind === "papers" ? facts([["Venue", `${e.venue} ${e.year}`], ["Sign language", (e.sign_languages || []).map((s) => meta.langs[s][1]).join(", ")], ["Datasets", (e.datasets || []).flatMap((d, i) => [i ? ", " : "", el("a", { href: "#" + d }, byId[d].name)])]])
-        : e.kind === "datasets" ? facts([["Sign language", (e.sign_languages || []).map((s) => meta.langs[s][1]).join(", ")], ["Size", e.size], ["Vocabulary", e.vocabulary], ["Signers", e.signers], ["Licence", e.license], ["Year", String(e.year)]])
+        : e.kind === "datasets" ? facts([["Sign language", languages(e)], ["Hours", e.hours], ["Samples", e.samples], ["Vocabulary", e.vocabulary], ["Signers", e.signers], ["Good to know", e.about], ["Licence", [e.license, e.terms].filter(Boolean).join(". ")], ["Access", { open: "Open", "on-request": "On request", restricted: "Restricted", unreleased: "Unreleased" }[e.access]], ["Year", String(e.year)]])
         : facts([["Dates", range(e)], ["Place", e.location], ["Part of", byId[e.parent] ? el("a", { href: "#" + e.parent }, byId[e.parent].name) : e.parent]]),
       e.kind === "events" ? [el("h3", {}, "Deadlines"), e.deadlines.length ? el("ul", { className: "mini" }, e.deadlines.map((d) => el("li", { className: isPast(d) ? "gone" : "" }, el("strong", {}, d.label), el("span", {}, [nice(d.date), d.time, d.timezone].filter(Boolean).join(" ") + (isPast(d) ? "" : ` (${left(daysLeft(d))})`)), !isPast(d) && local(d) ? el("span", {}, `Your time: ${local(d)}`) : null))) : el("p", {}, "None published when we looked.")] : null,
       usedBy[e.id] ? [el("h3", {}, "Papers that use it"), mini(usedBy[e.id].slice(0, 6)), usedBy[e.id].length > 6 ? el("p", {}, el("button", { type: "button", className: "button second", onclick: () => usersOf(e.id) }, `Show all ${usedBy[e.id].length} papers`)) : null] : null,
       kin.length ? [el("h3", {}, "Related " + e.kind), el("ul", { className: "mini" }, kin.map((x) => el("li", {}, el("a", { href: "#" + x.id }, x.label), el("span", {}, x.kind === "papers" ? `${x.venue} ${x.year}` : by(x)))))] : null,
       e.kind === "papers" ? cite(e) : null,
       el("h3", {}, "About this entry"),
-      el("p", {}, checked(e), " ", e.verification.note || ""),
+      el("p", {}, checked(e), " ", e.verification.note || "", (e.verification.unconfirmed || []).length ? ` From another list and not found on that page: ${e.verification.unconfirmed.join(", ")}.` : ""),
       (e.sources || []).length ? el("p", {}, "Found in ", e.sources.flatMap((s, i) => [i ? ", " : "", el("a", { href: meta.sources[s][1] }, meta.sources[s][0])]), ".") : null,
       el("p", {}, el("a", { href: meta.edit + path }, "Correct this entry on GitHub")));
     detail.replaceChildren(body);

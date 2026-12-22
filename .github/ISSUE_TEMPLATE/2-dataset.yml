@@ -60,24 +60,41 @@ body:
     required: false
 - type: input
   attributes:
-    label: Size
-    description: As the official page states it.
-    placeholder: 10,000 clips, 25 h
+    label: Hours
+    description: Hours of video, a number only. Write "about" or "over" before it if the page does.
+    placeholder: about 25
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Samples
+    description: The number with the unit the page uses, such as clips, videos, sentences or tokens.
+    placeholder: 10,000 clips
   validations:
     required: false
 - type: input
   attributes:
     label: Vocabulary
+    description: Signs or glosses, and words of the spoken language, apart.
+    placeholder: 1,066 glosses; 2,887 words
   validations:
     required: false
 - type: input
   attributes:
     label: Signers
+    placeholder: '9'
   validations:
     required: false
 - type: input
   attributes:
     label: Licence
+    description: Short name, such as CC BY-NC 4.0 or Research only.
+  validations:
+    required: false
+- type: input
+  attributes:
+    label: Good to know
+    description: What the figures do not show, in one sentence of your own.
   validations:
     required: false
 - type: input

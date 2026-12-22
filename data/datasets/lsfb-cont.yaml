@@ -1,6 +1,5 @@
 id: lsfb-cont
 name: LSFB-CONT
-year: 2021
 category: continuous
 tags:
 - cslr
@@ -9,6 +8,7 @@ tags:
 - pose
 sign_languages:
 - french-belgian
+year: 2021
 license: CC BY-NC-SA 4.0
 access: open
 links:

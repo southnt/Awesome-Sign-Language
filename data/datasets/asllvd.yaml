@@ -7,7 +7,7 @@ tags:
 sign_languages:
 - american
 year: 2008
-size: ~9,800 tokens
+samples: about 9,800 tokens
 vocabulary: over 3,300 signs
 signers: '6'
 links:
@@ -18,3 +18,7 @@ sources:
 verification:
   status: imported
   tags: auto
+  unconfirmed:
+  - samples
+  - vocabulary
+  - signers

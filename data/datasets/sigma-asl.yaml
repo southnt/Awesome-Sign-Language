@@ -1,6 +1,5 @@
 id: sigma-asl
 name: SIGMA-ASL
-year: 2026
 category: isolated
 tags:
 - rgb-video
@@ -9,7 +8,8 @@ tags:
 - wearable-sensor
 sign_languages:
 - american
-size: 93,545 clips
+year: 2026
+samples: 93,545 clips
 vocabulary: 160 signs
 signers: '20'
 links:

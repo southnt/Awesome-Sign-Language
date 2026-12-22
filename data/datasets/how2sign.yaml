@@ -1,6 +1,5 @@
 id: how2sign
 name: How2Sign
-year: 2021
 category: continuous
 tags:
 - rgb-video
@@ -9,10 +8,13 @@ tags:
 - multi-view
 sign_languages:
 - american
-size: 35,191 clips, 79.1 h
-vocabulary: 15,686 English words
+year: 2021
+hours: '79.1'
+samples: 35,191 clips
+vocabulary: 15,686 words
 signers: '11'
-license: CC BY-NC 4.0, research use only
+license: CC BY-NC 4.0
+terms: Research use only.
 access: open
 links:
   doi: 10.1109/CVPR46437.2021.00276
@@ -25,4 +27,8 @@ verification:
   checked: '2026-12-22'
   url: https://how2sign.github.io/
   tags: page
-  note: 'Not on the page we read: size, vocabulary, signers.'
+  unconfirmed:
+  - samples
+  - hours
+  - vocabulary
+  - signers

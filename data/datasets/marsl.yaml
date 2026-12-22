@@ -1,12 +1,12 @@
 id: marsl
 name: mArSL
-year: 2021
 category: isolated
 tags:
 - non-manuals
 sign_languages:
 - arabic
-size: 6,748 samples
+year: 2021
+samples: 6,748 samples
 vocabulary: 50 signs
 signers: '4'
 links:

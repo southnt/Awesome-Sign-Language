@@ -1,6 +1,5 @@
 id: smile-continuous-dsgs-corpus
 name: SMILE Continuous DSGS Corpus
-year: 2026
 category: continuous
 tags:
 - rgb-video
@@ -8,7 +7,8 @@ tags:
 - education
 sign_languages:
 - swiss-german
-size: Four recording sessions over 18 months
+year: 2026
+about: Four recording sessions over 18 months.
 license: CC BY-NC-SA 4.0
 links:
   doi: 10.63317/3x4j9f32vbb9

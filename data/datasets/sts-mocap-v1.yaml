@@ -1,13 +1,14 @@
 id: sts-mocap-v1
 name: STS Mocap v1
-year: 2026
 category: motion-production
 tags:
 - pose
 - avatar-3d
 sign_languages:
 - swedish
-size: 4.1 h of motion capture
+year: 2026
+hours: '4.1'
+about: Motion capture.
 links:
   doi: 10.63317/5pmyrs7f9o33
 added: '2026-12-22'

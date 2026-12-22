@@ -6,8 +6,10 @@ tags:
 sign_languages:
 - american
 year: 2024
-size: over 3 million characters, over 250 h
-signers: 147 paid, consenting Deaf signers
+hours: over 250
+samples: over 3,000,000 characters
+signers: '147'
+about: Paid, consenting Deaf signers.
 links:
   arxiv: '2407.15806'
   project: https://www.kaggle.com/datasets/googleai/fsboard

@@ -1,4 +1,5 @@
 """Run with: python -m unittest discover tests"""
+import json
 import os
 import re
 import shutil
@@ -11,11 +12,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from jsonschema import Draft202012Validator  # noqa: E402
+
 import build  # noqa: E402
 import find_new_papers  # noqa: E402
 import issue_to_entry  # noqa: E402
 import validate  # noqa: E402
-from common import add_tasks, dump_yaml, entry_path, load, read_yaml, venue_ids  # noqa: E402
+from common import add_tasks, dump_yaml, entry_path, figure, figures, load, read_yaml, venue_ids  # noqa: E402
 
 GOOD = {
     "id": "2030-a-good-paper", "title": "A Good Paper", "authors": ["Ann Example"], "year": 2030, "venue": "ACL", "category": "translation",
@@ -132,6 +135,28 @@ class Readme(unittest.TestCase):
         text = (ROOT / "README.md").read_text(encoding="utf-8")
         for s in load()["sources"]:
             self.assertIn(s["url"], text)
+
+
+class Figures(unittest.TestCase):
+    units = load()["taxonomy"]["units"]
+
+    def test_numbers_keep_their_unit_and_their_doubt(self):
+        self.assertEqual(figure("over 3,300 signs"), {"n": 3300.0, "unit": "signs", "text": ">3,300"})
+        self.assertEqual(figure("about 36.2"), {"n": 36.2, "unit": "", "text": "~36.2"})
+        self.assertEqual(figure(9)["text"], "9")
+        self.assertIsNone(figure(None))
+
+    def test_signs_and_words_never_share_a_column(self):
+        f = figures({"vocabulary": "1,066 glosses; 2,887 words", "samples": "8,257 sentences"}, self.units)
+        self.assertEqual((f["signs"]["n"], f["words"]["n"], f["hours"], f["samples"]["group"]), (1066, 2887, None, "sentences"))
+
+    def test_free_text_is_refused_where_a_number_belongs(self):
+        schema = Draft202012Validator(json.loads((ROOT / "schema/datasets.schema.json").read_text(encoding="utf-8")))
+        good = read_yaml(ROOT / "examples/dataset.yaml")
+        self.assertEqual(list(schema.iter_errors(good)), [])
+        for change in ({"samples": "8,257 sentences, 10.5 h"}, {"hours": "10.5 h"}, {"samples": "many clips"}, {"signers": "20 deaf adults"}, {"size": "big"}):
+            with self.subTest(change=change):
+                self.assertTrue(list(schema.iter_errors({**good, **change})))
 
 
 class Tasks(unittest.TestCase):

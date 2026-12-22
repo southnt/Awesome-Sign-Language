@@ -1,15 +1,16 @@
 id: islr101
 name: ISLR101
-year: 2025
 category: isolated
 tags:
 - rgb-video
 - pose
 sign_languages:
 - persian
-size: 4,614 videos
+year: 2025
+samples: 4,614 videos
 vocabulary: 101 signs
-signers: 10 (3 deaf, 2 interpreters, 5 learners)
+signers: '10'
+about: 3 deaf signers, 2 interpreters and 5 learners.
 links:
   arxiv: '2503.12451'
 added: '2026-12-22'

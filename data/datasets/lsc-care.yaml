@@ -1,13 +1,15 @@
 id: lsc-care
 name: LSC-CARE
-year: 2026
 category: continuous
 tags:
 - slt
 sign_languages:
 - catalan
-size: 2,784 signed segments, about 4.5 hours
-signers: 11 deaf native signers
+year: 2026
+hours: about 4.5
+samples: 2,784 segments
+signers: '11'
+about: Deaf native signers.
 links:
   paper: https://aclanthology.org/2026.wslp-1.6/
 added: '2026-12-22'

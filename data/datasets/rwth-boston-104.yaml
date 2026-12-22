@@ -1,6 +1,5 @@
 id: rwth-boston-104
 name: RWTH-BOSTON-104
-year: 2007
 category: continuous
 tags:
 - cslr
@@ -8,7 +7,8 @@ tags:
 - multi-view
 sign_languages:
 - american
-size: 201 sentences
+year: 2007
+samples: 201 sentences
 vocabulary: 104 signs
 signers: '3'
 links:

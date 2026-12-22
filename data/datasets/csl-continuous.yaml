@@ -1,6 +1,5 @@
 id: csl-continuous
 name: CSL (continuous)
-year: 2018
 category: continuous
 tags:
 - cslr
@@ -9,10 +8,14 @@ tags:
 - pose
 sign_languages:
 - chinese
-size: 25,000 videos; 100 sentences, 100 h
-vocabulary: 178 words
+year: 2018
+hours: '100'
+samples: 25,000 videos
+vocabulary: 178 sign words
 signers: '50'
-license: Research only, for universities and institutes, under a release agreement
+about: 100 different sentences.
+license: Research only
+terms: For universities and institutes, under a release agreement.
 access: on-request
 links:
   doi: 10.1609/aaai.v32i1.11903
@@ -25,4 +28,6 @@ verification:
   checked: '2026-12-22'
   url: https://ustc-slr.github.io/datasets/2015_csl/
   tags: page
-  note: 'Not on the page we read: size, vocabulary.'
+  unconfirmed:
+  - hours
+  - vocabulary

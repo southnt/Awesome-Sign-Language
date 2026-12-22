@@ -1,6 +1,5 @@
 id: bobsl
 name: BOBSL
-year: 2021
 category: continuous
 tags:
 - islr
@@ -8,10 +7,14 @@ tags:
 - rgb-video
 sign_languages:
 - british
-size: 1,962 episodes; ~1.2M sentences, 1467 h
-vocabulary: 2,281 sign classes
+year: 2021
+hours: 1,467
+samples: about 1,200,000 sentences
+vocabulary: 2,281 classes
 signers: '39'
-license: Non-commercial research use under a BBC data-sharing agreement
+about: From 1,962 episodes.
+license: Research only
+terms: Non-commercial, under a BBC data-sharing agreement.
 access: on-request
 links:
   arxiv: '2111.03635'

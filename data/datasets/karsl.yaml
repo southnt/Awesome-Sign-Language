@@ -1,6 +1,5 @@
 id: karsl
 name: KArSL
-year: 2021
 category: isolated
 tags:
 - rgb-video
@@ -8,7 +7,8 @@ tags:
 - pose
 sign_languages:
 - arabic
-size: 75,300 samples
+year: 2021
+samples: 75,300 samples
 vocabulary: 502 signs
 signers: '3'
 access: open

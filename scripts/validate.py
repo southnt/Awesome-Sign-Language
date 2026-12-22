@@ -15,7 +15,7 @@ from pathlib import Path
 import yaml
 from jsonschema import Draft202012Validator
 
-from common import COLLECTIONS, ROOT, entry_path, norm_title, read_yaml
+from common import COLLECTIONS, ROOT, entry_path, figure, norm_title, read_yaml
 
 
 def _valid_date(text: str) -> bool:
@@ -43,6 +43,7 @@ def check(root: Path) -> list[str]:
 
     tasks = {v["id"] for f in tax["tags"] if f["facet"] == "task" for v in f["values"]}
     problems += [f"data/taxonomy.yaml: category '{c['id']}' has an unknown task '{c['task']}'" for col in COLLECTIONS for c in tax["categories"][col] if c.get("task") and c["task"] not in tasks]
+    units = {c: {u for g in tax["units"][c] for u in g["units"]} for c in tax["units"]}
     dataset_ids = {p.stem for p in (root / "data" / "datasets").glob("*.yaml")}
 
     for col in COLLECTIONS:
@@ -81,6 +82,14 @@ def check(root: Path) -> list[str]:
             for d in e.get("datasets", []):
                 if d not in dataset_ids:
                     say(f"unknown dataset '{d}'. Use the file name of an entry in data/datasets, or add that entry first")
+            for k in units if col == "datasets" else ():
+                for part in filter(None, e.get(k, "").split("; ")):
+                    unit = figure(part)["unit"]
+                    if unit not in units[k]:
+                        say(f"{k}: unknown unit '{unit}'. Use one of: {', '.join(sorted(units[k]))}")
+            for f in e["verification"].get("unconfirmed", []):
+                if f not in e:
+                    say(f"verification.unconfirmed names '{f}', which the entry does not have")
             for s in e.get("sign_languages", []):
                 if s not in langs:
                     say(f"unknown sign language '{s}'. Use an id from data/taxonomy.yaml, or add it there")

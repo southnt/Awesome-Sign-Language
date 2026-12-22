@@ -1,13 +1,15 @@
 id: corpus-lsfb
 name: Corpus LSFB
-year: 2015
 category: lexicon-corpus
 tags:
 - rgb-video
 sign_languages:
 - french-belgian
-size: 150 h recorded, 12 h annotated (104,000 tokens)
+year: 2015
+hours: '150'
+samples: 104,000 tokens
 signers: '100'
+about: 12 of the 150 hours are annotated.
 license: CC BY-NC-SA 4.0
 access: on-request
 links:

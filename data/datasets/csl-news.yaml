@@ -4,8 +4,10 @@ category: continuous
 sign_languages:
 - chinese
 year: 2025
-size: '722,711 rows, 935 GB on Hugging Face (paper: 1,985 h)'
-license: CC-BY-NC-4.0
+hours: 1,985
+samples: 722,711 rows
+about: Rows are those on Hugging Face (935 GB). The hours are from the paper.
+license: CC BY-NC 4.0
 links:
   project: https://huggingface.co/datasets/ZechengLi19/CSL-News
   arxiv: '2501.15187'

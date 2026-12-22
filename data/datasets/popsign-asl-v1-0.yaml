@@ -4,9 +4,10 @@ category: isolated
 sign_languages:
 - american
 year: 2023
-size: over 210,000 examples
-vocabulary: 250 isolated signs
-signers: 47 Deaf adult signers
+samples: over 210,000 samples
+vocabulary: 250 signs
+signers: '47'
+about: Deaf adults.
 links:
   paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/00dada608b8db212ea7d9d92b24c68de-Abstract.html
   project: https://signdata.cc.gatech.edu/view/datasets/popsign_v1_0/

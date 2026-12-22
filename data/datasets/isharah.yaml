@@ -1,6 +1,5 @@
 id: isharah
 name: Isharah
-year: 2026
 category: continuous
 tags:
 - cslr
@@ -8,7 +7,8 @@ tags:
 - rgb-video
 sign_languages:
 - saudi
-size: Over 30,000 videos
+year: 2026
+samples: over 30,000 videos
 vocabulary: 1,132 glosses
 signers: '18'
 links:
@@ -21,4 +21,6 @@ verification:
   checked: '2026-12-22'
   url: https://hamzah-luqman.github.io/AraSLP/datasets.html
   tags: page
-  note: 'Not on the page we read: vocabulary, signers.'
+  unconfirmed:
+  - vocabulary
+  - signers

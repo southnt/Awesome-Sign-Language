@@ -4,7 +4,8 @@ category: continuous
 sign_languages:
 - bangla
 year: 2025
-size: 1,000 human-annotated sentence-gloss pairs; around 3,000 synthetically generated pairs
+samples: 1,000 sentence pairs
+about: Sentence and gloss pairs made by people, plus about 3,000 synthetic pairs.
 links:
   arxiv: '2511.08507'
 added: '2026-12-22'

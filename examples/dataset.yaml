@@ -5,10 +5,12 @@ category: continuous          # isolated | continuous | fingerspelling | lexicon
 tags: [rgb-video, pose]
 sign_languages: [german]
 year: 2026
-size: "10,000 clips, 25 h"    # as the official page states it
-vocabulary: "1,200 glosses"
-signers: "20"
-license: CC BY-NC 4.0
+hours: about 25               # a number, with "about" or "over" when the page says so
+samples: 10,000 clips         # a number and the unit the page uses
+vocabulary: 1,200 glosses; 3,400 words   # signs and spoken-language words, apart
+signers: 20
+about: 2,500 different sentences.   # what the figures do not show; may be left out
+license: CC BY-NC 4.0         # short name; longer conditions go in `terms`
 access: on-request            # open | on-request | restricted | unreleased | unknown
 links:
   arxiv: "2601.00000"

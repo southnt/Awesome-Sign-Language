@@ -1,14 +1,14 @@
 id: cislr
 name: CISLR
-year: 2022
 category: lexicon-corpus
 tags:
 - islr
 - rgb-video
 sign_languages:
 - indian
-size: 7,050 videos
-vocabulary: 4,765 words
+year: 2022
+samples: 7,050 videos
+vocabulary: 4,765 sign words
 signers: '71'
 access: open
 links:

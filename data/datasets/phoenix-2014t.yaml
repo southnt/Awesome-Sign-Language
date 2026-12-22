@@ -1,6 +1,5 @@
 id: phoenix-2014t
 name: PHOENIX-2014T
-year: 2018
 category: continuous
 tags:
 - cslr
@@ -8,7 +7,9 @@ tags:
 - rgb-video
 sign_languages:
 - german
-size: 8,257 sentences, 10.5 h
+year: 2018
+hours: '10.5'
+samples: 8,257 sentences
 vocabulary: 1,066 glosses; 2,887 words
 signers: '9'
 license: CC BY-NC-SA 3.0
@@ -24,4 +25,8 @@ verification:
   checked: '2026-12-22'
   url: https://www-i6.informatik.rwth-aachen.de/~koller/RWTH-PHOENIX-2014-T/
   tags: page
-  note: 'Not on the page we read: size, vocabulary, signers.'
+  unconfirmed:
+  - samples
+  - hours
+  - vocabulary
+  - signers

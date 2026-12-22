@@ -6,7 +6,8 @@ tags:
 sign_languages:
 - american
 year: 2019
-size: 25,513 videos, 24.7 h
+hours: '24.7'
+samples: 25,513 videos
 vocabulary: 1,000 signs
 signers: '222'
 links:

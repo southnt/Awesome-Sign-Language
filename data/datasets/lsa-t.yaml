@@ -1,6 +1,5 @@
 id: lsa-t
 name: LSA-T
-year: 2022
 category: continuous
 tags:
 - slt
@@ -8,8 +7,10 @@ tags:
 - pose
 sign_languages:
 - argentine
-size: 14,880 clips, 21.8 h
-vocabulary: 14,239 Spanish words
+year: 2022
+hours: '21.8'
+samples: 14,880 clips
+vocabulary: 14,239 words
 signers: '103'
 links:
   arxiv: '2211.15481'

@@ -1,12 +1,13 @@
 id: islvt
 name: ISLVT
-year: 2024
 category: continuous
 tags:
 - slp
 sign_languages:
 - indian
-size: 76 sentence pairs; 152 videos (front and side views)
+year: 2024
+samples: 152 videos
+about: 76 sentence pairs, each filmed from the front and from the side.
 license: CC BY 4.0
 links:
   project: https://data.mendeley.com/datasets/98mzk82wbb/1

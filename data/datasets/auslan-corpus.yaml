@@ -1,12 +1,12 @@
 id: auslan-corpus
 name: Auslan Corpus
-year: 2007
 category: lexicon-corpus
 tags:
 - rgb-video
 sign_languages:
 - australian
-size: 300 h
+year: 2007
+hours: '300'
 signers: '100'
 access: on-request
 links:

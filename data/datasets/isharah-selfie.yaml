@@ -1,14 +1,15 @@
 id: isharah-selfie
 name: Isharah-Selfie
-year: 2026
 category: continuous
 tags:
 - cslr
 - slt
 sign_languages:
 - saudi
-size: 8,997 video clips; 1,493 unique sentences
-signers: 16 signers
+year: 2026
+samples: 8,997 clips
+signers: '16'
+about: 1,493 different sentences.
 links:
   arxiv: '2610.33200'
   project: https://isharah-selfie.github.io/

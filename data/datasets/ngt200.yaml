@@ -1,15 +1,16 @@
 id: ngt200
 name: NGT200
-year: 2024
 category: isolated
 tags:
 - multi-view
 - pose
 sign_languages:
 - dutch
-size: 1,800 video clips in 3 views
+year: 2024
+samples: 1,800 clips
 vocabulary: 200 signs
-signers: 3 plus one avatar
+signers: '3'
+about: Filmed in 3 views. One avatar besides the 3 signers.
 access: open
 links:
   arxiv: '2409.15284'

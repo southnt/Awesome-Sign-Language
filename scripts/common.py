@@ -91,6 +91,29 @@ def add_tasks(db: dict) -> None:
                 e["tags"] = sorted(tags, key=order.__getitem__)
 
 
+FIGURE = re.compile(r"(?:(about|over) )?(\d[\d,]*(?:\.\d+)?)(?: (.+))?")
+
+
+def figure(text) -> dict | None:
+    """"over 3,300 signs" -> its number, its unit and the short form shown in tables."""
+    m = FIGURE.fullmatch(str(text)) if text not in (None, "") else None
+    if not m:
+        return None
+    return {"n": float(m[2].replace(",", "")), "unit": m[3] or "", "text": {"about": "~", "over": ">", None: ""}[m[1]] + m[2]}
+
+
+def figures(d: dict, units: dict) -> dict:
+    """The comparable numbers of a dataset. Signs and words are two columns, because one is not a count of the other."""
+    kind = {(col, u): g["id"] for col in units for g in units[col] for u in g["units"]}
+    out = {k: figure(d.get(k)) for k in ("hours", "samples", "signers")} | {"signs": None, "words": None}
+    if out["samples"]:
+        out["samples"]["group"] = kind[("samples", out["samples"]["unit"])]
+    for part in filter(None, d.get("vocabulary", "").split("; ")):
+        f = figure(part)
+        out[kind[("vocabulary", f["unit"])]] = f
+    return out
+
+
 def slugify(text: str, limit: int = 60) -> str:
     t = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
     t = re.sub(r"[^a-z0-9]+", "-", t).strip("-")

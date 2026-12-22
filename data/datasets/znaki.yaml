@@ -6,9 +6,10 @@ tags:
 sign_languages:
 - russian
 year: 2026
-size: 37,252 video recordings, 35.4 hours
-vocabulary: 1,593 unique sequences; 33 Cyrillic handshapes
-signers: 68 signers (37 Deaf, 29 hard-of-hearing, 2 certified interpreters)
+hours: '35.4'
+samples: 37,252 recordings
+signers: '68'
+about: 1,593 different sequences and 33 handshapes. 37 Deaf signers, 29 hard-of-hearing signers and 2 certified interpreters.
 links:
   paper: https://aclanthology.org/2026.wslp-1.20/
 added: '2026-12-22'

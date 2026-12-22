@@ -6,7 +6,9 @@ tags:
 sign_languages:
 - indian
 year: 2025
-size: 1,308 segments from 499 videos; 14,814 characters, 70.85 minutes
+hours: '1.18'
+samples: 1,308 segments
+about: The page gives 70.85 minutes, from 499 videos; 14,814 characters.
 links:
   paper: https://aclanthology.org/2025.wslp-main.6/
   project: https://kirandevraj.github.io/ISL-Fingerspelling/

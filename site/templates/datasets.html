@@ -1,25 +1,51 @@
 {% extends "base.html" %}
 {% import "_macros.html" as m with context %}
-{% macro cell(name, value) %}<td data-h="{{ name }}"{{ raw(' class="none"') if not value }}>{{ value or raw('<span aria-label="not stated">–</span>') }}</td>{% endmacro %}
+{% set inputs = [('rgb-video', 'RGB'), ('pose', 'Pose'), ('depth', 'Depth'), ('multi-view', 'Multi')] %}
+{% set columns = [('papers', 'Papers', 'papers'), ('langs', 'Signing', ''), ('kind', 'Made for', ''), ('year', 'Year', 'year'), ('hours', 'Hours', 'hours'), ('samples', 'Samples', 'samples'), ('signs', 'Signs', 'signs'), ('words', 'Words', 'words'), ('signers', 'Signers', 'signers'), ('input', 'Input', ''), ('license', 'Licence', ''), ('access', 'Access', '')] %}
+{% set about = {'hours': 'Hours of video', 'samples': 'As each source counts them. Sorting keeps different units apart', 'signs': 'Different signs, glosses or sign classes', 'words': 'Different words of the spoken or written language', 'papers': 'Papers in this list that use it', 'input': 'What the page says it holds. An empty place means it does not say', 'access': 'As the official page describes it'} %}
+{% set doors = {'open': 'Open', 'on-request': 'Request', 'restricted': 'Restricted', 'unreleased': 'Unreleased'} %}
+{% macro num(d, key, field) %}{% set f = fig[d.id][key] %}
+{% if f %}<td class="n c-{{ key }}" data-v="{{ f.n }}"{{ raw(' data-group="' ~ f.group ~ '"') if key == 'samples' }}>{{ f.text }}{% if field in d.verification.unconfirmed|default([]) %}<i title="From another list, not found on the official page">*</i>{% endif %}{% if f.unit and key != 'words' %} <small{% if f.unit == 'sentence pairs' %} title="sentence pairs">pairs{% elif f.unit == 'sign words' %} title="The source says words: each one is a sign">signs{% else %}>{{ f.unit }}{% endif %}</small>{% endif %}</td>
+{% else %}<td class="n none c-{{ key }}"><span aria-label="not stated">–</span></td>{% endif %}{% endmacro %}
+{% block body %} class="wide"{% endblock %}
+{% block script %}{{ super() }}<script src="static/datasets.js?v={{ v }}" defer></script>{% endblock %}
 {% block mast %}
 <div class="intro"><h1>Datasets</h1>
-<p class="lede">Sizes are as the dataset’s own page or paper gives them where checked. Read the licence there before you download or train.</p></div>
+<p class="lede">Press a column name to sort by it. Tick a few datasets to compare only those. Read the licence on the official page before you download or train.</p></div>
 {{ m.rail('datasets', tax, count, db.datasets|length) }}
 {% endblock %}
 {% block main %}
-{{ m.filters('datasets', 'datasets', db.datasets|length, tax, count, tag_count, lang_count, db.datasets|map(attribute='year')|unique|list, 'Search name, sign language') }}
-<div class="table"><table>
-<thead><tr><th scope="col">Dataset</th><th scope="col">Sign language</th><th scope="col">Size</th><th scope="col">Vocabulary</th><th scope="col">Signers</th><th scope="col">Licence</th></tr></thead>
-<tbody>
-{% for d in db.datasets %}
-<tr id="{{ d.id }}" {{ m.data(d, d.name ~ ' ' ~ d.sign_languages|map('string')|join(' ') ~ ' ' ~ d.year) }}>
-  <th scope="row"><a href="{{ main_url(d) }}">{{ d.name }}</a> <span class="yr">{{ d.year }}</span>{{ m.chips({'category': d.category, 'tags': d.tags|default([])}, cat.datasets, tag, lang) }}<p class="links">{{ m.links(d, label) }}{% if used[d.id] %}<a href="explore.html?data={{ d.id }}">{{ used[d.id] }} paper{{ 's' if used[d.id] > 1 }}</a>{% endif %}{{ m.status(d) }}</p></th>
-  <td data-h="Sign language">{% for s in d.sign_languages %}{{ lang[s].name }}{{ ', ' if not loop.last }}{% else %}<span aria-label="not stated">–</span>{% endfor %}</td>
-  {{ cell('Size', d.size|default('')) }}
-  {{ cell('Vocabulary', d.vocabulary|default('')) }}
-  {{ cell('Signers', d.signers|default('')) }}
-  {{ cell('Licence', d.license|default('')) }}
+{{ m.filters('datasets', 'datasets', db.datasets|length, tax, count, tag_count, lang_count, db.datasets|map(attribute='year')|unique|list, 'Search name, sign language', [('', 'Most used'), ('hours', 'Most hours'), ('samples', 'Most samples'), ('signs', 'Most signs'), ('words', 'Most words'), ('signers', 'Most signers'), ('year', 'Newest'), ('name', 'Name')]) }}
+<p class="legend"><span><b>–</b> not stated</span> <span><b>*</b> from another list, not found on the official page</span> <span><b>~</b> about</span> <span><b>&gt;</b> over</span> <span><i></i> the page says it holds this input</span></p>
+<div class="grid" tabindex="0" role="region" aria-label="Table of datasets"><table>
+<thead><tr><th scope="col" class="first"><button type="button" data-sort="name">Dataset</button></th>{% for key, name, sort in columns %}<th scope="col" class="c-{{ key }}{{ ' n' if sort }}"{% if about[key] is defined %} title="{{ about[key] }}"{% endif %}>{% if sort %}<button type="button" data-sort="{{ sort }}">{{ name }}</button>{% elif key == 'input' %}<ul>{% for t, short in inputs %}<li>{{ short }}</li>{% endfor %}</ul>{% else %}{{ name }}{% endif %}</th>{% endfor %}</tr></thead>
+{% for d in most_used %}
+{% set names = d.sign_languages|langs %}
+<tbody id="{{ d.id }}" {{ m.data(d, d.name ~ ' ' ~ names|map(attribute='name')|join(' ') ~ ' ' ~ names|map(attribute='abbr')|join(' ') ~ ' ' ~ d.year) }} data-name="{{ d.name|lower }}">
+<tr>
+  <th scope="row" class="first"><div><input type="checkbox" name="pick" value="{{ d.id }}" form="finder" aria-label="Compare {{ d.name }}"><span><a href="{{ main_url(d) }}">{{ d.name }}</a>{% if d.verification.status == 'verified' %}<b class="ok" title="Compared with the official page on {{ d.verification.checked|nice_date }}"></b>{% endif %}</span><button type="button" class="more-btn" aria-expanded="false" aria-controls="more-{{ d.id }}" aria-label="More about {{ d.name }}"></button></div></th>
+  <td class="n" data-v="{{ used[d.id] }}">{% if used[d.id] %}<a href="explore.html?data={{ d.id }}" aria-label="{{ used[d.id] }} papers use {{ d.name }}">{{ used[d.id] }}</a>{% else %}<span class="none">0</span>{% endif %}</td>
+  <td class="c-langs"{% if names %} title="{{ names|map(attribute='name')|join(', ') }}"{% endif %}>{% if d.language_count is defined %}{{ figure(d.language_count).text }} <small>languages</small>{% elif names|length > 2 %}{{ names|length }} <small>languages</small>{% elif names %}{{ names|map(attribute='abbr')|join(', ') }}{% else %}<span class="none" aria-label="not stated">–</span>{% endif %}</td>
+  <td class="c-kind"><ul class="chips"><li class="cat h-{{ hue(d.category) }}" title="{{ cat.datasets[d.category].name }}">{{ cat.datasets[d.category].short }}</li>{% set ns = namespace(tasks=[]) %}{% for t in d.tags|default([]) if tag[t].facet == 'task' and t != cat.datasets[d.category].task|default('') %}{% set ns.tasks = ns.tasks + [tag[t]] %}{% endfor %}{% for t in ns.tasks[:2 if ns.tasks|length > 3 else 3] %}<li class="plain" title="{{ t.full }}">{{ t.name }}</li>{% endfor %}{% if ns.tasks|length > 3 %}<li class="plain" title="{{ ns.tasks[2:]|map(attribute='full')|join(', ') }}">+{{ ns.tasks|length - 2 }}</li>{% endif %}</ul></td>
+  <td class="n" data-v="{{ d.year }}">{{ d.year }}</td>
+  {{ num(d, 'hours', 'hours') }}{{ num(d, 'samples', 'samples') }}{{ num(d, 'signs', 'vocabulary') }}{{ num(d, 'words', 'vocabulary') }}{{ num(d, 'signers', 'signers') }}
+  <td class="c-input"><ul>{% for t, short in inputs %}<li{% if t in d.tags|default([]) %} title="{{ tag[t].name }}"><span class="sr">{{ short }}</span></li>{% else %} class="off"></li>{% endif %}{% endfor %}</ul></td>
+  <td class="c-license"{% if d.terms is defined %} title="{{ d.terms }}"{% endif %}>{{ d.license|default('') or raw('<span class="none" aria-label="not stated">–</span>') }}</td>
+  <td class="c-access">{% if doors[d.access|default('')] is defined %}<a{% if d.access == 'on-request' %} title="On request, under conditions"{% endif %} href="{{ d.links.download|default('') or d.links.project|default('') or main_url(d) }}">{{ doors[d.access] }}</a>{% else %}<span class="none" aria-label="not stated">–</span>{% endif %}</td>
 </tr>
+<tr class="more" id="more-{{ d.id }}" hidden><td colspan="13"><div>
+  {% if d.about is defined %}<p>{{ d.about }}</p>{% endif %}
+  <dl>
+  {% if names %}<div><dt>Sign language</dt><dd>{{ names|map(attribute='name')|join(', ') }}</dd></div>{% endif %}
+  {% if d.terms is defined %}<div><dt>Terms</dt><dd>{{ d.terms }}</dd></div>{% endif %}
+  {% set rest = d.tags|default([])|reject('in', inputs|map('first')|list)|list %}
+  {% if rest %}<div><dt>Tags</dt><dd>{% for t in rest %}{{ tag[t].name }}{{ ', ' if not loop.last }}{% endfor %}</dd></div>{% endif %}
+  <div><dt>Links</dt><dd class="links">{{ m.links(d, label) }}<a href="explore.html?show=datasets#{{ d.id }}">All details{{ ' and papers' if used[d.id] }}</a></dd></div>
+  <div><dt>Check</dt><dd>{{ m.status(d) }}{% if d.verification.note is defined %} {{ d.verification.note }}{% endif %}{% if d.verification.unconfirmed is defined %} {{ d.verification.unconfirmed|join(', ')|capitalize }}: from another list, not found on the page we read.{% endif %}</dd></div>
+  </dl></div></td></tr>
+</tbody>
 {% endfor %}
-</tbody></table></div>
+</table></div>
+<script type="application/json" id="groups">{{ explore.sampleGroups|tojson }}</script>
+<noscript><style>.more[hidden]{display:table-row!important}</style></noscript>
 {% endblock %}

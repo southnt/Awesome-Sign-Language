@@ -1,13 +1,14 @@
 id: swisstxt-weather
 name: SWISSTXT-WEATHER
-year: 2021
 category: continuous
 tags:
 - rgb-video
 - pose
 sign_languages:
 - swiss-german
-size: 811 sentence pairs, 0.9 h
+year: 2021
+hours: '0.9'
+samples: 811 sentence pairs
 vocabulary: 1,248 words
 license: CC BY-NC-SA 4.0
 access: on-request

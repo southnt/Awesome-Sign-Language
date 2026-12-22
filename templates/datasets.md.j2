@@ -2,17 +2,17 @@
 
 # Datasets
 
-✓ means the entry was compared with its official page. An empty cell means nobody has filled it in yet, not that the value does not exist. [Back to the README](../README.md)
+✓ means the entry was compared with its official page. An empty cell means that the pages we read do not say. \* marks a figure from another list that was not found on the official page; ~ is about, > is over. Clips, sentences and tokens are different units, so compare only like with like. [Back to the README](../README.md)
 
 {% for c in tax.categories.datasets %}
 ## {{ c.name }}
 
 {{ c.about }}
 
-| Dataset | Year | Sign language | Size | Vocabulary | Signers | Licence |
-|---|---:|---|---|---|---|---|
-{% for d in db.datasets if d.category == c.id %}
-| [{{ d.name|md }}]({{ (d.links.project or main_url(d))|md_url if d.links.project is defined else main_url(d)|md_url }}){{ ' ✓' if d.verification.status == 'verified' }} | {{ d.year }} | {% for s in d.sign_languages %}{{ lang[s].abbr }}{{ ', ' if not loop.last }}{% endfor %} | {{ d.size|default('')|md }} | {{ d.vocabulary|default('')|md }} | {{ d.signers|default('')|md }} | {{ d.license|default('')|md }} |
+| Dataset | Year | Sign language | Hours | Samples | Signs | Words | Signers | Licence | Papers |
+|---|---:|---|---:|---:|---:|---:|---:|---|---:|
+{% for d in most_used if d.category == c.id %}
+| [{{ d.name|md }}]({{ (d.links.project if d.links.project is defined else main_url(d))|md_url }}){{ ' ✓' if d.verification.status == 'verified' }} | {{ d.year }} | {% if d.language_count is defined %}{{ d.language_count }} languages{% else %}{% for s in d.sign_languages %}{{ lang[s].abbr }}{{ ', ' if not loop.last }}{% endfor %}{% endif %} |{% for k, f in [('hours', 'hours'), ('samples', 'samples'), ('signs', 'vocabulary'), ('words', 'vocabulary'), ('signers', 'signers')] %} {% if fig[d.id][k] %}{{ fig[d.id][k].text|md }}{{ '\\*' if f in d.verification.unconfirmed|default([]) }}{{ ' ' ~ fig[d.id][k].unit if fig[d.id][k].unit and k != 'words' }}{% endif %} |{% endfor %} {{ d.license|default('')|md }} | {{ used[d.id] or '' }} |
 {% endfor %}
 
 {% endfor %}

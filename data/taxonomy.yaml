@@ -157,6 +157,17 @@ sign_languages:
   - {id: uruguayan, name: Uruguayan Sign Language, abbr: LSU, iso: ugy}
   - {id: vietnamese, name: Vietnamese sign languages, abbr: VSL}
 
+# How a dataset counts itself. Numbers are only compared within one group, never across groups.
+units:
+  samples:
+    - {id: clips, name: "Clips, videos and recorded samples", units: [clips, videos, recordings, samples, segments, sequences]}
+    - {id: sentences, name: Sentences, units: [sentences, sentence pairs]}
+    - {id: tokens, name: Signs marked in longer video, units: [tokens, instances]}
+    - {id: other, name: Other units, units: [entries, articles, rows, questions, characters, images, frames]}
+  vocabulary:
+    - {id: signs, name: "Signs, as glosses, sign types or classes", units: [signs, glosses, sign words, types, classes]}
+    - {id: words, name: Words of the spoken or written language, units: [words]}
+
 # Where work is published. A paper keeps the venue name as written; `match` lists the spellings that
 # belong to one venue, so that filters work. A name that is not listed counts as "Other venues".
 # major: true is this project's own short list of well-known venues, not an official ranking and no

@@ -4,9 +4,9 @@ category: isolated
 sign_languages:
 - russian
 year: 2023
-size: 20,000 FullHD recordings
-vocabulary: 1,000 classes of isolated gestures
-signers: 194 signers
+samples: 20,000 recordings
+vocabulary: 1,000 classes
+signers: '194'
 links:
   arxiv: '2305.14527'
   code: https://github.com/ai-forever/slovo

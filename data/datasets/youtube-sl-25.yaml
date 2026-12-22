@@ -1,13 +1,16 @@
 id: youtube-sl-25
 name: YouTube-SL-25
-year: 2025
 category: continuous
 tags:
 - rgb-video
 - multilingual
 sign_languages: []
-size: 39,197 videos, 3207 h, 25+ sign languages
-signers: '3072'
+language_count: over 25
+year: 2025
+hours: 3,207
+samples: 39,197 videos
+signers: 3,072
+about: Signers are counted by channel.
 links:
   arxiv: '2407.11144'
   project: https://github.com/google-research/google-research/tree/master/youtube_sl_25

@@ -1,12 +1,12 @@
 id: fsl-105
 name: FSL-105
-year: 2023
 category: isolated
 tags:
 - rgb-video
 sign_languages:
 - filipino
-size: 2,130 clips
+year: 2023
+samples: 2,130 clips
 vocabulary: 105 signs
 license: CC BY 4.0
 access: open

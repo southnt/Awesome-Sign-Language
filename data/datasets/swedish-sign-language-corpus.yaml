@@ -1,14 +1,15 @@
 id: swedish-sign-language-corpus
 name: Swedish Sign Language Corpus
-year: 2011
 category: lexicon-corpus
 tags:
 - rgb-video
 - multi-view
 sign_languages:
 - swedish
-size: 24 h, 190,000 tokens
-vocabulary: 18,800 annotated types
+year: 2011
+hours: '24'
+samples: 190,000 tokens
+vocabulary: 18,800 types
 signers: '42'
 license: CC BY-NC-SA
 access: open

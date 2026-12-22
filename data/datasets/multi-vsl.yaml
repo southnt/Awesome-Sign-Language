@@ -7,7 +7,7 @@ tags:
 sign_languages:
 - vietnamese
 year: 2025
-size: 84,764 videos
+samples: 84,764 videos
 vocabulary: 1,000 glosses
 signers: '30'
 links:
@@ -18,3 +18,7 @@ sources:
 verification:
   status: imported
   tags: auto
+  unconfirmed:
+  - samples
+  - vocabulary
+  - signers

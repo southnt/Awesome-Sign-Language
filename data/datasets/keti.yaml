@@ -1,6 +1,5 @@
 id: keti
 name: KETI
-year: 2019
 category: continuous
 tags:
 - slt
@@ -8,7 +7,9 @@ tags:
 - multi-view
 sign_languages:
 - korean
-size: 14,672 videos, 28 h
+year: 2019
+hours: '28'
+samples: 14,672 videos
 vocabulary: 524 signs
 signers: '14'
 links:

@@ -1,6 +1,5 @@
 id: signbeach
 name: SignBeach
-year: 2026
 category: isolated
 tags:
 - rgb-video
@@ -9,9 +8,10 @@ tags:
 - education
 sign_languages:
 - dutch
-size: 1,401 signs, each by 4 signers from 5 cameras
+year: 2026
 vocabulary: 1,401 signs
 signers: '4'
+about: Each sign by 4 signers, seen from 5 cameras.
 license: CC BY-NC 4.0
 links:
   doi: 10.63317/2whuhuqvwuix

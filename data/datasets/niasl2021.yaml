@@ -1,6 +1,5 @@
 id: niasl2021
 name: NIASL2021
-year: 2022
 category: continuous
 tags:
 - slp
@@ -10,7 +9,8 @@ tags:
 - non-manuals
 sign_languages:
 - korean
-size: 201,026 Korean-KSL pairs
+year: 2022
+samples: 201,026 sentence pairs
 vocabulary: 7,989 signs
 links:
   paper: https://aclanthology.org/2022.sltat-1.9/

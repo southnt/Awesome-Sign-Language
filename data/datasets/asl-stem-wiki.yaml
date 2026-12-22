@@ -1,6 +1,5 @@
 id: asl-stem-wiki
 name: ASL STEM Wiki
-year: 2024
 category: continuous
 tags:
 - fsr
@@ -8,7 +7,10 @@ tags:
 - accessibility
 sign_languages:
 - american
-size: 254 Wikipedia articles, 300 h
+year: 2024
+hours: '300'
+samples: 254 articles
+about: Wikipedia articles.
 access: open
 links:
   arxiv: '2411.05783'

@@ -1,12 +1,12 @@
 id: geoquery-lsfb
 name: GeoQuery-LSFB
-year: 2026
 category: continuous
 tags:
 - rgb-video
 - notation
 sign_languages:
 - french-belgian
+year: 2026
 links:
   doi: 10.63317/3beia2n27dp3
 added: '2026-12-22'

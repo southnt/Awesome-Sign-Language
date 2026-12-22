@@ -12,7 +12,7 @@ On the website you can:
 
 - filter papers by category, task (CSLR, ISLR, SLT and more), dataset, venue, year, sign language and tag
 - see upcoming deadlines for workshops and conferences
-- compare datasets by size, vocabulary, signers and licence
+- sort and compare datasets by hours, samples, signs, words, signers, input and licence
 - save entries to read later
 
 ## Browse on GitHub

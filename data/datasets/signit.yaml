@@ -4,8 +4,9 @@ category: isolated
 sign_languages:
 - italian
 year: 2025
-size: 644 videos, 3.33 hours
-vocabulary: 94 sign classes
+hours: '3.33'
+samples: 644 videos
+vocabulary: 94 classes
 links:
   arxiv: '2512.14489'
   project: https://fpv-iplab.github.io/SignIT/

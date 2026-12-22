@@ -1,14 +1,16 @@
 id: nmfs-csl
 name: NMFs-CSL
-year: 2020
 category: isolated
 tags:
 - rgb-video
 - non-manuals
 sign_languages:
 - chinese
-vocabulary: 1,067 words (610 confusing, 457 normal)
-license: Research only, under a release agreement
+year: 2020
+vocabulary: 1,067 sign words
+about: 610 confusing and 457 normal words.
+license: Research only
+terms: Under a release agreement.
 access: on-request
 links:
   project: https://ustc-slr.github.io/datasets/2020_nmfs_csl

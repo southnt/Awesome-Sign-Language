@@ -4,10 +4,11 @@ category: isolated
 sign_languages:
 - japanese
 year: 2026
-size: 36.7K videos
-vocabulary: 270 JSL words
-signers: 19 signers
-license: '"will be released under a CC-BY 4.0 license"'
+samples: about 36,700 videos
+vocabulary: 270 sign words
+signers: '19'
+license: CC BY 4.0, planned
+terms: The paper says it will be released under this licence.
 links:
   arxiv: '2608.18412'
 added: '2026-12-22'

@@ -1,13 +1,13 @@
 id: chicagofswild
 name: ChicagoFSWild
-year: 2018
 category: fingerspelling
 tags:
 - rgb-video
 - fingerspelling
 sign_languages:
 - american
-size: 7,304 fingerspelling sequences
+year: 2018
+samples: 7,304 sequences
 signers: '160'
 access: open
 links:

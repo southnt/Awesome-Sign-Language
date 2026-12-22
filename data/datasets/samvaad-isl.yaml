@@ -6,8 +6,8 @@ tags:
 sign_languages:
 - indian
 year: 2026
-size: roughly 150–200 videos per letter (words); about six images per character
-license: Creative Commons Attribution
+about: About 150 to 200 videos per letter and about six images per character.
+license: CC BY
 links:
   project: https://ieee-dataport.org/documents/samvaadisl-multi-modal-indian-sign-language-dataset
 added: '2026-12-22'

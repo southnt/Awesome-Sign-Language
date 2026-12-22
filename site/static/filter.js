@@ -13,6 +13,7 @@
     // The category bar and the select are the same choice.
     const segs = [...document.querySelectorAll("[data-rail] [data-cat]")];
     for (const s of segs) s.addEventListener("click", (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); const c = form.elements.cat; c.value = c.value === s.dataset.cat ? "" : s.dataset.cat; apply(true); });
+    const only = form.querySelector("[data-only]");
     const empty = document.querySelector("[data-empty]"), tagCount = form.querySelector("[data-tagcount]");
 
     function fold(s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
@@ -28,31 +29,35 @@
     }
 
     function apply(updateUrl) {
+      // Ticked rows stay ticked while other filters hide them; the pill shows nothing but those rows.
+      const ticked = only ? [...form.elements].filter((el) => el.name === "pick" && el.checked).map((el) => el.value) : [];
+      if (only) { only.hidden = !ticked.length; only.querySelector("[data-picks]").textContent = ticked.length; if (!ticked.length) form.elements.only.checked = false; }
       const f = new FormData(form);
       const words = fold(f.get("q") || "").split(/\s+/).filter(Boolean);
-      const cat = f.get("cat"), lang = f.get("lang"), year = +f.get("year"), ok = f.has("ok"), major = f.has("major"), code = f.has("code"), picked = f.getAll("tag");
+      const cat = f.get("cat"), lang = f.get("lang"), year = +f.get("year"), ok = f.has("ok"), major = f.has("major"), code = f.has("code"), few = f.has("only"), picked = f.getAll("tag");
       let n = 0;
       for (const i of items) {
         const show = (!cat || i.cat === cat) && (!lang || i.lang.includes(lang)) && (!year || i.year >= year) &&
-          (!ok || i.ok) && (!major || i.major) && (!code || i.code) && picked.every((t) => i.tags.includes(t)) && words.every((w) => i.text.includes(w));
+          (!ok || i.ok) && (!major || i.major) && (!code || i.code) && (!few || ticked.includes(i.el.id)) && picked.every((t) => i.tags.includes(t)) && words.every((w) => i.text.includes(w));
         i.el.hidden = !show;
         n += show;
       }
-      const active = [...f].filter(([, v]) => v);
+      const kept = [...f].filter(([, v]) => v), active = kept.filter(([k]) => !["sort", "up", "pick"].includes(k));
       out.textContent = active.length ? `${n} of ${items.length} ${form.dataset.noun}` : `${items.length} ${form.dataset.noun}`;
-      reset.hidden = !active.length;
+      reset.hidden = !active.length && !ticked.length;
       empty.hidden = n > 0;
       tagCount.textContent = picked.length || "";
       for (const s of segs) s.setAttribute("aria-current", String(s.dataset.cat === cat));
       if (updateUrl) {
-        const q = new URLSearchParams(active).toString();
+        const q = new URLSearchParams(kept).toString();
         try { history.replaceState(null, "", q ? "?" + q : location.pathname); } catch { /* embedded page */ }
       }
+      document.dispatchEvent(new Event("filtered"));
     }
 
     read(new URLSearchParams(location.search));
     apply(false);
-    form.addEventListener("input", () => apply(true));
+    document.addEventListener("input", (e) => { if (e.target.form === form) apply(true); });
     form.addEventListener("reset", () => setTimeout(() => apply(true)));
     form.addEventListener("submit", (e) => e.preventDefault());
   }

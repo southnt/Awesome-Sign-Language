@@ -1,13 +1,13 @@
 id: lsfb-isol
 name: LSFB-ISOL
-year: 2021
 category: isolated
 tags:
 - rgb-video
 - pose
 sign_languages:
 - french-belgian
-vocabulary: Label sets of the 500, 750 or 2,000 most frequent signs, or all
+year: 2021
+about: Label sets of the 500, 750 or 2,000 most frequent signs, or all of them.
 license: CC BY-NC-SA 4.0
 access: open
 links:

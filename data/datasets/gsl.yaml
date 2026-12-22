@@ -1,6 +1,5 @@
 id: gsl
 name: GSL
-year: 2022
 category: continuous
 tags:
 - islr
@@ -10,9 +9,12 @@ tags:
 - depth
 sign_languages:
 - greek
-size: 10,295 sentences (331 unique), 9.59 h
+year: 2022
+hours: '9.59'
+samples: 10,295 sentences
 vocabulary: 310 glosses
 signers: '7'
+about: 331 different sentences.
 links:
   arxiv: '2007.12530'
 added: '2026-12-22'

@@ -18,7 +18,8 @@ from common import ROOT, dump_yaml, entry_path, read_yaml, slugify, today
 FIELDS = {
     "title": "title", "name": "name", "full name": "full_name", "authors": "authors", "year": "year", "venue": "venue",
     "category": "category", "tasks": "tasks", "tags": "tags", "datasets used": "datasets", "sign languages": "sign_languages", "arxiv id": "arxiv", "doi": "doi",
-    "paper link": "paper", "code link": "code", "project or dataset page": "project", "size": "size",
+    "paper link": "paper", "code link": "code", "project or dataset page": "project", "hours": "hours", "samples": "samples",
+    "good to know": "about",
     "vocabulary": "vocabulary", "signers": "signers", "licence": "license", "official website": "website",
     "place": "location", "first day": "start", "last day": "end", "deadlines": "deadlines", "scope": "scope",
 }
@@ -64,7 +65,7 @@ def to_entry(kind: str, f: dict) -> dict:
         e["datasets"] = [d.lower() for d in split(f["datasets"])]
     if f.get("sign_languages") or kind == "dataset":
         e["sign_languages"] = [s.lower() for s in split(f.get("sign_languages", ""))]
-    for k in ("venue", "size", "vocabulary", "signers", "license", "location", "start", "end", "website"):
+    for k in ("venue", "hours", "samples", "vocabulary", "signers", "about", "license", "location", "start", "end", "website"):
         if f.get(k):
             e[k] = one(f[k])
     if kind == "event":

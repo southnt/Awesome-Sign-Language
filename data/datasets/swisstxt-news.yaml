@@ -1,13 +1,14 @@
 id: swisstxt-news
 name: SWISSTXT-NEWS
-year: 2021
 category: continuous
 tags:
 - rgb-video
 - pose
 sign_languages:
 - swiss-german
-size: 6,031 sentence pairs, 9.4 h
+year: 2021
+hours: '9.4'
+samples: 6,031 sentence pairs
 vocabulary: 10,561 words
 license: CC BY-NC-SA 4.0
 access: on-request

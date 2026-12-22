@@ -1,6 +1,5 @@
 id: isign
 name: iSign
-year: 2024
 category: continuous
 tags:
 - slt
@@ -11,8 +10,10 @@ tags:
 - pose
 sign_languages:
 - indian
-size: 118,228 clips, 252 h
-vocabulary: 40K English words
+year: 2024
+hours: '252'
+samples: 118,228 clips
+vocabulary: about 40,000 words
 access: open
 links:
   doi: 10.18653/v1/2024.findings-acl.643
@@ -25,4 +26,7 @@ verification:
   checked: '2026-12-22'
   url: https://exploration-lab.github.io/iSign/
   tags: page
-  note: 'Not on the page we read: size, vocabulary.'
+  unconfirmed:
+  - samples
+  - hours
+  - vocabulary

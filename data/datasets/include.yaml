@@ -6,7 +6,7 @@ tags:
 sign_languages:
 - indian
 year: 2020
-size: 4,287 videos
+samples: 4,287 videos
 vocabulary: 263 signs
 signers: '7'
 links:
@@ -17,3 +17,7 @@ sources:
 verification:
   status: imported
   tags: auto
+  unconfirmed:
+  - samples
+  - vocabulary
+  - signers

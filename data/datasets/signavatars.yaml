@@ -6,8 +6,9 @@ tags:
 - pose
 sign_languages: []
 year: 2023
-size: 70,000 videos; 8.34 million frames
-signers: 153 signers
+samples: 70,000 videos
+signers: '153'
+about: 8.34 million frames.
 links:
   arxiv: '2310.20436'
   code: https://github.com/ZhengdiYu/SignAvatars

@@ -6,9 +6,10 @@ tags:
 sign_languages:
 - indian
 year: 2026
-size: 4,740 images (1,580 per modality)
-vocabulary: 79 sign classes (26 English letters, 43 Marathi characters, 10 digits)
-signers: 4 participants
+samples: 4,740 images
+vocabulary: 79 classes
+signers: '4'
+about: 1,580 images per modality. 26 English letters, 43 Marathi characters and 10 digits.
 license: CC BY 4.0
 links:
   project: https://data.mendeley.com/datasets/2tj6c7pzfk/2

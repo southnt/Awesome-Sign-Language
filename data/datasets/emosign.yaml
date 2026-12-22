@@ -4,7 +4,7 @@ category: continuous
 sign_languages:
 - american
 year: 2025
-size: 200 ASL videos
+samples: 200 videos
 links:
   arxiv: '2505.17090'
   project: https://huggingface.co/datasets/catfang/emosign

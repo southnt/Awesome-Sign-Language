@@ -6,9 +6,9 @@ tags:
 sign_languages:
 - ghanaian
 year: 2026
-size: 9,879 videos
-vocabulary: 4,031 sentences
+samples: 9,879 videos
 signers: '5'
+about: 4,031 different sentences.
 links:
   doi: 10.1038/s41598-026-43478-9
 added: '2026-12-22'
@@ -17,3 +17,6 @@ sources:
 verification:
   status: imported
   tags: auto
+  unconfirmed:
+  - samples
+  - signers

@@ -1,6 +1,5 @@
 id: tiktok-sl-8
 name: TikTok-SL-8
-year: 2025
 category: continuous
 tags:
 - rgb-video
@@ -8,7 +7,8 @@ tags:
 sign_languages:
 - german
 - american
-size: Eight sign languages
+language_count: '8'
+year: 2025
 links:
   arxiv: '2510.25413'
 added: '2026-12-22'

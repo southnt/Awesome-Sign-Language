@@ -1,13 +1,14 @@
 id: slu-2k
 name: SLU-2K
-year: 2026
 category: continuous
 tags:
 - evaluation
 sign_languages:
 - german
 - chinese
-size: 2,350 video question-answer pairs
+year: 2026
+samples: 2,350 questions
+about: Question and answer pairs about video of two other datasets.
 links:
   arxiv: '2606.03788'
   code: https://github.com/ZenoTsT/SLU-2K

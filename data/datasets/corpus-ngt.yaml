@@ -1,16 +1,18 @@
 id: corpus-ngt
 name: Corpus NGT
-year: 2008
 category: lexicon-corpus
 tags:
 - rgb-video
 - multi-view
 sign_languages:
 - dutch
-size: 72 h recorded, 150,000 annotated tokens
-vocabulary: 3,300 annotated types
+year: 2008
+hours: '72'
+samples: 150,000 tokens
+vocabulary: 3,300 types
 signers: '100'
-license: Videos CC BY-NC-SA 3.0 NL; annotations CC BY-NC-SA 4.0
+license: CC BY-NC-SA
+terms: Videos CC BY-NC-SA 3.0 NL; annotations CC BY-NC-SA 4.0.
 access: open
 links:
   project: https://www.corpusngt.nl/

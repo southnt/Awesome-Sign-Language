@@ -1,13 +1,13 @@
 id: corpus-vgt
 name: Corpus VGT
-year: 2015
 category: lexicon-corpus
 tags:
 - rgb-video
 - multi-view
 sign_languages:
 - flemish
-size: 140 h
+year: 2015
+hours: '140'
 signers: '120'
 license: CC BY-NC-SA 3.0
 access: open

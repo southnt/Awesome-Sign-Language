@@ -1,13 +1,13 @@
 id: chicagofswild-plus
 name: ChicagoFSWild Plus (ChicagoFSWild+)
-year: 2019
 category: fingerspelling
 tags:
 - rgb-video
 - fingerspelling
 sign_languages:
 - american
-size: 55,232 fingerspelling sequences
+year: 2019
+samples: 55,232 sequences
 signers: '260'
 access: open
 links:
