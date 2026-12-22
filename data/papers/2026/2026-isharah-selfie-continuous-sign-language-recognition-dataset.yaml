@@ -1,5 +1,6 @@
 id: 2026-isharah-selfie-continuous-sign-language-recognition-dataset
 title: 'Isharah-Selfie: Continuous Sign Language Recognition Dataset for One-handed Signing'
+summary: Records 8,997 one-handed selfie clips of Arabic signing by 16 people; current methods do poorly on it, most of all on unseen sentences.
 authors:
 - Ahmed Abul Hasanaath
 - Murtadha Aljubran
@@ -9,8 +10,17 @@ authors:
 year: 2026
 venue: NeurIPS (D&B)
 category: dataset-benchmark
+tags:
+- cslr
+- slt
+- rgb-video
+- pose
+- signer-independence
 sign_languages:
+- arabic
 - saudi
+datasets:
+- isharah-selfie
 links:
   paper: https://openreview.net/forum?id=l3pvG8AHwe
   arxiv: '2610.33200'
@@ -21,6 +31,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-11-21'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2610.33200
-  tags: auto
+  tags: page

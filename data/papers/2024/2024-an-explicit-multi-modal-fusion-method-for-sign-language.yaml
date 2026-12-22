@@ -1,8 +1,12 @@
 id: 2024-an-explicit-multi-modal-fusion-method-for-sign-language
 title: An Explicit Multi-Modal Fusion Method for Sign Language Translation
 authors:
-- Hu
-- et al.
+- Cong Hu
+- Biao Fu
+- Pei Yu
+- Liang Zhang
+- Xiaodong Shi
+- Yidong Chen
 year: 2024
 venue: ICASSP
 category: translation
@@ -12,5 +16,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icassp48485.2024.10446966
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

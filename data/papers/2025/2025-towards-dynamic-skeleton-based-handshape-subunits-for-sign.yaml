@@ -1,19 +1,30 @@
 id: 2025-towards-dynamic-skeleton-based-handshape-subunits-for-sign
 title: Towards Dynamic Skeleton-based Handshape Subunits for Sign Language Assessment
+summary: Learns handshape units from 3D hand skeletons grouped by HamNoSys notation, and judges learner signs better than an image-based baseline.
 authors:
-- Tornay
-- Magimai-Doss
+- Sandrine Tornay
+- Mathew Magimai.-Doss
 year: 2025
 venue: ICASSP
 category: representation-learning
 tags:
-- handshape
+- assessment
+- islr
 - pose
+- handshape
+- notation
+- education
+sign_languages:
+- swiss-german
+datasets:
+- smile
 links:
   doi: 10.1109/icassp49660.2025.10888697
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://publications.idiap.ch/attachments/papers/2025/Tornay_ICASSP_2025.pdf
+  tags: page

@@ -1,5 +1,6 @@
 id: 2025-deep-learning-approaches-for-continuous-sign-language
-title: 'Deep learning approaches for continuous sign language recognition: A comprehensive review'
+title: 'Deep Learning Approaches for Continuous Sign Language Recognition: A Comprehensive Review'
+summary: Sorts deep learning work on continuous recognition by how it treats space, time and alignment, and points to gaps in data, signer variety and speed.
 authors:
 - Asma Khan
 - Seyong Jin
@@ -12,6 +13,8 @@ authors:
 year: 2025
 venue: Access
 category: survey
+tags:
+- cslr
 links:
   paper: https://ieeexplore.ieee.org/document/10937713
 added: '2026-12-22'
@@ -19,4 +22,4 @@ sources:
 - yxyxyyx
 verification:
   status: imported
-  tags: auto
+  tags: page

@@ -1,18 +1,23 @@
 id: 2026-learning-view-invariant-sign-language-representations-via
 title: Learning View-Invariant Sign Language Representations via Dual-Stream Contrastive Learning
 authors:
-- Peng
-- et al.
+- Yuting Peng
+- Yuecong Min
+- Xilin Chen
 year: 2026
 venue: ICRA
 category: representation-learning
 tags:
 - contrastive
+- multi-view
 links:
   doi: 10.1109/icra57385.2026.11696855
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icra57385.2026.11696855
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

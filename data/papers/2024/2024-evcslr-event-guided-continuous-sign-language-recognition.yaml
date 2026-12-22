@@ -1,11 +1,18 @@
 id: 2024-evcslr-event-guided-continuous-sign-language-recognition
 title: 'EvCSLR: Event-Guided Continuous Sign Language Recognition and Benchmark'
 authors:
-- Jiang
-- et al.
+- Yu Jiang
+- Yuehang Wang
+- Siqi Li
+- Yongji Zhang
+- Qianren Guo
+- Qi Chu
+- Yue Gao
 year: 2024
 venue: TMM
 category: continuous-recognition
+tags:
+- event-camera
 links:
   doi: 10.1109/tmm.2024.3521750
   code: https://github.com/diamondxx/EvCSLR
@@ -13,5 +20,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/tmm.2024.3521750
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

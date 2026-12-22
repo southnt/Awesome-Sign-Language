@@ -1,5 +1,6 @@
 id: 2026-madis-taming-masked-diffusion-language-models-for-sign
 title: 'MaDiS: Taming Masked Diffusion Language Models for Sign Language Generation'
+summary: Masked diffusion fills in signing motion tokens in parallel instead of one by one, lowering motion error and raising speed by about 40%.
 authors:
 - Ronglai Zuo
 - Rolandos Alexandros Potamias
@@ -11,7 +12,17 @@ year: 2026
 venue: arXiv
 category: production
 tags:
+- llm
 - diffusion
+- discrete-tokens
+sign_languages:
+- chinese
+- german
+- american
+datasets:
+- csl-daily
+- how2sign
+- phoenix-2014t
 links:
   arxiv: '2601.19577'
 added: '2026-12-22'
@@ -19,6 +30,6 @@ sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2601.19577
-  tags: auto
+  tags: page

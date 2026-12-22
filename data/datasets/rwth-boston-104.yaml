@@ -3,6 +3,7 @@ name: RWTH-BOSTON-104
 year: 2007
 category: continuous
 tags:
+- cslr
 - rgb-video
 - multi-view
 sign_languages:

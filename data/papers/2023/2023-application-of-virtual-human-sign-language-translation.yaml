@@ -1,16 +1,22 @@
 id: 2023-application-of-virtual-human-sign-language-translation
 title: Application of virtual human sign language translation based on speech recognition
 authors:
-- Li
-- et al.
+- Xin Li
+- Shuying Yang
+- Haiming Guo
 year: 2023
 venue: SPECOM
 category: production
+tags:
+- avatar-3d
 links:
   doi: 10.1016/j.specom.2023.06.001
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.specom.2023.06.001
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

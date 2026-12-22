@@ -1,11 +1,19 @@
 id: 2021-asl-sea-battle-gamifying-sign-language-data-collection
 title: 'ASL Sea Battle: Gamifying Sign Language Data Collection'
+summary: A game has players record and label ASL signs; a user study found the videos and labels reliable and play enjoyable, at lower throughput.
 authors:
-- Bragg
-- et al.
+- Danielle Bragg
+- Naomi Caselli
+- John W. Gallagher
+- Miriam Goldberg
+- Courtney Oka
+- Bill Thies
 year: 2021
 venue: CHI
 category: dataset-benchmark
+tags:
+- rgb-video
+- education
 sign_languages:
 - american
 links:
@@ -14,5 +22,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://microsoft.com/en-us/research/?p=742225
+  tags: page

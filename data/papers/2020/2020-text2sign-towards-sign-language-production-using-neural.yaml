@@ -1,13 +1,26 @@
 id: 2020-text2sign-towards-sign-language-production-using-neural
 title: 'Text2Sign: Towards Sign Language Production Using Neural Machine Translation and Generative Adversarial Networks'
+summary: Text becomes glosses, glosses become poses through a motion graph, and a GAN renders signing video; text-to-gloss scores 15.26 BLEU-4 on the test set.
 authors:
-- Stoll
-- Camgoz
-- Hadfield
-- Bowden
+- Stephanie Stoll
+- Necati Cihan Camgoz
+- Simon Hadfield
+- Richard Bowden
 year: 2020
 venue: IJCV
 category: production
+tags:
+- pose
+- rgb-video
+- gloss-based
+- photorealistic-video
+sign_languages:
+- german
+- swiss-german
+- british
+datasets:
+- phoenix-2014t
+- smile
 links:
   doi: 10.1007/s11263-019-01281-2
 added: '2026-12-22'
@@ -15,5 +28,7 @@ sources:
 - saunders
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://link.springer.com/10.1007/s11263-019-01281-2
+  tags: page

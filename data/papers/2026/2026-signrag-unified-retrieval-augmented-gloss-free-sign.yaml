@@ -1,5 +1,6 @@
 id: 2026-signrag-unified-retrieval-augmented-gloss-free-sign
 title: 'SignRAG: Unified Retrieval-Augmented Gloss-Free Sign Language Translation'
+summary: A language model translates signing with help from retrieved examples and is rewarded for using them wisely, passing gloss-supervised systems on CSL-Daily.
 authors:
 - Zhi Rao
 - Yucheng Zhou
@@ -17,7 +18,13 @@ venue: arXiv
 category: translation
 tags:
 - gloss-free
+- llm
 - retrieval-augmented
+- reinforcement-learning
+sign_languages:
+- chinese
+datasets:
+- csl-daily
 links:
   arxiv: '2610.11371'
   code: https://github.com/shahelaojieraozhi/SignRAG
@@ -26,6 +33,6 @@ sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-10-13'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2610.11371
-  tags: auto
+  tags: page

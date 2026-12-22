@@ -1,5 +1,6 @@
 id: 2025-signs-as-tokens-a-retrieval-enhanced-multilingual-sign
 title: 'Signs as Tokens: A Retrieval-Enhanced Multilingual Sign Language Generator'
+summary: Turns body parts into tokens a language model can predict in parallel, and looks up word-level signs to make 3D avatars more accurate.
 authors:
 - Ronglai Zuo
 - Rolandos Alexandros Potamias
@@ -10,9 +11,11 @@ year: 2025
 venue: ICCV
 category: production
 tags:
+- llm
 - discrete-tokens
 - retrieval-augmented
 - multilingual
+- avatar-3d
 links:
   paper: https://openaccess.thecvf.com/content/ICCV2025/html/Zuo_Signs_as_Tokens_A_Retrieval-Enhanced_Multilingual_Sign_Language_Generator_ICCV_2025_paper.html
   code: https://github.com/2000ZRL/SOKE
@@ -25,6 +28,6 @@ sources:
 - zecheng
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2411.17799
-  tags: auto
+  tags: page

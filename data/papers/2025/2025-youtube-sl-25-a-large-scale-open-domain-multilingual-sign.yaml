@@ -1,5 +1,6 @@
 id: 2025-youtube-sl-25-a-large-scale-open-domain-multilingual-sign
 title: 'YouTube-SL-25: A Large-Scale, Open-Domain Multilingual Sign Language Parallel Corpus'
+summary: Collects over 3,000 hours of captioned YouTube signing in more than 25 sign languages and shows that training across languages helps.
 authors:
 - Garrett Tanzer
 - Biao Zhang
@@ -7,7 +8,11 @@ year: 2025
 venue: ICLR
 category: dataset-benchmark
 tags:
+- slt
 - multilingual
+- low-resource
+datasets:
+- youtube-sl-25
 links:
   paper: https://openreview.net/forum?id=nFVsK3QLgs
   arxiv: '2407.11144'
@@ -17,6 +22,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2407.11144
-  tags: auto
+  tags: page

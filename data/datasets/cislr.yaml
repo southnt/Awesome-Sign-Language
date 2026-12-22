@@ -3,6 +3,7 @@ name: CISLR
 year: 2022
 category: lexicon-corpus
 tags:
+- islr
 - rgb-video
 sign_languages:
 - indian

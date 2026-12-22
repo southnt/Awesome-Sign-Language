@@ -1,18 +1,26 @@
 id: 2022-overlapping-semantic-representations-of-sign-and-speech-in
 title: Overlapping Semantic Representations of Sign and Speech in Novice Sign Language Learners
+summary: Brain scans of ten new ASL learners show meaning coded in partly the same way for signs and spoken words, while an unstudied language gave no such overlap.
 authors:
-- Hillis
-- et al.
+- Megan E. Hillis
+- Brianna Aubrey
+- Julien Blanchet
+- Qijia Shao
+- Xia Zhou
+- Devin Balkcom
+- David J. M. Kraemer
 year: 2022
 venue: CogSci
 category: linguistics
-tags:
-- education
+sign_languages:
+- american
 links:
   paper: https://escholarship.org/uc/item/4bw8874x
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://escholarship.org/content/qt4bw8874x/qt4bw8874x.pdf
+  tags: page

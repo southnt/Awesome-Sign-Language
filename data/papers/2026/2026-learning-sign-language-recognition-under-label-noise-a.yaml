@@ -1,11 +1,20 @@
 id: 2026-learning-sign-language-recognition-under-label-noise-a
 title: 'Learning Sign Language Recognition under Label Noise: A Study of Noise-Robust Losses for Isolated and Continuous Settings'
+summary: 'Two noise-tolerant losses are tested on wrongly labelled data: they help isolated recognition by 3 to 10 points but show no clear gain for continuous signing.'
 authors:
 - Akihisa Shitara
 - Yoichi Ochiai
 year: 2026
 venue: arXiv
 category: continuous-recognition
+tags:
+- islr
+sign_languages:
+- american
+- german
+datasets:
+- asl-citizen
+- phoenix-2014
 links:
   arxiv: '2609.12885'
 added: '2026-12-22'
@@ -13,6 +22,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2609.12885
-  tags: auto
+  tags: page

@@ -1,16 +1,27 @@
 id: 2022-l-sign-large-vocabulary-sign-gestures-recognition-system
 title: 'L-Sign: Large-Vocabulary Sign Gestures Recognition System'
+summary: Reads arm-band muscle and motion signals, then rescores likely signs by word meaning, keeping accuracy near 90% on 200 Chinese signs from 12 people.
 authors:
-- Zheng
-- et al.
+- Zhiwen Zheng
+- Qingshan Wang
+- Dejun Yang
+- Qi Wang
+- Wei Huang
+- Yinlong Xu
 year: 2022
 venue: THMS
 category: isolated-recognition
+tags:
+- wearable-sensor
+sign_languages:
+- chinese
 links:
   doi: 10.1109/thms.2022.3146787
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://maths.hfut.edu.cn/L-Sign_Large-Vocabulary_Sign_Gestures_Recognition_System.pdf
+  tags: page

@@ -17,5 +17,7 @@ sources:
 - hsing
 - yxyxyyx
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.eswa.2022.118993
   tags: page

@@ -1,13 +1,16 @@
 id: 2025-development-reliability-and-concurrent-validity-of-the
 title: Development, Reliability, and Concurrent Validity of the American Sign Language Version of the Computerized Revised Token Test
+summary: A filmed ASL edition of a computerised comprehension test was given twice to Deaf and hearing signers; Deaf proficient signers scored fairly consistently.
 authors:
-- Goldberg
-- et al.
+- Emily B. Goldberg
+- Sheila R. Pratt
+- Malcolm R. McNeil
+- Neil Szuminsky
+- Kenneth DeHaan
+- Leslie Q. Zhen
 year: 2025
 venue: JSLHR
 category: linguistics
-tags:
-- discrete-tokens
 sign_languages:
 - american
 links:
@@ -16,5 +19,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1044/2024_jslhr-24-00207
+  tags: page

@@ -1,18 +1,28 @@
 id: 2025-hierarchical-feature-alignment-for-gloss-free-sign-language
 title: Hierarchical Feature Alignment for Gloss-Free Sign Language Translation
+summary: Aligns video segments with pseudo-glosses and whole clips with sentences before translating, reaching 23.15 BLEU-4 on PHOENIX-2014T.
 authors:
 - Sobhan Asasi
-- et al.
+- Mohamed Ilyes Lakhal
+- Richard Bowden
 year: 2025
 venue: SLTAT
 category: translation
 tags:
 - gloss-free
+- contrastive
+- transformer
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   arxiv: '2507.06732'
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2507.06732v1
+  tags: page

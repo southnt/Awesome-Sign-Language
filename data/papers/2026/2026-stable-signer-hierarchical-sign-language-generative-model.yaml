@@ -1,5 +1,6 @@
 id: 2026-stable-signer-hierarchical-sign-language-generative-model
 title: 'Stable Signer: Hierarchical Sign Language Generative Model'
+summary: Text-to-sign video generation is cut down to text understanding followed by pose-to-video rendering, with a reported gain of 48.6% over earlier generators.
 authors:
 - Sen Fang
 - Yalin Feng
@@ -9,6 +10,8 @@ authors:
 year: 2026
 venue: ACL
 category: production
+tags:
+- photorealistic-video
 links:
   paper: https://aclanthology.org/2026.acl-long.659/
   arxiv: '2512.04048'
@@ -20,6 +23,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-22'
-  url: https://aclanthology.org/2026.acl-long.659/
-  tags: auto
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2512.04048
+  tags: page

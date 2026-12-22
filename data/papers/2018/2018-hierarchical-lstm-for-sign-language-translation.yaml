@@ -1,6 +1,6 @@
 id: 2018-hierarchical-lstm-for-sign-language-translation
 title: Hierarchical LSTM for Sign Language Translation
-summary: Encodes frames, clips and sub-units with stacked LSTMs and picks key clips, translating without word alignment and doing best on unseen sentences.
+summary: Stacked LSTMs read frames, key clips and sub-sign units and translate without word alignment, doing better than compared methods on unseen sentences.
 authors:
 - Dan Guo
 - Wengang Zhou
@@ -17,5 +17,7 @@ added: '2026-12-22'
 sources:
 - hsing
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1609/aaai.v32i1.12235
   tags: page

@@ -1,21 +1,28 @@
 id: 2020-include-a-large-scale-dataset-for-indian-sign-language
 title: 'INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition'
+summary: Films 263 Indian Sign Language word signs in about 4,300 clips by deaf students, with a 50-sign subset; the best model scores 85.6% on the full set.
 authors:
-- Sridhar
-- Advaith
+- Advaith Sridhar
 - Rohith Gandhi Ganesan
 - Pratyush Kumar
 - Mitesh Khapra
 year: 2020
 venue: ACM MM
 category: dataset-benchmark
+tags:
+- islr
+- rgb-video
 sign_languages:
 - indian
+datasets:
+- include
 links:
   doi: 10.1145/3394171.3413528
 added: '2026-12-22'
 sources:
 - vipl
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://zenodo.org/records/4010759
+  tags: page

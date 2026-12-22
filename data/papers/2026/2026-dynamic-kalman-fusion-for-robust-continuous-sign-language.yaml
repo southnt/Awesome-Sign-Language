@@ -1,8 +1,10 @@
 id: 2026-dynamic-kalman-fusion-for-robust-continuous-sign-language
 title: Dynamic Kalman Fusion for Robust Continuous Sign Language Recognition
 authors:
-- Liu
-- et al.
+- Bofan Liu
+- ShuXuan Gao
+- Yilin Wang
+- Yingchao Wei
 year: 2026
 venue: ICASSP
 category: continuous-recognition
@@ -12,5 +14,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icassp55912.2026.11463468
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

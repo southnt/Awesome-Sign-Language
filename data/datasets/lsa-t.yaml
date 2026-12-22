@@ -1,12 +1,13 @@
 id: lsa-t
 name: LSA-T
+year: 2022
 category: continuous
 tags:
+- slt
 - rgb-video
 - pose
 sign_languages:
 - argentine
-year: 2022
 size: 14,880 clips, 21.8 h
 vocabulary: 14,239 Spanish words
 signers: '103'

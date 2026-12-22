@@ -1,5 +1,6 @@
 id: 2019-zero-shot-sign-language-recognition-can-textual-data
 title: 'Zero-Shot Sign Language Recognition: Can Textual Data Uncover Sign Languages?'
+summary: Sign dictionary descriptions carry knowledge from seen to unseen signs in a zero-shot setup, tested on ASL-Text, a new benchmark of 250 classes.
 authors:
 - Yunus Can Bilge
 - Nazli Ikizler-Cinbis
@@ -8,12 +9,17 @@ year: 2019
 venue: BMVC
 category: recognition-other
 tags:
-- low-resource
+- islr
+- rgb-video
+sign_languages:
+- american
 links:
   paper: https://bmvc2019.org/wp-content/uploads/papers/0122-paper.pdf
 added: '2026-12-22'
 sources:
 - vipl
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/1907.10292
+  tags: page

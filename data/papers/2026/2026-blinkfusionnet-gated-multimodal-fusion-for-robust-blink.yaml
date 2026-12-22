@@ -1,16 +1,24 @@
 id: 2026-blinkfusionnet-gated-multimodal-fusion-for-robust-blink
 title: 'BlinkFusionNet: Gated multimodal fusion for robust blink event detection in sign language corpora'
 authors:
-- Sargano
-- et al.
+- Allah Bux Sargano
+- Carla Miquel Blasco
+- Margaux Susman
+- Carl Börstell
+- Vadim Kimmelman
 year: 2026
 venue: CVIU
 category: dataset-benchmark
+tags:
+- non-manuals
 links:
   doi: 10.1016/j.cviu.2026.104978
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.cviu.2026.104978
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

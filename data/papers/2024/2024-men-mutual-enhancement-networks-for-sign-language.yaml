@@ -1,18 +1,25 @@
 id: 2024-men-mutual-enhancement-networks-for-sign-language
 title: 'MEN: Mutual Enhancement Networks for Sign Language Recognition and Education'
+summary: Trains a sign recogniser together with a tutor that spots learners' mistakes, so each supplies the other with better signals or more training data.
 authors:
-- Liu
-- et al.
+- Zhengzhe Liu
+- Lei Pang
+- Xiaojuan Qi
 year: 2024
 venue: TNNLS
 category: recognition-other
 tags:
+- islr
+- assessment
 - education
+- handshape
 links:
   doi: 10.1109/tnnls.2022.3174031
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://scholars.ln.edu.hk/en/publications/men-mutual-enhancement-networks-for-sign-language-recognition-and/
+  tags: page

@@ -3,6 +3,8 @@ name: PHOENIX-2014T
 year: 2018
 category: continuous
 tags:
+- cslr
+- slt
 - rgb-video
 sign_languages:
 - german

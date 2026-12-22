@@ -3,6 +3,7 @@ name: CSL (continuous)
 year: 2018
 category: continuous
 tags:
+- cslr
 - rgb-video
 - depth
 - pose

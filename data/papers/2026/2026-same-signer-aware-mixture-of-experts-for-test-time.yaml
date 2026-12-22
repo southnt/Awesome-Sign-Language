@@ -1,5 +1,6 @@
 id: 2026-same-signer-aware-mixture-of-experts-for-test-time
 title: 'SAME: Signer-Aware Mixture-of-Experts for Test-Time Adaptation in Sign Language Translation'
+summary: Adapts a translator to unseen signers and lighting while it runs, without labels, using expert modules chosen by signer features.
 authors:
 - Lujia Yang
 - Weicai Yan
@@ -12,6 +13,8 @@ authors:
 year: 2026
 venue: ACL
 category: translation
+tags:
+- signer-independence
 links:
   paper: https://aclanthology.org/2026.acl-long.973/
 added: '2026-12-22'
@@ -20,6 +23,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-12-06'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2026.acl-long.973/
-  tags: auto
+  tags: page

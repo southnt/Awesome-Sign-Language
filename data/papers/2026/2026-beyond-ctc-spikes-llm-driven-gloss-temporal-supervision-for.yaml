@@ -1,5 +1,6 @@
 id: 2026-beyond-ctc-spikes-llm-driven-gloss-temporal-supervision-for
 title: 'Beyond CTC Spikes: LLM-Driven Gloss-Temporal Supervision for Continuous Sign Language Recognition'
+summary: A language model assigns glosses to frame spans as extra training targets, so an RGB-only recogniser converges faster and rivals multi-cue systems.
 authors:
 - Junfeng Zhu
 - Cheng Jin
@@ -8,6 +9,7 @@ year: 2026
 venue: EMNLP
 category: continuous-recognition
 tags:
+- rgb-video
 - llm
 links:
   paper: https://aclanthology.org/2026.emnlp-main.578/
@@ -17,6 +19,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-12-06'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2026.emnlp-main.578/
-  tags: auto
+  tags: page

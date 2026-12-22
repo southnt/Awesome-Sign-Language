@@ -1,18 +1,26 @@
 id: 2025-vision-based-sign-language-translation-via-a-skeleton-aware
 title: Vision-Based Sign Language Translation via a Skeleton-Aware Neural Network
+summary: Extracts a skeleton from each frame, joins it to the RGB input and weights clips with a graph network, improving translation on three datasets and running on a phone.
 authors:
-- Gan
-- et al.
+- Shi-Wei Gan
+- Ya-Feng Yin
+- Zhi-Wei Jiang
+- Lei Xie
+- Sang-Lu Lu
 year: 2025
 venue: JCST
 category: translation
 tags:
+- rgb-video
 - pose
+- graph-network
 links:
   doi: 10.1007/s11390-024-2978-y
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://jcst.ict.ac.cn/cn/article/cstr/32374.14.s11390-024-2978-y
+  tags: page

@@ -1,8 +1,9 @@
 id: 2025-deaf-homesigners-can-create-the-foundations-of-phonetics
 title: Deaf homesigners can create the foundations of phonetics and phonology without an adult linguistic model
 authors:
-- Kita
-- et al.
+- Sotaro Kita
+- Diane Brentari
+- Susan Goldin-Meadow
 year: 2025
 venue: Cognition
 category: linguistics
@@ -12,5 +13,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.cognition.2025.106233
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

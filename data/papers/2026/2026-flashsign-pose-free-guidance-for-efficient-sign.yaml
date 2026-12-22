@@ -1,0 +1,32 @@
+id: 2026-flashsign-pose-free-guidance-for-efficient-sign
+title: 'FlashSign: Pose-Free Guidance for Efficient Sign Language Video Generation'
+summary: Goes from text to signing video without a pose step and learns sparse attention in training, which makes generation about three times faster.
+authors:
+- Liuzhou Zhang
+- Zeyu Zhang
+- Biao Wu
+- Luyao Tang
+- Zirui Song
+- Hongyang He
+- Renda Han
+- Guangzhen Yao
+- Huacan Wang
+- Ronghao Chen
+- Xiuying Chen
+- Guan Huang
+- Zheng Zhu
+year: 2026
+venue: arXiv
+category: production
+tags:
+- diffusion
+- real-time
+- photorealistic-video
+links:
+  arxiv: '2603.27915'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2603.27915
+  tags: page

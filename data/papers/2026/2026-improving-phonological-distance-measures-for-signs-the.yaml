@@ -1,0 +1,21 @@
+id: 2026-improving-phonological-distance-measures-for-signs-the
+title: 'Improving phonological distance measures for signs: the CatFormCompare tool'
+summary: A tool that compares the coded form of two signs, finds true minimal pairs and gives a distance grounded in sign structure.
+authors:
+- Hope E. Morgan
+- Amy Isard
+- Anh Dang
+year: 2026
+venue: sign-lang@LREC
+category: linguistics
+tags:
+- notation
+links:
+  doi: 10.63317/3etemouixntr
+  paper: https://aclanthology.org/2026.signlang-1.36/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.36/
+  tags: page

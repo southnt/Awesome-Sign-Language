@@ -1,0 +1,25 @@
+id: 2026-toward-phonology-guided-sign-language-motion
+title: 'Toward Phonology-Guided Sign Language Motion Generation: A Diffusion Baseline and Conditioning Analysis'
+summary: Tests how gloss text and sign features steer a 3D motion model; writing the features out as sentences helps CLIP but hardly changes T5.
+authors:
+- Rui Hong
+- Jana Kosecka
+year: 2026
+venue: arXiv
+category: production
+tags:
+- diffusion
+- avatar-3d
+- handshape
+sign_languages:
+- american
+datasets:
+- asl-lex-2-0
+links:
+  arxiv: '2603.17388'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2603.17388
+  tags: page

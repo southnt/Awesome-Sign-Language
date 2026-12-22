@@ -3,6 +3,8 @@ name: NIASL2021
 year: 2022
 category: continuous
 tags:
+- slp
+- slt
 - rgb-video
 - pose
 - non-manuals

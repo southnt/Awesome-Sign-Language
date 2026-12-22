@@ -1,5 +1,6 @@
 id: 2026-seeing-semantic-shift-difference-aware-sentence-level
 title: 'Seeing Semantic Shift: Difference-Aware Sentence-Level Temporal Segmentation of Sign Language Videos'
+summary: Finds sentence boundaries in long signing videos from frame-to-frame feature changes, and predicts the sentence count to curb wrong splits.
 authors:
 - Bowen Guo
 - Shiwei Gan
@@ -11,6 +12,9 @@ authors:
 year: 2026
 venue: ACM MM
 category: retrieval-segmentation
+tags:
+- slseg
+- rgb-video
 links:
   doi: 10.1145/3767308.3834983
   arxiv: '2609.31148'
@@ -20,6 +24,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2609.31148
-  tags: auto
+  tags: page

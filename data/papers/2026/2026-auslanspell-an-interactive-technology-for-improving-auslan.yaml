@@ -1,13 +1,17 @@
 id: 2026-auslanspell-an-interactive-technology-for-improving-auslan
 title: 'AuslanSpell: An Interactive Technology for Improving Auslan Fingerspelling Comprehension'
 authors:
-- Stefanov
-- et al.
+- Kalin Stefanov
+- Andre Ky Pham
+- Antony Smith Loose
+- Lucy M Robertson-Bell
+- Louisa Jane Vaughan Willoughby
 year: 2026
 venue: CHI
 category: community-ethics
 tags:
 - fingerspelling
+- education
 sign_languages:
 - australian
 links:
@@ -16,5 +20,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3772318.3791563
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

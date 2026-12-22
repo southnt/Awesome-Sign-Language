@@ -1,5 +1,6 @@
 id: 2025-advanced-sign-language-video-generation-with-compressed-and
 title: Advanced Sign Language Video Generation with Compressed and Quantized Multi-Condition Tokenization
+summary: SignViP turns text into discrete tokens that carry fine poses and 3D hands, then a diffusion model renders them as signing video with better quality and coherence.
 authors:
 - Cong Wang
 - Zexuan Deng
@@ -14,8 +15,10 @@ year: 2025
 venue: NeurIPS
 category: production
 tags:
+- diffusion
 - discrete-tokens
 - photorealistic-video
+- pose
 links:
   paper: https://openreview.net/forum?id=6FHvr5hJdd
   code: https://github.com/umnooob/signvip
@@ -27,6 +30,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2506.15980
-  tags: auto
+  tags: page

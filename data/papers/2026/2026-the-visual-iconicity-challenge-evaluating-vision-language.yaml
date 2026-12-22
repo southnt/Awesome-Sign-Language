@@ -1,5 +1,6 @@
 id: 2026-the-visual-iconicity-challenge-evaluating-vision-language
 title: 'The Visual Iconicity Challenge: Evaluating Vision-Language Models on Sign Language Form–Meaning Mapping'
+summary: 'Tests 17 vision-language models on Dutch signs: they partly follow human iconicity ratings but cannot guess word meaning from form.'
 authors:
 - Onur Keleş
 - Asli Ozyurek
@@ -11,7 +12,9 @@ venue: ACL
 category: dataset-benchmark
 tags:
 - evaluation
-- shared-task
+- handshape
+sign_languages:
+- dutch
 links:
   paper: https://aclanthology.org/2026.acl-long.1907/
   code: https://github.com/kelesonur/Visual_Iconicity_Challenge
@@ -21,6 +24,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-12-05'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2026.acl-long.1907/
-  tags: auto
+  tags: page

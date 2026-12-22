@@ -1,8 +1,11 @@
 id: 2026-conditional-variational-autoencoder-for-gloss-free-sign
 title: Conditional Variational Autoencoder for Gloss-Free Sign Language Translation
 authors:
-- Mao
-- et al.
+- Jiannan Mao
+- Chenchen Ding
+- Tadahiro Matsumoto
+- Hideki Tanaka
+- Masao Utiyama
 year: 2026
 venue: ICASSP
 category: translation
@@ -14,5 +17,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icassp55912.2026.11461813
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

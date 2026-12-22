@@ -1,8 +1,13 @@
 id: 2026-privacy-preserving-continuous-sign-language-recognition
 title: Privacy-Preserving Continuous Sign Language Recognition
 authors:
-- Xue
-- et al.
+- Wanli Xue
+- Bitao Tan
+- Leming Guo
+- Tiantian Yuan
+- Yunpeng Li
+- Jia Guo
+- Shengyong Chen
 year: 2026
 venue: TMM
 category: continuous-recognition
@@ -14,5 +19,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/tmm.2026.3668639
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

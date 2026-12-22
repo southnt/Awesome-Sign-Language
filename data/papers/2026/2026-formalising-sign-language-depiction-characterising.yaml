@@ -1,0 +1,22 @@
+id: 2026-formalising-sign-language-depiction-characterising
+title: Formalising Sign Language Depiction, Characterising Categories and Measuring Iconicity with AZee
+summary: Encodes depicting passages of French signing in the AZee formalism, without setting classifiers apart from lexical signs, and proposes a measure of iconicity.
+authors:
+- Michael Filhol
+- Emmanuella Martinod
+year: 2026
+venue: sign-lang@LREC
+category: linguistics
+tags:
+- notation
+sign_languages:
+- french
+links:
+  doi: 10.63317/5a8jvximd4ki
+  paper: https://aclanthology.org/2026.signlang-1.18/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.18/
+  tags: page

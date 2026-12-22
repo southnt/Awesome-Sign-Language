@@ -1,8 +1,11 @@
 id: 2025-sign-mamba-advanced-mamba-based-sign-language-generation
 title: 'Sign-Mamba: Advanced Mamba-Based Sign Language Generation'
 authors:
-- Feng
-- et al.
+- Guanwen Feng
+- Yilin Zhang
+- Yunan Li
+- An Liu
+- Qiguang Miao
 year: 2025
 venue: ICASSP
 category: production
@@ -12,5 +15,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icassp49660.2025.10890373
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

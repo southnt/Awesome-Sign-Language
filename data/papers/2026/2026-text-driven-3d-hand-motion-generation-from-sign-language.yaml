@@ -1,5 +1,6 @@
 id: 2026-text-driven-3d-hand-motion-generation-from-sign-language
 title: Text-Driven 3D Hand Motion Generation from Sign Language Data
+summary: Builds text and 3D hand motion pairs from signing video with a language model, then trains a diffusion model that copes with unseen signs.
 authors:
 - Léore Bensabath
 - Mathis Petrovich
@@ -8,8 +9,8 @@ year: 2026
 venue: CVPR
 category: production
 tags:
-- handshape
-- avatar-3d
+- diffusion
+- llm
 links:
   arxiv: '2508.15902'
   code: https://github.com/leorebensabath/HandMDM
@@ -20,6 +21,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2508.15902
-  tags: auto
+  tags: page

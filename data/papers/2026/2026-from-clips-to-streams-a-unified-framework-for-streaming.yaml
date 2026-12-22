@@ -1,5 +1,6 @@
 id: 2026-from-clips-to-streams-a-unified-framework-for-streaming
 title: 'From Clips to Streams: A Unified Framework for Streaming Sign Language Translation'
+summary: Finds and translates sentences in untrimmed signing video in one pass, beating a matched pipeline that segments first and translates after.
 authors:
 - Hoang Quan Dang
 - Xin Shen
@@ -10,7 +11,19 @@ year: 2026
 venue: NeurIPS
 category: translation
 tags:
-- real-time
+- slseg
+- pose
+- transformer
+sign_languages:
+- british
+- american
+- german
+- chinese
+datasets:
+- bobsl
+- csl-daily
+- how2sign
+- phoenix-2014t
 links:
   paper: https://openreview.net/forum?id=8cWsEeaaN5
   arxiv: '2611.00055'
@@ -21,6 +34,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-11-21'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2611.00055
-  tags: auto
+  tags: page

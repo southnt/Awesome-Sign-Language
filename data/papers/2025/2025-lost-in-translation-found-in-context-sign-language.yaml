@@ -1,5 +1,6 @@
 id: 2025-lost-in-translation-found-in-context-sign-language
 title: 'Lost in Translation, Found in Context: Sign Language Translation with Contextual Cues'
+summary: Show captions, earlier translated sentences and pseudo-glosses join video features as input to a language model, clearly improving translation on BOBSL.
 authors:
 - Youngjoon Jang
 - Haran Raajesh
@@ -9,6 +10,14 @@ authors:
 year: 2025
 venue: CVPR
 category: translation
+tags:
+- llm
+sign_languages:
+- british
+- american
+datasets:
+- bobsl
+- how2sign
 links:
   paper: https://openaccess.thecvf.com/content/CVPR2025/html/Jang_Lost_in_Translation_Found_in_Context_Sign_Language_Translation_with_CVPR_2025_paper.html
   arxiv: '2501.09754'
@@ -21,6 +30,6 @@ sources:
 - zecheng
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2501.09754
-  tags: auto
+  tags: page

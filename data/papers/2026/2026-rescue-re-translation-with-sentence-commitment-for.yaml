@@ -1,12 +1,20 @@
 id: 2026-rescue-re-translation-with-sentence-commitment-for
 title: 'ReSCUE: Re-translation with Sentence Commitment for Unsegmented Long-Form Simultaneous Sign Language Translation'
+summary: Translates unsegmented signing live by revising its output and fixing finished sentences, close to offline systems given true boundaries.
 authors:
-- Ren
-- et al.
+- Sihan Ren
+- Gaozheng Li
+- Yuanshang Quan
+- Yiming Qin
+- Fuyi Yang
+- Chang Liu
+- Lan Xu
+- Minye Wu
 year: 2026
 venue: NeurIPS
 category: translation
 tags:
+- slseg
 - real-time
 links:
   paper: https://neurips.cc/virtual/2026/poster/148549
@@ -14,5 +22,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://neurips.cc/virtual/2026/poster/148549
+  tags: page

@@ -1,16 +1,25 @@
 id: 2024-gloss-prior-guided-visual-feature-learning-for-continuous
 title: Gloss Prior Guided Visual Feature Learning for Continuous Sign Language Recognition
 authors:
-- Guo
-- et al.
+- Leming Guo
+- Wanli Xue
+- Bo Liu
+- Kaihua Zhang
+- Tiantian Yuan
+- Dimitris Metaxas
 year: 2024
 venue: TIP
 category: continuous-recognition
+tags:
+- gloss-based
 links:
   doi: 10.1109/tip.2024.3404869
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/tip.2024.3404869
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

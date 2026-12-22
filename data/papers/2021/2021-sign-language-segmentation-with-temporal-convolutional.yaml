@@ -1,16 +1,30 @@
 id: 2021-sign-language-segmentation-with-temporal-convolutional
 title: Sign Language Segmentation with Temporal Convolutional Networks
+summary: Finds where one sign ends and the next begins by refining 3D CNN features over several stages, beating earlier results on three corpora.
 authors:
-- Renz
-- et al.
+- Katrin Renz
+- Nicolaj C. Stache
+- Samuel Albanie
+- Gül Varol
 year: 2021
 venue: ICASSP
 category: retrieval-segmentation
+tags:
+- slseg
+sign_languages:
+- british
+- german
+datasets:
+- bsl-1k
+- bsl-corpus
+- phoenix-2014
 links:
   doi: 10.1109/icassp39728.2021.9413817
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2011.12986
+  tags: page

@@ -1,19 +1,29 @@
 id: 2025-contrastive-pretraining-with-dual-visual-encoders-for-gloss
 title: Contrastive Pretraining with Dual Visual Encoders for Gloss-Free Sign Language Translation
+summary: Pairs a spatial and a spatio-temporal video encoder, aligned with each other and with text, reaching 23.81 BLEU-4 on PHOENIX-2014T.
 authors:
 - Ozge Mercanoglu Sincan
-- et al.
+- Richard Bowden
 year: 2025
 venue: SLTAT
 category: translation
 tags:
+- rgb-video
 - gloss-free
 - contrastive
+- transformer
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
+- public-dgs-corpus
 links:
   arxiv: '2507.10306'
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2507.10306v1
+  tags: page

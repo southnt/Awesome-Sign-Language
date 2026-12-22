@@ -1,5 +1,6 @@
 id: 2026-signvla-a-gloss-free-vision-language-action-framework-for
 title: 'SignVLA: A Gloss-Free Vision-Language-Action Framework for Real-Time Sign Language-Guided Robotic Manipulation'
+summary: Fingerspelled letters are read live and turned into written commands that control a robot; whole signs and sentences are left for later.
 authors:
 - Xinyu Tan
 - Ningwei Bai
@@ -14,8 +15,11 @@ year: 2026
 venue: arXiv
 category: continuous-recognition
 tags:
+- fsr
 - gloss-free
+- fingerspelling
 - real-time
+- accessibility
 links:
   arxiv: '2602.22514'
 added: '2026-12-22'
@@ -23,6 +27,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2602.22514
-  tags: auto
+  tags: page

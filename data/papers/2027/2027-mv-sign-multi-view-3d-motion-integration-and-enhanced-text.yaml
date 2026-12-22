@@ -1,5 +1,6 @@
 id: 2027-mv-sign-multi-view-3d-motion-integration-and-enhanced-text
 title: 'MV-Sign: Multi-View 3D Motion Integration and Enhanced Text-to-Motion Conditioning for Sign Language Production'
+summary: 3D signing data rebuilt from several camera views train a text-to-motion model, cutting body error by 32.8% and hand error by 20.9% on How2Sign.
 authors:
 - Singyu Muk
 - Kaustubh Kundu
@@ -10,8 +11,16 @@ year: 2027
 venue: WACV
 category: production
 tags:
-- avatar-3d
 - multi-view
+- discrete-tokens
+- avatar-3d
+- retrieval-augmented
+sign_languages:
+- american
+datasets:
+- asl-citizen
+- how2sign
+- mm-wlauslan
 links:
   arxiv: '2611.07811'
 added: '2026-12-22'
@@ -19,6 +28,6 @@ sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-11-21'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2611.07811
-  tags: auto
+  tags: page

@@ -1,11 +1,19 @@
 id: 2025-exploring-reduced-feature-sets-for-american-sign-language
 title: Exploring Reduced Feature Sets for American Sign Language Dictionaries
+summary: Cuts the features people pick to look up a sign from 177 to 19 with little loss in search quality, and tests the smaller sets with 75 people.
 authors:
-- Kosa
-- et al.
+- Ben Kosa
+- Aashaka Desai
+- Alex X Lu
+- Richard E. Ladner
+- Danielle Bragg
 year: 2025
 venue: CHI
 category: community-ethics
+tags:
+- slret
+- accessibility
+- handshape
 sign_languages:
 - american
 links:
@@ -14,5 +22,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://benskosa.github.io/assets/pdf/msr_chi25.pdf
+  tags: page

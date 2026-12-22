@@ -1,5 +1,6 @@
 id: 2026-simultaneous-translation-between-sign-languages
 title: Simultaneous Translation between Sign Languages
+summary: Signing in one sign language is turned into another while the signer is still going, cutting delay by 38% for a modest loss in quality.
 authors:
 - Zetian Wu
 - Bowen Xie
@@ -9,7 +10,9 @@ year: 2026
 venue: arXiv
 category: translation
 tags:
+- slp
 - real-time
+- multilingual
 links:
   arxiv: '2609.35608'
 added: '2026-12-22'
@@ -17,6 +20,6 @@ sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2609.35608
-  tags: auto
+  tags: page

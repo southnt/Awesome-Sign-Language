@@ -15,5 +15,7 @@ added: '2026-12-22'
 sources:
 - yxyxyyx
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.researchgate.net/publication/379160316_A_Review_of_Sign_Language_Systems
   tags: auto

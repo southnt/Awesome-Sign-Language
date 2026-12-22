@@ -1,6 +1,6 @@
 id: 2023-is-context-all-you-need-scaling-neural-sign-language
 title: Is context all you need? Scaling Neural Sign Language Translation to Large Domains of Discourse
-summary: Adds preceding sentences and automatically spotted signs to a translation Transformer, reaching about 2.8 BLEU-4 on BOBSL and 3.9 on SRF news.
+summary: Feeds preceding signing and spotted signs to the translator as context, nearly doubling BLEU-4 over baselines on BOBSL and SRF.
 authors:
 - Ozge Mercanoglu Sincan
 - Necati Cihan Camgoz
@@ -9,20 +9,18 @@ year: 2023
 venue: ICCVW
 category: translation
 tags:
-- spotting
-- rgb-video
 - transformer
 sign_languages:
 - british
-- swiss-german
 datasets:
 - bobsl
-- public-dgs-corpus
 links:
   arxiv: '2308.09622'
 added: '2026-12-22'
 sources:
 - hsing
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2308.09622v1
   tags: page

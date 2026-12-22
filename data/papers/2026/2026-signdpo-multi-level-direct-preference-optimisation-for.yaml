@@ -1,20 +1,33 @@
 id: 2026-signdpo-multi-level-direct-preference-optimisation-for
 title: 'SignDPO: Multi-level Direct Preference Optimisation for Skeleton-based Gloss-free Sign Language Translation'
+summary: Trains a skeleton-based translator with preference optimisation on automatically made negatives, and beats other gloss-free systems on three datasets.
 authors:
-- Pu
-- et al.
+- Muxin Pu
+- Xiao-Ming Wu
+- Mei Kuan Lim
+- Chun Yong Chong
+- Wei Li
+- Chen Change Loy
 year: 2026
 venue: ACM MM
 category: translation
 tags:
-- gloss-free
-- reinforcement-learning
 - pose
+- gloss-free
+sign_languages:
+- chinese
+- american
+datasets:
+- csl-daily
+- how2sign
+- openasl
 links:
   doi: 10.1145/3767308.3835728
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2604.18034
+  tags: page

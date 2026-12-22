@@ -1,8 +1,12 @@
 id: 2025-hierarchical-spatial-temporal-enhancement-network-for
 title: Hierarchical Spatial-Temporal Enhancement Network For Continuous Sign Language Recognition
 authors:
-- Xu
-- et al.
+- Min Xu
+- Sheng Liu
+- Yuan Feng
+- Yiheng Yu
+- Zhelun Jin
+- Xuhua Yang
 year: 2025
 venue: ICASSP
 category: continuous-recognition
@@ -12,5 +16,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icassp49660.2025.10889981
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

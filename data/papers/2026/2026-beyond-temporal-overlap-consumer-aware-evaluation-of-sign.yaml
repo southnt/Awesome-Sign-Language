@@ -1,5 +1,6 @@
 id: 2026-beyond-temporal-overlap-consumer-aware-evaluation-of-sign
 title: 'Beyond Temporal Overlap: Consumer-Aware Evaluation of Sign-Language Segmentation across Three Corpora'
+summary: Sign segmenters are judged by how well a fixed recogniser can use their clips; boundary overlap alone does not always pick the most useful model.
 authors:
 - Guohou Zhang
 - Kalin Stefanov
@@ -7,7 +8,11 @@ year: 2026
 venue: arXiv
 category: dataset-benchmark
 tags:
+- slseg
 - evaluation
+sign_languages:
+- german
+- british
 links:
   arxiv: '2611.00823'
 added: '2026-12-22'
@@ -15,6 +20,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-11-21'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2611.00823
-  tags: auto
+  tags: page

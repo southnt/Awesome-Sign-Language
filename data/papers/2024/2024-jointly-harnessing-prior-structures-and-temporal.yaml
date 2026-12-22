@@ -1,12 +1,17 @@
 id: 2024-jointly-harnessing-prior-structures-and-temporal
 title: Jointly Harnessing Prior Structures and Temporal Consistency for Sign Language Video Generation
+summary: A user's photo is animated with the motion of a tutorial sign video, using skeleton keypoints as a prior and cycle losses to keep frames continuous.
 authors:
-- Suo
-- et al.
+- Yucheng Suo
+- Zhedong Zheng
+- Xiaohan Wang
+- Bang Zhang
+- Yi Yang
 year: 2024
 venue: TOMM
 category: production
 tags:
+- pose
 - photorealistic-video
 links:
   doi: 10.1145/3648368
@@ -14,5 +19,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2207.03714v1
+  tags: page

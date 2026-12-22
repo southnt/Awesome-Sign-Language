@@ -1,8 +1,10 @@
 id: 2024-combinational-sign-language-recognition
 title: Combinational sign language recognition
 authors:
-- Gao
-- et al.
+- Liqing Gao
+- Wei Feng
+- Fan Lyu
+- Liang Wan
 year: 2024
 venue: CVIU
 category: isolated-recognition
@@ -12,5 +14,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.cviu.2024.103972
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

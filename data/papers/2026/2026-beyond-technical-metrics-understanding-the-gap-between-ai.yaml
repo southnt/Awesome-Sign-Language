@@ -1,13 +1,16 @@
 id: 2026-beyond-technical-metrics-understanding-the-gap-between-ai
 title: 'Beyond Technical Metrics: Understanding the Gap Between AI Performance and Deaf User Experience in Chinese Natural Sign Language Generation'
 authors:
-- Liu
-- et al.
+- Yang Liu
+- Hui Kang
+- Yurun He
+- Jiahui Li
 year: 2026
 venue: CHI
 category: community-ethics
 tags:
 - evaluation
+- slp
 sign_languages:
 - chinese
 links:
@@ -16,5 +19,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3772318.3791429
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

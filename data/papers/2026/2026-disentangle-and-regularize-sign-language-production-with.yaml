@@ -1,5 +1,6 @@
 id: 2026-disentangle-and-regularize-sign-language-production-with
 title: 'Disentangle and Regularize: Sign Language Production with Articulator-Based Disentanglement and Channel-Aware Regularization'
+summary: Face, hands and body get separate parts of a pose code that a transformer predicts from German text in one pass, topping back-translation scores on PHOENIX-2014T.
 authors:
 - Sumeyye Meryem Tasyurek
 - Tugce Kiziltepe
@@ -7,6 +8,14 @@ authors:
 year: 2026
 venue: WACV
 category: production
+tags:
+- gloss-free
+- pose
+- transformer
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   arxiv: '2504.06610'
 added: '2026-12-22'
@@ -14,5 +23,7 @@ sources:
 - seshadri
 - vipl
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2504.06610v1
+  tags: page

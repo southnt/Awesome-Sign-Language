@@ -1,5 +1,6 @@
 id: 2025-leveraging-the-power-of-mllms-for-gloss-free-sign-language
 title: Leveraging the Power of MLLMs for Gloss-Free Sign Language Translation
+summary: Multimodal language models describe the parts of each sign in words, and joining those descriptions with video features lifts translation on two datasets.
 authors:
 - Jungeun Kim
 - Hyeongwoo Jeon
@@ -11,6 +12,12 @@ category: translation
 tags:
 - gloss-free
 - llm
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014t
 links:
   paper: https://openaccess.thecvf.com/content/ICCV2025/html/Kim_Leveraging_the_Power_of_MLLMs_for_Gloss-Free_Sign_Language_Translation_ICCV_2025_paper.html
   code: https://github.com/hwjeon98/MMSLT
@@ -19,5 +26,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content/ICCV2025/html/Kim_Leveraging_the_Power_of_MLLMs_for_Gloss-Free_Sign_Language_Translation_ICCV_2025_paper.html
+  tags: page

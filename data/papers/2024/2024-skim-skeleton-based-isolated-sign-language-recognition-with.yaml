@@ -1,8 +1,11 @@
 id: 2024-skim-skeleton-based-isolated-sign-language-recognition-with
 title: 'SKIM: Skeleton-Based Isolated Sign Language Recognition With Part Mixing'
 authors:
-- Lin
-- et al.
+- Kezhou Lin
+- Xiaohan Wang
+- Linchao Zhu
+- Bang Zhang
+- Yi Yang
 year: 2024
 venue: TMM
 category: isolated-recognition
@@ -14,5 +17,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/tmm.2023.3321502
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

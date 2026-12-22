@@ -1,8 +1,12 @@
 id: 2026-sen-semantic-enhanced-network-for-gloss-free-sign-language
 title: 'SEN: Semantic-Enhanced Network for Gloss-Free Sign Language Translation'
 authors:
-- Liu
-- et al.
+- Shudong Liu
+- Yihong Zhang
+- Zihui Guo
+- Yan Zhang
+- Boyu Gu
+- Zhenhai Yu
 year: 2026
 venue: TMM
 category: translation
@@ -14,5 +18,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/tmm.2026.3724355
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

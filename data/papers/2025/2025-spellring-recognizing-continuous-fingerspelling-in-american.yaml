@@ -1,9 +1,18 @@
 id: 2025-spellring-recognizing-continuous-fingerspelling-in-american
 title: 'SpellRing: Recognizing Continuous Fingerspelling in American Sign Language using a Ring'
-summary: Reads continuous ASL fingerspelling from a thumb ring with acoustic and motion sensing, reaching about 0.099 word error rate on phrases in real time.
+summary: Reads fingerspelled words from a thumb ring with sound and motion sensing, at 0.099 word error rate on phrases entered in real time.
 authors:
-- Lim
-- et al.
+- Hyunchul Lim
+- Nam Anh Dang
+- Dylan Lee
+- Tianhong Catherine Yu
+- Jane Lu
+- Franklin Mingzhe Li
+- Yiqi Jin
+- Yan Ma
+- Xiaojun Bi
+- François Guimbretière
+- Cheng Zhang
 year: 2025
 venue: CHI
 category: recognition-other
@@ -23,5 +32,7 @@ sources:
 - seshadri
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2502.10830v1
   tags: page

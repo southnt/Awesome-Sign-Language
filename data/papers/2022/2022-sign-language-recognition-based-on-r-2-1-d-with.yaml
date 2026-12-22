@@ -1,8 +1,11 @@
 id: 2022-sign-language-recognition-based-on-r-2-1-d-with
 title: Sign Language Recognition Based on R(2+1)D With Spatial–Temporal–Channel Attention
 authors:
-- Han
-- et al.
+- Xiangzu Han
+- Fei Lu
+- Jianqin Yin
+- Guohui Tian
+- Jun Liu
 year: 2022
 venue: THMS
 category: isolated-recognition
@@ -12,5 +15,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/thms.2022.3144000
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

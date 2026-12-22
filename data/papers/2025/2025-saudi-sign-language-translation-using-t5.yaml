@@ -1,5 +1,6 @@
 id: 2025-saudi-sign-language-translation-using-t5
 title: Saudi Sign Language Translation Using T5
+summary: T5 models translate a new Saudi Sign Language dataset with three test protocols; pre-training on ASL video roughly triples BLEU-4.
 authors:
 - Ali Alhejab
 - Tomas Zelezny
@@ -14,8 +15,14 @@ authors:
 year: 2025
 venue: SPECOM
 category: translation
+tags:
+- transformer
+- low-resource
 sign_languages:
 - saudi
+- american
+datasets:
+- youtube-asl
 links:
   arxiv: '2510.11183'
 added: '2026-12-22'
@@ -23,6 +30,6 @@ sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2510.11183
-  tags: auto
+  tags: page

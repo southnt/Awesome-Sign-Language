@@ -1,0 +1,31 @@
+id: 2025-signmouth-leveraging-mouthing-cues-for-sign-language
+title: 'SignMouth: Leveraging Mouthing Cues for Sign Language Translation by Multimodal Contrastive Fusion'
+summary: Adds lip movement to hand features so that signs that look alike can be told apart, with small gains on PHOENIX-2014T.
+authors:
+- Wenfang Wu
+- Tingting Yuan
+- Yupeng Li
+- Daling Wang
+- Xiaoming Fu
+year: 2025
+venue: arXiv
+category: translation
+tags:
+- rgb-video
+- gloss-free
+- contrastive
+- non-manuals
+sign_languages:
+- german
+- american
+datasets:
+- how2sign
+- phoenix-2014t
+links:
+  arxiv: '2509.10266'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2509.10266
+  tags: page

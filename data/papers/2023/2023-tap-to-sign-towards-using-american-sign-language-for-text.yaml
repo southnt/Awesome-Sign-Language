@@ -1,11 +1,20 @@
 id: 2023-tap-to-sign-towards-using-american-sign-language-for-text
 title: 'Tap to Sign: Towards using American Sign Language for Text Entry on Smartphones'
+summary: In two studies with 12 Deaf people each, practised fingerspelling on a phone beat a virtual keyboard for speed and errors; users liked having both signing and typing.
 authors:
-- Hassan
-- et al.
+- Saad Hassan
+- Abraham Glasser
+- Max Shengelia
+- Thad Starner
+- Sean Forbes
+- Nathan Qualls
+- Sam S. Sepah
 year: 2023
 venue: MobileHCI
 category: community-ethics
+tags:
+- fingerspelling
+- accessibility
 sign_languages:
 - american
 links:
@@ -14,5 +23,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3604274
+  tags: page

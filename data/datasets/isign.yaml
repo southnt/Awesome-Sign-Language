@@ -3,6 +3,10 @@ name: iSign
 year: 2024
 category: continuous
 tags:
+- slt
+- slp
+- islr
+- spotting
 - rgb-video
 - pose
 sign_languages:

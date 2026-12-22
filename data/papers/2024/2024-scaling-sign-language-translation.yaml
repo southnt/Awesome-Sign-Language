@@ -1,5 +1,6 @@
 id: 2024-scaling-sign-language-translation
 title: Scaling Sign Language Translation
+summary: Pre-trains T5-family translators on more data, larger models and more language pairs, with clear gains on five open-domain benchmarks.
 authors:
 - Biao Zhang
 - Garrett Tanzer
@@ -7,6 +8,14 @@ authors:
 year: 2024
 venue: NeurIPS
 category: translation
+tags:
+- multilingual
+- transformer
+sign_languages:
+- american
+datasets:
+- fleurs-asl
+- how2sign
 links:
   paper: https://openreview.net/forum?id=M80WgiO2Lb
   arxiv: '2407.11855'
@@ -16,5 +25,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2407.11855
+  tags: page

@@ -1,5 +1,6 @@
 id: 2026-lost-in-translation-found-in-embeddings-sign-language
 title: 'Lost in Translation, Found in Embeddings: Sign Language Translation and Alignment'
+summary: One model working from body keypoints and lip crops both translates signing and lines it up with subtitles, leading on BOBSL and carrying over to How2Sign.
 authors:
 - Youngjoon Jang
 - Liliane Momeni
@@ -10,6 +11,17 @@ authors:
 year: 2026
 venue: NeurIPS
 category: translation
+tags:
+- pose
+- multilingual
+- privacy
+sign_languages:
+- british
+- american
+datasets:
+- bobsl
+- how2sign
+- youtube-sl-25
 links:
   paper: https://openreview.net/forum?id=aELeAvEd3r
   arxiv: '2512.08040'
@@ -19,6 +31,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2512.08040
-  tags: auto
+  tags: page

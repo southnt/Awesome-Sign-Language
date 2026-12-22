@@ -1,8 +1,9 @@
 id: 2026-improving-quantized-gloss-free-sign-language-translation
 title: Improving Quantized Gloss-Free Sign Language Translation Model via Disentangled Arithmetic-Prompting
 authors:
-- Liu
-- et al.
+- Chenyu Liu
+- Zhengjie Zhu
+- Boya Dong
 year: 2026
 venue: ICASSP
 category: translation
@@ -14,5 +15,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icassp55912.2026.11464469
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

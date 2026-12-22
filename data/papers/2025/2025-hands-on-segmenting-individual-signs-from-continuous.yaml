@@ -1,17 +1,18 @@
 id: 2025-hands-on-segmenting-individual-signs-from-continuous
 title: 'Hands-On: Segmenting Individual Signs from Continuous Sequences'
-summary: Marks sign boundaries with a transformer that reads HaMeR hand features and 3D body angles, raising sign-level F1 on the DGS Corpus from 0.63 to 0.86.
+summary: A transformer labels each frame as begin, in or out of a sign using detailed hand features, leading on the DGS Corpus and transferring well to BSL.
 authors:
-- JianHe Low
-- et al.
+- Jian He Low
+- Harry Walsh
+- Ozge Mercanoglu Sincan
+- Richard Bowden
 year: 2025
 venue: FG
 category: retrieval-segmentation
 tags:
 - slseg
-- rgb-video
-- pose
 - transformer
+- handshape
 sign_languages:
 - german
 - british
@@ -23,5 +24,7 @@ added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2504.08593v2
   tags: page

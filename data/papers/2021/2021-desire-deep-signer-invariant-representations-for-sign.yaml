@@ -1,8 +1,10 @@
 id: 2021-desire-deep-signer-invariant-representations-for-sign
 title: 'DeSIRe: Deep Signer-Invariant Representations for Sign Language Recognition'
 authors:
-- Ferreira
-- et al.
+- Pedro M. Ferreira
+- Diogo Pernes
+- Ana Rebelo
+- Jaime S. Cardoso
 year: 2021
 venue: TSMC
 category: isolated-recognition
@@ -14,5 +16,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/tsmc.2019.2957347
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

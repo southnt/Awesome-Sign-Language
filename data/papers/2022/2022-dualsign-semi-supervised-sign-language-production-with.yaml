@@ -1,8 +1,10 @@
 id: 2022-dualsign-semi-supervised-sign-language-production-with
 title: 'DualSign: Semi-Supervised Sign Language Production with Balanced Multi-Modal Multi-Task Dual Transformation'
 authors:
-- Huang
-- et al.
+- Wencan Huang
+- Zhou Zhao
+- Jinzheng He
+- Mingmin Zhang
 year: 2022
 venue: ACM MM
 category: production
@@ -12,5 +14,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3503161.3547957
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

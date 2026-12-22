@@ -1,8 +1,11 @@
 id: 2024-non-signing-children-s-assessment-of-telicity-in-sign
 title: Non-signing children's assessment of telicity in sign language
 authors:
-- Wagner
-- et al.
+- Laura Wagner
+- Carlo Geraci
+- Jeremy Kuhn
+- Kathryn Davidson
+- Brent Strickland
 year: 2024
 venue: Cognition
 category: linguistics
@@ -12,5 +15,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.cognition.2024.105811
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

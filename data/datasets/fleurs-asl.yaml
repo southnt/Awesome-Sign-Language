@@ -1,9 +1,11 @@
 id: fleurs-asl
 name: FLEURS-ASL
+year: 2024
 category: continuous
+tags:
+- slt
 sign_languages:
 - american
-year: 2024
 signers: 5 Certified Deaf Interpreters
 links:
   arxiv: '2408.13585'

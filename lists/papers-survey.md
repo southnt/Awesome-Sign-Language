@@ -2,18 +2,20 @@
 
 # Surveys and overviews
 
-Reviews, position overviews and shared-task reports. 49 papers. ✓ means the entry was compared with its official page; a venue in **bold** is on this project's short list of [major venues](../data/taxonomy.yaml). [Back to the README](../README.md)
+Reviews, position overviews and shared-task reports. 51 papers. ✓ means the entry was compared with its official page; a venue in **bold** is on this project's short list of [major venues](../data/taxonomy.yaml). [Back to the README](../README.md)
 
 ## 2026
 
 - [Machine Translation for Sign Languages](https://doi.org/10.1146/annurevlinguistics-040125-043013) ✓. Ozge Mercanoglu Sincan, Anton Pelykh, Edward Fish, et al. *arXiv*
+- [Sign Language Recognition and Translation for Low-Resource Languages: Challenges and Pathways Forward](https://arxiv.org/abs/2605.12096) ✓. Nigar Alishzade, Gulchin Abdullayeva. *arXiv*
+- [Norwegian Sign Language: Overview of Resources and Experiments with Automatic SignWriting Transcription](https://aclanthology.org/2026.signlang-1.42/) ✓. Elisabeth Othamar, Yves Scherrer. *sign-lang@LREC*
 - [Sign-Language Datasets at Scale: A Comprehensive Survey on Resources, Benchmarks, and Annotation Standards](https://aclanthology.org/2026.acl-long.1928/) ✓. Yiming Ni, Zhi-Qi Cheng, Jiayu Li, Wei Cheng. **ACL**
 
 ## 2025
 
 - [A Survey of Dynamic Sign Language Recognition](https://www.c-s-a.org.cn/html/2025/5/9879.htm). Wang Zhekai, Feng Yunxia, Wang Jiawen. *CSA*
 - [A Survey of Sign Language Recognition and Translation Based on Computer Vision](https://lib.cqvip.com/Qikan/Article/Detail?id=7201183340&from=Qikan_Search_Index). Yunan Li, Xi Geng, Qiguang Miao. *M&C*
-- [Deep learning approaches for continuous sign language recognition: A comprehensive review](https://ieeexplore.ieee.org/document/10937713). Asma Khan, Seyong Jin, Geon-Hee Lee, et al. *Access*
+- [Deep Learning Approaches for Continuous Sign Language Recognition: A Comprehensive Review](https://ieeexplore.ieee.org/document/10937713). Asma Khan, Seyong Jin, Geon-Hee Lee, et al. *Access*
 - [Deep learning pathways for automatic sign language processing](https://www.sciencedirect.com/science/article/pii/S0031320325001359) ✓. Mukhiddin Toshpulatov, Wookey Lee, Jaesung Jun, Suan Lee. *PR*
 - [Overview of the First Workshop on Sign Language Processing (WSLP 2025)](https://aclanthology.org/2025.wslp-main.1/) ✓. Sanjeet Singh, Abhinav Joshi, Keren Artiaga, et al. *WSLP*
 - [The SignEval 2025 Challenge at the ICCV Multimodal Sign Language Recognition Workshop: Results and Discussion](https://openaccess.thecvf.com/content/ICCV2025W/MSLR/html/Luqman_The_SignEval_2025_Challenge_at_the_ICCV_Multimodal_Sign_Language_ICCVW_2025_paper.html) ✓. Hamzah Luqman, Raffaele Mineo, Murtadha Aljubran, et al. *ICCVW*
@@ -42,7 +44,7 @@ Reviews, position overviews and shared-task reports. 49 papers. ✓ means the en
 ## 2023
 
 - [Machine Translation from Signed to Spoken Languages: State of the Art and Challenges](https://arxiv.org/abs/2202.03086) ✓. Mathieu De Coster, Dimitar Shterionov, Mieke Van Herreweghe, Joni Dambre. *Universal Access in the Information Society*
-- [A Review of Sign Language Systems](https://www.researchgate.net/publication/379160316_A_Review_of_Sign_Language_Systems). Marzieh Moradi, Deepika Dhanabalan Kannan, Shiva Asadianfam, et al. *DeSE*
+- [A Review of Sign Language Systems](https://www.researchgate.net/publication/379160316_A_Review_of_Sign_Language_Systems) ✓. Marzieh Moradi, Deepika Dhanabalan Kannan, Shiva Asadianfam, et al. *DeSE*
 - [A Survey of Advancements in Real-Time Sign Language Translators: Integration with IoT Technology](https://www.mdpi.com/2227-7080/11/4/83) ✓. Maria Papatsimouli, Panos Sarigiannidis, George F. Fragulis. *Technologies*
 - [A survey on sign language literature](https://www.sciencedirect.com/science/article/pii/S2666827023000579) ✓. Marie Alaghband, Hamid Reza Maghroor, Ivan Garibay. *MLwA*
 - [Development Status and Trends of Sign Language Digital Humans Based on Intelligent Generative Technologies](https://qikan.cqvip.com/Qikan/Article/Detail?id=7110318684). Shengeng Tang, Xueyu Xiu, Dan Guo, Richang Hong. *AI*
@@ -53,7 +55,7 @@ Reviews, position overviews and shared-task reports. 49 papers. ✓ means the en
 
 ## 2022
 
-- [A survey on Sign Language machine translation](https://www.sciencedirect.com/science/article/pii/S0957417422020115). Adrián Núñez-Marcos, Olatz Perez-de-Viñaspre, Gorka Labaka. *Expert Systems with Applications*
+- [A survey on Sign Language machine translation](https://www.sciencedirect.com/science/article/pii/S0957417422020115) ✓. Adrián Núñez-Marcos, Olatz Perez-de-Viñaspre, Gorka Labaka. *Expert Systems with Applications*
 
 ## 2021
 

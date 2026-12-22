@@ -1,5 +1,6 @@
 id: 2026-video-text-alignment-model-for-sign-language-translation
 title: 'VTaMo: Video-Text Alignment Model for Sign Language Translation'
+summary: Adds video-text alignment at local, global and token level to gloss-free translation, with better scores on four benchmarks.
 authors:
 - Junyi Hu
 - Zhewen He
@@ -9,6 +10,18 @@ authors:
 year: 2026
 venue: ECCV
 category: translation
+tags:
+- gloss-free
+- contrastive
+sign_languages:
+- german
+- chinese
+- american
+datasets:
+- csl-daily
+- how2sign
+- openasl
+- phoenix-2014t
 links:
   arxiv: '2607.09126'
   code: https://github.com/junyi2005/vtamo
@@ -19,6 +32,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2607.09126
-  tags: auto
+  tags: page

@@ -1,8 +1,11 @@
 id: 2025-core-multi-link-graph-attention-network-with-inter-regional
 title: 'CORE: Multi-link graph attention network with inter-regional collaboration for continuous sign language recognition'
 authors:
-- Zhang
-- et al.
+- Yan Zhang
+- Wanli Xue
+- Yuxi Zhou
+- Tiantian Yuan
+- Shengyong Chen
 year: 2025
 venue: PR
 category: continuous-recognition
@@ -14,5 +17,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.patcog.2025.111716
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

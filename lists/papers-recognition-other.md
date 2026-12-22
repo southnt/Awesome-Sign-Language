@@ -17,11 +17,11 @@ Fingerspelling, handshape, and recognition work that is not clearly isolated or 
 ## 2025
 
 - [Skeleton-based sign language recognition using a dual-stream spatio-temporal dynamic graph convolutional network](https://arxiv.org/abs/2509.08661) ✓. Liangjin Liu, Haoyang Zheng, Zhengzhong Zhu, Pei Zhou. *arXiv*
-- [SpellRing: Recognizing Continuous Fingerspelling in American Sign Language using a Ring](https://doi.org/10.1145/3706598.3713721). Lim, et al. **CHI**
+- [SpellRing: Recognizing Continuous Fingerspelling in American Sign Language using a Ring](https://doi.org/10.1145/3706598.3713721) ✓. Hyunchul Lim, Nam Anh Dang, Dylan Lee, et al. **CHI**
 
 ## 2024
 
-- [MEN: Mutual Enhancement Networks for Sign Language Recognition and Education](https://doi.org/10.1109/tnnls.2022.3174031). Liu, et al. *TNNLS*
+- [MEN: Mutual Enhancement Networks for Sign Language Recognition and Education](https://doi.org/10.1109/tnnls.2022.3174031) ✓. Zhengzhe Liu, Lei Pang, Xiaojuan Qi. *TNNLS*
 - [U-Shaped Distribution Guided Sign Language Emotion Recognition With Semantic and Movement Features](https://doi.org/10.1109/taffc.2024.3409357) ✓. Jiangtao Zhang, Qingshan Wang, Qi Wang. *TAC*
 
 ## 2023
@@ -32,7 +32,7 @@ Fingerspelling, handshape, and recognition work that is not clearly isolated or 
 
 - [Weakly-supervised Fingerspelling Recognition in British Sign Language Videos](https://bmvc2022.mpi-inf.mpg.de/0609.pdf) ✓. K R Prajwal, Hannah Bull, Liliane Momeni, et al. *BMVC*
 - [Searching for fingerspelled content in American Sign Language](https://aclanthology.org/2022.acl-long.119/) ✓. Bowen Shi, Diane Brentari, Greg Shakhnarovich, Karen Livescu. **ACL**
-- [Weakly-supervised Disentanglement Network for Video Fingerspelling Detection](https://doi.org/10.1145/3503161.3548213). Jiang, et al. **ACM MM**
+- [Weakly-supervised Disentanglement Network for Video Fingerspelling Detection](https://doi.org/10.1145/3503161.3548213) ✓. Ziqi Jiang, Shengyu Zhang, Siyuan Yao, et al. **ACM MM**
 
 ## 2021
 
@@ -47,4 +47,4 @@ Fingerspelling, handshape, and recognition work that is not clearly isolated or 
 ## 2019
 
 - [Fingerspelling recognition in the wild with iterative visual attention](https://arxiv.org/abs/1908.10546) ✓. Bowen Shi, Aurora Martinez Del Rio, Jonathan Keane, et al. **ICCV**
-- [Zero-Shot Sign Language Recognition: Can Textual Data Uncover Sign Languages?](https://bmvc2019.org/wp-content/uploads/papers/0122-paper.pdf). Yunus Can Bilge, Nazli Ikizler-Cinbis, Ramazan Gokberk Cinbis. *BMVC*
+- [Zero-Shot Sign Language Recognition: Can Textual Data Uncover Sign Languages?](https://bmvc2019.org/wp-content/uploads/papers/0122-paper.pdf) ✓. Yunus Can Bilge, Nazli Ikizler-Cinbis, Ramazan Gokberk Cinbis. *BMVC*

@@ -3,6 +3,7 @@ name: ASL-MTP
 year: 2026
 category: continuous
 tags:
+- slt
 - evaluation
 - non-manuals
 sign_languages:

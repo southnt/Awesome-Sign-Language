@@ -1,5 +1,6 @@
 id: 2021-graph-based-multimodal-sequential-embedding-for-sign
 title: Graph-Based Multimodal Sequential Embedding for Sign Language Translation
+summary: Graph units link cues within and across video, skeleton and depth streams, then a CTC decoder outputs the sentence; tested on USTC-CSL and BOSTON-104.
 authors:
 - Shengeng Tang
 - Dan Guo
@@ -9,7 +10,15 @@ year: 2021
 venue: TMM
 category: translation
 tags:
+- rgb-video
+- pose
+- depth
 - graph-network
+sign_languages:
+- chinese
+- american
+datasets:
+- rwth-boston-104
 links:
   doi: 10.1109/tmm.2021.3117124
   paper: https://ieeexplore.ieee.org/abstract/document/9556136
@@ -18,5 +27,7 @@ sources:
 - hsing
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://ieeexplore.ieee.org/abstract/document/9556136/keywords
+  tags: page

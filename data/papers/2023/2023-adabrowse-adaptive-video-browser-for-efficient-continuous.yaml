@@ -1,9 +1,12 @@
 id: 2023-adabrowse-adaptive-video-browser-for-efficient-continuous
 title: 'AdaBrowse: Adaptive Video Browser for Efficient Continuous Sign Language Recognition'
-summary: A small policy network picks which frames, and in a second version which resolution, to process; 2.12 times less computation at similar error rates.
+summary: A light policy network picks which frames and resolution a continuous recogniser should process, halving computation at similar accuracy.
 authors:
-- Hu
-- et al.
+- Lianyu Hu
+- Liqing Gao
+- Zekang Liu
+- Chi-Man Pun
+- Wei Feng
 year: 2023
 venue: ACM MM
 category: continuous-recognition
@@ -27,5 +30,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2308.08327v1
   tags: page

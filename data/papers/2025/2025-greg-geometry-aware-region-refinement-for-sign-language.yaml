@@ -1,5 +1,6 @@
 id: 2025-greg-geometry-aware-region-refinement-for-sign-language
 title: 'GReg: Geometry-Aware Region Refinement for Sign Language Video Generation'
+summary: Normal and gradient maps from a 3D body model guide sign video generation in key regions, giving more plausible anatomy and steadier motion.
 authors:
 - Tongkai Shi
 - Lianyu Hu
@@ -18,5 +19,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content/ICCV2025/html/Shi_GReg_Geometry-Aware_Region_Refinement_for_Sign_Language_Video_Generation_ICCV_2025_paper.html
+  tags: page

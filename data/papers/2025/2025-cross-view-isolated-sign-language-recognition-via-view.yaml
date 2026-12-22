@@ -1,5 +1,6 @@
 id: 2025-cross-view-isolated-sign-language-recognition-via-view
 title: Cross-View Isolated Sign Language Recognition via View Synthesis and Feature Disentanglement
+summary: Front-view skeletons are rotated by virtual cameras and view cues are split from sign meaning, so signs are recognised better from unseen angles.
 authors:
 - Xin Shen
 - Xinyu Wang
@@ -10,7 +11,11 @@ year: 2025
 venue: ICCV
 category: isolated-recognition
 tags:
+- pose
 - multi-view
+- contrastive
+datasets:
+- mm-wlauslan
 links:
   paper: https://openaccess.thecvf.com/content/ICCV2025/html/Shen_Cross-View_Isolated_Sign_Language_Recognition_via_View_Synthesis_and_Feature_ICCV_2025_paper.html
   project: https://github.com/XinS0909/CV_ISLR_MTV
@@ -19,5 +24,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content/ICCV2025/html/Shen_Cross-View_Isolated_Sign_Language_Recognition_via_View_Synthesis_and_Feature_ICCV_2025_paper.html
+  tags: page

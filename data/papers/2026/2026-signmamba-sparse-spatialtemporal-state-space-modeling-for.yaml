@@ -1,8 +1,13 @@
 id: 2026-signmamba-sparse-spatialtemporal-state-space-modeling-for
 title: 'SignMamba: Sparse spatial–temporal state-space modeling for continuous sign language recognition'
 authors:
-- Yang
-- et al.
+- Xu-Hua Yang
+- Gang Wang
+- Hong-Xiang Hu
+- Dong Wei
+- Zhi-Wei Chen
+- Sheng Liu
+- Yuan Feng
 year: 2026
 venue: Neural Networks
 category: continuous-recognition
@@ -12,5 +17,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.neunet.2026.109530
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

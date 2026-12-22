@@ -1,12 +1,22 @@
 id: 2024-sign-language-translation-with-sentence-embedding
 title: Sign Language Translation with Sentence Embedding Supervision
+summary: Embeddings of the target sentences stand in for glosses as the training signal, beating other gloss-free systems on PHOENIX-2014T and How2Sign.
 authors:
-- HAMIDULLAH Yasser
+- Yasser Hamidullah
 - Josef van Genabith
 - Cristina España-Bonet
 year: 2024
 venue: ACL
 category: translation
+tags:
+- gloss-free
+- multilingual
+sign_languages:
+- german
+- american
+datasets:
+- how2sign
+- phoenix-2014t
 links:
   paper: https://aclanthology.org/2024.acl-short.40/
   arxiv: '2510.19367'
@@ -17,5 +27,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2510.19367
+  tags: page

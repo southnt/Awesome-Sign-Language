@@ -1,0 +1,23 @@
+id: 2025-challenges-and-opportunities-in-portraying-emotion-in
+title: Challenges and opportunities in portraying emotion in generated sign language
+summary: Describes emotion on a signing avatar's face with two numbers inside a text notation, tried out on the avatar Paula.
+authors:
+- John C. McDonald
+- Rosalee Wolfe
+- Fabrizio Nunnari
+year: 2025
+venue: arXiv
+category: production
+tags:
+- non-manuals
+- avatar-3d
+- notation
+links:
+  arxiv: '2508.07937'
+  doi: 10.1145/3742886.3756706
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2508.07937
+  tags: page

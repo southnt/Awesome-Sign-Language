@@ -1,16 +1,27 @@
 id: 2024-overcoming-modality-bias-in-question-driven-sign-language
 title: Overcoming Modality Bias in Question-Driven Sign Language Video Translation
+summary: Links question text and sign video through glosses so a translator stops leaning on the question alone, and releases the QSL dataset to test it.
 authors:
-- Gao
-- et al.
+- Liqing Gao
+- Fan Lyu
+- Peng Shi
+- Lei Zhu
+- Junfu Pu
+- Liang Wan
+- Wei Feng
 year: 2024
 venue: TCSVT
 category: translation
+tags:
+- gloss-based
+- contrastive
 links:
   doi: 10.1109/tcsvt.2024.3419089
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://researchportal.hkust.edu.hk/en/publications/overcoming-modality-bias-in-question-driven-sign-language-video-t/
+  tags: page

@@ -1,5 +1,6 @@
 id: 2025-handcraft-dynamic-sign-generation-for-synthetic-data
 title: 'HandCraft: Dynamic Sign Generation for Synthetic Data Augmentation'
+summary: A small generator makes synthetic signs to pre-train recognisers, raising accuracy on LSFB and DiSPLaY and working well alongside usual augmentation.
 authors:
 - Gaston Gustavo Rios
 - Pedro Dal Bianco
@@ -13,13 +14,17 @@ venue: arXiv
 category: production
 tags:
 - data-augmentation
+- transformer
+sign_languages:
+- french-belgian
 links:
   arxiv: '2508.14345'
+  code: https://github.com/okason97/HandCraft
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-09-26'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2508.14345
-  tags: auto
+  tags: page

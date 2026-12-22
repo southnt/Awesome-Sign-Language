@@ -1,9 +1,11 @@
 id: isharakhobor
 name: IsharaKhobor
+year: 2025
 category: continuous
+tags:
+- slt
 sign_languages:
 - bangla
-year: 2025
 size: 5,642 annotated sentences from 180 news videos, 11.3 h
 vocabulary: 11359 unique words
 signers: 8 signers

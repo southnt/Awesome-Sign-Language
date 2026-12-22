@@ -1,5 +1,6 @@
 id: 2026-event-stream-based-sign-language-translation-a-high
 title: 'Event Stream-based Sign Language Translation: A High-Definition Benchmark Dataset and A Novel Baseline'
+summary: Event-CSL gathers 14,827 event-camera videos of signing with Chinese text, and a Mamba-based translator does better on it than earlier methods.
 authors:
 - Shiao Wang
 - Xiao Wang
@@ -13,7 +14,11 @@ year: 2026
 venue: ECCV
 category: dataset-benchmark
 tags:
+- slt
 - event-camera
+- graph-network
+sign_languages:
+- chinese
 links:
   arxiv: '2408.10488'
   code: https://github.com/Event-AHU/OpenESL/tree/main/EvSLT
@@ -25,6 +30,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2408.10488
-  tags: auto
+  tags: page

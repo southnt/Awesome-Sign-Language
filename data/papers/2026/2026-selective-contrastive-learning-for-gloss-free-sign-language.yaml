@@ -1,5 +1,6 @@
 id: 2026-selective-contrastive-learning-for-gloss-free-sign-language
 title: Selective Contrastive Learning For Gloss Free Sign Language Translation
+summary: Negative pairs for video-text pre-training are chosen by how their similarity evolves during training, moving from easy to hard, instead of at random.
 authors:
 - Chang Hao Lai
 - Rui Zhao
@@ -10,6 +11,7 @@ year: 2026
 venue: ACL
 category: translation
 tags:
+- gloss-free
 - contrastive
 links:
   paper: https://aclanthology.org/2026.acl-long.2116/
@@ -19,6 +21,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-23'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2026.acl-long.2116/
-  tags: auto
+  tags: page

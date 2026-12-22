@@ -1,8 +1,13 @@
 id: 2026-gesture-interaction-for-smart-vehicle-control-a-study-of
 title: 'Gesture interaction for smart vehicle control: a study of the possible use of American sign language and gender differences in preferences'
+summary: 'Asks people which gestures suit car controls: they favoured simple one-handed swipes and found ASL signs too complex, with no clear gender gap.'
 authors:
-- Yusof
-- et al.
+- Raja Jamilah Raja Yusof
+- Husam N Yasin
+- Justin Choong Jia Jian
+- Nazean Jomhari
+- Siti Hafizah Ab Hamid
+- Asmiza Abdul Sani
 year: 2026
 venue: IWC
 category: community-ethics
@@ -14,5 +19,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1093/iwc/iwag009
+  tags: page

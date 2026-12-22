@@ -1,11 +1,12 @@
 id: jwsign
 name: JWSign
+year: 2023
 category: continuous
 tags:
+- slt
 - rgb-video
 - multilingual
 sign_languages: []
-year: 2023
 size: 2530 h, 98 sign languages
 signers: '1500'
 links:

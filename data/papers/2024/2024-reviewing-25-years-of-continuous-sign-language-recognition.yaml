@@ -1,8 +1,10 @@
 id: 2024-reviewing-25-years-of-continuous-sign-language-recognition
 title: 'Reviewing 25 years of continuous sign language recognition research: Advances, challenges, and prospects'
+summary: A survey of 126 continuous recognition studies, sorted into seven dimensions; it finds multimodal deep models strong but many gaps still open.
 authors:
-- Alyami
-- et al.
+- Sarah Alyami
+- Hamzah Luqman
+- Mohammad Hammoudeh
 year: 2024
 venue: IPM
 category: continuous-recognition
@@ -12,5 +14,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://pure.kfupm.edu.sa/en/publications/reviewing-25-years-of-continuous-sign-language-recognition-resear/
+  tags: page

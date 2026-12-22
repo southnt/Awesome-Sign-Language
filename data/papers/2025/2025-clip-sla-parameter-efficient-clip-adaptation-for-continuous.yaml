@@ -1,5 +1,6 @@
 id: 2025-clip-sla-parameter-efficient-clip-adaptation-for-continuous
 title: 'CLIP-SLA: Parameter-Efficient CLIP Adaptation for Continuous Sign Language Recognition'
+summary: Small adapter and LoRA modules tune the CLIP image encoder for continuous recognition, beating several larger systems on four datasets.
 authors:
 - Sarah Alyami
 - Hamzah Luqman
@@ -7,7 +8,15 @@ year: 2025
 venue: arXiv
 category: continuous-recognition
 tags:
-- contrastive
+- rgb-video
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- isharah
+- phoenix-2014
+- phoenix-2014t
 links:
   arxiv: '2504.01666'
 added: '2026-12-22'
@@ -16,6 +25,6 @@ sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2504.01666
-  tags: auto
+  tags: page

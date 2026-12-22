@@ -1,5 +1,6 @@
 id: 2026-a-video-based-reverse-dictionary-for-sign-language-using
 title: A Video-Based Reverse Dictionary for Sign Language Using Gesture Similarity
+summary: Looks up similar signs from a signed video using pose embeddings; a transformer beats a graph network with few samples, at 0.237 mAP on WLASL.
 authors:
 - Batyrbek Orazumbekov
 - Daniyal Bayanov
@@ -8,6 +9,18 @@ authors:
 year: 2026
 venue: LREC
 category: retrieval-segmentation
+tags:
+- slret
+- pose
+- transformer
+- graph-network
+- contrastive
+sign_languages:
+- american
+- turkish
+datasets:
+- autsl
+- wlasl
 links:
   paper: https://aclanthology.org/2026.signlang-1.41/
 added: '2026-12-22'
@@ -17,4 +30,4 @@ verification:
   status: verified
   checked: '2026-12-22'
   url: https://aclanthology.org/2026.signlang-1.41/
-  tags: auto
+  tags: page

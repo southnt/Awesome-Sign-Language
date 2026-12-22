@@ -1,5 +1,6 @@
 id: 2025-gloss-free-sign-language-translation-an-unbiased-evaluation
 title: 'Gloss-Free Sign Language Translation: An Unbiased Evaluation of Progress in the Field'
+summary: Recent translation models without glosses are rebuilt in one codebase under equal settings, and many of the gains reported for them become smaller.
 authors:
 - Ozge Mercanoglu Sincan
 - Jian He Low
@@ -9,6 +10,7 @@ year: 2025
 venue: CVIU
 category: dataset-benchmark
 tags:
+- slt
 - gloss-free
 - evaluation
 links:
@@ -22,4 +24,4 @@ verification:
   status: verified
   checked: '2026-12-22'
   url: https://arxiv.org/abs/2603.13240
-  tags: auto
+  tags: page

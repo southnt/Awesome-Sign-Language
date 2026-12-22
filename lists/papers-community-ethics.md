@@ -7,10 +7,10 @@ User studies, position papers, interaction design, education, privacy. 28 papers
 ## 2026
 
 - [ASL Educators' Perspectives on AI for Enhancing Student Learning in American Sign Language Education](https://doi.org/10.1145/3772318.3791928) ✓. Saad Hassan, Laleh Nourian, Calunã de Lacerda Pataca, et al. **CHI**
-- [AuslanSpell: An Interactive Technology for Improving Auslan Fingerspelling Comprehension](https://doi.org/10.1145/3772318.3791563). Stefanov, et al. **CHI**
-- [Beyond Technical Metrics: Understanding the Gap Between AI Performance and Deaf User Experience in Chinese Natural Sign Language Generation](https://doi.org/10.1145/3772318.3791429). Liu, et al. **CHI**
-- [Gesture interaction for smart vehicle control: a study of the possible use of American sign language and gender differences in preferences](https://doi.org/10.1093/iwc/iwag009). Yusof, et al. *IWC*
-- [Mobile Auslan: A multimodal dialogue-centered sign language learning system](https://doi.org/10.1016/j.cviu.2026.104646). Sheng, et al. *CVIU*
+- [AuslanSpell: An Interactive Technology for Improving Auslan Fingerspelling Comprehension](https://doi.org/10.1145/3772318.3791563) ✓. Kalin Stefanov, Andre Ky Pham, Antony Smith Loose, et al. **CHI**
+- [Beyond Technical Metrics: Understanding the Gap Between AI Performance and Deaf User Experience in Chinese Natural Sign Language Generation](https://doi.org/10.1145/3772318.3791429) ✓. Yang Liu, Hui Kang, Yurun He, Jiahui Li. **CHI**
+- [Gesture interaction for smart vehicle control: a study of the possible use of American sign language and gender differences in preferences](https://doi.org/10.1093/iwc/iwag009) ✓. Raja Jamilah Raja Yusof, Husam N Yasin, Justin Choong Jia Jian, et al. *IWC*
+- [Mobile Auslan: A multimodal dialogue-centered sign language learning system](https://doi.org/10.1016/j.cviu.2026.104646) ✓. Hongwei Sheng, Xin Shen, Heming Du, Xin Yu. *CVIU*
 - [PopSignAI: Towards Using Sign Language Recognition Games to Improve American Sign Language Learning in Novice Signers](https://doi.org/10.1145/3742413.3789164) ✓. David Martin, Khushi Bhardwaj, Rajandeep Singh, et al. *IUI*
 - [Reimagining Sign Language Technologies: Analyzing Translation Work of Chinese Deaf Online Content Creators](https://doi.org/10.1145/3772318.3790624) ✓. Xinru Tang, Anne Marie Piper. **CHI**
 - [The Community and Ethics Shaping the Norwegian Sign Language Corpus](https://aclanthology.org/2026.signlang-1.16/) ✓. Lindsay Ferrara. *sign-lang@LREC*
@@ -20,7 +20,7 @@ User studies, position papers, interaction design, education, privacy. 28 papers
 - ["Nothing about us without us": Perspectives of Global Deaf and Hard-of-hearing Community Members on Sign Language Technologies](https://arxiv.org/abs/2512.08839) ✓. Katherine Atwell, Saki Imai, Danielle Bragg, Malihe Alikhani. *arXiv*
 - [Evaluation of a Sign Language Avatar on Comprehensibility, User Experience & Acceptability](https://arxiv.org/abs/2508.05358) ✓. Fenya Wasserroth, Eleftherios Avramidis, Vera Czehmann, et al. *arXiv*
 - [ELMI: Interactive and Intelligent Sign Language Translation of Lyrics for Song Signing](https://doi.org/10.1145/3706598.3713973) ✓. Suhyeon Yoo, Khai N. Truong, Young-Ho Kim. **CHI**
-- [Exploring Reduced Feature Sets for American Sign Language Dictionaries](https://doi.org/10.1145/3706598.3714118). Kosa, et al. **CHI**
+- [Exploring Reduced Feature Sets for American Sign Language Dictionaries](https://doi.org/10.1145/3706598.3714118) ✓. Ben Kosa, Aashaka Desai, Alex X Lu, et al. **CHI**
 - [Investigating Dictionary Expansion for Video-based Sign Language Dictionaries](https://aclanthology.org/2025.findings-emnlp.1243/) ✓. Aashaka Desai, Daniela Massiceti, Richard Ladner, et al. *EMNLP Findings*
 - [Large Language Models as Sign Language Interfaces: Mitigating the Requests of Deaf Users of LLMs in a Hearing-Centric World](https://openreview.net/forum?id=8HGvHrfFDx). Mert Inan, Anthony Sicilia, Malihe Alikhani. *ACL Findings*
 - [Sign Dance Maker: A Generative AI-Assisted Framework for Inclusive Music Performance Support for Sign Language Interpreters](https://doi.org/10.1080/10447318.2025.2596857) ✓. JaeYoung Moon, YouJin Choi, Jin-Hyuk Hong, Kyung-Joong Kim. *IJHCI*
@@ -36,7 +36,7 @@ User studies, position papers, interaction design, education, privacy. 28 papers
 ## 2023
 
 - [Community-Driven Information Accessibility: Online Sign Language Content Creation within d/Deaf Communities](https://doi.org/10.1145/3544548.3581286) ✓. Xinru Tang, Xiang Chang, Nuoran Chen, et al. **CHI**
-- [Tap to Sign: Towards using American Sign Language for Text Entry on Smartphones](https://doi.org/10.1145/3604274). Hassan, et al. *MobileHCI*
+- [Tap to Sign: Towards using American Sign Language for Text Entry on Smartphones](https://doi.org/10.1145/3604274) ✓. Saad Hassan, Abraham Glasser, Max Shengelia, et al. *MobileHCI*
 
 ## 2022
 

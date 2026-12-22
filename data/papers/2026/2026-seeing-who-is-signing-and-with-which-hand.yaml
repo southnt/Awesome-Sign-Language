@@ -1,0 +1,23 @@
+id: 2026-seeing-who-is-signing-and-with-which-hand
+title: Seeing Who Is Signing and With Which Hand
+summary: Finds the main signer and their dominant hand in filmed conversations from how far and how high the hands move.
+authors:
+- Carl Börstell
+year: 2026
+venue: sign-lang@LREC
+category: linguistics
+tags:
+- rgb-video
+sign_languages:
+- swedish
+datasets:
+- swedish-sign-language-corpus
+links:
+  doi: 10.63317/2b7gxto5x6rs
+  paper: https://aclanthology.org/2026.signlang-1.5/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.5/
+  tags: page

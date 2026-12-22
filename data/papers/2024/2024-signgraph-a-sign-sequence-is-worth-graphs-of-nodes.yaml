@@ -1,11 +1,11 @@
 id: 2024-signgraph-a-sign-sequence-is-worth-graphs-of-nodes
 title: 'SignGraph: A Sign Sequence is Worth Graphs of Nodes'
+summary: Treats image regions as graph nodes linked within and across frames, matching leading models on public data with no added cues.
 authors:
 - Shiwei Gan
 - Yafeng Yin
 - Zhiwei Jiang
 - Hongkai Wen
-- Kang Xia
 - Lei Xie
 - Sanglu Lu
 year: 2024
@@ -21,5 +21,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://openaccess.thecvf.com/content/CVPR2024/html/Gan_SignGraph_A_Sign_Sequence_is_Worth_Graphs_of_Nodes_CVPR_2024_paper.html
+  tags: page

@@ -1,5 +1,6 @@
 id: 2025-shubert-self-supervised-sign-language-representation
 title: 'SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction'
+summary: One encoder learns from about 1,000 hours of unlabelled ASL by predicting clusters for hands, face and body, and serves translation and sign recognition well.
 authors:
 - Shester Gueuwou
 - Xiaodan Du
@@ -10,7 +11,14 @@ year: 2025
 venue: ACL
 category: representation-learning
 tags:
+- slt
+- islr
 - self-supervised
+- fingerspelling
+- pose
+- transformer
+sign_languages:
+- american
 links:
   paper: https://aclanthology.org/2025.acl-long.1397/
   code: https://github.com/ShesterG/SHuBERT
@@ -22,6 +30,6 @@ sources:
 - zecheng
 verification:
   status: verified
-  checked: '2026-11-26'
-  url: https://aclanthology.org/2025.acl-long.1397/
-  tags: auto
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2411.16765
+  tags: page

@@ -1,8 +1,11 @@
 id: 2025-paksign-advancing-dynamic-pakistani-sign-language
 title: 'PakSign: Advancing dynamic Pakistani Sign Language Recognition with a novel skeleton-based dataset and graph-enhanced architectures'
 authors:
-- Naz
-- et al.
+- Neelma Naz
+- Maheen Salman
+- Fiza Ayub
+- Zawata Afnan Asif
+- Sara Ali
 year: 2025
 venue: CVIU
 category: dataset-benchmark
@@ -15,5 +18,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.cviu.2025.104458
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

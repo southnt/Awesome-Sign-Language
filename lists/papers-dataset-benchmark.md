@@ -20,7 +20,7 @@ Papers whose main contribution is data, a benchmark or an evaluation method. 74 
 - [Event Stream-based Sign Language Translation: A High-Definition Benchmark Dataset and A Novel Baseline](https://eccv.ecva.net/virtual/2026/poster/4859) ✓. Shiao Wang, Xiao Wang, Duoqing Yang, et al. **ECCV** · [Code](https://github.com/Event-AHU/OpenESL/tree/main/EvSLT)
 - ["A Sacred Bird Called the Phoenix". Auditing the most-used Parallel Corpus for German Sign Language Recognition and Translation](https://aclanthology.org/2026.signlang-1.9/) ✓. Vera Czehmann, Shakib Yazdani, Yasser Hamidullah, et al. *sign-lang@LREC*
 - [BANZ-FS: BANZSL FINGERSPELLING DATASET](https://openreview.net/forum?id=GMR9BUsPbq). Xin Shen, Yan Ke, Xinyu Wang, Xin Yu. **ICLR**
-- [BlinkFusionNet: Gated multimodal fusion for robust blink event detection in sign language corpora](https://doi.org/10.1016/j.cviu.2026.104978). Sargano, et al. *CVIU*
+- [BlinkFusionNet: Gated multimodal fusion for robust blink event detection in sign language corpora](https://doi.org/10.1016/j.cviu.2026.104978) ✓. Allah Bux Sargano, Carla Miquel Blasco, Margaux Susman, et al. *CVIU*
 - [CNText2Sign and CNSign: Unified Chinese Sign Language Datasets for Bidirectional Accessibility](https://doi.org/10.1145/3770854.3785676) ✓. Yulong Li, Yuxuan Zhang, Feilong Tang, et al. *KDD*
 - [DGS-BIGEKO: A Dataset for Hypothetical Emergency Scenarios in German Sign Language](https://aclanthology.org/2026.signlang-1.32/) ✓. Cristina Luna Jimenez, Lennart Eing, Daksitha Senel Withanage Don, et al. *sign-lang@LREC* · [Page](https://doi.org/10.5281/zenodo.18458557)
 - [GeoQuery-LSFB: A French Belgian Sign Language Corpus with Procedural Semantic Annotations](https://aclanthology.org/2026.signlang-1.11/) ✓. Liesbet De Vos, Laurence Meurant, Paul Van Eecke, Katrien Beuls. *sign-lang@LREC*
@@ -47,7 +47,7 @@ Papers whose main contribution is data, a benchmark or an evaluation method. 74 
 - [Continuous Fingerspelling Dataset for Indian Sign Language](https://aclanthology.org/2025.wslp-main.6/) ✓. Kirandevraj R, Vinod K. Kurmi, Vinay P. Namboodiri, C.V. Jawahar. *WSLP* · [Page](https://kirandevraj.github.io/ISL-Fingerspelling/)
 - [FLEURS-ASL: Including American Sign Language in Massively Multilingual Multitask Evaluation](https://aclanthology.org/2025.naacl-long.314/) ✓. Garrett Tanzer. **NAACL**
 - [How to Align Multiple Signed Language Corpora for Better Sign-to-Sign Translations?](https://aclanthology.org/2025.naacl-long.202/) ✓. Mert Inan, Yang Zhong, Vidya Ganesh, Malihe Alikhani. **NAACL**
-- [PakSign: Advancing dynamic Pakistani Sign Language Recognition with a novel skeleton-based dataset and graph-enhanced architectures](https://doi.org/10.1016/j.cviu.2025.104458). Naz, et al. *CVIU*
+- [PakSign: Advancing dynamic Pakistani Sign Language Recognition with a novel skeleton-based dataset and graph-enhanced architectures](https://doi.org/10.1016/j.cviu.2025.104458) ✓. Neelma Naz, Maheen Salman, Fiza Ayub, et al. *CVIU*
 - [Rethinking Sign Language Translation: The Impact of Signer Dependence on Model Evaluation](https://aclanthology.org/2025.findings-emnlp.997/) ✓. Keren Artiaga, Sabyasachi Kamila, Haithem Afli, et al. *EMNLP Findings*
 - [SignEvaluator: A Gesture and Sentence Characteristic-Based Sign Language Quality Assessment System](https://doi.org/10.1109/thms.2025.3552476) ✓. Zhiwen Zheng, Qingshan Wang, Qi Wang, Dazhu Deng. *THMS*
 
@@ -57,7 +57,7 @@ Papers whose main contribution is data, a benchmark or an evaluation method. 74 
 - [A Chinese Continuous Sign Language Dataset Based on Complex Environments](https://arxiv.org/abs/2409.11960) ✓. Jing Li, Qidan Zhu, Linglian Li, et al. *arXiv* · [Code](https://github.com/woshisad159/TFNet)
 - [A Hong Kong Sign Language Corpus Collected from Sign-interpreted TV News](https://aclanthology.org/2024.lrec-main.55/) ✓. Zhe Niu, Ronglai Zuo, Brian Mak, Fangyun Wei. **LREC-COLING**
 - [SignAvatars: A Large-scale 3D Sign Language Holistic Motion Dataset and Benchmark](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/00653.pdf) ✓. Zhengdi Yu, Shaoli Huang, Yongkang Cheng, Tolga Birdal. **ECCV** · [Code](https://github.com/ZhengdiYu/SignAvatars) · [Page](https://signavatars.github.io)
-- [A large corpus for the recognition of Greek Sign Language gestures](https://doi.org/10.1016/j.cviu.2024.104212). Papadimitriou, et al. *CVIU*
+- [A large corpus for the recognition of Greek Sign Language gestures](https://doi.org/10.1016/j.cviu.2024.104212) ✓. Katerina Papadimitriou, Galini Sapountzaki, Kyriaki Vasilaki, et al. *CVIU*
 - [ASL STEM Wiki: Dataset and Benchmark for Interpreting STEM Articles](https://aclanthology.org/2024.emnlp-main.801/) ✓. Kayo Yin, Chinmay Singh, Fyodor O Minakov, et al. **EMNLP** · [Code](https://github.com/microsoft/ASL-STEM-Wiki)
 - [Content-Based Objective Evaluation of Artificially Generated Sign Language Videos](https://doi.org/10.1109/icassp48485.2024.10448192) ✓. Neha Tarigopula, Preyas Garg, Skanda Muralidhar, et al. **ICASSP**
 - [DGS-Fabeln-1: A Multi-Angle Parallel Corpus of Fairy Tales between German Sign Language and German Text](https://aclanthology.org/2024.lrec-main.434/) ✓. Fabrizio Nunnari, Eleftherios Avramidis, Cristina España-Bonet, et al. **LREC-COLING**
@@ -88,11 +88,11 @@ Papers whose main contribution is data, a benchmark or an evaluation method. 74 
 
 - [Content4All Open Research Sign Language Translation Datasets](https://arxiv.org/abs/2105.02351) ✓. Necati Cihan Camgoz, Ben Saunders, Guillaume Rochette, et al. *FG*
 - [How2Sign: A Large-scale Multimodal Dataset for Continuous American Sign Language](https://openaccess.thecvf.com/content/CVPR2021/html/Duarte_How2Sign_A_Large-Scale_Multimodal_Dataset_for_Continuous_American_Sign_Language_CVPR_2021_paper.html) ✓. Amanda Duarte, Shruti Palaskar, Lucas Ventura, et al. **CVPR** · [Page](https://how2sign.github.io/)
-- [ASL Sea Battle: Gamifying Sign Language Data Collection](https://doi.org/10.1145/3411764.3445416). Bragg, et al. **CHI**
+- [ASL Sea Battle: Gamifying Sign Language Data Collection](https://doi.org/10.1145/3411764.3445416) ✓. Danielle Bragg, Naomi Caselli, John W. Gallagher, et al. **CHI**
 
 ## 2020
 
-- [INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition](https://doi.org/10.1145/3394171.3413528). Sridhar, Advaith, Rohith Gandhi Ganesan, et al. **ACM MM**
+- [INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition](https://doi.org/10.1145/3394171.3413528) ✓. Advaith Sridhar, Rohith Gandhi Ganesan, Pratyush Kumar, Mitesh Khapra. **ACM MM**
 - [Introduction and Analysis of an Event-Based Sign Language Dataset](https://www.computer.org/csdl/proceedings-article/fg/2020/307900a441/1kecIyj5b0c). Ajay Vasudevan, Pablo Negri, Bernabe Linares-Barranco, Teresa Serrano-Gotarredona. *FG*
 - [SILFA: Sign Language Facial Action Database for the Development of Assistive Technologies for the Deaf](https://www.computer.org/csdl/proceedings-article/fg/2020/307900a382/1kecIdR70Y0). Emely Pujólli da Silva, Paula Dornhofer Paro Costa, Kate Mamhy Oliveira Kumada, José Mario De Martino. *FG*
 - [Towards a Visual Sign Language Dataset for Home Care Services](https://www.computer.org/csdl/proceedings-article/fg/2020/307900a622/1kecIMIW1Bm). D. Kosmopoulos, I. Oikonomidis, C. Constantinopoulos, et al. *FG*

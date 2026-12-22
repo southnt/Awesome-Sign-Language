@@ -1,13 +1,25 @@
 id: 2024-signllm-sign-language-production-large-language-models
 title: 'SignLLM: Sign Language Production Large Language Models'
+summary: Generates sign poses in eight languages from sentences or question prompts, with a reinforcement learning loss that speeds up training.
 authors:
 - Sen Fang
-- et al.
+- Chen Chen
+- Lei Wang
+- Ce Zheng
+- Chunyu Sui
+- Yapeng Tian
 year: 2024
 venue: arXiv
 category: production
 tags:
+- pose
 - llm
+- multilingual
+- reinforcement-learning
+sign_languages:
+- american
+datasets:
+- prompt2sign
 links:
   arxiv: '2405.10718'
   project: https://signllm.github.io
@@ -15,5 +27,7 @@ added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2405.10718
+  tags: page

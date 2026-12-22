@@ -1,5 +1,6 @@
 id: 2025-silverscore-semantically-aware-embeddings-for-sign-language
 title: 'SiLVERScore: Semantically-Aware Embeddings for Sign Language Generation Evaluation'
+summary: Scores generated signing in a shared embedding space instead of by back-translation, telling right from random pairs with 0.99 ROC AUC.
 authors:
 - Saki Imai
 - Mert İnan
@@ -9,7 +10,14 @@ year: 2025
 venue: RANLP
 category: dataset-benchmark
 tags:
+- slp
 - evaluation
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014t
 links:
   arxiv: '2509.03791'
 added: '2026-12-22'
@@ -17,6 +25,6 @@ sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2509.03791
-  tags: auto
+  tags: page

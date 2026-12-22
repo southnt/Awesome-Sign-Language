@@ -3,6 +3,7 @@ name: Auslan-Daily
 year: 2023
 category: continuous
 tags:
+- slt
 - rgb-video
 - pose
 sign_languages:

@@ -1,5 +1,6 @@
 id: 2024-t2s-gpt-dynamic-vector-quantization-for-autoregressive-sign
 title: 'T2S-GPT: Dynamic Vector Quantization for Autoregressive Sign Language Production from Text'
+summary: Signing is coded in tokens of varying length that a GPT-style model predicts from text; a 486-hour German news corpus shows gains from more data.
 authors:
 - Aoxiong Yin
 - Haoyuan Li
@@ -10,8 +11,11 @@ year: 2024
 venue: ACL
 category: production
 tags:
-- llm
 - discrete-tokens
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   paper: https://aclanthology.org/2024.acl-long.183/
   arxiv: '2406.07119'
@@ -23,5 +27,7 @@ sources:
 - yclinhh
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2406.07119
+  tags: page

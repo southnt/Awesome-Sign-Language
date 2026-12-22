@@ -1,11 +1,15 @@
 id: 2022-phonology-recognition-in-american-sign-language
 title: Phonology Recognition in American Sign Language
+summary: Keypoints from 3D body meshes are used to predict phonological classes for 725 ASL signs, with F1 of 58% for major location and 70% for sign type.
 authors:
-- Tavella
-- et al.
+- Federico Tavella
+- Aphrodite Galata
+- Angelo Cangelosi
 year: 2022
 venue: ICASSP
 category: isolated-recognition
+tags:
+- pose
 sign_languages:
 - american
 links:
@@ -14,5 +18,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2110.00453v1
+  tags: page

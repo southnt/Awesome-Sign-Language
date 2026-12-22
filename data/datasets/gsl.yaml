@@ -3,6 +3,9 @@ name: GSL
 year: 2022
 category: continuous
 tags:
+- islr
+- cslr
+- slt
 - rgb-video
 - depth
 sign_languages:

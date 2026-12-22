@@ -10,7 +10,7 @@ Representations or single models meant for several sign language tasks. 27 paper
 - [DINO Eats Geometry: Self-Supervised Sign Representations that Absorb Articulated Hand Geometry](https://arxiv.org/abs/2609.06296) ✓. Junyi Hu, Zhewen He, Haomian Huang, et al. *arXiv*
 - [SignMAE: Segmentation-Driven Self-Supervised Learning for Sign Language Recognition](https://arxiv.org/abs/2605.02094) ✓. Kunyuan Xie, Zhixi Cai, Kalin Stefanov. *ICPR*
 - [Grounding Sign Language Representation Learning in Phonology](https://aclanthology.org/2026.signlang-1.48/) ✓. Toon Vandendriessche, Mathieu De Coster, Joni Dambre. *sign-lang@LREC*
-- [Learning View-Invariant Sign Language Representations via Dual-Stream Contrastive Learning](https://doi.org/10.1109/icra57385.2026.11696855). Peng, et al. *ICRA*
+- [Learning View-Invariant Sign Language Representations via Dual-Stream Contrastive Learning](https://doi.org/10.1109/icra57385.2026.11696855) ✓. Yuting Peng, Yuecong Min, Xilin Chen. *ICRA*
 - [Leveraging Unannotated Sign Language Data via a Robust Data Augmentation Method for Contrastive Representation Learning](https://aclanthology.org/2026.signlang-1.2/) ✓. Ariel Basso Madjoukeng, Pierre Poitier, Belise Edith Kenmogne, et al. *sign-lang@LREC*
 - [LexSign: Learning Sign Language from Lexical Descriptions](https://doi.org/10.1007/s11263-026-03075-9) ✓. Yuecong Min, Honggang Zou, Peiqi Jiao, Xilin Chen. **IJCV**
 
@@ -25,7 +25,7 @@ Representations or single models meant for several sign language tasks. 27 paper
 - [Improving Handshape Representations for Sign Language Processing: A Graph Neural Network Approach](https://aclanthology.org/2025.emnlp-main.1483/) ✓. Alessa Carbo, Eric Nalisnick. **EMNLP** · [Code](https://github.com/AlessaC14/Handshape-GNN)
 - [Logos as a Well-Tempered Pre-train for Sign Language Recognition](https://aclanthology.org/2025.emnlp-main.1238/) ✓. Ilya Ovodov, Petr Surovtsev, Karina Kvanchiani, et al. **EMNLP** · [Code](https://github.com/ai-forever/Logos)
 - [SignRep: Enhancing Self-Supervised Sign Representations](https://openaccess.thecvf.com/content/ICCV2025/html/Wong_SignRep_Enhancing_Self-Supervised_Sign_Representations_ICCV2025_paper.html). Wong, et al. **ICCV** · [Code](https://github.com/ryanwongsa/SignRep)
-- [Towards Dynamic Skeleton-based Handshape Subunits for Sign Language Assessment](https://doi.org/10.1109/icassp49660.2025.10888697). Tornay, Magimai-Doss. **ICASSP**
+- [Towards Dynamic Skeleton-based Handshape Subunits for Sign Language Assessment](https://doi.org/10.1109/icassp49660.2025.10888697) ✓. Sandrine Tornay, Mathew Magimai.-Doss. **ICASSP**
 
 ## 2024
 

@@ -1,8 +1,10 @@
 id: 2025-a-sign-language-to-sql-query-translation-system-for
 title: A sign language to SQL query translation system for enhancing database accessibility
 authors:
-- Yang
-- et al.
+- Guocang Yang
+- Dawei Yuan
+- Tao Zhang
+- Zhenghan Chen
 year: 2025
 venue: ASE
 category: translation
@@ -14,5 +16,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1007/s10515-025-00558-w
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

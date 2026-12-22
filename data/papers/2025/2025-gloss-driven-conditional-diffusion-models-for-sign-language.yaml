@@ -1,18 +1,31 @@
 id: 2025-gloss-driven-conditional-diffusion-models-for-sign-language
 title: Gloss-driven Conditional Diffusion Models for Sign Language Production
+summary: Generates sign pose sequences and videos from text or speech by denoising under gloss guidance, averaging several samples at inference.
 authors:
-- Tang
-- et al.
+- Shengeng Tang
+- Feng Xue
+- Jingjing Wu
+- Shuo Wang
+- Richang Hong
 year: 2025
 venue: TOMM
 category: production
 tags:
 - diffusion
+- gloss-based
+- transformer
+- pose
+sign_languages:
+- german
+datasets:
+- phoenix-2014t
 links:
   doi: 10.1145/3663572
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3663572
+  tags: page

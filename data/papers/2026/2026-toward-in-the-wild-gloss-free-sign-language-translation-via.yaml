@@ -1,8 +1,12 @@
 id: 2026-toward-in-the-wild-gloss-free-sign-language-translation-via
 title: Toward In-the-Wild Gloss-Free Sign Language Translation via Domain-Adaptive Cross-Modal Alignment
 authors:
-- Lai
-- et al.
+- Changhao Lai
+- Yuegan Yi
+- Rui Zhao
+- Xiaoyun Zheng
+- Jinsong Su
+- Yidong Chen
 year: 2026
 venue: ACM MM
 category: translation
@@ -14,5 +18,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3767308.3836586
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

@@ -1,7 +1,9 @@
 id: 2024-speech-sign-or-both-factors-influencing-caregivers
 title: Speech, Sign, or Both? Factors Influencing Caregivers' Communication Method Decision Making for Deaf/Hard of Hearing Children
+summary: Caregivers of 105 deaf or hard of hearing toddlers were surveyed; most had been told to use speech and sign, and trusted speech-language pathologists most.
 authors:
-- Jones
+- Maranda K. Jones
+- Megan Y. Roberts
 year: 2024
 venue: JSLHR
 category: linguistics
@@ -11,5 +13,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1044/2023_jslhr-23-00386
+  tags: page

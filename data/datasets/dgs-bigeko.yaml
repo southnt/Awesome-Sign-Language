@@ -2,6 +2,8 @@ id: dgs-bigeko
 name: DGS-BIGEKO
 year: 2026
 category: continuous
+tags:
+- slt
 sign_languages:
 - german
 size: One crisis dialogue, 14 sentences, 108 further concepts

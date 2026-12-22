@@ -1,5 +1,6 @@
 id: 2026-sign-language-datasets-at-scale-a-comprehensive-survey-on
 title: 'Sign-Language Datasets at Scale: A Comprehensive Survey on Resources, Benchmarks, and Annotation Standards'
+summary: The survey indexes 120 resources in 35 sign languages, points out gaps in modality, labels and signer balance, and offers a 24-field sheet for documenting data.
 authors:
 - Yiming Ni
 - Zhi-Qi Cheng
@@ -8,8 +9,6 @@ authors:
 year: 2026
 venue: ACL
 category: survey
-tags:
-- notation
 links:
   paper: https://aclanthology.org/2026.acl-long.1928/
 added: '2026-12-22'
@@ -18,6 +17,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-12-04'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2026.acl-long.1928/
-  tags: auto
+  tags: page

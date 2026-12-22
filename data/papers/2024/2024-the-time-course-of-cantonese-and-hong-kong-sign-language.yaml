@@ -1,7 +1,7 @@
 id: 2024-the-time-course-of-cantonese-and-hong-kong-sign-language
 title: 'The time course of Cantonese and Hong Kong Sign Language phonological activation: An ERP study of deaf bimodal bilingual readers of Chinese'
 authors:
-- Thierfelder
+- Philip Thierfelder
 year: 2024
 venue: Cognition
 category: linguistics
@@ -13,5 +13,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.cognition.2024.105878
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

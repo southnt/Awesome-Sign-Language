@@ -1,16 +1,23 @@
 id: 2024-the-key-points-using-feature-importance-to-identify
 title: 'The Key Points: Using Feature Importance to Identify Shortcomings in Sign Language Recognition Models'
+summary: The study measures which pose keypoints recognition models rely on, to find redundant points and telling points that go unused.
 authors:
-- Holmes
-- et al.
+- Ruth M. Holmes
+- Ellen Rushe
+- Anthony Ventresque
 year: 2024
 venue: LREC-COLING
 category: isolated-recognition
+tags:
+- pose
+- signer-independence
 links:
   paper: https://aclanthology.org/2024.lrec-main.1387/
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.lrec-main.1387/
+  tags: page

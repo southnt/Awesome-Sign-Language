@@ -1,8 +1,11 @@
 id: 2021-language-development-in-deaf-bilinguals-deaf-middle-school
 title: 'Language development in deaf bilinguals: Deaf middle school students co-activate written English and American Sign Language during lexical processing'
+summary: Deaf middle school students who know ASL and written English were found to activate both languages at once while processing words.
 authors:
-- Villwock
-- et al.
+- Agnes Villwock
+- Erin Wilkinson
+- Pilar Piñar
+- Jill P. Morford
 year: 2021
 venue: Cognition
 category: linguistics
@@ -14,5 +17,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.cognition.2021.104642
+  tags: page

@@ -1,18 +1,30 @@
 id: 2025-sign-spotting-disambiguation-using-large-language-models
 title: Sign Spotting Disambiguation using Large Language Models
+summary: Candidate signs from dictionary matching are re-ranked by a language model to fit the sentence, lowering word error without any extra training.
 authors:
 - JianHe Low
-- et al.
+- Ozge Mercanoglu Sincan
+- Richard Bowden
 year: 2025
 venue: IVA Adjunct
 category: retrieval-segmentation
 tags:
+- spotting
+- rgb-video
 - llm
+- handshape
+sign_languages:
+- british
+datasets:
+- bobsl
+- bsldict
 links:
   arxiv: '2507.03703'
 added: '2026-12-22'
 sources:
 - seshadri
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2507.03703v1
+  tags: page

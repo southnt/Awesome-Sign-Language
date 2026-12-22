@@ -1,9 +1,11 @@
 id: islvt
 name: ISLVT
+year: 2024
 category: continuous
+tags:
+- slp
 sign_languages:
 - indian
-year: 2024
 size: 76 sentence pairs; 152 videos (front and side views)
 license: CC BY 4.0
 links:

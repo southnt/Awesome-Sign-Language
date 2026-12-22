@@ -1,5 +1,6 @@
 id: 2026-signnet-1m-large-scale-multilingual-sign-language-video
 title: 'SignNet-1M: Large-Scale Multilingual Sign Language Video Dataset with Downstream Benchmarks'
+summary: Rerenders signing videos with new viewpoints, backgrounds and signers, so models trained on the result hold up better when conditions change.
 authors:
 - Zhewen He
 - Junyi Hu
@@ -12,6 +13,12 @@ venue: ECCV
 category: dataset-benchmark
 tags:
 - multilingual
+- data-augmentation
+- diffusion
+sign_languages:
+- american
+- chinese
+- german
 links:
   arxiv: '2606.24361'
   code: https://github.com/openhe-hub/SignNet-1M
@@ -23,6 +30,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2606.24361
-  tags: auto
+  tags: page

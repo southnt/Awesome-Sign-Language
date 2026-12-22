@@ -1,9 +1,12 @@
 id: isharah-selfie
 name: Isharah-Selfie
+year: 2026
 category: continuous
+tags:
+- cslr
+- slt
 sign_languages:
 - saudi
-year: 2026
 size: 8,997 video clips; 1,493 unique sentences
 signers: 16 signers
 links:

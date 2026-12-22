@@ -1,5 +1,6 @@
 id: 2026-openfs-multi-hand-capable-fingerspelling-recognition-with
 title: 'OpenFS: Multi-Hand-Capable Fingerspelling Recognition with Implicit Signing-Hand Detection and Frame-Wise Letter-Conditioned Synthesis'
+summary: Reads fingerspelling from one or more hands without a separate hand detector, and synthesises poses for unseen words to build a test set.
 authors:
 - Junuk Cha
 - Jihyeon Kim
@@ -8,8 +9,10 @@ year: 2026
 venue: CVPR
 category: recognition-other
 tags:
+- fsr
+- pose
 - fingerspelling
-- handshape
+- data-augmentation
 links:
   arxiv: '2602.22949'
   code: https://github.com/AIRC-KETI/OpenFS
@@ -20,6 +23,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2602.22949
-  tags: auto
+  tags: page

@@ -1,16 +1,26 @@
 id: 2026-signbot-learning-human-to-humanoid-sign-language-interaction
 title: 'SignBot: Learning Human-to-Humanoid Sign Language Interaction'
+summary: Human signing is retargeted to a humanoid robot that also translates, answers and generates signs; it was tried in simulation and on real robots.
 authors:
-- Qiao
-- et al.
+- Guanren Qiao
+- Sixu Lin
+- Ronglai Zuo
+- Zhizheng Wu
+- Kui Jia
+- Guiliang Liu
 year: 2026
 venue: ICRA
 category: production
+tags:
+- slt
+- accessibility
 links:
   doi: 10.1109/icra57385.2026.11696513
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2505.24266
+  tags: page

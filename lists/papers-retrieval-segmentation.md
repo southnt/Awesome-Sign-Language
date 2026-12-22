@@ -17,9 +17,9 @@ Finding, aligning or segmenting signs in longer video. 33 papers. ✓ means the 
 - [Deep Understanding of Sign Language for Sign to Subtitle Alignment](https://doi.org/10.1109/tmm.2026.3673520) ✓. Youngjoon Jang, Jeongsoo Choi, Junseok Ahn, Joon Son Chung. **TMM** · [Code](https://github.com/art-jang/sign-to-subtitle)
 - [A Small Model for Big Articulators: Sign Language Detection With a Tiny Machine Learning Model](https://aclanthology.org/2026.signlang-1.8/) ✓. Frederick Chan, Gina-Anne Levow, Qi Cheng. *sign-lang@LREC*
 - [A Video-Based Reverse Dictionary for Sign Language Using Gesture Similarity](https://aclanthology.org/2026.signlang-1.41/) ✓. Batyrbek Orazumbekov, Daniyal Bayanov, Aruzhan Kaltay, Anara Sandygulova. *LREC*
-- [Causality-inspired multi-grained cross-modal sign language retrieval](https://doi.org/10.1016/j.cviu.2025.104631). Yang, et al. *CVIU*
+- [Causality-inspired multi-grained cross-modal sign language retrieval](https://doi.org/10.1016/j.cviu.2025.104631) ✓. Xu-Hua Yang, Dong Wei, Wangjie Li, Hongxiang Hu. *CVIU*
 - [Extracting Signs from Weakly Aligned Sign Language Corpora: A Study on LSF and LSM](https://aclanthology.org/2026.signlang-1.19/) ✓. Lorena de la Garza, Julie Halbout, Julie Lascar, et al. *sign-lang@LREC*
-- [Kinematics-Centric Continuous Sign Language Retrieval with Gloss-Guided Boundary-Aware Alignment](https://doi.org/10.1145/3767308.3835973). Liu, et al. **ACM MM**
+- [Kinematics-Centric Continuous Sign Language Retrieval with Gloss-Guided Boundary-Aware Alignment](https://doi.org/10.1145/3767308.3835973) ✓. Chang Liu, Ke Han, Davide Talon, et al. **ACM MM**
 - [Learning to Spot Signs from Named Entities. A study on French Sign Language.](https://aclanthology.org/2026.signlang-1.22/) ✓. Julie Halbout, Annelies Braffort, Michèle Gouiffès, et al. *sign-lang@LREC*
 - [Scalable Video-Based Search in the VGT Dictionary](https://aclanthology.org/2026.eamt-2.15/) ✓. Toon Vandendriessche, Caro Brosens, Hannes De Durpel, et al. *EAMT*
 - [Semantic Hardness Is Not Visual Hardness: Sign-Aware Hard Negative Mining for Sign Language Retrieval](https://aclanthology.org/2026.acl-long.1302/) ✓. Junmyeong Lee, Chan Hur, ChangSu Choi, et al. **ACL** · [Code](https://github.com/joonmy/SAN)
@@ -28,9 +28,9 @@ Finding, aligning or segmenting signs in longer video. 33 papers. ✓ means the 
 ## 2025
 
 - [Pose-Based Sign Language Spotting via an End-to-End Encoder Architecture](https://arxiv.org/abs/2512.08738) ✓. Samuel Ebimobowei Johnny, Blessed Guda, Emmanuel Enejo Aaron, Assane Gueye. *WSLP*
-- [Sign Spotting Disambiguation using Large Language Models](https://arxiv.org/abs/2507.03703). JianHe Low, et al. *IVA Adjunct*
-- [Hands-On: Segmenting Individual Signs from Continuous Sequences](https://arxiv.org/abs/2504.08593). JianHe Low, et al. *FG*
-- [Sentence-level Segmentation for Long Sign Language Videos with Captions](https://doi.org/10.1145/3746027.3755080). Bowen Guo, Shiwei Gan, Yafeng Yin, et al. **ACM MM**
+- [Sign Spotting Disambiguation using Large Language Models](https://arxiv.org/abs/2507.03703) ✓. JianHe Low, Ozge Mercanoglu Sincan, Richard Bowden. *IVA Adjunct*
+- [Hands-On: Segmenting Individual Signs from Continuous Sequences](https://arxiv.org/abs/2504.08593) ✓. Jian He Low, Harry Walsh, Ozge Mercanoglu Sincan, Richard Bowden. *FG*
+- [Sentence-level Segmentation for Long Sign Language Videos with Captions](https://doi.org/10.1145/3746027.3755080) ✓. Bowen Guo, Shiwei Gan, Yafeng Yin, et al. **ACM MM**
 
 ## 2024
 
@@ -53,4 +53,4 @@ Finding, aligning or segmenting signs in longer video. 33 papers. ✓ means the 
 - [Aligning Subtitles in Sign Language Videos](https://arxiv.org/abs/2105.02877) ✓. Hannah Bull, Triantafyllos Afouras, Gül Varol, et al. **ICCV**
 - [Sign Segmentation with Changepoint-Modulated Pseudo-Labelling](https://arxiv.org/abs/2104.13817) ✓. Katrin Renz, Nicolaj C. Stache, Neil Fox, et al. *CVPRW*
 - [Read and Attend: Temporal Localisation in Sign Language Videos](https://arxiv.org/abs/2103.16481) ✓. Gül Varol, Liliane Momeni, Samuel Albanie, et al. **CVPR**
-- [Sign Language Segmentation with Temporal Convolutional Networks](https://doi.org/10.1109/icassp39728.2021.9413817). Renz, et al. **ICASSP**
+- [Sign Language Segmentation with Temporal Convolutional Networks](https://doi.org/10.1109/icassp39728.2021.9413817) ✓. Katrin Renz, Nicolaj C. Stache, Samuel Albanie, Gül Varol. **ICASSP**

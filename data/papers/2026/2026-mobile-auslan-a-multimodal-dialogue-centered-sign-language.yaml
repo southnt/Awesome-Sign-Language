@@ -1,11 +1,15 @@
 id: 2026-mobile-auslan-a-multimodal-dialogue-centered-sign-language
 title: 'Mobile Auslan: A multimodal dialogue-centered sign language learning system'
 authors:
-- Sheng
-- et al.
+- Hongwei Sheng
+- Xin Shen
+- Heming Du
+- Xin Yu
 year: 2026
 venue: CVIU
 category: community-ethics
+tags:
+- education
 sign_languages:
 - australian
 links:
@@ -14,5 +18,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.cviu.2026.104646
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

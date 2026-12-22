@@ -1,5 +1,6 @@
 id: 2025-sonar-slt-multilingual-sign-language-translation-via
 title: 'SONAR-SLT: Multilingual Sign Language Translation via Language-Agnostic Sentence Embedding Supervision'
+summary: Supervises translation with sentence embeddings shared across languages, so one model outputs many languages and gains most when data is scarce.
 authors:
 - Yasser Hamidullah
 - Shakib Yazdani
@@ -11,6 +12,8 @@ venue: WMT
 category: translation
 tags:
 - multilingual
+- low-resource
+- data-augmentation
 links:
   paper: https://aclanthology.org/2025.wmt-1.18/
   arxiv: '2510.19398'
@@ -22,5 +25,5 @@ sources:
 verification:
   status: verified
   checked: '2026-12-22'
-  url: https://aclanthology.org/2025.wmt-1.18/
-  tags: auto
+  url: https://arxiv.org/abs/2510.19398
+  tags: page

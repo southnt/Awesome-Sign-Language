@@ -1,20 +1,32 @@
 id: 2026-a-gloss-driven-indian-sign-language-production-system-using
 title: A Gloss-driven Indian Sign Language Production System Using Learned Pose Representations
+summary: Generates Indian signing from glosses through separate learned codes for body and hands; interpreters rated it 4.33 out of 5 on average.
 authors:
-- Patra
-- et al.
+- Suvajit Patra
+- Arkadip Maitra
+- Swami Punyeshwarananda
+- Soumitra Samanta
 year: 2026
 venue: IJCAI (AI and Social Good)
 category: production
 tags:
 - pose
+- gloss-based
+- discrete-tokens
+- low-resource
+- accessibility
 sign_languages:
 - indian
+- german
+datasets:
+- phoenix-2014t
 links:
   paper: https://www.ijcai.org/proceedings/2026/823
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://www.ijcai.org/proceedings/2026/823
+  tags: page

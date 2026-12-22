@@ -1,5 +1,6 @@
 id: 2025-skeleton-based-sign-language-recognition-using-a-dual
 title: Skeleton-based sign language recognition using a dual-stream spatio-temporal dynamic graph convolutional network
+summary: Models hand shape and hand path in separate streams with their own reference frames, reaching 93.70% on WLASL-100 and 99.79% on LSA64.
 authors:
 - Liangjin Liu
 - Haoyang Zheng
@@ -9,8 +10,16 @@ year: 2025
 venue: arXiv
 category: recognition-other
 tags:
-- graph-network
+- islr
 - pose
+- graph-network
+- handshape
+sign_languages:
+- american
+- argentine
+datasets:
+- lsa64
+- wlasl
 links:
   arxiv: '2509.08661'
 added: '2026-12-22'
@@ -18,6 +27,6 @@ sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2509.08661
-  tags: auto
+  tags: page

@@ -3,6 +3,9 @@ name: LSFB-CONT
 year: 2021
 category: continuous
 tags:
+- cslr
+- slseg
+- slt
 - pose
 sign_languages:
 - french-belgian

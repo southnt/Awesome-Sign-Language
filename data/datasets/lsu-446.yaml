@@ -1,9 +1,12 @@
 id: lsu-446
 name: LSU-446
+year: 2026
 category: continuous
+tags:
+- islr
+- spotting
 sign_languages:
 - uruguayan
-year: 2026
 size: 17,793 sign instances
 vocabulary: 446 glosses
 links:

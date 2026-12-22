@@ -1,16 +1,25 @@
 id: 2018-gesturegan-for-hand-gesture-to-gesture-translation-in-the
 title: GestureGAN for Hand Gesture-to-Gesture Translation in the Wild
-authors: []
+summary: Turns one hand gesture image into another with a GAN steered by a target hand skeleton, and shows the output can help train gesture classifiers.
+authors:
+- Hao Tang
+- Wei Wang
+- Dan Xu
+- Yan Yan
+- Nicu Sebe
 year: 2018
 venue: ACM MM
 category: production
 tags:
-- handshape
+- pose
 links:
   doi: 10.1145/3240508.3240704
+  code: https://github.com/Ha0Tang/GestureGAN
 added: '2026-12-22'
 sources:
 - zecheng
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/1808.04859v1
+  tags: page

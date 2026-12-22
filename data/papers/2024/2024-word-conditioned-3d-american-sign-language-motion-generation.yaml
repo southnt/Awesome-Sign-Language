@@ -1,5 +1,6 @@
 id: 2024-word-conditioned-3d-american-sign-language-motion-generation
 title: Word-Conditioned 3D American Sign Language Motion Generation
+summary: Generates 3D body motion for single ASL signs from a word or an image with a diffusion transformer, which human raters judged correct.
 authors:
 - Lu Dong
 - Xiao Wang
@@ -8,6 +9,8 @@ year: 2024
 venue: EMNLP Findings
 category: production
 tags:
+- diffusion
+- transformer
 - avatar-3d
 sign_languages:
 - american
@@ -18,5 +21,7 @@ added: '2026-12-22'
 sources:
 - vipl
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2024.findings-emnlp.584/
+  tags: page

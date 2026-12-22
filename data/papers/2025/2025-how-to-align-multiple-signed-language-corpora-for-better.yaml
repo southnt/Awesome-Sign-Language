@@ -1,5 +1,6 @@
 id: 2025-how-to-align-multiple-signed-language-corpora-for-better
 title: How to Align Multiple Signed Language Corpora for Better Sign-to-Sign Translations?
+summary: Compares American, Chinese and German signing, then translates between them with language models as go-between and compiles paired data.
 authors:
 - Mert Inan
 - Yang Zhong
@@ -8,6 +9,16 @@ authors:
 year: 2025
 venue: NAACL
 category: dataset-benchmark
+tags:
+- slt
+- slp
+- llm
+- multilingual
+- low-resource
+sign_languages:
+- american
+- chinese
+- german
 links:
   paper: https://aclanthology.org/2025.naacl-long.202/
 added: '2026-12-22'
@@ -15,6 +26,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-11-15'
+  checked: '2026-12-22'
   url: https://aclanthology.org/2025.naacl-long.202/
-  tags: auto
+  tags: page

@@ -1,5 +1,6 @@
 id: 2025-bridging-sign-and-spoken-languages-pseudo-gloss-generation
 title: 'Bridging Sign and Spoken Languages: Pseudo Gloss Generation for Sign Language Translation'
+summary: A language model drafts glosses from the spoken text and these are reordered to fit the video, giving translation without expert glosses that nears gloss-based systems.
 authors:
 - Jianyuan Guo
 - Peike Li
@@ -8,7 +9,8 @@ year: 2025
 venue: NeurIPS
 category: translation
 tags:
-- gloss-based
+- gloss-free
+- llm
 links:
   paper: https://openreview.net/forum?id=p6Huickfj7
 added: '2026-12-22'
@@ -16,5 +18,7 @@ sources:
 - vipl
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2505.15438
+  tags: page

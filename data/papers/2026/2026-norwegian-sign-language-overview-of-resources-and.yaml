@@ -1,0 +1,23 @@
+id: 2026-norwegian-sign-language-overview-of-resources-and
+title: 'Norwegian Sign Language: Overview of Resources and Experiments with Automatic SignWriting Transcription'
+summary: Lists what Norwegian signing data exists and how usable it is, then pilots automatic SignWriting as a step between video and text.
+authors:
+- Elisabeth Othamar
+- Yves Scherrer
+year: 2026
+venue: sign-lang@LREC
+category: survey
+tags:
+- notation
+- low-resource
+sign_languages:
+- norwegian
+links:
+  doi: 10.63317/3unezo3kea9w
+  paper: https://aclanthology.org/2026.signlang-1.42/
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://aclanthology.org/2026.signlang-1.42/
+  tags: page

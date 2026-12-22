@@ -1,16 +1,27 @@
 id: 2026-human-lexical-semantics-are-not-universal-colexification
 title: 'Human Lexical Semantics are not Universal: Colexification Evidence from Western and Asian Signed Languages'
+summary: Eight Deaf signers of ASL, DGS and JSL judged 25 patterns of multiple meaning; many patterns common in spoken languages were missing in the signed ones.
 authors:
-- Lu
-- et al.
+- Jenny Chen Lu
+- Rachel Skwersky
+- Mahesh Srinivasan
+- Hugh Rabagliati
 year: 2026
 venue: CogSci
 category: linguistics
+tags:
+- multilingual
+sign_languages:
+- american
+- german
+- japanese
 links:
   paper: https://escholarship.org/uc/item/9hh34053
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://escholarship.org/content/qt9hh34053/qt9hh34053.pdf
+  tags: page

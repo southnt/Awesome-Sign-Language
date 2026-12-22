@@ -1,15 +1,23 @@
 id: 2026-hybrid-autoregressive-diffusion-model-for-real-time-sign
 title: Hybrid Autoregressive-Diffusion Model for Real-Time Sign Language Production
+summary: Generates sign poses frame by frame and refines them with diffusion, cutting delay to about 10 frames per second on How2Sign.
 authors:
 - Maoxiao Ye
 - Xinfeng Ye
-- Sathiamoorthy Manoharan
+- Mano Manoharan
 year: 2026
 venue: ACL
 category: production
 tags:
+- pose
 - diffusion
 - real-time
+sign_languages:
+- german
+- american
+datasets:
+- how2sign
+- phoenix-2014t
 links:
   paper: https://aclanthology.org/2026.acl-long.31/
   arxiv: '2507.09105'
@@ -20,6 +28,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-12-18'
-  url: https://aclanthology.org/2026.acl-long.31/
-  tags: auto
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2507.09105
+  tags: page

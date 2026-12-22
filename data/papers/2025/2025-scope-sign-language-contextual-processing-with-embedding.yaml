@@ -1,13 +1,27 @@
 id: 2025-scope-sign-language-contextual-processing-with-embedding
 title: 'SCOPE: Sign Language Contextual Processing with Embedding from LLMs'
+summary: Earlier turns of a conversation guide recognition and translation, tested on a new 72-hour set of Chinese sign language dialogues where context lowers errors.
 authors:
-- Liu
-- et al.
+- Yuqi Liu
+- Wenqian Zhang
+- Sihan Ren
+- Chengyu Huang
+- Jingyi Yu
+- Lan Xu
 year: 2025
 venue: AAAI
 category: translation
 tags:
+- cslr
+- pose
 - llm
+- accessibility
+sign_languages:
+- chinese
+- german
+datasets:
+- csl-daily
+- phoenix-2014t
 links:
   doi: 10.1609/aaai.v39i6.32612
   arxiv: '2409.01073'
@@ -17,5 +31,7 @@ sources:
 - guozihang
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2409.01073v1
+  tags: page

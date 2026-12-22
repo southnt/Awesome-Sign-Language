@@ -1,5 +1,6 @@
 id: 2025-stack-transformer-based-spatial-temporal-attention-model
 title: Stack Transformer Based Spatial-Temporal Attention Model for Dynamic Sign Language and Fingerspelling Recognition
+summary: A transformer that attends over joints, then over time, needs no fixed skeleton graph and tops skeleton-only results on WLASL without pre-training.
 authors:
 - Koki Hirooka
 - Abu Saleh Musa Miah
@@ -11,14 +12,25 @@ year: 2025
 venue: arXiv
 category: continuous-recognition
 tags:
+- islr
+- fsr
+- pose
 - transformer
+- fingerspelling
+sign_languages:
+- american
+- japanese
+- korean
+datasets:
+- wlasl
 links:
   arxiv: '2503.16855'
+  code: https://github.com/K-Hirooka-Aizu/skeleton-slr-transformer
 added: '2026-12-22'
 sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2503.16855
-  tags: auto
+  tags: page

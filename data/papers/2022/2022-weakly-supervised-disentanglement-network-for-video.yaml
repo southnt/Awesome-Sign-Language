@@ -1,8 +1,14 @@
 id: 2022-weakly-supervised-disentanglement-network-for-video
 title: Weakly-supervised Disentanglement Network for Video Fingerspelling Detection
 authors:
-- Jiang
-- et al.
+- Ziqi Jiang
+- Shengyu Zhang
+- Siyuan Yao
+- Wenqiao Zhang
+- Sihan Zhang
+- Juncheng Li
+- Zhou Zhao
+- Fei Wu
 year: 2022
 venue: ACM MM
 category: recognition-other
@@ -14,5 +20,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1145/3503161.3548213
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

@@ -1,5 +1,6 @@
 id: 2026-do-transformer-temporal-heads-and-post-pooling-motion-gates
 title: Do Transformer Temporal Heads and Post-Pooling Motion Gates Help CorrNet-based CSLR? An Empirical Study
+summary: 'Two add-ons to the CorrNet recogniser are tested and neither helps: a transformer head does no better than a BiLSTM, and the motion gate ends up doing nothing.'
 authors:
 - Lisi Wang
 - Zhidong Xiao
@@ -16,6 +17,6 @@ sources:
 - guozihang
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2607.09890
-  tags: auto
+  tags: page

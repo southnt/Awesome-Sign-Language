@@ -1,6 +1,19 @@
 id: 2019-sign-language-recognition-generation-and-translation-an
 title: 'Sign Language Recognition, Generation, and Translation: An Interdisciplinary Perspective'
-authors: []
+summary: Specialists from vision, language, graphics, HCI and Deaf culture met for two days; the write-up reviews the field, its open problems and what to do next.
+authors:
+- Danielle Bragg
+- Oscar Koller
+- Mary Bellard
+- Larwan Berke
+- Patrick Boudreault
+- Annelies Braffort
+- Naomi Caselli
+- Matt Huenerfauth
+- Hernisa Kacorri
+- Tessa Verhoef
+- Christian Vogler
+- Meredith Ringel Morris
 year: 2019
 venue: ASSETS
 category: translation
@@ -10,5 +23,7 @@ added: '2026-12-22'
 sources:
 - biaofuxmu
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://export.arxiv.org/abs/1908.08597
+  tags: page

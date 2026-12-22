@@ -1,5 +1,6 @@
 id: 2025-improvement-in-sign-language-translation-using-text-ctc
 title: Improvement in Sign Language Translation Using Text CTC Alignment
+summary: Combines CTC on the output text with attention in decoding, which beats attention alone and matches strong systems without glosses.
 authors:
 - Sihan Tan
 - Taro Miyazaki
@@ -8,6 +9,14 @@ authors:
 year: 2025
 venue: COLING
 category: translation
+tags:
+- gloss-free
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014t
 links:
   paper: https://aclanthology.org/2025.coling-main.219/
   arxiv: '2412.09014'
@@ -19,5 +28,5 @@ sources:
 verification:
   status: verified
   checked: '2026-12-22'
-  url: https://aclanthology.org/2025.coling-main.219/
-  tags: auto
+  url: https://arxiv.org/abs/2412.09014
+  tags: page

@@ -1,18 +1,34 @@
 id: 2025-mska-multi-stream-keypoint-attention-network-for-sign
-title: 'MSKA: Multi-stream keypoint attention network for sign language recognition and translation'
+title: Multi-Stream Keypoint Attention Network for Sign Language Recognition and Translation
+summary: Only keypoint sequences are fed to parallel attention streams with self-distillation; an added translation network gives the top PHOENIX-2014T translation score.
 authors:
-- Guan
-- et al.
+- Mo Guan
+- Yan Wang
+- Guangkun Ma
+- Jiarui Liu
+- Mingzu Sun
 year: 2025
 venue: PR
 category: translation
 tags:
+- cslr
 - pose
+- knowledge-distillation
+sign_languages:
+- german
+- chinese
+datasets:
+- csl-daily
+- phoenix-2014
+- phoenix-2014t
 links:
   doi: 10.1016/j.patcog.2025.111602
+  code: https://github.com/sutwangyan/MSKA
 added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2405.05672
+  tags: page

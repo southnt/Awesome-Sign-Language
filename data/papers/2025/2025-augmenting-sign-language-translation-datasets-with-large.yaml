@@ -1,5 +1,6 @@
 id: 2025-augmenting-sign-language-translation-datasets-with-large
 title: Augmenting Sign Language Translation Datasets with Large Language Models
+summary: 'Adds GPT-4 paraphrases of the target sentences to training: PHOENIX-2014T gains a little BLEU-4, while Greek and Argentinian data do not.'
 authors:
 - Pedro Alejandro Dal Bianco
 - Jean Paul Nunes Reinhold
@@ -10,6 +11,14 @@ venue: WSLP
 category: translation
 tags:
 - llm
+- data-augmentation
+- transformer
+sign_languages:
+- german
+- greek
+- argentine
+datasets:
+- phoenix-2014t
 links:
   paper: https://aclanthology.org/2025.wslp-main.4/
 added: '2026-12-22'
@@ -19,4 +28,4 @@ verification:
   status: verified
   checked: '2026-12-22'
   url: https://aclanthology.org/2025.wslp-main.4/
-  tags: auto
+  tags: page

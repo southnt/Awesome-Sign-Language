@@ -1,5 +1,6 @@
 id: 2025-text2sign-diffusion-a-generative-approach-for-gloss-free
 title: 'Text2Sign Diffusion: A Generative Approach for Gloss-Free Sign Language Production'
+summary: Latent diffusion produces sign pose sequences straight from text without glosses, helped by a shared space that ties signing to language.
 authors:
 - Liqian Feng
 - Lintao Wang
@@ -12,6 +13,13 @@ category: production
 tags:
 - gloss-free
 - diffusion
+- pose
+sign_languages:
+- german
+- american
+datasets:
+- how2sign
+- phoenix-2014t
 links:
   arxiv: '2509.10845'
 added: '2026-12-22'
@@ -19,6 +27,6 @@ sources:
 - seshadri
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2509.10845
-  tags: auto
+  tags: page

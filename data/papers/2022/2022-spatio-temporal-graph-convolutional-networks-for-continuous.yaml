@@ -1,12 +1,18 @@
 id: 2022-spatio-temporal-graph-convolutional-networks-for-continuous
 title: Spatio-Temporal Graph Convolutional Networks for Continuous Sign Language Recognition
+summary: Pose, body shape, appearance and motion streams pass through graph convolutions and BiLSTMs; it leads on one of two continuous benchmarks and is close on the other.
 authors:
-- Parelli
-- et al.
+- Maria Parelli
+- Katerina Papadimitriou
+- Gerasimos Potamianos
+- Georgios Pavlakos
+- Petros Maragos
 year: 2022
 venue: ICASSP
 category: continuous-recognition
 tags:
+- rgb-video
+- pose
 - graph-network
 links:
   doi: 10.1109/icassp43922.2022.9746971
@@ -14,5 +20,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://ir.lib.uth.gr/xmlui/handle/11615/77936?show=full
+  tags: page

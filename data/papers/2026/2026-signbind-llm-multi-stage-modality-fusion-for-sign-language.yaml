@@ -1,5 +1,6 @@
 id: 2026-signbind-llm-multi-stage-modality-fusion-for-sign-language
 title: 'SignBind-LLM: Multi-Stage Modality Fusion for Sign Language Translation'
+summary: Separate experts for signing, fingerspelling and lip patterns are fused and passed to a language model, raising scores on How2Sign and BOBSL at lower training cost.
 authors:
 - Marshall Thomas
 - Edward Fish
@@ -8,7 +9,18 @@ year: 2026
 venue: ECCV
 category: translation
 tags:
+- fsr
 - llm
+- transformer
+- fingerspelling
+- non-manuals
+sign_languages:
+- american
+- british
+datasets:
+- bobsl
+- chicagofswild
+- how2sign
 links:
   arxiv: '2509.00030'
   paper: https://eccv.ecva.net/virtual/2026/poster/5003
@@ -19,6 +31,6 @@ sources:
 - yclinhh
 verification:
   status: verified
-  checked: '2026-10-07'
+  checked: '2026-12-22'
   url: https://arxiv.org/abs/2509.00030
-  tags: auto
+  tags: page

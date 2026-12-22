@@ -1,8 +1,10 @@
 id: 2022-exploring-sub-skeleton-trajectories-for-interpretable
 title: Exploring Sub-skeleton Trajectories for Interpretable Recognition of Sign Language
+summary: Signed words are classified by nearest neighbour over joint trajectories with speed-invariant distances, beating recent recognisers on several tracking sources.
 authors:
-- Gudmundsson
-- et al.
+- Joachim Gudmundsson
+- Martin P. Seybold
+- John Pfeifer
 year: 2022
 venue: DASFAA
 category: isolated-recognition
@@ -14,5 +16,7 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
-  tags: auto
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2202.01390
+  tags: page

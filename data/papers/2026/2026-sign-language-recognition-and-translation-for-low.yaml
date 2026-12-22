@@ -1,0 +1,24 @@
+id: 2026-sign-language-recognition-and-translation-for-low
+title: 'Sign Language Recognition and Translation for Low-Resource Languages: Challenges and Pathways Forward'
+summary: Reviews projects on under-resourced sign languages, draws eight lessons and sketches a plan for Azerbaijani signing built with Deaf communities.
+authors:
+- Nigar Alishzade
+- Gulchin Abdullayeva
+year: 2026
+venue: arXiv
+category: survey
+tags:
+- slt
+- pose
+- low-resource
+sign_languages:
+- azerbaijani
+- turkish
+links:
+  arxiv: '2605.12096'
+added: '2026-12-22'
+verification:
+  status: verified
+  checked: '2026-12-22'
+  url: https://arxiv.org/abs/2605.12096
+  tags: page

@@ -1,9 +1,13 @@
 id: isl-csltr
 name: ISL-CSLTR
+year: 2021
 category: continuous
+tags:
+- slt
+- cslr
+- slp
 sign_languages:
 - indian
-year: 2021
 size: 700 fully annotated videos; 18863 sentence-level frames; 1036 word-level images; 100 spoken language sentences
 signers: 7 different signers
 license: CC BY 4.0

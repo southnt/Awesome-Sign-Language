@@ -1,8 +1,11 @@
 id: 2026-sign-sald-a-skeleton-aware-latent-diffusion-model-for-text
 title: 'Sign-SALD: A Skeleton-Aware Latent Diffusion Model for Text-Driven Sign Language Production'
 authors:
-- Shen
-- et al.
+- Jiayu Shen
+- Kalin Stefanov
+- Lay-Ki Soon
+- Vee Yee Chong
+- KokSheik Wong
 year: 2026
 venue: ICASSP
 category: production
@@ -15,5 +18,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1109/icassp55912.2026.11462210
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto

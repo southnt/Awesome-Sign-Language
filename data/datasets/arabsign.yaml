@@ -3,6 +3,7 @@ name: ArabSign
 year: 2023
 category: continuous
 tags:
+- cslr
 - rgb-video
 - depth
 - pose

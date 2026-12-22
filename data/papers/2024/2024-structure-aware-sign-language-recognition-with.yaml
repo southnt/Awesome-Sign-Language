@@ -1,8 +1,12 @@
 id: 2024-structure-aware-sign-language-recognition-with
 title: Structure-aware sign language recognition with spatial–temporal scene graph
 authors:
-- Lin
-- et al.
+- Shiquan Lin
+- Zhengye Xiao
+- Lixin Wang
+- Xiuan Wan
+- Lan Ni
+- Yuchun Fang
 year: 2024
 venue: IPM
 category: isolated-recognition
@@ -14,5 +18,8 @@ added: '2026-12-22'
 sources:
 - yclinhh
 verification:
-  status: imported
+  status: verified
+  checked: '2026-12-22'
+  url: https://doi.org/10.1016/j.ipm.2024.103850
+  note: Compared with the DOI record. The paper itself was not read.
   tags: auto
