@@ -141,7 +141,7 @@
     detail.hidden = tab !== "detail"; $("[data-new]").hidden = tab !== "new"; $("[data-saved]").hidden = tab !== "saved";
   }
   function drawNew() {
-    $("[data-new]").replaceChildren(el("h2", {}, "Newest papers"), mini(db.papers.slice(0, 12)), el("h2", {}, "Newest datasets"), mini(db.datasets.slice(0, 6)), el("p", {}, el("a", { href: "feed.xml" }, "Follow new papers in a feed reader"), el("br"), el("a", { href: "contribute.html" }, "Suggest something that is missing")));
+    $("[data-new]").replaceChildren(el("h2", {}, "Newest papers"), mini(db.papers.slice(0, 12)), el("h2", {}, "Newest datasets"), mini(db.datasets.slice(0, 6)), el("p", {}, el("a", { href: "contribute.html" }, "Suggest something that is missing")));
   }
   // Saved entries stay in this browser only.
   let saved = new Set((store.get("saved") || "").split(" ").filter((id) => byId[id]));
