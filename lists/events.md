@@ -17,7 +17,7 @@ Confirm every date on the official site before you rely on it. [Back to the READ
 | [AT4SSL 2027](https://sites.google.com/tilburguniversity.edu/at4ssl2027) | 6 May 2027 |  | Paper submission: 28 Feb 2027; Notification: 31 Mar 2027; Camera-ready: 7 Apr 2027; Material for interpreters: 28 Apr 2027 | 22 Dec 2026 |
 | [CHI 2027](https://chi2027.acm.org/) | 10 to 14 May 2027 | Pittsburgh, USA | Posters submission: 21 Jan 2027; Interactive demos submission: 21 Jan 2027; Student research competition: 21 Jan 2027; Posters and demos notification: 18 Feb 2027 | 21 Dec 2026 |
 | [ICASSP 2027](https://2027.ieeeicassp.org/) | 16 to 21 May 2027 | Toronto, Canada | Published journal papers and letters: 6 Jan 2027; Notification: 13 Jan 2027; Camera-ready: 27 Jan 2027 | 21 Dec 2026 |
-| [NAACL 2027](https://2027.naacl.org/) | 1 to 5 Jun 2027 | San Francisco, USA | Commitment: 23 Dec 2026; Notification: 10 Feb 2027; Camera-ready: 3 Mar 2027 | 21 Dec 2026 |
+| [NAACL 2027](https://2027.naacl.org/) | 1 to 5 Jun 2027 | San Francisco, USA | Notification: 10 Feb 2027; Camera-ready: 3 Mar 2027 | 21 Dec 2026 |
 | [CVPR 2027](https://cvpr.thecvf.com/) | 20 to 24 Jun 2027 | Seattle, USA | Rebuttal: 1 Feb 2027; Notification: 25 Feb 2027; Camera-ready: 23 Apr 2027 | 22 Dec 2026 |
 | [ICME 2027](https://2027.ieeeicme.org/) | 13 to 17 Jul 2027 | Xiamen, China | Paper submission: 30 Dec 2026; Rebuttal: 4 Mar 2027; Notification: 24 Mar 2027; Workshop paper submission: 9 Apr 2027; Workshop paper notification: 5 May 2027; Camera-ready: 10 May 2027 | 21 Dec 2026 |
 | [DHI 2027](https://jiiga.com/dhi2027/) | 15 to 19 Jul 2027 | Kisarazu, Chiba, Japan |  | 22 Dec 2026 |
